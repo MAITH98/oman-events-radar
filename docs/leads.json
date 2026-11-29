@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T11:33:58+00:00",
+ "generated_at": "2026-11-29T11:44:30+00:00",
  "leads": [
   {
    "title": "Oman exporters to explore trade opportunities in Kazakhstan",
@@ -92,14 +92,6 @@
    "found": "2026-10-25"
   },
   {
-   "title": "ملتقى الفارسة العُمانية المستدام ومعرض إبداعات رياضة",
-   "url": "https://www.omandaily.om/article/1215828",
-   "source": "news:omandaily",
-   "found": "2026-11-28",
-   "start": "2026-11-29",
-   "status": "Lead – verify"
-  },
-  {
    "title": "December offer",
    "url": "https://allevents.in/muscat/december-offer/200031142798143",
    "source": "allevents-muscat",
@@ -130,6 +122,14 @@
    "found": "2026-11-24",
    "start": "2026-12-05",
    "status": "Needs review"
+  },
+  {
+   "title": "مؤتمر الدولي للسمعيات والبصريات ديسمبر المقبل",
+   "url": "https://www.omandaily.om/article/1215891",
+   "source": "news:omandaily",
+   "found": "2026-11-29",
+   "start": "2026-12-07",
+   "status": "Lead – verify"
   },
   {
    "title": "9th OmanDerm International Conference & Exhibition",
@@ -305,14 +305,6 @@
    "source": "recurrence",
    "found": "2026-11-03",
    "start": "2027-11-01",
-   "status": "Expected – confirm"
-  },
-  {
-   "title": "The AI ERA Summit Oman 2027",
-   "url": "https://allevents.in/muscat/the-ai-era-summit-oman-2026/80003630806505",
-   "source": "recurrence",
-   "found": "2026-11-06",
-   "start": "2027-11-04",
    "status": "Expected – confirm"
   },
   {

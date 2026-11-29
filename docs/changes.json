@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "latest_sequence": 337,
+ "latest_sequence": 338,
  "changes": [
   {
    "schema_version": "1.0",
@@ -17740,6 +17740,57 @@
      "#VexHouseMuscatNight"
     ],
     "_fp": "aa0d640646d62143a131459e8c681b20e9033131"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 338,
+   "type": "event.created",
+   "occurred_at": "2026-11-29T11:44:30+00:00",
+   "event_id": "feb12378cbe8",
+   "event_version": 1,
+   "idempotency_key": "feb12378cbe8:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "feb12378cbe8",
+    "version": 1,
+    "kind": "event",
+    "title": "مؤتمر الدولي للسمعيات والبصريات ديسمبر المقبل",
+    "start": "2026-12-07",
+    "end": "2026-12-09",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "",
+    "city": "",
+    "region": "Unknown",
+    "organizer": "المؤتمر في إطار جهود هيئة الوثائق والمحفوظات الوطنية لتطوير",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://www.omandaily.om/article/1215891",
+    "description": "العُمانية: تنظم هيئة الوثائق والمحفوظات الوطنية المؤتمر الدولي للسمعيات والبصريات بعنوان \"المحفوظات السمعية والبصرية ذاكرة وطنية\" وبمشاركة عدد من الخبراء والأكاديميين والباحثين والمتخصصين من...",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "General",
+    "relevance": "Low",
+    "score": 0,
+    "confidence": 30,
+    "status": "Lead – verify",
+    "sources": [
+     "news:omandaily"
+    ],
+    "tiers": [
+     "D"
+    ],
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان"
+    ],
+    "_fp": "b47fd0105dfedee2647d53d5a74703b41c6712ff"
    }
   }
  ]
