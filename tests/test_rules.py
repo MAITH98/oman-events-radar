@@ -843,3 +843,17 @@ class SmartDetectors(unittest.TestCase):
         self.assertEqual((e.start, e.end), (D(2026, 11, 19), D(2027, 1, 31)))
         e.tier = "D"
         self.assertFalse(model.excluded(e, RULES))          # a 73-day festival is not an always-on listing
+
+    def test_platinumlist_links_without_id(self):
+        page = ('<a href="https://muscat.platinumlist.net/event-tickets/109924/aise-kaise">x</a>'
+                '<a href="https://muscat.platinumlist.net/event-tickets/inception-at-tonika-jw-marriott-muscat">y</a>')
+
+        class F:
+            asked = []
+
+            def get(self, url):
+                self.asked.append(url)
+                return page if url.endswith(".net/") else ""
+        f = F()
+        adapters.platinumlist(f, {"name": "p", "url": "https://muscat.platinumlist.net/"})
+        self.assertIn("https://muscat.platinumlist.net/event-tickets/inception-at-tonika-jw-marriott-muscat", f.asked)

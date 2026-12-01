@@ -451,8 +451,9 @@ def parse_platinumlist(page, source, url):
 
 
 def platinumlist(fetcher, src):
+    # event links come as /event-tickets/<id>/<slug> and, for some events, /event-tickets/<slug>
     page = fetcher.get(src["url"])
-    links = list(dict.fromkeys(re.findall(src.get("link_pattern", r"https://[a-z]+\.platinumlist\.net/event-tickets/\d+/[a-z0-9-]+"), page)))
+    links = list(dict.fromkeys(re.findall(src.get("link_pattern", r"https://[a-z]+\.platinumlist\.net/event-tickets/(?:\d+/)?[a-z0-9-]+"), page)))
     events = []
     for link in links[: src.get("max_details", 30)]:
         try:
