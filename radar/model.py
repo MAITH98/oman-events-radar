@@ -281,11 +281,27 @@ def fix_end_year(event, max_days):
 
 # ---------- de-duplication ----------
 
+def _same_run_same_place(a, b):
+    """Two listings of one multi-day event under different names ("Muscat Eat at Sultan Qaboos Sports Complex" /
+    "Muscat Eat Season 9"): exactly the same dates (3 days or more), the same venue, and a title word in common that
+    is not part of the venue's name. Two different shows at one venue on the same dates share no such word."""
+    if not (a.end and b.end and a.start == b.start and a.end == b.end and (a.end - a.start).days >= 2):
+        return False
+    va, vb = normalize_title(a.venue).split(), normalize_title(b.venue).split()
+    if not va or not vb or va[:3] != vb[:3]:
+        return False
+    venue_words = set(va) | set(vb)
+    words = lambda t: {w for w in normalize_title(t).split() if len(w) >= 3 and w not in venue_words and not w.isdigit()}
+    return bool(words(a.title) & words(b.title))
+
+
 def same_event(a, b, ratio=0.82):
     """Candidates come from a ±14 day window; merging needs stronger evidence the further apart."""
     gap = abs((a.start - b.start).days)
     if gap > 14:
         return False
+    if _same_run_same_place(a, b):
+        return True
     ya, yb = title_years(a.title), title_years(b.title)
     if ya and yb and not ya & yb:
         return False                                   # "COMEX 2026" is not "COMEX 2027"

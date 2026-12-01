@@ -51,6 +51,19 @@ async function fetchJson(path: string): Promise<unknown> {
       throw new RadarApiError(`${path} is missing or unreadable in RADAR_DATA_DIR.`);
     }
   }
+  // In the browser, read the data files served next to the page first (the deployed site, or a local preview of a
+  // build that is not deployed yet); fall back to the public API where they are not there (the dev server).
+  if (typeof window !== "undefined") {
+    try {
+      const local = await fetch(`${import.meta.env.BASE_URL}${path}`, {
+        headers: { Accept: "application/json" },
+        signal: AbortSignal.timeout(TIMEOUT_MS),
+      });
+      if (local.ok && (local.headers.get("content-type") ?? "").includes("json")) return await local.json();
+    } catch {
+      // not served here: use the public API below
+    }
+  }
   let res: Response;
   try {
     res = await fetch(`${API_BASE}/${path}`, {

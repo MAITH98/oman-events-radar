@@ -750,3 +750,14 @@ class SmartDetectors(unittest.TestCase):
                 raise TimeoutError()
         events, report = annual.check(Down(), [entry], [hand], D(2026, 12, 1))
         self.assertEqual((events, report[0]["status"]), ([], "confirmed (added by hand)"))
+
+    def test_same_run_same_place_merges(self):
+        pl = ev("Muscat Eat at Sultan Qaboos Sports Complex in Muscat", D(2026, 12, 3), end=D(2026, 12, 12),
+                venue="Sultan Qaboos Sports Complex", tier="B", source="platinumlist-muscat")
+        eo = ev("Muscat Eat Season 9", D(2026, 12, 3), end=D(2026, 12, 12),
+                venue="Sultan Qaboos Sports Complex, Bawshar", tier="B", source="experience-oman")
+        self.assertEqual(len(model.dedupe([pl, eo])), 1)
+        # two different exhibitions at OCEC on the same days stay apart
+        agro = ev("Oman Agrofood", D(2026, 12, 1), end=D(2026, 12, 3), venue="OCEC", tier="A", source="venue:OCEC")
+        iora = ev("IORA Aquaculture & Fisheries Business Forum", D(2026, 12, 1), end=D(2026, 12, 3), venue="OCEC", tier="A", source="venue:OCEC")
+        self.assertEqual(len(model.dedupe([agro, iora])), 2)
