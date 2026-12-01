@@ -202,7 +202,7 @@ def run(config_path, offline=False, today=None):
     collected += annual_events
 
     # ---- DE-DUPLICATE / SCORE / VERIFY ----
-    events = model.dedupe(collected, cfg.get("news", {}).get("venue_aliases"))
+    events = model.dedupe(collected, cfg.get("news", {}).get("venue_aliases"), cfg.get("places"))
     publish_at, review_at = cfg["confidence"]["publish"], cfg["confidence"]["review"]
     records, changes, seen_ids = [], [], set()
     occurred = stamp.isoformat(timespec="seconds")

@@ -708,3 +708,18 @@ class SmartDetectors(unittest.TestCase):
         mamd = {"name": "Muscat Arbitration & Mediation Days", "aliases": ["mamd"], "month": 12, "day": 7, "days": 3, "url": "https://mamd.om/"}
         [e], _ = annual.check(Mamd(), [mamd], [], D(2026, 12, 1))
         self.assertEqual((e.start, e.end, e.tier), (D(2026, 12, 7), D(2026, 12, 9), "B"))
+
+    def test_places(self):
+        places = CFG["places"]
+        self.assertEqual(model.place_of("مهرجان حمراء الدروع للإبل", places)["governorate"], "Adh Dhahirah")
+        self.assertEqual(model.place_of("Race Village, Birkat Al Mouz", places)["governorate"], "Ad Dakhiliyah")
+        self.assertEqual(model.place_of("Jawharat Bidiyah Resort", places)["name"], "Bidiyah")
+        self.assertIsNone(model.place_of("الأدبي في المكتبة", places))           # no place inside another word
+        # the Al Awabi pair folds into one record (English title leads); a Muscat pair would not
+        en = ev("Symposium to explore Al Awabi’s historical legacy", D(2026, 12, 1), tier="D", source="news:observer-local")
+        ar = ev("ندوة العوابي عبر التاريخ", D(2026, 12, 1), tier="D", source="news:alroya")
+        [one] = model.dedupe([en, ar], {}, places)
+        self.assertEqual((one.title, one.city, sorted(one.sources)), (en.title, "Al Awabi", ["news:alroya", "news:observer-local"]))
+        en = ev("Book talk in Muscat", D(2026, 12, 1), tier="D", source="news:observer-local")
+        ar = ev("أمسية شعرية في مسقط", D(2026, 12, 1), tier="D", source="news:alroya")
+        self.assertEqual(len(model.dedupe([en, ar], {}, places)), 2)

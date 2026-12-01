@@ -371,7 +371,55 @@ def fold_news_leads(events, aliases):
     return kept
 
 
-def dedupe(events, venue_aliases=None):
+def place_of(text, places):
+    """The first place from the place list named in a text (English whole words; Arabic with a one-letter prefix
+    such as بـ / و / لـ / فـ allowed, never inside another word)."""
+    low = (text or "").lower()
+    for place in places or []:
+        for a in place["aliases"]:
+            if a.isascii():
+                if re.search(r"(?<!\w)" + re.escape(a) + r"(?!\w)", low):
+                    return place
+            elif re.search(r"(?<![\u0600-\u06FF])[وبلف]?" + re.escape(a) + r"(?![\u0600-\u06FF])", text):
+                return place
+    return None
+
+
+def _arabic(text):
+    return bool(re.search(r"[\u0600-\u06FF]", text or ""))
+
+
+def fold_news_pairs(events, places):
+    """Two news leads, one Arabic and one English, with the same dates and naming the same place outside a busy city
+    ("Symposium to explore Al Awabi's historical legacy" / "ندوة العوابي عبر التاريخ", both 1 Dec) are one event.
+    Only an unambiguous pair folds: a third lead at that place and date keeps all of them apart."""
+    groups = {}
+    for ev in events:
+        if ev.kind != "event" or not _news_only(ev):
+            continue
+        place = place_of(f"{ev.title} {ev.description}", places)
+        if place and not place.get("busy"):
+            groups.setdefault((place["name"], ev.start, ev.last_day), []).append(ev)
+    gone = set()
+    for group in groups.values():
+        if len(group) == 2 and _arabic(group[0].title) != _arabic(group[1].title):
+            keep, other = sorted(group, key=lambda e: _arabic(e.title))     # the English title leads
+            merge(keep, other)
+            gone.add(id(other))
+    return [e for e in events if id(e) not in gone]
+
+
+def locate(events, places):
+    """A record with no city takes the place its title or description names."""
+    for ev in events:
+        if not ev.city:
+            place = place_of(f"{ev.title} {ev.venue} {ev.description}", places)
+            if place:
+                ev.city = place["name"]
+    return events
+
+
+def dedupe(events, venue_aliases=None, places=None):
     ordered = sorted(events, key=lambda e: (e.tier, e.kind != "event", e.start))
     kept = []
     for ev in ordered:
@@ -384,6 +432,7 @@ def dedupe(events, venue_aliases=None):
         else:
             kept.append(ev)
     kept = fold_news_leads(kept, venue_aliases)
+    kept = locate(fold_news_pairs(kept, places), places)
     return sorted(kept, key=lambda e: (e.start, e.title.lower()))
 
 

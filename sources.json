@@ -1183,5 +1183,195 @@
       "url": "https://mamd.om/"
     }
   ],
-  "alert_after_failures": 3
+  "alert_after_failures": 3,
+  "places": [
+    {
+      "name": "Muscat",
+      "governorate": "Muscat",
+      "aliases": [
+        "muscat",
+        "مسقط"
+      ],
+      "busy": true
+    },
+    {
+      "name": "Seeb",
+      "governorate": "Muscat",
+      "aliases": [
+        "seeb",
+        "السيب"
+      ],
+      "busy": true
+    },
+    {
+      "name": "Bawshar",
+      "governorate": "Muscat",
+      "aliases": [
+        "bawshar",
+        "bousher",
+        "بوشر"
+      ],
+      "busy": true
+    },
+    {
+      "name": "Salalah",
+      "governorate": "Dhofar",
+      "aliases": [
+        "salalah",
+        "صلالة"
+      ]
+    },
+    {
+      "name": "Sohar",
+      "governorate": "North Al Batinah",
+      "aliases": [
+        "sohar",
+        "صحار"
+      ]
+    },
+    {
+      "name": "Nizwa",
+      "governorate": "Ad Dakhiliyah",
+      "aliases": [
+        "nizwa",
+        "نزوى"
+      ]
+    },
+    {
+      "name": "Birkat Al Mouz",
+      "governorate": "Ad Dakhiliyah",
+      "wilayat": "Nizwa",
+      "aliases": [
+        "birkat al mouz",
+        "birkat al mauz",
+        "بركة الموز"
+      ]
+    },
+    {
+      "name": "Jabal Akhdar",
+      "governorate": "Ad Dakhiliyah",
+      "aliases": [
+        "jabal akhdar",
+        "jebel akhdar",
+        "الجبل الأخضر"
+      ]
+    },
+    {
+      "name": "Bahla",
+      "governorate": "Ad Dakhiliyah",
+      "aliases": [
+        "bahla",
+        "بهلاء",
+        "بهلا"
+      ]
+    },
+    {
+      "name": "Sur",
+      "governorate": "South Al Sharqiyah",
+      "aliases": [
+        "sur",
+        "صور"
+      ]
+    },
+    {
+      "name": "Bidiyah",
+      "governorate": "North Al Sharqiyah",
+      "aliases": [
+        "bidiyah",
+        "bidiya",
+        "بدية"
+      ]
+    },
+    {
+      "name": "Ibra",
+      "governorate": "North Al Sharqiyah",
+      "aliases": [
+        "ibra",
+        "إبراء"
+      ]
+    },
+    {
+      "name": "Ibri",
+      "governorate": "Adh Dhahirah",
+      "aliases": [
+        "ibri",
+        "عبري"
+      ]
+    },
+    {
+      "name": "Hamra Al Duru",
+      "governorate": "Adh Dhahirah",
+      "wilayat": "Ibri",
+      "aliases": [
+        "hamra al duru",
+        "حمراء الدروع"
+      ]
+    },
+    {
+      "name": "Al Awabi",
+      "governorate": "South Al Batinah",
+      "aliases": [
+        "al awabi",
+        "awabi",
+        "العوابي"
+      ]
+    },
+    {
+      "name": "Rustaq",
+      "governorate": "South Al Batinah",
+      "aliases": [
+        "rustaq",
+        "الرستاق"
+      ]
+    },
+    {
+      "name": "Barka",
+      "governorate": "South Al Batinah",
+      "aliases": [
+        "barka",
+        "بركاء"
+      ]
+    },
+    {
+      "name": "Nakhal",
+      "governorate": "South Al Batinah",
+      "aliases": [
+        "nakhal",
+        "nakhl",
+        "نخل"
+      ]
+    },
+    {
+      "name": "Duqm",
+      "governorate": "Al Wusta",
+      "aliases": [
+        "duqm",
+        "الدقم"
+      ]
+    },
+    {
+      "name": "Masirah",
+      "governorate": "South Al Sharqiyah",
+      "aliases": [
+        "masirah",
+        "مصيرة"
+      ]
+    },
+    {
+      "name": "Khasab",
+      "governorate": "Musandam",
+      "aliases": [
+        "khasab",
+        "خصب"
+      ]
+    },
+    {
+      "name": "Buraimi",
+      "governorate": "Al Buraimi",
+      "aliases": [
+        "buraimi",
+        "البريمي"
+      ]
+    }
+  ]
 }
