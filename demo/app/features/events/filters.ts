@@ -35,6 +35,7 @@ export function readFilters(params: URLSearchParams): EventFilters {
 export function filterEvents(events: RadarEvent[], f: EventFilters): RadarEvent[] {
   const q = normalizeForSearch(f.q);
   return events.filter((e) => {
+    if (e.status === "Removed") return false; // a removed listing is history (Changes page), not something to attend
     if (f.relevance && e.relevance !== f.relevance) return false;
     if (f.category && e.category !== f.category) return false;
     if (f.view === "calendar" && !CALENDAR.has(e.status)) return false;
