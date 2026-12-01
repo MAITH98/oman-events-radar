@@ -265,6 +265,39 @@ def score(event, rules):
     return total, label, best_cat
 
 
+_FLAGSHIP = re.compile(r"\b(international|world|global|ironman|utmb|championship|grand prix|festival|congress|"
+                       r"expo|summit)\b|دولي|الدولي|العالمي|مهرجان|بطولة", re.I)
+_MAJOR_VENUES = ("Oman Convention & Exhibition Centre", "Royal Opera House Muscat")
+
+
+def scale(event, aliases=None):
+    """How big an event is, apart from its topic: independent sources reporting it, an international or flagship name,
+    three days or more, a major venue, tickets on sale. Added to the topic score so that IRONMAN or the Royal Hospital
+    Congress get a posting plan even though they are not about tech."""
+    pts = 0
+    # sections of one paper are one source ("news:ona-sport" and "news:ona-en" are both ONA)
+    distinct = {s.split("-")[0] if s.startswith("news:") else s for s in event.sources or [event.source]}
+    pts += 3 if len(distinct) >= 3 else 1 if len(distinct) == 2 else 0
+    if _FLAGSHIP.search(event.title):
+        pts += 2
+    if event.end and (event.end - event.start).days >= 2:
+        pts += 1
+    if canonical_venue(f"{event.venue} {event.title}", aliases) in _MAJOR_VENUES or \
+            re.search(r"sultan qaboos sports complex|مجمع السلطان قابوس الرياضي", f"{event.venue} {event.title}", re.I):
+        pts += 1
+    if event.ticket_price:
+        pts += 1
+    return pts
+
+
+def rate(event, rules, aliases=None):
+    """Topic score plus scale, labelled with the same thresholds."""
+    total, _, category = score(event, rules)
+    total += scale(event, aliases)
+    th = rules["thresholds"]
+    return total, "High" if total >= th["high"] else "Medium" if total >= th["medium"] else "Low", category
+
+
 def region(event, regions, places=None):
     text = f"{event.city} {event.venue} {event.title}".lower()
     for name, words in regions.items():

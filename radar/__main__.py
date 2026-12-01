@@ -219,7 +219,7 @@ def run(config_path, offline=False, today=None):
     records, changes, seen_ids = [], [], set()
     occurred = stamp.isoformat(timespec="seconds")
     for ev in events:
-        ev.score, ev.relevance, ev.category = model.score(ev, rules)
+        ev.score, ev.relevance, ev.category = model.rate(ev, rules, cfg.get("news", {}).get("venue_aliases"))
         if ev.kind == "occasion":
             ev.category, ev.relevance = "National occasion", "High"
         ev.region = ev.region or model.region(ev, cfg["regions"])

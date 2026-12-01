@@ -972,3 +972,15 @@ class SmartDetectors(unittest.TestCase):
         ar = ev("ندوة العوابي عبر التاريخ", D(2026, 12, 1), tier="D", source="news:alroya")
         [one] = model.dedupe([en, ar], aliases, places)
         self.assertEqual((one.start, one.end), (D(2026, 12, 1), D(2026, 12, 2)))
+
+    def test_big_events_rate_higher(self):
+        aliases = CFG["news"]["venue_aliases"]
+        ironman = ev("Experience Oman IRONMAN Oman", D(2026, 12, 5), venue="Qurum Beach", tier="B",
+                     sources=["experience-oman", "news:ona-sport", "news:observer-sports", "allevents-muscat"])
+        self.assertIn(model.rate(ironman, RULES, aliases)[1], ("Medium", "High"))
+        mijex = ev("The 15th Muscat International Jewelry Exhibition", D(2026, 12, 3), end=D(2026, 12, 7), venue="OCEC",
+                   tier="A", sources=["venue:OCEC", "experience-oman"])
+        self.assertIn(model.rate(mijex, RULES, aliases)[1], ("Medium", "High"))
+        # a one-source talk with no size signal stays where its topic puts it
+        talk = ev("Book talk", D(2026, 12, 4), tier="D", sources=["news:alroya"])
+        self.assertEqual(model.rate(talk, RULES, aliases)[1], "Low")

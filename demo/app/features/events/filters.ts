@@ -1,4 +1,4 @@
-import { normalizeForSearch } from "../../shared/search";
+import { matchRank, normalizeForSearch } from "../../shared/search";
 import type { RadarEvent, Relevance } from "./types";
 
 // "all" first: the calendar opens on every record; the other views narrow it down.
@@ -42,9 +42,8 @@ export function filterEvents(events: RadarEvent[], f: EventFilters): RadarEvent[
     if (f.view === "expected" && e.kind !== "expected") return false;
     if (f.view === "occasion" && e.kind !== "occasion") return false;
     if (!q) return true;
-    // same normalisation as the suggestions (case, accents, Arabic letter variants); every word must match
-    const hay = normalizeForSearch([e.title, e.venue, e.city, e.organizer].join(" "));
-    return q.split(" ").every((word) => hay.includes(word));
+    // the same matching as the search page and the suggestions (Arabic and English, places, synonyms)
+    return matchRank(e.title, q, [e.venue, e.city, e.organizer, e.category].join(" ")) !== null;
   });
 }
 

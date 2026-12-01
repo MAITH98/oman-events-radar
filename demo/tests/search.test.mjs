@@ -38,3 +38,10 @@ test("short synonyms match whole words only", () => {
   assert.notEqual(matchRank("Contemporary Art Show", "فن"), null);
   assert.equal(matchRank("Measure twice", "صور"), null);                      // "sur" is not inside "measure"
 });
+
+test("longer Arabic phrases and one-way places", () => {
+  assert.notEqual(matchRank("New Year's Eve at Kempinski Hotel Muscat", "ليلة رأس السنة"), null);
+  assert.notEqual(matchRank("ULTRA 5K 4th edition", "القرم", "Qurum Beach Walkway, Madinat Al Sultan Qaboos"), null);
+  assert.equal(matchRank("Saint Levant Live in Concert", "القرم", "Oman Automobile Association, Muscat"), null); // Qurum ≠ all Muscat
+  assert.notEqual(matchRank("ULTRA 5K 4th edition", "مسقط", "Qurum Beach Walkway"), null);                  // Muscat ⊃ Qurum
+});

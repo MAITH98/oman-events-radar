@@ -45,27 +45,40 @@ const SYNONYM_GROUPS: string[][] = [
   ["أطفال", "عائلة", "kids", "family", "children"],
   ["فن", "فنون", "art", "arts", "gallery"],
   ["متحف", "museum"],
-  ["مسقط", "muscat", "مطرح", "muttrah", "السيب", "seeb", "بوشر", "bawshar", "القرم", "qurum"],
-  ["ظفار", "dhofar", "صلالة", "salalah", "ثمريت", "thumrait", "شليم", "shaleem"],
-  ["صلالة", "salalah"],
-  ["الداخلية", "dakhiliyah", "نزوى", "nizwa", "بهلاء", "bahla", "أدم", "adam", "بركة الموز", "birkat al mouz", "الجبل الأخضر", "jabal akhdar"],
-  ["نزوى", "nizwa"],
-  ["شمال الباطنة", "north batinah", "صحار", "sohar", "شناص", "shinas"],
-  ["صحار", "sohar"],
-  ["جنوب الباطنة", "south batinah", "بركاء", "barka", "الرستاق", "rustaq", "العوابي", "awabi", "المصنعة", "musanaah", "نخل", "nakhal"],
-  ["شمال الشرقية", "north sharqiyah", "بدية", "bidiyah", "bidiya", "إبراء", "ibra", "المضيبي", "mudhaibi"],
-  ["بدية", "bidiyah", "bidiya"],
-  ["جنوب الشرقية", "south sharqiyah", "صور", "sur", "مصيرة", "masirah"],
-  ["الظاهرة", "dhahirah", "عبري", "ibri", "حمراء الدروع"],
-  ["الوسطى", "wusta", "الدقم", "duqm"],
-  ["مسندم", "musandam", "خصب", "khasab", "دبا", "dibba"],
-  ["البريمي", "buraimi"],
+  ["ليلة", "ليالي", "night", "nights", "eve"],
+];
+
+/**
+ * Places, one way: a governorate finds every wilayat and neighbourhood in it ("ظفار" finds Salalah), but a
+ * neighbourhood finds only itself ("Qurum" does not widen to all of Muscat).
+ */
+const PLACE_TREE: { area: string[]; within: string[][] }[] = [
+  { area: ["مسقط", "muscat"], within: [["مطرح", "muttrah"], ["السيب", "seeb"], ["بوشر", "bawshar", "bousher"], ["القرم", "qurum"], ["العامرات", "amerat"], ["قريات", "qurayyat"], ["السيفة", "sifah"]] },
+  { area: ["ظفار", "dhofar"], within: [["صلالة", "salalah"], ["ثمريت", "thumrait"], ["شليم", "shaleem"], ["مرباط", "mirbat"], ["طاقة", "taqah"]] },
+  { area: ["الداخلية", "dakhiliyah"], within: [["نزوى", "nizwa"], ["بهلاء", "bahla"], ["أدم", "adam"], ["بركة الموز", "birkat al mouz"], ["الجبل الأخضر", "jabal akhdar"], ["سمائل", "samail"]] },
+  { area: ["شمال الباطنة", "north batinah"], within: [["صحار", "sohar"], ["شناص", "shinas"], ["صحم", "saham"], ["الخابورة", "khabourah"]] },
+  { area: ["جنوب الباطنة", "south batinah"], within: [["بركاء", "barka"], ["الرستاق", "rustaq"], ["العوابي", "awabi"], ["المصنعة", "musanaah"], ["نخل", "nakhal"], ["الفليج", "fulaij"]] },
+  { area: ["شمال الشرقية", "north sharqiyah"], within: [["بدية", "bidiyah", "bidiya"], ["إبراء", "ibra"], ["المضيبي", "mudhaibi"], ["القابل", "qabil"]] },
+  { area: ["جنوب الشرقية", "south sharqiyah"], within: [["صور", "sur"], ["مصيرة", "masirah"], ["جعلان", "jaalan"]] },
+  { area: ["الظاهرة", "dhahirah"], within: [["عبري", "ibri"], ["حمراء الدروع", "hamra al duru"], ["ينقل", "yanqul"]] },
+  { area: ["الوسطى", "wusta"], within: [["الدقم", "duqm"], ["هيما", "haima"]] },
+  { area: ["مسندم", "musandam"], within: [["خصب", "khasab"], ["دبا", "dibba"]] },
+  { area: ["البريمي", "buraimi"], within: [["محضة", "mahdah"]] },
 ];
 
 const SYNONYMS = new Map<string, string[]>();
+const add = (from: string[], to: string[]) => {
+  for (const f of from) SYNONYMS.set(f, [...new Set([...(SYNONYMS.get(f) ?? []), ...to])]);
+};
 for (const group of SYNONYM_GROUPS) {
   const forms = group.map(normalizeForSearch);
-  for (const form of forms) SYNONYMS.set(form, [...new Set([...(SYNONYMS.get(form) ?? []), ...forms])]);
+  add(forms, forms);
+}
+for (const { area, within } of PLACE_TREE) {
+  const areaForms = area.map(normalizeForSearch);
+  const places = within.map((p) => p.map(normalizeForSearch));
+  add(areaForms, [...areaForms, ...places.flat()]);                // the governorate reaches into its places
+  for (const forms of places) add(forms, forms);                    // a place stays a place
 }
 
 /** Phrases first ("رأس السنة", "new year"), then words; each comes back with every form it may be written in. */
