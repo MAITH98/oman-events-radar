@@ -1,0 +1,708 @@
+{
+  "name": "December 2026 – January 2027 reference set",
+  "built": "2026-12-01",
+  "note": "66 events confirmed by the tester from sources other than the radar (ticketing, Experience Oman, ROHM, OCEC, news, sports calendars, organiser sites). expected_only: dates not announced yet; scored apart.",
+  "events": [
+    {
+      "name": "Oman Agrofood",
+      "aliases": [
+        "agrofood",
+        "أجروفود"
+      ],
+      "start": "2026-12-01",
+      "end": "2026-12-03",
+      "category": "Trade show",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "IORA Aquaculture & Fisheries Business Forum & Exhibition",
+      "aliases": [
+        "iora"
+      ],
+      "start": "2026-12-01",
+      "end": "2026-12-03",
+      "category": "Trade show",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "Enterprise AI Expo 2026",
+      "aliases": [
+        "enterprise ai"
+      ],
+      "start": "2026-12-02",
+      "end": "2026-12-03",
+      "category": "Trade show",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "MCBS International Conference in Higher Education, Humanities and Social Sciences (ICHESS 2026)",
+      "aliases": [
+        "ichess",
+        "mcbs"
+      ],
+      "start": "2026-12-02",
+      "end": "2026-12-03",
+      "category": "Trade show",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "15th Muscat International Jewellery Exhibition (MIJEX)",
+      "aliases": [
+        "mijex",
+        "jewellery",
+        "jewelry",
+        "المجوهرات"
+      ],
+      "start": "2026-12-03",
+      "end": "2026-12-07",
+      "category": "Trade show",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "Muscat Arbitration & Mediation Days 2026",
+      "aliases": [
+        "arbitration",
+        "mamd",
+        "التحكيم"
+      ],
+      "start": "2026-12-07",
+      "end": "2026-12-09",
+      "category": "Trade show",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "International audiovisual archives conference",
+      "aliases": [
+        "audiovisual",
+        "audiovisuals",
+        "السمعيات"
+      ],
+      "start": "2026-12-07",
+      "end": "2026-12-09",
+      "category": "Trade show",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "10th Oman Plast 2026",
+      "aliases": [
+        "plast"
+      ],
+      "start": "2026-12-08",
+      "end": "2026-12-10",
+      "category": "Trade show",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "LOGISTEX 2026",
+      "aliases": [
+        "logistex"
+      ],
+      "start": "2026-12-08",
+      "end": "2026-12-09",
+      "category": "Trade show",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "9th OmanDerm International Conference & Exhibition",
+      "aliases": [
+        "omanderm"
+      ],
+      "start": "2026-12-12",
+      "end": "2026-12-13",
+      "category": "Trade show",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "Royal Hospital International Congress 2026",
+      "aliases": [
+        "royal hospital",
+        "rhic",
+        "مستشفى السلطاني"
+      ],
+      "start": "2026-12-13",
+      "end": "2026-12-17",
+      "category": "Trade show",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "Light Oman",
+      "aliases": [
+        "light oman"
+      ],
+      "start": "2027-01-10",
+      "end": "2027-01-12",
+      "category": "Trade show",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "Kitchen & Bathroom Show",
+      "aliases": [
+        "kitchen",
+        "bathroom"
+      ],
+      "start": "2027-01-10",
+      "end": "2027-01-12",
+      "category": "Trade show",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "Interior Design Furnishing Expo 2027",
+      "aliases": [
+        "interior design",
+        "idf"
+      ],
+      "start": "2027-01-12",
+      "end": "2027-01-14",
+      "category": "Trade show",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "Oman Perfume Show",
+      "aliases": [
+        "perfume",
+        "العطور"
+      ],
+      "start": "2027-01-20",
+      "end": "2027-01-26",
+      "category": "Trade show",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "The Golden Voice of Spacetoon – Rasha Rizk Live in Muscat",
+      "aliases": [
+        "rasha rizk",
+        "spacetoon"
+      ],
+      "start": "2026-12-04",
+      "end": "2026-12-04",
+      "category": "Concert or show",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "Nabeel Shuail",
+      "aliases": [
+        "nabeel shuail",
+        "نبيل شعيل"
+      ],
+      "start": "2026-12-03",
+      "end": "2026-12-04",
+      "category": "Concert or show",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "Playa Tropicana at The Yacht Beach Club",
+      "aliases": [
+        "playa tropicana"
+      ],
+      "start": "2026-12-04",
+      "end": "2026-12-04",
+      "category": "Concert or show",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "Hall of Soul Vibe at Golden Tulip Muscat",
+      "aliases": [
+        "hall of soul"
+      ],
+      "start": "2026-12-04",
+      "end": "2026-12-04",
+      "category": "Concert or show",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "Inception 2 at Tonika, JW Marriott Muscat",
+      "aliases": [
+        "inception",
+        "tonika"
+      ],
+      "start": "2026-12-04",
+      "end": "2026-12-04",
+      "category": "Concert or show",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "Muscat Eat – Abida Parveen Concert",
+      "aliases": [
+        "abida parveen"
+      ],
+      "start": "2026-12-11",
+      "end": "2026-12-11",
+      "category": "Concert or show",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "Muscat Eat – Saint Levant Concert",
+      "aliases": [
+        "saint levant"
+      ],
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "category": "Concert or show",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "Aise Kaise – Stand-Up Comedy ft. Amit Tandon",
+      "aliases": [
+        "amit tandon",
+        "aise kaise"
+      ],
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "category": "Concert or show",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "Saad Ramadan – Live with Band",
+      "aliases": [
+        "saad ramadan"
+      ],
+      "start": "2026-12-17",
+      "end": "2026-12-18",
+      "category": "Concert or show",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "Sindbad: The Omani Sailor",
+      "aliases": [
+        "sindbad",
+        "سندباد"
+      ],
+      "start": "2026-12-17",
+      "end": "2026-12-19",
+      "category": "Concert or show",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "Mentalist Anandhu's The Secret Letter Show",
+      "aliases": [
+        "anandhu"
+      ],
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "category": "Concert or show",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "WMC Christmas and New Year celebration",
+      "aliases": [
+        "wmc"
+      ],
+      "start": "2026-12-25",
+      "end": "2026-12-25",
+      "category": "Concert or show",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "Ksenija Sidorova with European Philharmonia Orchestra",
+      "aliases": [
+        "sidorova"
+      ],
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "category": "Concert or show",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "Dhol E Disco New Year's Eve",
+      "aliases": [
+        "dhol e disco"
+      ],
+      "start": "2026-12-31",
+      "end": "2027-01-01",
+      "category": "Concert or show",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "The Nutcracker on Ice",
+      "aliases": [
+        "nutcracker"
+      ],
+      "start": "2027-01-01",
+      "end": "2027-01-02",
+      "category": "Concert or show",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "Baba Sehgal Live in Muscat",
+      "aliases": [
+        "baba sehgal"
+      ],
+      "start": "2027-01-08",
+      "end": "2027-01-08",
+      "category": "Concert or show",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "A Grand Opera Gala",
+      "aliases": [
+        "opera gala"
+      ],
+      "start": "2027-01-12",
+      "end": "2027-01-12",
+      "category": "Concert or show",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "Folk Music Festival (ROHM)",
+      "aliases": [
+        "folk music"
+      ],
+      "start": "2027-01-15",
+      "end": "2027-01-16",
+      "category": "Concert or show",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "Muscat Theatre Festival (1st edition)",
+      "aliases": [
+        "theatre festival",
+        "theater festival",
+        "مهرجان مسقط المسرحي"
+      ],
+      "start": "2027-01-17",
+      "end": "2027-01-24",
+      "category": "Concert or show",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "The Opera! (Orchestra Filarmonica Italiana)",
+      "aliases": [
+        "the opera!"
+      ],
+      "start": "2027-01-28",
+      "end": "2027-01-29",
+      "category": "Concert or show",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "Sohar Festival (5th edition)",
+      "aliases": [
+        "sohar festival",
+        "suhar festival",
+        "مهرجان صحار"
+      ],
+      "start": "2026-11-19",
+      "end": "2027-01-31",
+      "category": "Festival or culture",
+      "governorate": "Al Batinah North"
+    },
+    {
+      "name": "Bidiyah Sands Carnival 2026 (Rimal Bidiyah Carnival)",
+      "aliases": [
+        "bidiyah sands",
+        "rimal bidiyah",
+        "رمال بدية"
+      ],
+      "start": "2026-11-19",
+      "end": "2026-12-19",
+      "category": "Festival or culture",
+      "governorate": "North Al Sharqiyah"
+    },
+    {
+      "name": "Annual festival for persons with disabilities",
+      "aliases": [
+        "disabilities",
+        "ذوي الإعاقة"
+      ],
+      "start": "2026-11-30",
+      "end": "2026-12-03",
+      "category": "Festival or culture",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "Al Awabi history symposium",
+      "aliases": [
+        "awabi",
+        "العوابي"
+      ],
+      "start": "2026-12-01",
+      "end": "2026-12-02",
+      "category": "Festival or culture",
+      "governorate": "Al Batinah South"
+    },
+    {
+      "name": "Muscat Eat Season 9",
+      "aliases": [
+        "muscat eat"
+      ],
+      "start": "2026-12-03",
+      "end": "2026-12-12",
+      "category": "Festival or culture",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "Hamra Al Duru camel and heritage festival",
+      "aliases": [
+        "hamra al duru",
+        "حمراء الدروع"
+      ],
+      "start": "2026-12-12",
+      "end": "2026-12-19",
+      "category": "Festival or culture",
+      "governorate": "Ad Dhahirah"
+    },
+    {
+      "name": "Winterland Muscat",
+      "aliases": [
+        "winterland"
+      ],
+      "start": "2026-12-20",
+      "end": "2026-12-31",
+      "category": "Festival or culture",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "4th International Al Khadra Sculpture Forum",
+      "aliases": [
+        "khadra",
+        "sculpture",
+        "الخضراء"
+      ],
+      "start": "2026-12-22",
+      "end": "2027-01-06",
+      "category": "Festival or culture",
+      "governorate": "North Al Sharqiyah"
+    },
+    {
+      "name": "Muscat Nights 2027",
+      "aliases": [
+        "muscat nights",
+        "ليالي مسقط"
+      ],
+      "start": "2027-01-01",
+      "end": "2027-01-31",
+      "category": "Festival or culture",
+      "governorate": "Muscat",
+      "expected_only": true
+    },
+    {
+      "name": "Musandam Winter 2026–2027 (first festival in Dibba, December)",
+      "aliases": [
+        "musandam winter",
+        "qitaf musandam",
+        "شتاء مسندم"
+      ],
+      "start": "2026-11-01",
+      "end": "2027-04-30",
+      "category": "Festival or culture",
+      "governorate": "Musandam",
+      "expected_only": true
+    },
+    {
+      "name": "Car Park Drift Championship – Round 2",
+      "aliases": [
+        "car park drift"
+      ],
+      "start": "2026-12-01",
+      "end": "2026-12-01",
+      "category": "Sports",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "Zahia Rally – Oman's First Women's Rally",
+      "aliases": [
+        "zahia"
+      ],
+      "start": "2026-12-03",
+      "end": "2026-12-04",
+      "category": "Sports",
+      "governorate": "North Al Sharqiyah"
+    },
+    {
+      "name": "IRONKIDS Oman",
+      "aliases": [
+        "ironkids"
+      ],
+      "start": "2026-12-04",
+      "end": "2026-12-04",
+      "category": "Sports",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "RC Model Aircraft Air Show",
+      "aliases": [
+        "rc model aircraft"
+      ],
+      "start": "2026-12-04",
+      "end": "2026-12-04",
+      "category": "Sports",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "Champions Challenge (Bidiya Dunes)",
+      "aliases": [
+        "champions challenge"
+      ],
+      "start": "2026-12-04",
+      "end": "2026-12-04",
+      "category": "Sports",
+      "governorate": "North Al Sharqiyah"
+    },
+    {
+      "name": "Experience Oman IRONMAN Oman",
+      "aliases": [
+        "ironman"
+      ],
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "category": "Sports",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "Oman by UTMB 2026",
+      "aliases": [
+        "utmb"
+      ],
+      "start": "2026-12-10",
+      "end": "2026-12-12",
+      "category": "Sports",
+      "governorate": "Ad Dakhiliyah"
+    },
+    {
+      "name": "Qantab Adventure SwimRun 2026",
+      "aliases": [
+        "qantab",
+        "swimrun"
+      ],
+      "start": "2026-12-11",
+      "end": "2026-12-11",
+      "category": "Sports",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "RUN – Muscat Bay",
+      "aliases": [
+        "muscat bay"
+      ],
+      "start": "2026-12-11",
+      "end": "2026-12-11",
+      "category": "Sports",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "RUN 3.0 Muscat Edition",
+      "aliases": [
+        "run 3.0"
+      ],
+      "start": "2026-12-11",
+      "end": "2026-12-11",
+      "category": "Sports",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "Dhofar Marathon 2026",
+      "aliases": [
+        "dhofar marathon",
+        "ماراثون ظفار"
+      ],
+      "start": "2026-12-17",
+      "end": "2026-12-19",
+      "category": "Sports",
+      "governorate": "Dhofar"
+    },
+    {
+      "name": "Oman International Baja",
+      "aliases": [
+        "baja",
+        "باها"
+      ],
+      "start": "2026-12-17",
+      "end": "2026-12-19",
+      "category": "Sports",
+      "governorate": "North Al Sharqiyah"
+    },
+    {
+      "name": "Oman Triathlon Championship Series 4 – Al Azaiba",
+      "aliases": [
+        "triathlon championship"
+      ],
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "category": "Sports",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "Jebel Sifah Race",
+      "aliases": [
+        "jebel sifah"
+      ],
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "category": "Sports",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "ULTRA 5K (4th edition)",
+      "aliases": [
+        "ultra 5k"
+      ],
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "category": "Sports",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "Oman Desert Marathon 2027",
+      "aliases": [
+        "desert marathon"
+      ],
+      "start": "2027-01-09",
+      "end": "2027-01-13",
+      "category": "Sports",
+      "governorate": "North Al Sharqiyah"
+    },
+    {
+      "name": "Muscat Marathon 2027",
+      "aliases": [
+        "muscat marathon"
+      ],
+      "start": "2027-01-29",
+      "end": "2027-01-30",
+      "category": "Sports",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "Dhofar Winter – Shaleem and Hallaniyat Islands",
+      "aliases": [
+        "shaleem",
+        "hallaniyat"
+      ],
+      "start": "2026-12-01",
+      "end": "2026-12-05",
+      "category": "Tour",
+      "governorate": "Dhofar"
+    },
+    {
+      "name": "Al-Fiq Village Adventure (Wadi Bani Kharus)",
+      "aliases": [
+        "fiq"
+      ],
+      "start": "2026-12-04",
+      "end": "2026-12-04",
+      "category": "Tour",
+      "governorate": "Al Batinah South"
+    },
+    {
+      "name": "Al Isra'a Wal Mi'raj",
+      "aliases": [
+        "isra",
+        "الإسراء"
+      ],
+      "start": "2027-01-05",
+      "end": "2027-01-05",
+      "category": "Public occasion",
+      "governorate": "Oman"
+    },
+    {
+      "name": "Sultan's Accession Day",
+      "aliases": [
+        "accession day",
+        "تولي"
+      ],
+      "start": "2027-01-11",
+      "end": "2027-01-11",
+      "category": "Public occasion",
+      "governorate": "Oman"
+    }
+  ]
+}

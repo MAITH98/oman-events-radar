@@ -42,9 +42,13 @@ def matches(ref, records):
 
 
 def score(golden, records):
-    rows = []
+    rows, expected = [], []
     for ref in golden["events"]:
         hits = matches(ref, records)
+        if ref.get("expected_only"):                   # dates not announced yet: listed as a forecast or not at all
+            expected.append({"name": ref["name"], "flagged": any(h.get("kind") == "expected" or "Expected" in h.get("status", "")
+                                                                 or h.get("kind") == "event" for h in hits)})
+            continue
         manual = bool(hits) and all(_by_hand(h) for h in hits)
         rows.append({"name": ref["name"], "category": ref["category"], "governorate": ref["governorate"],
                      "found": "manual" if manual else "auto" if hits else "missing",
@@ -60,7 +64,7 @@ def score(golden, records):
             if r["found"] != "missing":
                 b[r["found"]] += 1
     return {"reference": golden.get("name", ""), "total": total, "auto": auto, "manual": manual,
-            "missing": total - auto - manual, "by": by, "events": rows}
+            "missing": total - auto - manual, "by": by, "events": rows, "expected": expected}
 
 
 def main(argv=None):
@@ -79,6 +83,9 @@ def main(argv=None):
             print(f"  {name:28} auto {b['auto']:2} · manual {b['manual']:2} · of {b['total']:2}")
     print("\nmissing:", ", ".join(r["name"] for r in out["events"] if r["found"] == "missing") or "none")
     print("by hand:", ", ".join(r["name"] for r in out["events"] if r["found"] == "manual") or "none")
+    if out["expected"]:
+        print("not announced yet:", ", ".join(f"{e['name']} ({'on the radar' if e['flagged'] else 'not listed'})"
+                                               for e in out["expected"]))
     return 0
 
 
