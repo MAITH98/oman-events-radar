@@ -9,6 +9,7 @@ import datetime as dt
 import difflib
 import hashlib
 import html
+import math
 import re
 
 MONTHS = {m: i for i, m in enumerate(
@@ -205,6 +206,24 @@ def find_dates(text):
 def find_date_range(text):
     dates = find_dates(text)
     return (dates[0][0], dates[0][1]) if dates else (None, None)
+
+
+def hijri_to_gregorian(year, month, day):
+    """The tabular (arithmetic) Islamic calendar. Oman fixes Ramadan and the Eids by moon sighting, so the real date
+    can differ by a day or two: good enough for a forecast that says "confirm"."""
+    jd = day + math.ceil(29.5 * (month - 1)) + (year - 1) * 354 + (3 + 11 * year) // 30 + 1948439
+    return dt.date.fromordinal(jd - 1721425)
+
+
+def hijri_dates(month, day, start, end):
+    """Gregorian dates of a Hijri day-of-year falling between start and end."""
+    first = int((start.year - 622) * 1.0307) - 1            # Hijri years run about 11 days shorter
+    out = []
+    for y in range(first, first + 4):
+        d = hijri_to_gregorian(y, month, day)
+        if start <= d <= end:
+            out.append(d)
+    return out
 
 
 # ---------- relevance & region ----------

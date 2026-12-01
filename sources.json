@@ -308,6 +308,46 @@
       "title": "Isra' and Mi'raj",
       "date": "2027-01-05",
       "note": "Hijri date (27 Rajab 1448) by astronomical calculation; confirm when announced."
+    },
+    {
+      "title": "Start of Ramadan",
+      "hijri": [
+        9,
+        1
+      ],
+      "note": "Hijri date by the arithmetic calendar; Oman confirms it by moon sighting (may differ by a day or two)."
+    },
+    {
+      "title": "Eid al-Fitr",
+      "hijri": [
+        10,
+        1
+      ],
+      "note": "Hijri date by the arithmetic calendar; Oman confirms it by moon sighting (may differ by a day or two)."
+    },
+    {
+      "title": "Eid al-Adha",
+      "hijri": [
+        12,
+        10
+      ],
+      "note": "Hijri date by the arithmetic calendar; Oman confirms it by moon sighting (may differ by a day or two)."
+    },
+    {
+      "title": "Islamic New Year",
+      "hijri": [
+        1,
+        1
+      ],
+      "note": "Hijri date by the arithmetic calendar; Oman confirms it by moon sighting (may differ by a day or two)."
+    },
+    {
+      "title": "Prophet's Birthday (Mawlid)",
+      "hijri": [
+        3,
+        12
+      ],
+      "note": "Hijri date by the arithmetic calendar; Oman confirms it by moon sighting (may differ by a day or two)."
     }
   ],
   "rules": {

@@ -202,8 +202,12 @@ def run(config_path, offline=False, today=None):
     collected += model.expected_editions(history, collected, today, cfg.get("expect_horizon_days", 400))
     for occ in cfg.get("occasions", []):
         # a fixed-date occasion recurs every year; a Hijri one ("date") is listed for the year it was worked out for
-        dates = [dt.date.fromisoformat(occ["date"])] if occ.get("date") else \
-            [dt.date(y, occ["month"], occ["day"]) for y in (today.year, today.year + 1)]
+        if occ.get("hijri"):                          # [month, day] on the Islamic calendar, worked out each year
+            dates = model.hijri_dates(*occ["hijri"], today - dt.timedelta(days=30), fwd)
+        elif occ.get("date"):
+            dates = [dt.date.fromisoformat(occ["date"])]
+        else:
+            dates = [dt.date(y, occ["month"], occ["day"]) for y in (today.year, today.year + 1)]
         for d in dates:
             if today - dt.timedelta(days=30) <= d <= fwd:
                 collected.append(model.Event(title=occ["title"], start=d, source="occasions", tier="A",

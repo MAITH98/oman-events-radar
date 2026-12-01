@@ -857,3 +857,10 @@ class SmartDetectors(unittest.TestCase):
         f = F()
         adapters.platinumlist(f, {"name": "p", "url": "https://muscat.platinumlist.net/"})
         self.assertIn("https://muscat.platinumlist.net/event-tickets/inception-at-tonika-jw-marriott-muscat", f.asked)
+
+    def test_hijri_dates(self):
+        # checked against the real 1447 dates (Ramadan began 18 Feb 2026, Eid al-Fitr 20 Mar 2026)
+        self.assertEqual(model.hijri_to_gregorian(1447, 9, 1), D(2026, 2, 18))
+        self.assertEqual(model.hijri_to_gregorian(1447, 10, 1), D(2026, 3, 20))
+        # the windows move about 11 days earlier each year
+        self.assertEqual(model.hijri_dates(9, 1, D(2026, 12, 1), D(2028, 12, 1)), [D(2027, 2, 8), D(2028, 1, 28)])
