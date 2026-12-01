@@ -534,9 +534,10 @@ def parse_programme(page, src, published=None):
                 continue
             if label and (not any(w in name for w in _PROG_KIND) or len(name.split()) <= 2):
                 name = f"{label} – {name}"
+            # the sentence names the place ("في ولايتي بركاء وأدم"), so the place list can fill in the city
             events.append(Event(title=name, start=start, end=end if end and end != start else None,
                                 url=src["url"], organizer=src.get("organizer", ""), source=src["name"],
-                                description=clean(f"From the season programme: {meta.get('og:title', '')}", 300)))
+                                description=clean(f"{sentence.strip()} — {meta.get('og:title', '')}", 400)))
     return events
 
 

@@ -14,6 +14,7 @@ export function normalizeForSearch(text: string): string {
     .replace(/ؤ/g, "و")
     .replace(/ئ/g, "ي")
     .toLowerCase()
+    .replace(/[\u2018\u2019\u02bc\u0060\u00b4]/g, "'") // phone keyboards type a curly apostrophe: New Year’s = New Year's
     .replace(/\s+/g, " ")
     .trim();
 }
@@ -46,6 +47,14 @@ const SYNONYM_GROUPS: string[][] = [
   ["فن", "فنون", "art", "arts", "gallery"],
   ["متحف", "museum"],
   ["ليلة", "ليالي", "night", "nights", "eve"],
+  // event names people search in the other language
+  ["ليالي مسقط", "muscat nights"],
+  ["الرجل الحديدي", "ironman"],
+  ["سندباد", "sindbad"],
+  ["جسور", "jusoor"],
+  ["مجوهرات", "المجوهرات", "jewellery", "jewelry"],
+  ["الميلاد", "عيد الميلاد", "christmas"],
+  ["شتاء مسندم", "musandam winter"],
 ];
 
 /**

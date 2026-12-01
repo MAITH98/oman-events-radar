@@ -3,6 +3,7 @@ import type { Route } from "./+types/event";
 import { describeSource, fetchChanges, fetchEvents, RadarApiError, safeUrl } from "../features/events/api";
 import { ApiErrorState } from "../features/events/components/ApiErrorState";
 import { CategoryBadge, RelevanceBadge, StatusBadge } from "../features/events/components/Badges";
+import { EventActions } from "../features/events/components/EventActions";
 import { StoryImage } from "../features/events/components/StoryImage";
 import { WorkflowTimeline } from "../features/events/components/WorkflowTimeline";
 import { SourceLogo } from "../features/twin/components/SourceLogo";
@@ -70,6 +71,7 @@ export default function EventPage({ loaderData }: Route.ComponentProps) {
           {event.previous_start && <p className="mt-2 text-sm text-alert">{t.event.rescheduledFrom(formatDay(event.previous_start, locale))}</p>}
           <p className="mt-5 text-lead text-ink">{when}</p>
           {place && <p className="mt-1 text-sm text-muted"><bdi>{place}</bdi></p>}
+          <EventActions event={event} pageUrl={`https://maith98.github.io/oman-events-radar/events/${event.id}`} />
           {event.description && <p className="mt-4 text-sm leading-relaxed text-muted [overflow-wrap:anywhere]"><bdi>{event.description}</bdi></p>}
           {link && (
             <a href={link} target="_blank" rel="noopener noreferrer"
