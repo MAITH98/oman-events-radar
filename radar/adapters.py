@@ -3,24 +3,29 @@
 Adapter types (set as "type" in sources.json):
   ical      - any .ics / ?ical=1 calendar feed
   wp_tribe  - WordPress "The Events Calendar" REST API (/wp-json/tribe/events/v1/events)
-  jsonld    - pages that publish schema.org Event markup; optionally follows
-              detail links on a listing page that match "link_pattern"
+  jsonld    - pages with structured event data: schema.org Event markup, "add to calendar"
+              links (Google, Outlook) and linked .ics files; optionally follows detail
+              links on a listing page that match "link_pattern"
   rss_leads - news RSS feeds filtered by event words; dated items become tier-D
               events, undated items go to the lead queue (start=None)
   page_watch- organiser/venue pages without any feed: dates written in the page
               text become tier-D leads; the page hash flags changes for review
   csv       - a local CSV (seed list or community submissions)
+  rohm      - Royal Opera House Muscat's upcoming-performances page (season data in its page script)
+  platinumlist - a Platinumlist city page and its event pages (times from the "add to calendar" link)
 """
 
 import csv
+import dataclasses
 import datetime as dt
 import hashlib
+import html
 import json
 import re
 import urllib.parse
 import xml.etree.ElementTree as ET
 
-from .model import Event, clean, find_date_range, find_dates, parse_date, parse_time
+from .model import Event, clean, find_date_range, find_dates, names_an_event, parse_date, parse_time
 
 
 # ---------- iCal ----------
@@ -163,9 +168,80 @@ def parse_jsonld(page, source, base_url=""):
     return events
 
 
+# ---------- any structured event data on a page ----------
+
+_GCAL = re.compile(r"""https?://(?:calendar\.google\.com/calendar/(?:render|event)|www\.google\.com/calendar/(?:render|event))\?[^"'\s<>]+""")
+_OUTLOOK = re.compile(r"""https?://outlook\.(?:live|office)\.com/[^"'\s<>]*?\?[^"'\s<>]*startdt=[^"'\s<>]+""")
+_ICS_LINK = re.compile(r"""href=["']([^"']+?(?:\.ics|[?&]ical=1|/ical/?)(?:\?[^"']*)?)["']""", re.I)
+
+
+def _query(link):
+    return {k: v[0] for k, v in urllib.parse.parse_qs(urllib.parse.urlsplit(html.unescape(link)).query).items()}
+
+
+def _stamp(value):
+    """Calendar-link time stamps: 20261210 (all day) or 20261210T153000Z (UTC) or 20261210T193000 (local)."""
+    value = (value or "").strip()
+    return parse_date(value), parse_time(value)
+
+
+def calendar_links(page, source, url):
+    """"Add to calendar" buttons carry an event's own dates: Google (action=TEMPLATE, text, dates=start/end) and
+    Outlook (subject, startdt, enddt). Google's all-day end date is exclusive."""
+    events = []
+    for link in _GCAL.findall(page):
+        q = _query(link)
+        if q.get("action", "TEMPLATE").upper() != "TEMPLATE" or "/" not in q.get("dates", "") or not q.get("text"):
+            continue
+        a, b = q["dates"].split("/", 1)
+        (start, t1), (end, t2) = _stamp(a), _stamp(b)
+        if end and "T" not in b and start and end > start:
+            end -= dt.timedelta(days=1)
+        if start:
+            events.append(Event(title=clean(q["text"]), start=start, end=end if end and end != start else None,
+                                start_time=t1, end_time=t2, venue=clean(q.get("location", ""), 120), url=url,
+                                description=clean(q.get("details", ""), 300), source=source))
+    for link in _OUTLOOK.findall(page):
+        q = _query(link)
+        (start, t1), (end, t2) = _stamp(q.get("startdt", "")), _stamp(q.get("enddt", ""))
+        if start and q.get("subject"):
+            events.append(Event(title=clean(q["subject"]), start=start, end=end if end and end != start else None,
+                                start_time=t1, end_time=t2, venue=clean(q.get("location", ""), 120), url=url,
+                                source=source))
+    return events
+
+
+def parse_structured(page, source, url, fetcher=None):
+    """Every kind of machine-readable event data on a page: schema.org Event (JSON-LD), "add to calendar" links,
+    and .ics files it links to on the same site (when a fetcher is given). One event per title and start date."""
+    events = parse_jsonld(page, source, url) + calendar_links(page, source, url)
+    if fetcher is not None:
+        host = urllib.parse.urlsplit(url).hostname
+        for link in list(dict.fromkeys(_ICS_LINK.findall(page)))[:3]:
+            link = urllib.parse.urljoin(url, html.unescape(link))
+            if urllib.parse.urlsplit(link).hostname != host:
+                continue
+            try:
+                events += [dataclasses.replace(e, url=e.url or url) for e in parse_ical(fetcher.get(link), source)]
+            except Exception as exc:  # a broken calendar file must not stop the page
+                print(f"  ! {link}: {exc}")
+    seen, out = set(), []
+    for e in events:
+        key = (clean(e.title).lower(), e.start)
+        if key not in seen:
+            seen.add(key)
+            out.append(e)
+    return out
+
+
 def jsonld(fetcher, src):
     page = fetcher.get(src["url"])
-    events = parse_jsonld(page, src["name"], src["url"])
+    events = parse_structured(page, src["name"], src["url"], fetcher)
+    for more in src.get("more_urls", []):           # further listing pages ("?page=2" …)
+        try:
+            events += parse_structured(fetcher.get(more), src["name"], more, fetcher)
+        except Exception as exc:  # one broken page must not stop the run
+            print(f"  ! {more}: {exc}")
     pattern = src.get("link_pattern")
     if pattern:
         links = []
@@ -175,7 +251,7 @@ def jsonld(fetcher, src):
                 links.append(link)
         for link in links[: src.get("max_details", 20)]:
             try:
-                events += parse_jsonld(fetcher.get(link), src["name"], link)
+                events += parse_structured(fetcher.get(link), src["name"], link)
             except Exception as exc:  # one broken page must not stop the run
                 print(f"  ! {link}: {exc}")
     return events
@@ -257,19 +333,6 @@ def _only_places(title):
             or bool(_UI_TEXT.match(title.strip())) or bool(_LABEL.match(title.strip())))
 
 
-# A dated line on an organiser's or venue's page is only a lead when its title names an event; otherwise it is
-# usually a news card, blog post or staff profile with its publication date ("OSW Feature by …", "Hilal … - Manager").
-_EVENT_WORD = re.compile(
-    r"\b(summit|expo|exhibition|show|week|forum|conference|congress|symposium|festival|fair|hackathon|awards?|"
-    r"convention|seminar|workshop|bootcamp|meetup|roadshow|gala|concert|championship|rally|marathon|tour|nights?|"
-    r"days?|ceremony|launch|career fair)\b|مؤتمر|معرض|ملتقى|منتدى|مهرجان|هاكاثون|أسبوع|قمة|جائزة|ندوة|حفل|بطولة",
-    re.I)
-
-
-def names_an_event(title):
-    return bool(_EVENT_WORD.search(title))
-
-
 _DATE_TEXT = re.compile(r"[\d٠-٩]{1,2}\s*[-–]?\s*[\d٠-٩]{0,2}\s+\S+\s+20\d{2}"
                         r"|\S+\s+\d{1,2}(\s*[-–]\s*\d{1,2})?,?\s+20\d{2}")
 
@@ -283,7 +346,7 @@ def page_watch(fetcher, src):
     the date removed, or the previous line when the line is only a date."""
     page = fetcher.get(src["url"])
     src["_hash"] = hashlib.sha1("\n".join(page_text_lines(page)).encode()).hexdigest()[:16]
-    events = parse_jsonld(page, src["name"], src["url"])
+    events = parse_structured(page, src["name"], src["url"], fetcher)
     lines = page_text_lines(page)
     for i, line in enumerate(lines):
         if len(line) > 220:
@@ -296,6 +359,105 @@ def page_watch(fetcher, src):
                 events.append(Event(title=title, start=start, end=end, url=src["url"],
                                     organizer=src.get("organizer", ""), venue=src.get("venue", ""),
                                     city=src.get("city", ""), source=src["name"]))
+    return events
+
+
+# ---------- Royal Opera House Muscat (season data in the page script) ----------
+
+_ROHM_DATA = re.compile(r"var\s+PERFORMANCES\s*=\s*(\[.*?\]);\s*\n", re.S)
+_ROHM_DATE = re.compile(r"([A-Z][a-z]{2})\s+(\d{1,2})\s+(20\d{2})(?:\s+(\d{1,2}):(\d{2})\s*([AP]M))?")
+
+
+def _rohm_when(label):
+    m = _ROHM_DATE.search(label or "")
+    if not m:
+        return None, ""
+    mon, day, year, hh, mm, ampm = m.groups()
+    date = parse_date(f"{day} {mon} {year}")
+    if not hh:
+        return date, ""
+    hour = int(hh) % 12 + (12 if ampm == "PM" else 0)
+    return date, f"{hour:02d}:{mm}"
+
+
+def _title_case(text):
+    """'THE NUTCRACKER ON ICE' → 'The Nutcracker on Ice'; mixed-case text is left as written."""
+    if not text.isupper():
+        return text
+    small = {"a", "an", "and", "at", "by", "for", "in", "of", "on", "the", "to", "with"}
+    words = text.lower().split()
+    return " ".join(w if i and w in small and not words[i - 1].endswith(":") else w[:1].upper() + w[1:]
+                    for i, w in enumerate(words))
+
+
+def rohm(fetcher, src):
+    """The upcoming-performances page builds its cards in the browser from a `PERFORMANCES` array: one entry per
+    production, with every performance date ("Dec 17 2026  7:00 PM"). One event per production, first to last date.
+    Only title, dates, venue, genre and the link are kept (no images or texts)."""
+    m = _ROHM_DATA.search(fetcher.get(src["url"]))
+    if not m:
+        raise ValueError("PERFORMANCES data not found – the page layout changed")
+    events = []
+    for perf in json.loads(m.group(1)):
+        when = sorted(d for d in (_rohm_when(x.get("label")) for x in perf.get("dates") or []) if d[0])
+        title = clean(perf.get("title"))
+        if not when or not title:
+            continue
+        # a credit typed after the capitalised title ("SINDBAD: THE OMANI SAILOR Music by Hisham Gabr") is not the title
+        # (only after a capitalised part with a real word in it: a mixed-case "A Tribute to …" is left whole)
+        credit = re.match(r"^([^a-z]*[A-Z]{2}[^a-z]*?)\s+([A-Z][a-z].*)$", title)
+        title, credit = (credit.group(1), credit.group(2)) if credit else (title, "")
+        title = _title_case(title)
+        venue = _title_case(clean(perf.get("venue")))
+        events.append(Event(
+            title=title, start=when[0][0], end=when[-1][0] if when[-1][0] != when[0][0] else None,
+            start_time=when[0][1], venue=venue, city=src.get("city", "Muscat"),
+            organizer="Royal Opera House Muscat", url=perf.get("detailUrl") or src["url"],
+            description=" · ".join(x for x in (clean(perf.get("genre")), credit) if x), source=src["name"]))
+    return events
+
+
+# ---------- Platinumlist (ticketing; no schema.org data) ----------
+
+_PL_CAL = re.compile(r"startdt=(\d{8}T\d{6})&(?:amp;)?enddt=(\d{8}T\d{6})&(?:amp;)?subject=([^&\"]+)")
+_PL_LOCATION = re.compile(r"[?&](?:amp;)?location=([^&\"]+)")
+_PL_DESC = re.compile(r'<meta\s+name="description"\s+content="([^"]*)"', re.I)
+_PL_VENUE = re.compile(r"\bat (.+?) in ([A-Z][\w' -]+?)\.")
+_PL_PRICE = re.compile(r"start from ([\d.,]+ ?[A-Z]{3})")
+
+
+def parse_platinumlist(page, source, url):
+    """An event page's "add to Outlook calendar" link carries the times (UTC) and the title; the page description
+    names the venue and the lowest price. Pages without that link (attractions, tours, open-dated passes) are skipped."""
+    m = _PL_CAL.search(page)
+    if not m:
+        return []
+    start, end, subject = m.groups()
+    desc = html.unescape((_PL_DESC.search(page) or [None, ""])[1])
+    venue = _PL_VENUE.search(desc)
+    price = _PL_PRICE.search(desc)
+    # without a venue in the description, the calendar link's location ("Oman, Muscat, …") still says where it is
+    loc = _PL_LOCATION.search(page[m.start():m.start() + 1500])
+    parts = [clean(x) for x in urllib.parse.unquote_plus(loc.group(1)).split(",")] if loc else []   # country, city, address
+    place = venue.group(2) if venue else parts[1] if len(parts) > 1 else ""
+    where = venue.group(1) if venue else clean(", ".join(parts[2:]), 80)
+    return [Event(title=clean(urllib.parse.unquote_plus(subject)), start=parse_date(start + "Z"),
+                  end=parse_date(end + "Z"), start_time=parse_time(start + "Z"), end_time=parse_time(end + "Z"),
+                  venue=where, city=place, url=url,
+                  ticket_price=price.group(1) if price else "", source=source)]
+
+
+def platinumlist(fetcher, src):
+    page = fetcher.get(src["url"])
+    links = list(dict.fromkeys(re.findall(src.get("link_pattern", r"https://[a-z]+\.platinumlist\.net/event-tickets/\d+/[a-z0-9-]+"), page)))
+    events = []
+    for link in links[: src.get("max_details", 30)]:
+        try:
+            for ev in parse_platinumlist(fetcher.get(link), src["name"], link):
+                ev.end = ev.end if ev.end and ev.end != ev.start else None
+                events.append(ev)
+        except Exception as exc:  # one broken page must not stop the run
+            print(f"  ! {link}: {exc}")
     return events
 
 
@@ -318,7 +480,7 @@ def csv_file(fetcher, src, root="."):
             if not title and url and src.get("follow_links"):
                 # Community submission with only a link: read its schema.org markup.
                 try:
-                    events += parse_jsonld(fetcher.get(url), src["name"], url)
+                    events += parse_structured(fetcher.get(url), src["name"], url, fetcher)
                 except Exception as exc:
                     print(f"  ! {url}: {exc}")
                 continue
@@ -336,4 +498,5 @@ def csv_file(fetcher, src, root="."):
 
 
 ADAPTERS = {"ical": ical, "wp_tribe": wp_tribe, "jsonld": jsonld, "rss_leads": rss_leads,
-            "page_watch": page_watch, "csv": csv_file}
+            "page_watch": page_watch, "csv": csv_file, "rohm": rohm,
+            "platinumlist": platinumlist}

@@ -31,7 +31,29 @@
       "name": "eventbrite-muscat",
       "type": "jsonld",
       "tier": "C",
-      "url": "https://www.eventbrite.com/d/oman--muscat/business--events/"
+      "url": "https://www.eventbrite.com/d/oman--muscat/events/"
+    },
+    {
+      "name": "platinumlist-muscat",
+      "type": "platinumlist",
+      "tier": "B",
+      "url": "https://muscat.platinumlist.net/",
+      "max_details": 30,
+      "note": "Official ticket seller, so tier B (a listing is the event's own sales page). Robots.txt allows it; use of its listings (title, dates, venue, price, link) confirmed by the maintainer on 2026-12-01.",
+      "oman_only": true
+    },
+    {
+      "name": "experience-oman",
+      "type": "jsonld",
+      "tier": "B",
+      "oman_only": true,
+      "url": "https://experienceoman.om/events",
+      "more_urls": [
+        "https://experienceoman.om/events?page=2",
+        "https://experienceoman.om/events?page=3",
+        "https://experienceoman.om/events?page=4"
+      ],
+      "note": "Oman's tourism portal; schema.org Event data on its listing pages. Robots.txt allows it; use confirmed by the maintainer on 2026-12-01."
     }
   ],
   "watch": {
@@ -48,13 +70,12 @@
       },
       {
         "name": "Royal Opera House Muscat",
-        "note": "TLS certificate fails verification; enable when fixed",
+        "note": "Season read from the page's PERFORMANCES data (title, dates, venue, genre, link only). TLS works with radar/certs/intermediates.pem. Use confirmed by the maintainer on 2026-12-01.",
         "sources": [
           {
-            "type": "page_watch",
-            "url": "https://www.rohmuscat.org.om/en/events",
-            "city": "Muscat",
-            "enabled": false
+            "type": "rohm",
+            "url": "https://www.rohmuscat.org.om/en/performance/upcoming-performances",
+            "city": "Muscat"
           }
         ]
       },
@@ -186,7 +207,11 @@
       "عمان",
       "مسقط",
       "صلالة",
-      "صحار"
+      "صحار",
+      "bidiyah",
+      "birkat al mouz",
+      "بدية",
+      "بركة الموز"
     ],
     "GCC": [
       "uae",
@@ -518,7 +543,7 @@
         ]
       },
       "Lifestyle & Culture": {
-        "weight": 0,
+        "weight": 1,
         "hashtags": [
           "#VisitOman",
           "#Muscat"
@@ -551,11 +576,43 @@
           "live show"
         ],
         "core": []
+      },
+      "Sports": {
+        "weight": 1,
+        "hashtags": [
+          "#OmanSports",
+          "#رياضة_عمان"
+        ],
+        "keywords": [
+          "marathon",
+          "trail",
+          "ultra",
+          "race",
+          "rally",
+          "baja",
+          "triathlon",
+          "cycling",
+          "championship",
+          "tournament",
+          "ماراثون",
+          "سباق",
+          "رالي",
+          "بطولة"
+        ],
+        "core": [
+          "marathon",
+          "trail race",
+          "rally",
+          "triathlon",
+          "ماراثون",
+          "رالي"
+        ]
       }
-    }
+    },
+    "aggregator_min_description": 40
   },
   "news": {
-    "max_new_articles_per_run": 60,
+    "max_new_articles_per_run": 90,
     "keep_days": 45,
     "feeds": [
       {
@@ -593,6 +650,18 @@
         "label": "جريدة عُمان",
         "lang": "ar",
         "url": "https://www.omandaily.om/rssFeed/0"
+      },
+      {
+        "name": "ona-en",
+        "label": "Oman News Agency",
+        "lang": "en",
+        "url": "https://www.omannews.gov.om/rss.ona?rsslang=en"
+      },
+      {
+        "name": "ona-ar",
+        "label": "وكالة الأنباء العُمانية",
+        "lang": "ar",
+        "url": "https://www.omannews.gov.om/rss.ona?rsslang=ar"
       }
     ],
     "keywords_en": [
@@ -617,7 +686,19 @@
       "career fair",
       "air show",
       "roadshow",
-      "job fair"
+      "job fair",
+      "marathon",
+      "rally",
+      "baja",
+      "carnival",
+      "championship",
+      "tournament",
+      "triathlon",
+      "trail race",
+      "concert",
+      "gala",
+      "recital",
+      "opera"
     ],
     "keywords_ar": [
       "مؤتمر",
@@ -628,7 +709,15 @@
       "هاكاثون",
       "ندوة",
       "ورشة",
-      "حلقة عمل"
+      "حلقة عمل",
+      "كونجرس",
+      "ماراثون",
+      "رالي",
+      "كرنفال",
+      "بطولة",
+      "سباق",
+      "حفل",
+      "أمسية"
     ],
     "title_only_en": [
       "week",
@@ -719,6 +808,17 @@
       "Nizwa": [
         "Nizwa",
         "نزوى"
+      ],
+      "Bidiyah": [
+        "Bidiyah",
+        "Bidiya",
+        "Bidiyyah",
+        "بدية"
+      ],
+      "Birkat Al Mouz": [
+        "Birkat Al Mouz",
+        "Birkat Al Mauz",
+        "بركة الموز"
       ]
     },
     "exclude_title_en": [
@@ -806,8 +906,6 @@
     ],
     "exclude_sections": [
       "opinion",
-      "sports",
-      "sport",
       "markets",
       "world",
       "المقالات",
@@ -815,8 +913,6 @@
       "رأي",
       "الرأي",
       "آراء",
-      "رياضة",
-      "الرياضة",
       "عربي ودولي",
       "دولي"
     ],
@@ -899,7 +995,16 @@
       "الكويت",
       "بيروت",
       "لبنان",
-      "الأردن"
+      "الأردن",
+      "algeria",
+      "algiers",
+      "tunisia",
+      "morocco",
+      "uk",
+      "manchester",
+      "الجزائر",
+      "تونس",
+      "مانشستر"
     ],
     "oman_places": [
       "oman",
@@ -942,7 +1047,141 @@
       "بهلاء",
       "بهلا",
       "السويق",
-      "العوابي"
+      "العوابي",
+      "wilayat",
+      "al awabi",
+      "bidiyah",
+      "birkat al mouz",
+      "jabal akhdar",
+      "khasab",
+      "masirah",
+      "dhofar"
     ]
-  }
+  },
+  "annual": [
+    {
+      "name": "Muscat Nights",
+      "aliases": [
+        "muscat nights",
+        "ليالي مسقط"
+      ],
+      "month": 1,
+      "day": 1,
+      "days": 31,
+      "city": "Muscat"
+    },
+    {
+      "name": "Muscat Eat",
+      "aliases": [
+        "muscat eat"
+      ],
+      "month": 12,
+      "day": 3,
+      "days": 10,
+      "city": "Muscat",
+      "venue": "Sultan Qaboos Sports Complex"
+    },
+    {
+      "name": "Bidiyah Sands Carnival",
+      "aliases": [
+        "bidiyah sands carnival",
+        "rimal bidiyah carnival",
+        "rimal bidiyah",
+        "bidiya carnival",
+        "كرنفال رمال بدية"
+      ],
+      "month": 11,
+      "day": 19,
+      "days": 31,
+      "city": "Bidiyah",
+      "url": "https://experienceoman.om/events/rimal-bidiyah-carnival-2026"
+    },
+    {
+      "name": "Experience Oman IRONMAN Oman",
+      "aliases": [
+        "ironman oman",
+        "ironman"
+      ],
+      "month": 12,
+      "day": 5,
+      "days": 2,
+      "city": "Muscat"
+    },
+    {
+      "name": "Oman by UTMB",
+      "aliases": [
+        "utmb"
+      ],
+      "month": 12,
+      "day": 10,
+      "days": 3,
+      "city": "Birkat Al Mouz",
+      "url": "https://oman.utmb.world/runners/event-schedule"
+    },
+    {
+      "name": "Oman International Baja",
+      "aliases": [
+        "oman international baja",
+        "baja",
+        "باها"
+      ],
+      "month": 12,
+      "day": 17,
+      "days": 3,
+      "city": "Bidiyah",
+      "organizer": "Oman Automobile Association",
+      "url": "https://www.omanauto.org"
+    },
+    {
+      "name": "Dhofar Marathon",
+      "aliases": [
+        "dhofar marathon",
+        "ماراثون ظفار"
+      ],
+      "month": 12,
+      "day": 17,
+      "days": 3,
+      "city": "Salalah"
+    },
+    {
+      "name": "Oman Desert Marathon",
+      "aliases": [
+        "oman desert marathon",
+        "desert marathon",
+        "ماراثون عمان الصحراوي"
+      ],
+      "month": 1,
+      "day": 9,
+      "days": 5,
+      "city": "Bidiyah",
+      "url": "https://www.omandesertmarathon.com/"
+    },
+    {
+      "name": "Muscat Marathon",
+      "aliases": [
+        "muscat marathon",
+        "ماراثون مسقط"
+      ],
+      "month": 1,
+      "day": 29,
+      "days": 2,
+      "city": "Muscat"
+    },
+    {
+      "name": "Muscat Arbitration & Mediation Days",
+      "aliases": [
+        "arbitration and mediation days",
+        "arbitration & mediation days",
+        "mamd",
+        "أيام مسقط للتحكيم"
+      ],
+      "month": 12,
+      "day": 7,
+      "days": 3,
+      "city": "Muscat",
+      "venue": "Oman Convention & Exhibition Centre",
+      "url": "https://mamd.om/"
+    }
+  ],
+  "alert_after_failures": 3
 }

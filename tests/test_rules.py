@@ -69,9 +69,10 @@ class Scoring(unittest.TestCase):
                description="innovation, technology and digital solutions for the blue economy")
         self.assertEqual(model.score(e, RULES)[2], "Industry & Energy")
 
-    def test_concert_is_low(self):
+    def test_concert_counts_as_lifestyle(self):
+        # decision 1 Dec 2026: all events count, Lifestyle & Culture has a weight; marketing copy still adds no tech
         e = ev("Elissa Live in Muscat concert", D(2026, 11, 13), description="innovation and digital stage")
-        self.assertEqual(model.score(e, RULES)[1], "Low")
+        self.assertEqual(model.score(e, RULES)[1:], ("Medium", "Lifestyle & Culture"))
 
     def test_word_it_does_not_count_as_tech(self):
         e = ev("Comedy night", D(2026, 5, 13), description="Join it for fun")
@@ -430,3 +431,280 @@ class Times(unittest.TestCase):
         self.assertEqual(model.parse_time("2026-10-28"), "")
         self.assertEqual(model.parse_time("2026-10-28T00:00:00"), "")
         self.assertEqual(model.parse_time("20261028T140000"), "14:00")
+
+
+class DataQualityDec2026(unittest.TestCase):
+    """Problems found in the 30 Nov 2026 snapshot (real titles and values)."""
+    from radar import news  # noqa: E402
+    NEWS = CFG["news"]
+
+    def test_end_year_typo_is_corrected(self):
+        # OCEC's own calendar: "10th OMAN PLAST 2026" 2026-12-08 → 2027-12-10
+        plast = model.fix_end_year(ev("10th OMAN PLAST 2026", D(2026, 12, 8), end=D(2027, 12, 10), tier="A"), 45)
+        self.assertEqual(plast.end, D(2026, 12, 10))
+        # a genuinely long programme is left alone
+        nights = model.fix_end_year(ev("Muscat Nights", D(2026, 1, 1), end=D(2026, 3, 31), tier="A"), 45)
+        self.assertEqual(nights.end, D(2026, 3, 31))
+
+    def test_aggregator_junk_excluded(self):
+        self.assertTrue(model.excluded(ev("স্বাগতম", D(2027, 3, 1), tier="C", description="Shout out to my newest followers!"), RULES))
+        self.assertTrue(model.excluded(ev("welday kashi", D(2027, 1, 27), tier="C", description="worker"), RULES))
+        # a short official listing, and a relevant aggregator listing, stay
+        self.assertFalse(model.excluded(ev("Rasha Rizk Live in Muscat", D(2026, 12, 4), tier="A"), RULES))
+        self.assertFalse(model.excluded(ev("AI Startup Pitch Night", D(2026, 12, 4), tier="C", description="pitch"), RULES))
+        self.assertFalse(model.excluded(ev("ملتقى عُمان للذكاء الاصطناعي", D(2026, 12, 4), tier="C"), RULES))
+        self.assertFalse(model.excluded(ev("Muscat Eat at Sultan Qaboos Sports Complex in Muscat", D(2026, 12, 3),
+                                           tier="C", ticket_price="1.00 OMR"), RULES))
+
+    def test_news_lead_in_other_language_folds_into_confirmed_event(self):
+        aliases = self.NEWS["venue_aliases"]
+        agro = ev("Oman Agrofood", D(2026, 12, 1), end=D(2026, 12, 3), venue="OCEC", tier="A", source="venue:OCEC")
+        lead = ev("معرض عُمان أجروفود", D(2026, 12, 1), venue="Oman Convention & Exhibition Centre", tier="D",
+                  source="news:alroya")
+        [out] = model.dedupe([agro, lead], aliases)
+        self.assertEqual(out.title, "Oman Agrofood")
+        self.assertEqual(out.sources, ["news:alroya", "venue:OCEC"])
+        # two events at the venue that week: the one whose name sounds the same ("أجروفود" = "Agrofood") takes it …
+        agro = ev("Oman Agrofood", D(2026, 12, 1), end=D(2026, 12, 3), venue="OCEC", tier="A", source="venue:OCEC")
+        iora = ev("IORA Aquaculture Forum", D(2026, 11, 30), end=D(2026, 12, 2), venue="OCEC", tier="A", source="venue:OCEC")
+        lead = ev("معرض عُمان أجروفود", D(2026, 12, 1), venue="Oman Convention & Exhibition Centre", tier="D",
+                  source="news:alroya")
+        self.assertEqual(sorted(e.title for e in model.dedupe([agro, iora, lead], aliases)), ["IORA Aquaculture Forum", "Oman Agrofood"])
+        # … and a story naming neither stays apart for review
+        lead = ev("معرض دولي للتقنية", D(2026, 12, 1), venue="Oman Convention & Exhibition Centre", tier="D", source="news:alroya")
+        self.assertEqual(len(model.dedupe([agro, iora, lead], aliases)), 3)
+        self.assertEqual(model.skeletons("عُمان"), set())
+
+    def test_named_weekday_beats_tomorrow(self):
+        # Alroya, published Sunday 29 Nov: headline "غدًا.." but the story says "غدا الثلاثاء" → Tuesday 1 Dec
+        self.assertEqual(self.news.pick_dates("مسقط- الرؤية يبدأ، غدا الثلاثاء بمركز عُمان للمؤتمرات والمعارض، فعاليات معرض",
+                                              D(2026, 11, 29), D(2026, 11, 30), lang="ar",
+                                              title='غدًا.. افتتاح معرض "عُمان أجروفود" بمشاركة مؤسسات محلية وعالمية'),
+                         (D(2026, 12, 1), None))
+
+    def test_abroad_stories_screened(self):
+        self.assertEqual(self.news.screen("مشاركة عُمانية في المهرجان الدولي للمنمنمات وفنون الزخرفة بالجزائر",
+                                          "العُمانية: تشارك الفنانة العُمانية أنوار بنت خليفة الحسني", "ar", self.NEWS), "abroad")
+        self.assertEqual(self.news.screen("Marafi 2 builds cultural bridge between Oman and the UK",
+                                          "MANCHESTER: The Omani visual arts exhibition \"Marafi 2\" opened", "en", self.NEWS), "abroad")
+
+    def test_event_names(self):
+        self.assertEqual(self.news.event_name("45 دولة و9 منظمات تشارك في الكونجرس الطبي للمستشفى السلطاني",
+                                              "معرض طبي مصاحب يمتد على مساحة 3500 متر", "ar"),
+                         "الكونجرس الطبي للمستشفى السلطاني")
+        self.assertEqual(self.news.event_name('"الوثائق والمحفوظات" تحشد خبراء من 20 دولة',
+                                              "تُنظِّم هيئة الوثائق والمحفوظات الوطنية، خلال الفترة من 7 إلى 9 ديسمبر المقبل، "
+                                              "المؤتمر الدولي للسمعيات والبصريات بعنوان", "ar"),
+                         "المؤتمر الدولي للسمعيات والبصريات بعنوان")
+        self.assertEqual(self.news.event_name("Conference of audiovisuals from December 7 to 9", "", "en"),
+                         "Conference of audiovisuals")
+
+    def test_news_card_is_not_an_event(self):
+        self.assertFalse(adapters.names_an_event("Oman’s mega ship recycling yard set for 2029 launch"))
+
+    def test_story_that_left_its_feed_keeps_its_event(self):
+        class EmptyFeed:
+            def get(self, url):
+                return "<rss><channel></channel></rss>"
+        cfg = {"news": dict(self.NEWS, feeds=[{"name": "omandaily", "label": "Oman Daily", "lang": "ar",
+                                               "url": "https://www.omandaily.om/rssFeed/0"}])}
+        event = lambda name: {"name": name, "start": "2026-12-13", "end": "2026-12-17",
+                              "venue": "Oman Convention & Exhibition Centre", "organizer": ""}
+        state = {
+            "https://www.omandaily.om/article/1215991": {
+                "rules": self.news.RULES_VERSION, "checked": "2026-11-30", "published": "2026-11-30", "sections": [],
+                "title": "45 دولة و9 منظمات تشارك في الكونجرس الطبي للمستشفى السلطاني",
+                "summary": "تستضيف سلطنة عُمان خلال الفترة من 13 إلى 17 ديسمبر الجاري أعمال الكونجرس الدولي",
+                "event": event("الكونجرس الطبي للمستشفى السلطاني")},
+            "https://www.omandaily.om/article/1215949": {
+                "rules": self.news.RULES_VERSION, "checked": "2026-11-30", "published": "2026-11-30", "sections": [],
+                "title": "مشاركة عُمانية في المهرجان الدولي للمنمنمات وفنون الزخرفة بالجزائر",
+                "summary": "العُمانية: تشارك الفنانة العُمانية", "event": event("مهرجان الدولي للمنمنمات")},
+        }
+        articles, events, _ = self.news.collect(EmptyFeed(), cfg, state, D(2026, 12, 1))
+        self.assertEqual([e.title for e in events], ["الكونجرس الطبي للمستشفى السلطاني"])   # the Algerian story is screened
+        self.assertEqual(events[0].source, "news:omandaily")
+        self.assertEqual(articles, [])
+
+    def test_sports_and_lifestyle_count(self):
+        self.assertEqual(model.score(ev("Dhofar Marathon", D(2026, 12, 19)), RULES)[2], "Sports")
+        self.assertEqual(self.news.screen("Dhofar's first full marathon to take runners across Salalah",
+                                          "SALALAH: runners will cross the city on December 19", "en", self.NEWS), "")
+        self.assertEqual(self.news.screen("انطلاق كرنفال رمال بدية بمشاركة واسعة", "بدية- تنطلق فعاليات الكرنفال", "ar", self.NEWS), "")
+
+    def test_official_low_series_still_recurs(self):
+        hist = [{"series": model.series_key("Muscat Nights"), "title": "Muscat Nights", "start": "2026-01-01",
+                 "end": "2026-01-31", "relevance": "Low", "tiers": ["B"]},
+                {"series": model.series_key("welday kashi"), "title": "welday kashi", "start": "2026-01-27",
+                 "end": "2026-01-27", "relevance": "Low", "tiers": ["C"]}]
+        out = model.expected_editions(hist, [], D(2026, 12, 1))
+        self.assertEqual([e.title for e in out], ["Muscat Nights"])
+
+    def test_news_names_and_region(self):
+        self.assertEqual(self.news.event_name(
+            "MCBS to Host International Conference in Higher Education, Humanities and Social Sciences (ICHESS 2026)", "", "en"),
+            "MCBS to Host International Conference in Higher Education, Humanities and Social Sciences (ICHESS 2026)")
+        self.assertEqual(self.news.event_name("Symposium to explore Al Awabi’s historical legacy",
+                                              "at the Literary Forum in Al Batinah", "en"),
+                         "Symposium to explore Al Awabi’s historical legacy")
+        self.assertEqual(self.news.event_name("Oman to host 3rd Oman Fintech Summit 2026", "", "en"), "3rd Oman Fintech Summit 2026")
+        self.assertTrue(self.news.in_oman("عبري- ناصر العبري تنطلق فعاليات مهرجان حمراء الدروع", self.NEWS))
+
+    def test_rohm_season_data(self):
+        page = ('<script>var PERFORMANCES = [{"id": "636", "title": "NABEEL SHUAIL", "detailUrl": "https://x/?i=636", '
+                '"dates": [{"label": "Dec 03 2026  7:00 PM"}, {"label": "Dec 04 2026  7:00 PM"}], '
+                '"genre": "Arabic Music", "venue": "ROYAL OPERA HOUSE OF MUSICAL ARTS"}, '
+                '{"title": "SINDBAD: THE OMANI SAILOR Music by Hisham Gabr", "dates": [{"label": "Dec 19 2026  7:00 PM"}, '
+                '{"label": "Dec 17 2026  7:00 PM"}], "venue": "ROYAL OPERA HOUSE MUSCAT"}];\n</script>')
+
+        class F:
+            def get(self, url):
+                return page
+        a, b = adapters.rohm(F(), {"name": "venue:ROHM", "url": "https://x"})
+        self.assertEqual((a.title, a.start, a.end, a.start_time, a.venue),
+                         ("Nabeel Shuail", D(2026, 12, 3), D(2026, 12, 4), "19:00", "Royal Opera House of Musical Arts"))
+        self.assertEqual((b.title, b.start, b.end), ("Sindbad: The Omani Sailor", D(2026, 12, 17), D(2026, 12, 19)))
+        self.assertEqual(b.description, "Music by Hisham Gabr")
+        page2 = page.replace("NABEEL SHUAIL", "A Tribute to the Nightingale with Medhat Saleh")
+        F.get = lambda self, url: page2
+        self.assertEqual(adapters.rohm(F(), {"name": "r", "url": "https://x"})[0].title, "A Tribute to the Nightingale with Medhat Saleh")
+
+    def test_platinumlist_event_page(self):
+        page = ('<meta name="description" content="Buy Saint Levant concert tickets for 12 December 2026 at Oman Automobile '
+                'Association in Muscat. Ticket prices start from 25.00 OMR at Platinumlist.net." >'
+                '<a href="https://outlook.live.com/calendar/0/deeplink/compose?startdt=20261212T153000&amp;enddt=20261212T190000'
+                '&amp;subject=Muscat+Eat+-+Saint+Levant+Concert+Live+in+Muscat&amp;location=Oman">Outlook</a>')
+        [e] = adapters.parse_platinumlist(page, "platinumlist-muscat", "https://muscat.platinumlist.net/event-tickets/107113/x")
+        self.assertEqual((e.title, e.start, e.start_time, e.end_time, e.venue, e.city, e.ticket_price),
+                         ("Muscat Eat - Saint Levant Concert Live in Muscat", D(2026, 12, 12), "19:30", "23:00",
+                          "Oman Automobile Association", "Muscat", "25.00 OMR"))
+        self.assertEqual(adapters.parse_platinumlist("<html>Al Hoota Cave – open daily</html>", "p", "u"), [])
+
+    def test_recurrence_stays_in_its_month(self):
+        hist = [{"series": model.series_key("Muscat Nights"), "title": "Muscat Nights", "start": "2026-01-01",
+                 "end": "2026-01-31", "relevance": "Low", "tiers": ["B"]}]
+        [e] = model.expected_editions(hist, [], D(2026, 12, 1))
+        self.assertEqual((e.start, e.end), (D(2027, 1, 1), D(2027, 1, 31)))
+
+    def test_manual_sports_rows_and_later_news(self):
+        src = {"name": "team-seed-2026", "type": "csv", "path": "data/seed_events_2026.csv", "default_year": 2026}
+        rows = {e.title: e for e in adapters.csv_file(None, src, root=os.path.join(os.path.dirname(__file__), ".."))}
+        for title, start, end in [("Bidiyah Sands Carnival 2026", D(2026, 11, 19), D(2026, 12, 19)),
+                                  ("Oman by UTMB", D(2026, 12, 10), D(2026, 12, 12)),
+                                  ("Oman International Baja", D(2026, 12, 17), D(2026, 12, 19)),
+                                  ("Dhofar Marathon 2026", D(2026, 12, 17), D(2026, 12, 19))]:
+            self.assertEqual((rows[title].start, rows[title].end), (start, end), title)
+            rows[title].tier = "B"
+            self.assertFalse(model.excluded(rows[title], RULES), title)
+            self.assertEqual(model.region(rows[title], CFG["regions"]), "Oman", title)
+        # a later Arabic story about the marathon in Salalah folds into the manual row instead of doubling it
+        aliases = self.NEWS["venue_aliases"]
+        lead = ev("ماراثون ظفار", D(2026, 12, 19), venue=self.news.find_venue("في صلالة", aliases), tier="D", source="news:omandaily")
+        out = model.dedupe([rows["Dhofar Marathon 2026"], lead], aliases)
+        self.assertEqual([e.title for e in out], ["Dhofar Marathon 2026"])
+        # an English story naming the Baja's place folds into the Baja, not into the carnival running at the same time
+        lead = ev("Oman International Baja", D(2026, 12, 17), venue="Bidiyah", tier="D", source="news:timesofoman")
+        out = model.dedupe([rows["Bidiyah Sands Carnival 2026"], rows["Oman International Baja"], lead], aliases)
+        self.assertEqual(sorted(e.title for e in out), ["Bidiyah Sands Carnival 2026", "Oman International Baja"])
+
+
+class SmartDetectors(unittest.TestCase):
+    """Rule-based detectors added on 1 Dec 2026 (no AI): structured data on any page, the coverage score."""
+
+    def test_google_calendar_link(self):
+        page = ('<a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Oman+by+UTMB'
+                '&amp;dates=20261210/20261213&amp;location=Birkat+Al+Mouz&amp;details=Trail+race">Add</a>')
+        [e] = adapters.parse_structured(page, "site:utmb", "https://oman.utmb.world/")
+        self.assertEqual((e.title, e.start, e.end, e.venue), ("Oman by UTMB", D(2026, 12, 10), D(2026, 12, 12), "Birkat Al Mouz"))
+
+    def test_google_link_with_utc_times(self):
+        page = '<a href="https://www.google.com/calendar/render?action=TEMPLATE&text=Gala&dates=20261231T150000Z/20261231T190000Z">x</a>'
+        [e] = adapters.parse_structured(page, "s", "u")
+        self.assertEqual((e.start, e.end, e.start_time, e.end_time), (D(2026, 12, 31), None, "19:00", "23:00"))
+
+    def test_outlook_link(self):
+        page = ('<a href="https://outlook.live.com/calendar/0/deeplink/compose?subject=Dhofar+Marathon'
+                '&startdt=20261219T020000Z&enddt=20261219T080000Z">Outlook</a>')
+        [e] = adapters.parse_structured(page, "s", "u")
+        self.assertEqual((e.title, e.start, e.start_time), ("Dhofar Marathon", D(2026, 12, 19), "06:00"))
+
+    def test_linked_ics_on_same_site_only(self):
+        ics = "BEGIN:VCALENDAR\nBEGIN:VEVENT\nSUMMARY:Oman International Baja\nDTSTART;VALUE=DATE:20261217\nDTEND;VALUE=DATE:20261220\nEND:VEVENT\nEND:VCALENDAR"
+
+        class F:
+            asked = []
+
+            def get(self, url):
+                self.asked.append(url)
+                return ics
+        f = F()
+        page = '<a href="/events/baja.ics">ics</a><a href="https://elsewhere.example/x.ics">other</a>'
+        [e] = adapters.parse_structured(page, "s", "https://www.oaa.om/events/", f)
+        self.assertEqual((e.title, e.start, e.end), ("Oman International Baja", D(2026, 12, 17), D(2026, 12, 19)))
+        self.assertEqual(f.asked, ["https://www.oaa.om/events/baja.ics"])
+
+    def test_page_without_structured_data_gives_nothing(self):
+        self.assertEqual(adapters.parse_structured("<p>Join us on 10 December 2026!</p>", "s", "u"), [])
+
+    def test_score_counts_auto_and_manual_apart(self):
+        from radar import score
+        golden = {"events": [
+            {"name": "UTMB", "aliases": ["utmb"], "start": "2026-12-10", "end": "2026-12-12", "category": "Sports", "governorate": "Ad Dakhiliyah"},
+            {"name": "Baja", "aliases": ["baja", "باها"], "start": "2026-12-17", "end": "2026-12-19", "category": "Sports", "governorate": "North Al Sharqiyah"},
+            {"name": "Sindbad", "aliases": ["sindbad"], "start": "2026-12-17", "end": "2026-12-19", "category": "Show", "governorate": "Muscat"}]}
+        records = [
+            {"title": "Oman by UTMB", "description": "Team – manual entry, 1 Dec 2026", "start": "2026-12-10", "end": "2026-12-12", "status": "Upcoming", "sources": ["team-seed-2026"]},
+            {"title": "رالي باها عُمان الدولي", "description": "", "start": "2026-12-17", "end": "2026-12-17", "status": "Lead – verify"},
+            {"title": "Sindbad: The Omani Sailor", "description": "", "start": "2027-12-17", "end": "2027-12-19", "status": "Upcoming"}]
+        out = score.score(golden, records)
+        self.assertEqual((out["auto"], out["manual"], out["missing"]), (1, 1, 1))   # next year's Sindbad does not count
+        records[0]["sources"] = ["experience-oman", "team-seed-2026"]                  # a scraper found it too
+        self.assertEqual(score.score(golden, records)["auto"], 2)
+
+    def test_annual_watchlist(self):
+        from radar import annual
+        utmb = {"name": "Oman by UTMB", "aliases": ["utmb"], "month": 12, "day": 10, "days": 3,
+                "url": "https://oman.utmb.world/runners/event-schedule"}
+        nights = {"name": "Muscat Nights", "aliases": ["muscat nights", "ليالي مسقط"], "month": 1, "day": 1, "days": 31}
+
+        class Schedule:   # lines as on the real UTMB World Series schedule: other races in other months too
+            def get(self, url):
+                return "<li>UTMB World Series</li><li>10 - 12 December 2026</li><li>07 - 10 January 2027</li>"
+        # not on the radar → the date nearest the usual window is read from the event's own site
+        events, report = annual.check(Schedule(), [utmb], [], D(2026, 12, 1))
+        self.assertEqual([(e.title, e.start, e.end, e.tier) for e in events], [("Oman by UTMB 2026", D(2026, 12, 10), D(2026, 12, 12), "B")])
+        # already on the radar → confirmed, nothing fetched
+        rec = {"title": "Oman by UTMB® 2026", "description": "", "start": "2026-12-10", "end": "2026-12-12", "kind": "event", "status": ""}
+        events, report = annual.check(None, [utmb], [rec], D(2026, 12, 1))
+        self.assertEqual((events, report[0]["status"]), ([], "confirmed"))
+        # no site, no record: quiet until 6 weeks before, then an alert and an "Expected" item
+        events, report = annual.check(None, [nights], [], D(2026, 11, 1))
+        self.assertEqual((events, report[0]["status"]), ([], "not due yet"))
+        events, report = annual.check(None, [nights], [], D(2026, 12, 1))
+        self.assertTrue(report[0]["alert"])
+        self.assertEqual([(e.title, e.start, e.kind) for e in events], [("Muscat Nights 2027", D(2027, 1, 1), "expected")])
+        # an Arabic record confirms it too
+        rec = {"title": "انطلاق ليالي مسقط", "description": "", "start": "2027-01-01", "end": "2027-01-31", "kind": "event", "status": ""}
+        self.assertEqual(annual.check(None, [nights], [rec], D(2026, 12, 1))[1][0]["status"], "confirmed")
+
+    def test_annual_site_unreachable_is_its_own_status(self):
+        from radar import annual
+
+        class Down:
+            def get(self, url):
+                raise TimeoutError("no answer")
+        baja = {"name": "Oman International Baja", "aliases": ["baja"], "month": 12, "day": 17, "days": 3, "url": "https://www.omanauto.org"}
+        events, report = annual.check(Down(), [baja], [], D(2026, 12, 1))
+        self.assertEqual(report[0]["status"], "site unreachable (TimeoutError)")
+        self.assertTrue(report[0]["alert"])
+        self.assertEqual([e.kind for e in events], ["expected"])
+
+    def test_annual_reads_mamd_dates(self):
+        from radar import annual
+
+        class Mamd:
+            def get(self, url):
+                return "<h1>Muscat Arbitration &amp; Mediation Days 2026</h1><p>7-9 December 2026</p><p>Oman Convention &amp; Exhibition Centre</p>"
+        mamd = {"name": "Muscat Arbitration & Mediation Days", "aliases": ["mamd"], "month": 12, "day": 7, "days": 3, "url": "https://mamd.om/"}
+        [e], _ = annual.check(Mamd(), [mamd], [], D(2026, 12, 1))
+        self.assertEqual((e.start, e.end, e.tier), (D(2026, 12, 7), D(2026, 12, 9), "B"))

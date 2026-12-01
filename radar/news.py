@@ -178,9 +178,9 @@ _NAME_EN = re.compile(
     r"((?:(?:the\s+)?\d{1,2}(?:st|nd|rd|th)\s+)?(?:[A-Z][\w&'’-]*\s+){1,7}"
     r"(?:Summit|Forum|Conference|Expo|Exhibition|Festival|Week|Hackathon|Awards|Show|Symposium|Congress|Fair|Meetup|Bootcamp)"
     r"(?:\s+(?:20\d{2}|[A-Z][\w&'-]*)){0,2})")
-_NAME_AR = re.compile(r"((?:مؤتمر|معرض|ملتقى|منتدى|مهرجان|هاكاثون|أسبوع|قمة|جائزة|ندوة)\s+[^\n،.:؛\"«»]{3,60})")
+_NAME_AR = re.compile(r"((?:ال)?(?:مؤتمر|معرض|ملتقى|منتدى|مهرجان|هاكاثون|أسبوع|قمة|جائزة|ندوة|كونجرس)\s+[^\n،.:؛\"«»]{3,60})")
 _QUOTED = re.compile(r"[«\"“]([^»\"”]{4,80})[»\"”]")
-_KIND_QUOTED_AR = re.compile(r"(مؤتمر|معرض|ملتقى|منتدى|مهرجان|هاكاثون|أسبوع|قمة|جائزة|ندوة|حلقة عمل)\s*[«\"“]([^»\"”]{3,80})[»\"”]")
+_KIND_QUOTED_AR = re.compile(r"(مؤتمر|معرض|ملتقى|منتدى|مهرجان|هاكاثون|أسبوع|قمة|جائزة|ندوة|كونجرس|حلقة عمل)\s*[«\"“]([^»\"”]{3,80})[»\"”]")
 
 
 def _name_in(text, lang):
@@ -191,19 +191,34 @@ def _name_in(text, lang):
     if kq:
         return clean(f"{kq.group(1)} {kq.group(2)}")      # ندوة "جنوب الباطنة في ذاكرة التاريخ العُماني"
     q = _QUOTED.search(text)
-    if q and any(k in q.group(1) for k in ("مؤتمر", "معرض", "ملتقى", "منتدى", "مهرجان", "هاكاثون", "أسبوع", "قمة")):
+    if q and any(k in q.group(1) for k in ("مؤتمر", "معرض", "ملتقى", "منتدى", "مهرجان", "هاكاثون", "أسبوع", "قمة", "كونجرس")):
         return clean(q.group(1))
     m = _NAME_AR.search(text)
     return clean(" ".join(m.group(1).split()[:7])) if m else ""
 
 
+# "Conference of audiovisuals from December 7 to 9": the dates are already in the record, not part of the name
+_TRAILING_DATE = re.compile(r"\s+(?:on|from|between|starting|until|in)\s+(?:\d{1,2}\s+)?" + r"(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.?(?:\s+\d{1,2})?(?:\s*(?:-|–|to|and)\s*\d{1,2})?(?:,?\s+20\d{2})?\s*$", re.I)
+
+
+# "MCBS to Host International Conference …": the capitalised verb is part of the headline, not of the name
+_LEADING_VERB = re.compile(r"^(?:to\s+)?(?:hosts?|holds?|organi[sz]es?|launch(?:es)?|opens?|announces?|unveils?|kicks?\s+off)\s+", re.I)
+
+
 def event_name(title, body, lang):
     """Best rule-based guess of the event's own name; falls back to the headline.
-    When the article body names the same event more fully ("3rd … 2026"), the fuller name wins."""
+    When the article body names the same event more fully ("3rd … 2026"), the fuller name wins.
+    An English name of two words or fewer ("Literary Forum", "International Conference") says less than the
+    headline, which is used instead."""
     from_title, from_body = _name_in(title, lang), _name_in(body[:1500], lang)
     if from_title and from_body and normalize_title(from_title) in normalize_title(from_body):
-        return from_body
-    return from_title or from_body or clean(title)
+        name = from_body
+    else:
+        name = from_title or from_body
+    name = _LEADING_VERB.sub("", name)
+    if not name or (lang == "en" and len(name.split()) <= 2):
+        return _TRAILING_DATE.sub("", clean(title))
+    return name
 
 
 def find_venue(text, aliases):
@@ -213,6 +228,11 @@ def find_venue(text, aliases):
             if (w.isascii() and re.search(r"(?<![\w])" + re.escape(w.lower()) + r"(?![\w])", low)) or (not w.isascii() and w in text):
                 return canonical
     return ""
+
+
+def in_oman(text, ncfg):
+    """True when a story names a place in Oman ("MUSCAT:", "عبري-", "Wilayat of Al Awabi")."""
+    return _place_hits(text, ncfg.get("oman_places", []))
 
 
 def find_organizer(text, lang):
@@ -244,6 +264,10 @@ _EN_WEEKDAY = re.compile(r"\b(?:on|this|next|from)\s+(monday|tuesday|wednesday|t
 _AR_WEEKDAY = re.compile(r"(?:يوم\s+|\.\.\s*|،\s*)(الاثنين|الإثنين|الثلاثاء|الأربعاء|الاربعاء|الخميس|الجمعة|السبت|الأحد|الاحد)(?:\s+المقبل|\s+القادم)?\s*$")
 _EN_TOMORROW = re.compile(r"\btomorrow\b", re.I)
 _AR_TOMORROW = re.compile(r"(?:^|\s)(?:غدًا|غداً|غدا)(?=[\s.،:]|$)")
+# "غدا الثلاثاء" / "tomorrow (Tuesday)": the named day is what the paper means; "tomorrow" alone counts from the
+# publication date, which is a day early for stories posted the evening before print
+_EN_TOMORROW_DAY = re.compile(r"\btomorrow\s*[(,]?\s*(monday|tuesday|wednesday|thursday|friday|saturday|sunday)\b", re.I)
+_AR_TOMORROW_DAY = re.compile(r"(?:غدًا|غداً|غدا)\s*[،(]?\s*(?:يوم\s+)?(الاثنين|الإثنين|الثلاثاء|الأربعاء|الاربعاء|الخميس|الجمعة|السبت|الأحد|الاحد)")
 
 
 def _month(name):
@@ -295,8 +319,13 @@ def _range_dates(text, ref):
     return [(s, e) for _, s, e in sorted(found, key=lambda f: f[0])]
 
 
-def _weekday_date(title, lang, published):
-    """'… on Monday' / '… الاثنين' / 'tomorrow' in a headline → the next such day after publication."""
+def _weekday_date(title, lang, published, text=""):
+    """'… on Monday' / '… الاثنين' / 'tomorrow' in a headline → the next such day after publication.
+    A headline "tomorrow" whose story names the day ("غدا الثلاثاء") takes that day."""
+    named = (_EN_TOMORROW_DAY if lang == "en" else _AR_TOMORROW_DAY).search(f"{title} {text}")
+    if named and (_EN_TOMORROW if lang == "en" else _AR_TOMORROW).search(title):
+        wd = (_EN_DAYS[named.group(1).lower()] if lang == "en" else _AR_DAYS[named.group(1)])
+        return published + dt.timedelta(days=(wd - published.weekday()) % 7 or 7)
     if lang == "en":
         if _EN_TOMORROW.search(title):
             return published + dt.timedelta(days=1)
@@ -324,7 +353,7 @@ def pick_dates(text, published, today, horizon_days=400, lang="en", title=""):
     latest = today + dt.timedelta(days=horizon_days)
     ok = lambda d: d and earliest <= d <= latest
     if title:
-        d = _weekday_date(title, lang, ref)
+        d = _weekday_date(title, lang, ref, text[:600])
         if ok(d):
             for start, end in [(s, e) for s, e, _ in find_dates(text)] + _range_dates(text, ref):
                 if start == d:
@@ -341,7 +370,7 @@ def pick_dates(text, published, today, horizon_days=400, lang="en", title=""):
 
 # ---------- collection ----------
 
-RULES_VERSION = 4  # bump when extraction rules change: cached articles are then read again
+RULES_VERSION = 6  # bump when extraction rules change: cached articles are then read again
 
 def collect(fetcher, cfg, state, today):
     """Returns (articles, events). `state` maps article url → cached extraction."""
@@ -371,14 +400,27 @@ def collect(fetcher, cfg, state, today):
                 kept += 1
         report.append((f"news:{feed['name']}", kept, ""))
 
+    # Stories that have left their feed (papers rotate them within a day or two) still announce their event:
+    # keep reading them from the cache while it remembers them, through today's screening rules.
+    in_feed = {c[2] for c in candidates}
+    remembered = [(link, c) for link, c in state.items()
+                  if link not in in_feed and (c.get("event") or {}).get("end", "") >= today.isoformat()
+                  and c.get("published", "") >= keep.isoformat()]
+    for link, c in sorted(remembered, key=lambda lc: lc[1]["published"], reverse=True):
+        feed = _feed_for(link, c, ncfg.get("feeds", []))
+        if feed:
+            candidates.append((feed, c.get("title", ""), link, c.get("summary", ""),
+                               dt.date.fromisoformat(c["published"]), True))
+
     articles, events, fetched = [], [], 0
     seen = set()
-    for feed, title, link, desc, published in candidates:
+    for feed, title, link, desc, published, *remembered in candidates:
         if link in seen:
             continue
         seen.add(link)
         cached = state.get(link)
-        if cached is not None and cached.get("rules") != RULES_VERSION:
+        stale = cached if cached is not None and cached.get("rules") != RULES_VERSION else None
+        if stale:
             cached = None
         if cached is None and fetched < budget:
             fetched += 1
@@ -386,17 +428,20 @@ def collect(fetcher, cfg, state, today):
                 page = fetcher.get(link)
                 meta, body = read_article(page)
                 lang = feed["lang"]
+                title = title or clean(meta.get("og:title", ""))
                 text = f"{title}\n{meta.get('og:description', '')}\n{body}"
                 start, end = pick_dates(text, published, today, lang=lang, title=title)
                 cached = {
                     "rules": RULES_VERSION,
                     "checked": today.isoformat(),
+                    "title": title,
+                    "feed": feed["name"],
                     "sections": sections(page, link),
                     "image": picture(meta, link),
                     "summary": clean(meta.get("og:description") or desc or body[:300], 300),
                     "published": (published or _pub_date(meta.get("article:published_time")) or today).isoformat(),
                     "event": None if not start else {
-                        "name": event_name(title, body, lang),
+                        "name": event_name(title, f"{meta.get('og:description', '')}\n{body}", lang),
                         "start": start.isoformat(),
                         "end": (end or start).isoformat(),
                         "venue": find_venue(text, aliases),
@@ -405,14 +450,26 @@ def collect(fetcher, cfg, state, today):
                 }
             except Exception:
                 # not remembered: a timeout or a blip today must not hide the article for 45 days — read again next run
-                cached = {"rules": RULES_VERSION, "checked": today.isoformat(), "summary": desc,
-                          "published": (published or today).isoformat(), "event": None}
+                cached = stale or {"rules": RULES_VERSION, "checked": today.isoformat(), "summary": desc,
+                                   "published": (published or today).isoformat(), "event": None}
             else:
                 state[link] = cached
         if cached is None:
-            continue  # over budget: read on a later run
+            cached = stale  # over budget: the reading under older rules stands until a later run re-reads it
+        if cached is None:
+            continue  # over budget and never read: read on a later run
         if _hits(" | ".join(cached.get("sections", [])), skip_sections):
             continue  # an opinion column or sport page that mentions an event is not event news
+        if remembered:
+            title = title or cached.get("title", "")
+            ev = cached.get("event")
+            if ev and title and not screen(title, cached.get("summary", ""), feed["lang"], ncfg) and ev["start"] >= today.isoformat():
+                events.append(Event(
+                    title=ev["name"], start=dt.date.fromisoformat(ev["start"]), end=dt.date.fromisoformat(ev["end"]),
+                    venue=ev["venue"], organizer=ev["organizer"], url=link, description=cached.get("summary", ""),
+                    source=f"news:{feed['name']}", tier="D", city="Muscat" if ev["venue"] else "",
+                    region="Oman" if in_oman(f"{title} {cached.get('summary', '')}", ncfg) else ""))
+            continue  # the news page lists what is in the feeds today
         art = {
             "id": hashlib.sha1(link.encode()).hexdigest()[:12],
             "title": title, "url": link, "source": feed["label"], "lang": feed["lang"],
@@ -426,13 +483,23 @@ def collect(fetcher, cfg, state, today):
             events.append(Event(
                 title=ev["name"], start=dt.date.fromisoformat(ev["start"]), end=dt.date.fromisoformat(ev["end"]),
                 venue=ev["venue"], organizer=ev["organizer"], url=link, description=art["summary"],
-                source=f"news:{feed['name']}", tier="D", city="Muscat" if ev["venue"] else ""))
+                source=f"news:{feed['name']}", tier="D", city="Muscat" if ev["venue"] else "",
+                region="Oman" if in_oman(f"{title} {art['summary']}", ncfg) else ""))
 
     # Forget cache entries for articles that dropped out of every feed long ago.
     for url in [u for u, c in state.items() if c.get("checked", "") < keep.isoformat()]:
         state.pop(url, None)
     articles.sort(key=lambda a: a["published"], reverse=True)
     return fold_duplicates(articles), events, report
+
+
+def _feed_for(link, cached, feeds):
+    """The feed a cached article came from: remembered since rules version 5, else the first feed on its site."""
+    by_name = {f["name"]: f for f in feeds}
+    if cached.get("feed") in by_name:
+        return by_name[cached["feed"]]
+    host = re.sub(r"^www\.", "", re.sub(r"^https?://([^/]+).*", r"\1", link))
+    return next((f for f in feeds if re.sub(r"^www\.", "", re.sub(r"^https?://([^/]+).*", r"\1", f["url"])) == host), None)
 
 
 def link_to_events(articles, records, same):

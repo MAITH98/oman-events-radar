@@ -13,7 +13,7 @@ import os
 import sys
 import urllib.parse
 
-from . import adapters, export, model, news
+from . import adapters, annual, export, model, news
 from .fetch import Blocked, Fetcher, UnsafeURL
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -82,7 +82,7 @@ def discover(fetcher, events, sources, discovered, cfg, today):
         info = discovered[dom]
         info["checked"] = today.isoformat()
         try:
-            found = adapters.parse_jsonld(fetcher.get(info["url"]), f"site:{dom}", info["url"])
+            found = adapters.parse_structured(fetcher.get(info["url"]), f"site:{dom}", info["url"], fetcher)
             info["status"] = "ok" if found else "no-feed"
             info["events"] = len(found)
             info.pop("error", None)
@@ -133,6 +133,7 @@ def run(config_path, offline=False, today=None):
         unhealthy = bool(err) or (not dated and h.get("last_count", 0) >= 3)
         if unhealthy:
             h["failures"] = h.get("failures", 0) + 1
+            h.setdefault("failing_since", today.isoformat())
             # carried records must still pass today's rules (a stricter rule can legitimately empty a watched page)
             carried = [_event_from_record(r) for r in known.values()
                        if src["name"] in r.get("sources", []) and r.get("kind") == "event"
@@ -141,7 +142,11 @@ def run(config_path, offline=False, today=None):
             collected += carried
             err = err or "returned 0 events (usually ≥3) – kept previous results"
         else:
+            # far fewer than usual: kept, but flagged on the watchlist (a changed page layout often looks like this)
+            low = h.get("last_count", 0) >= 6 and len(dated) < h["last_count"] / 2
+            h["low"] = f"{len(dated)} events, usually {h['last_count']}" if low else ""
             h.update(failures=0, last_count=len(dated), last_ok=today.isoformat())
+            h.pop("failing_since", None)
             collected += dated
         if "_hash" in src:
             old = pages.get(src["name"])
@@ -161,9 +166,15 @@ def run(config_path, offline=False, today=None):
     # ---- NORMALISE / FILTER ----
     back = today - dt.timedelta(days=cfg.get("keep_past_days", 730))
     fwd = today + dt.timedelta(days=cfg.get("look_ahead_days", 730))
+    for ev in collected:
+        model.fix_end_year(ev, rules.get("max_duration_days"))
     collected = [e for e in collected if back <= e.last_day and e.start <= fwd and not model.excluded(e, rules)]
     for ev in collected:
-        ev.region = model.region(ev, cfg["regions"])
+        ev.region = ev.region or model.region(ev, cfg["regions"])
+    # aggregators and ticket sellers list online and overseas events on their Muscat pages too
+    # (eventbrite.co.uk webinars, Dubai concerts on muscat.platinumlist.net)
+    oman_only = {s["name"] for s in sources if s.get("oman_only")}
+    collected = [e for e in collected if not ((e.tier == "C" or e.source in oman_only) and e.region != "Oman")]
 
     # ---- DISCOVER (venues / organisers / official event sites, one hop) ----
     if not offline:
@@ -174,7 +185,7 @@ def run(config_path, offline=False, today=None):
     for e in collected:                     # past events seen in this run count as history too
         if e.kind == "event" and e.last_day < today and e.tier in ("A", "B"):
             history.append({"series": model.series_key(e.title), "title": e.title, "start": e.start.isoformat(),
-                            "end": e.last_day.isoformat(), "venue": e.venue, "url": e.url,
+                            "end": e.last_day.isoformat(), "venue": e.venue, "url": e.url, "tiers": [e.tier],
                             "relevance": model.score(e, rules)[1]})
     collected += model.expected_editions(history, collected, today, cfg.get("expect_horizon_days", 400))
     for occ in cfg.get("occasions", []):
@@ -184,8 +195,14 @@ def run(config_path, offline=False, today=None):
                 collected.append(model.Event(title=occ["title"], start=d, source="occasions", tier="A",
                                              kind="occasion", city="Oman", description=occ.get("note", "")))
 
+    # ---- ANNUAL EVENTS (watchlist: confirm each edition, else read its own website, else alert) ----
+    seen_now = [{"title": e.title, "description": e.description, "start": e.start.isoformat(),
+                 "end": e.last_day.isoformat(), "kind": e.kind, "status": ""} for e in collected]
+    annual_events, annual_report = annual.check(fetcher, cfg.get("annual", []), seen_now, today, offline)
+    collected += annual_events
+
     # ---- DE-DUPLICATE / SCORE / VERIFY ----
-    events = model.dedupe(collected)
+    events = model.dedupe(collected, cfg.get("news", {}).get("venue_aliases"))
     publish_at, review_at = cfg["confidence"]["publish"], cfg["confidence"]["review"]
     records, changes, seen_ids = [], [], set()
     occurred = stamp.isoformat(timespec="seconds")
@@ -218,10 +235,15 @@ def run(config_path, offline=False, today=None):
 
     # Tombstones: upcoming events that vanished although their sources were healthy. A record known only from
     # news stories is not tombstoned when its story leaves the feed (papers rotate stories; that is not a removal).
+    vanished = []
     for rid, prev in known.items():
         if rid in seen_ids or prev.get("kind") != "event":
             continue
         if prev.get("sources") and all(s.startswith("news:") for s in prev["sources"]) and prev.get("status") != "Removed":
+            if prev["end"] >= today.isoformat():
+                # an upcoming lead known only from the news that is gone today: not a removal, but worth a look
+                vanished.append({"entity": prev["title"], "type": "vanished lead", "alert": True,
+                                 "status": f"upcoming ({prev['start']}) but not in today's run", "url": prev.get("url", "")})
             continue
         if prev.get("status") == "Removed":
             if (today - dt.date.fromisoformat(prev.get("removed_on", today.isoformat()))).days <= 30:
@@ -268,8 +290,15 @@ def run(config_path, offline=False, today=None):
     lead_list = [l for k, l in by_key.items() if k not in review and l["found"] >= (today - dt.timedelta(days=45)).isoformat()]
     lead_list += list(review.values())
     export.write_json(os.path.join(DOCS, "leads.json"), {"generated_at": occurred, "leads": lead_list})
+    # a source failing 3 runs in a row is an alert: it stays on the watchlist and the daily job prints a warning
+    alert_after = cfg.get("alert_after_failures", 3)
     watch = [{"entity": n, "type": "source", "events": c, "status": e or "ok",
-              "page_changed": pages.get(n, {}).get("changed", "")} for n, c, e in report]
+              "page_changed": pages.get(n, {}).get("changed", "")}
+             | ({"alert": True, "failing_since": health[n].get("failing_since", ""), "failures": health[n]["failures"]}
+                if health.get(n, {}).get("failures", 0) >= alert_after else
+                {"alert": True, "fewer_than_usual": health[n]["low"]} if health.get(n, {}).get("low") else {})
+             for n, c, e in report]
+    watch += annual_report + vanished
     watch += [{"entity": d, "type": "discovered site", "events": i.get("events", 0),
                "status": i.get("status"), "discovered_from": i.get("from", ""), "checked": i.get("checked", "")}
               for d, i in sorted(discovered.items())]
@@ -298,6 +327,18 @@ def run(config_path, offline=False, today=None):
     export.write_json(os.path.join(DATA, "discovered.json"), discovered)
     export.write_json(os.path.join(DATA, "news_state.json"), news_state)
 
+    for w in (w for w in watch if w.get("alert")):
+        # GitHub Actions shows these lines as warnings on the run's summary page
+        if w["type"] == "vanished lead":
+            print(f"::warning title=Lead vanished::{w['entity']} – {w['status']}")
+        elif w["type"] == "annual event":
+            print(f"::warning title=Annual event without dates::{w['entity']} usually runs {w['expected']}; "
+                  f"no dates found yet{' on ' + w['url'] if w.get('url') else ''}")
+        elif w.get("fewer_than_usual"):
+            print(f"::warning title=Source returned fewer events::{w['entity']}: {w['fewer_than_usual']}")
+        else:
+            print(f"::warning title=Source failing::{w['entity']} has failed {w['failures']} runs in a row "
+                  f"(since {w['failing_since'] or 'before tracking'}): {w['status']}")
     print(f"{'source':40} events  note")
     for name, count, err in report:
         print(f"{name[:40]:40} {count:6}  {err}")

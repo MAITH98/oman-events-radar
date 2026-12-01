@@ -3,11 +3,15 @@
 * honours robots.txt and per-host crawl delays
 * only http/https, only public IP addresses (SSRF guard), re-checked on every redirect
 * response size cap, cookies kept per run (some sites redirect through a cookie check)
+* TLS is always verified; intermediates that some sites leave out of the handshake are supplied from
+  certs/intermediates.pem (they only complete a chain to a system root — see that file)
 """
 
 import http.cookiejar
 import ipaddress
+import os
 import socket
+import ssl
 import time
 import urllib.error
 import urllib.parse
@@ -16,6 +20,18 @@ import urllib.robotparser
 
 USER_AGENT = "OmanEventsRadar/0.2 (+https://github.com/MAITH98/oman-events-radar)"
 MAX_BYTES = 5 * 1024 * 1024
+
+
+INTERMEDIATES = os.path.join(os.path.dirname(os.path.abspath(__file__)), "certs", "intermediates.pem")
+
+
+def tls_context():
+    ctx = ssl.create_default_context()
+    if os.path.exists(INTERMEDIATES):
+        ctx.load_verify_locations(cafile=INTERMEDIATES)
+        # a supplied intermediate must chain up to a system root; it is never a trust anchor by itself
+        ctx.verify_flags &= ~getattr(ssl, "VERIFY_X509_PARTIAL_CHAIN", 0)
+    return ctx
 
 
 class Blocked(Exception):
@@ -67,7 +83,8 @@ class Fetcher:
         self._robots = {}
         self._last_hit = {}
         self._opener = urllib.request.build_opener(
-            _SafeRedirect(), urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()))
+            _SafeRedirect(), urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()),
+            urllib.request.HTTPSHandler(context=tls_context()))
 
     def _robots_for(self, url):
         parts = urllib.parse.urlsplit(url)

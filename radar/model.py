@@ -232,14 +232,51 @@ def region(event, regions):
     return "Other" if (event.city or event.venue) else "Unknown"
 
 
+# A dated line on an organiser's or venue's page is only a lead when its title names an event; otherwise it is
+# usually a news card, blog post or staff profile with its publication date ("OSW Feature by …", "Hilal … - Manager").
+_EVENT_WORD = re.compile(
+    r"\b(summit|expo|exhibition|show|week|forum|conference|congress|symposium|festival|fair|hackathon|awards?|"
+    r"convention|seminar|workshop|bootcamp|meetup|roadshow|gala|concert|championship|rally|marathon|tour|nights?|"
+    r"days?|ceremony|career fair)\b|مؤتمر|معرض|ملتقى|منتدى|مهرجان|هاكاثون|أسبوع|قمة|جائزة|ندوة|حفل|بطولة|كونجرس",
+    re.I)
+
+
+def names_an_event(title):
+    return bool(_EVENT_WORD.search(title))
+
+
+_READABLE = re.compile(r"[A-Za-z\u0600-\u06FF]")
+
+
 def excluded(event, rules):
     """Rule-based filter for spam, and for always-on listings from aggregators/news only."""
     text = f"{event.title} {event.description}".lower()
     if _hits(rules.get("exclude_keywords", []), text):
         return True
+    if not _READABLE.search(event.title):
+        return True                                    # no Latin or Arabic letters: not for an EN/AR team (e.g. Bengali posts)
+    # aggregator junk ("welday kashi" / "worker"): no relevance at all, next to no description and no ticket on sale
+    # (a ticketing site's listing has no description but a price: "Muscat Eat at Sultan Qaboos Sports Complex")
+    if event.tier == "C" and len(event.description) < rules.get("aggregator_min_description", 0) \
+            and score(event, rules)[0] == 0 and not names_an_event(event.title) and not event.ticket_price:
+        return True
     max_days = rules.get("max_duration_days")
     long_listing = max_days and (event.last_day - event.start).days > max_days
     return bool(long_listing and event.tier in ("C", "D"))
+
+
+def fix_end_year(event, max_days):
+    """A source typing the wrong year on the end date ("8 Dec 2026 – 10 Dec 2027", seen on OCEC's own calendar):
+    when the range is longer than max_days but the same end one year earlier fits, take that one."""
+    if not (max_days and event.start and event.end) or (event.end - event.start).days <= max_days:
+        return event
+    try:
+        earlier = event.end.replace(year=event.end.year - 1)
+    except ValueError:                                 # 29 February
+        return event
+    if 0 <= (earlier - event.start).days <= max_days:
+        event.end = earlier
+    return event
 
 
 # ---------- de-duplication ----------
@@ -278,7 +315,63 @@ def merge(primary, other):
     return primary
 
 
-def dedupe(events):
+def canonical_venue(text, aliases):
+    """The venue's canonical name from the alias list ("OCEC" → "Oman Convention & Exhibition Centre"), or ""."""
+    low = (text or "").lower()
+    for name, words in (aliases or {}).items():
+        for w in [name] + list(words):
+            if (w.isascii() and re.search(r"(?<!\w)" + re.escape(w.lower()) + r"(?!\w)", low)) or (not w.isascii() and w in text):
+                return name
+    return ""
+
+
+def _news_only(event):
+    return all(s.startswith("news:") for s in event.sources or [event.source])
+
+
+_AR_SOUNDS = str.maketrans({"ب": "b", "ت": "t", "ث": "t", "ج": "g", "خ": "k", "د": "d", "ذ": "d", "ر": "r", "ز": "z",
+                            "س": "s", "ش": "s", "ص": "s", "ض": "d", "ط": "t", "ظ": "z", "غ": "g", "ف": "f", "ق": "k",
+                            "ك": "k", "ل": "l", "م": "m", "ن": "n"})
+
+
+def skeletons(title):
+    """Consonant outlines of a title's words, the same in both scripts: "Agrofood" and "أجروفود" are both "grfd".
+    Only outlines of four consonants or more, so that short words ("عُمان" / "Oman") never decide anything."""
+    out = set()
+    for word in re.findall(r"[A-Za-z\u0600-\u06FF]+", re.sub(r"[\u064B-\u0652]", "", title or "")):
+        if word.isascii():
+            w = re.sub(r"[aeiouyhw]", "", word.lower().replace("sh", "s").replace("ph", "f"))
+            w = w.translate(str.maketrans("jqcx", "gkks"))
+        else:
+            w = re.sub(r"^(?:ال|بال|وال|لل)", "", word)
+            w = "".join(ch for ch in w.translate(_AR_SOUNDS) if ch.isascii())
+        w = re.sub(r"(.)\1+", r"\1", w)
+        if len(w) >= 4:
+            out.add(w)
+    return out
+
+
+def fold_news_leads(events, aliases):
+    """A news story in the other language ("معرض عُمان أجروفود") cannot match "Oman Agrofood" by title. It is folded
+    into the confirmed event when it names the same venue and its dates fall inside that event's dates — and only
+    when exactly one confirmed event there fits, or exactly one whose name sounds the same (skeletons); otherwise
+    both stay apart for review."""
+    kept = []
+    for ev in events:
+        venue = ev.kind == "event" and _news_only(ev) and canonical_venue(ev.venue, aliases)
+        hosts = [k for k in events if venue and k is not ev and k.kind == "event" and not _news_only(k)
+                 and canonical_venue(f"{k.venue} {k.city}", aliases) == venue
+                 and k.start <= ev.start and ev.last_day <= k.last_day] if venue else []
+        if len(hosts) > 1:                             # several events there: the one whose name sounds the same
+            hosts = [k for k in hosts if skeletons(k.title) & skeletons(ev.title)]
+        if len(hosts) == 1:
+            merge(hosts[0], ev)
+        else:
+            kept.append(ev)
+    return kept
+
+
+def dedupe(events, venue_aliases=None):
     ordered = sorted(events, key=lambda e: (e.tier, e.kind != "event", e.start))
     kept = []
     for ev in ordered:
@@ -290,6 +383,7 @@ def dedupe(events):
                 break
         else:
             kept.append(ev)
+    kept = fold_news_leads(kept, venue_aliases)
     return sorted(kept, key=lambda e: (e.start, e.title.lower()))
 
 
@@ -359,9 +453,16 @@ def expected_editions(history, current, today, horizon_days=400):
     out = []
     for rec in sorted(history, key=lambda r: r["start"], reverse=True):
         start = dt.date.fromisoformat(rec["start"])
-        if rec.get("relevance") == "Low" or rec["series"] in have:
+        # every official event series recurs (Muscat Nights too); low-relevance aggregator listings do not count
+        official = set(rec.get("tiers") or []) & {"A", "B"}
+        if (rec.get("relevance") == "Low" and not official) or rec["series"] in have:
             continue
-        nxt = start + dt.timedelta(days=364)           # same weekday, one year later
+        nxt = start + dt.timedelta(days=364)           # same weekday, one year later …
+        if nxt.month != start.month:                   # … unless that leaves the month (1 Jan → 31 Dec): same date
+            try:
+                nxt = start.replace(year=start.year + 1)
+            except ValueError:                         # 29 February
+                nxt = start + dt.timedelta(days=365)
         if not (today < nxt <= today + dt.timedelta(days=horizon_days)):
             continue
         dur = (dt.date.fromisoformat(rec["end"]) - start).days
