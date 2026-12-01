@@ -29,6 +29,35 @@ export async function loader({}: Route.LoaderArgs) {
   }
 }
 
+/** ?day=YYYY-MM-DD or ?when=today|weekend|month → the dates the agenda covers. The weekend is Thursday to Saturday,
+ * the going-out nights in Oman. */
+function readRange(params: URLSearchParams, today: string) {
+  const iso = (d: Date) => d.toISOString().slice(0, 10);
+  const at = (s: string) => new Date(`${s}T00:00:00Z`);
+  const fmt = (from: string, to: string) => (locale: string) => {
+    const opts: Intl.DateTimeFormatOptions = { weekday: "long", day: "numeric", month: "long", timeZone: "UTC" };
+    const a = at(from).toLocaleDateString(locale, opts);
+    return from === to ? a : `${a} – ${at(to).toLocaleDateString(locale, opts)}`;
+  };
+  const day = params.get("day");
+  if (day && /^\d{4}-\d{2}-\d{2}$/.test(day)) return { from: day, to: day, label: fmt(day, day) };
+  const when = params.get("when");
+  const t0 = at(today);
+  if (when === "today") return { from: today, to: today, label: fmt(today, today) };
+  if (when === "weekend") {
+    const back = (t0.getUTCDay() - 4 + 7) % 7;                     // Thursday of this week (Sunday = 0)
+    const thu = new Date(t0); thu.setUTCDate(t0.getUTCDate() - (back <= 2 ? back : back - 7));
+    const sat = new Date(thu); sat.setUTCDate(thu.getUTCDate() + 2);
+    const from = iso(thu) < today ? today : iso(thu);
+    return { from, to: iso(sat), label: fmt(from, iso(sat)) };
+  }
+  if (when === "month") {
+    const end = new Date(Date.UTC(t0.getUTCFullYear(), t0.getUTCMonth() + 1, 0));
+    return { from: today, to: iso(end), label: fmt(today, iso(end)) };
+  }
+  return null;
+}
+
 export default function Calendar({ loaderData }: Route.ComponentProps) {
   const { t, locale } = useI18n();
   const [params] = useSearchParams();
@@ -38,8 +67,28 @@ export default function Calendar({ loaderData }: Route.ComponentProps) {
   const shown = filterEvents(loaderData.events, filters);
   // the agenda starts today: past events only on request; events placed outside Oman stay on the month grid only
   const showPast = params.get("past") === "1";
-  const agenda = shown.filter((e) => (showPast || e.end >= loaderData.today) && (!e.region || e.region === "Oman" || e.region === "Unknown"));
-  const groups = groupByMonth(agenda, locale);
+  const inOman = (e: (typeof shown)[number]) => !e.region || e.region === "Oman" || e.region === "Unknown";
+  const range = readRange(params, loaderData.today);
+  const agenda = shown.filter((e) => inOman(e) && (range
+    ? e.start <= range.to && e.end >= range.from
+    : showPast || e.end >= loaderData.today));
+  // a day or a range: what starts then first, then the long events already under way
+  const groups = range
+    ? [{ month: t.calendar.starting, events: agenda.filter((e) => e.start >= range.from) },
+       { month: t.calendar.ongoing, events: agenda.filter((e) => e.start < range.from) }].filter((g) => g.events.length)
+    : groupByMonth(agenda, locale);
+  const linkWith = (changes: Record<string, string | null>) => {
+    const next = new URLSearchParams(params);
+    for (const [k, v] of Object.entries(changes)) {
+      if (v === null) next.delete(k);
+      else next.set(k, v);
+    }
+    return `?${next}`;
+  };
+  const dayHref = (iso: string) => `${linkWith({ day: iso, when: null })}#agenda`;
+  const whenLinks: [string | null, string][] = [["today", t.calendar.whenToday], ["weekend", t.calendar.whenWeekend],
+    ["month", t.calendar.whenMonth], [null, t.calendar.whenAll]];
+  const activeWhen = params.get("day") ? "day" : params.get("when");
   const pastHref = (() => {
     const next = new URLSearchParams(params);
     if (showPast) next.delete("past");
@@ -68,9 +117,23 @@ export default function Calendar({ loaderData }: Route.ComponentProps) {
       <EventFiltersBar key={params.toString()} filters={filters} categories={categoriesOf(loaderData.events)}
         keep={params.has("month") ? { month } : {}} suggestions={suggestions} />
 
-      <MonthGrid month={month} events={shown} today={loaderData.today} prevHref={hrefFor(shiftMonth(month, -1))} nextHref={hrefFor(shiftMonth(month, 1))} />
+      <MonthGrid month={month} events={shown} today={loaderData.today} prevHref={hrefFor(shiftMonth(month, -1))} nextHref={hrefFor(shiftMonth(month, 1))}
+        dayHref={dayHref} selected={params.get("day") ?? undefined} />
 
-      <Panel title={t.calendar.agenda}
+      {/* quick ranges: short links that wrap on phones (no sideways scrolling) */}
+      <nav aria-label={t.calendar.when} className="flex flex-wrap gap-2">
+        {whenLinks.map(([w, label]) => {
+          const current = (activeWhen ?? null) === w;
+          return (
+            <a key={label} href={`${linkWith({ when: w, day: null })}#agenda`} aria-current={current ? "page" : undefined}
+              className={`inline-flex min-h-11 items-center rounded-full px-4 text-sm ${current ? "bg-accent text-surface" : "neu-raised text-ink hover:text-brand"}`}>
+              {label}
+            </a>
+          );
+        })}
+      </nav>
+
+      <Panel id="agenda" title={range?.label(locale) ?? t.calendar.agenda}
         sub={<span className="flex flex-wrap items-center gap-x-3 gap-y-1">
           <span aria-live="polite">{navigation.state === "loading" ? t.home.updating : t.home.count(agenda.length)}</span>
           <a href={pastHref} className="text-accent underline-offset-4 hover:underline">{showPast ? t.calendar.hidePast : t.calendar.showPast}</a>

@@ -20,12 +20,17 @@ export function MonthGrid({
   today,
   prevHref,
   nextHref,
+  dayHref,
+  selected,
 }: {
   month: string;
   events: RadarEvent[];
   today: string;
   prevHref: string;
   nextHref: string;
+  /** link that opens one day's list in the agenda below */
+  dayHref: (iso: string) => string;
+  selected?: string;
 }) {
   const { t, locale } = useI18n();
   const cells = monthGrid(month, events);
@@ -55,22 +60,23 @@ export function MonthGrid({
             <li
               key={c.iso}
               className={`flex min-h-12 min-w-0 flex-col rounded-lg border p-1 sm:min-h-28 sm:rounded-xl sm:p-1.5 ${
-                c.iso === today ? "border-brand bg-raised" : c.events.length ? "border-line bg-raised/60" : "border-line/60"
+                c.iso === selected ? "border-accent bg-raised ring-1 ring-accent" : c.iso === today ? "border-brand bg-raised" : c.events.length ? "border-line bg-raised/60" : "border-line/60"
               }`}
             >
-              <span className={`text-xs tabular-nums sm:text-sm ${c.iso === today ? "font-semibold text-brand" : "text-muted"}`}>
+              <Link to={dayHref(c.iso)} preventScrollReset aria-current={c.iso === selected ? "date" : undefined}
+                className={`-m-1 flex min-h-11 flex-col rounded-lg p-1 text-xs tabular-nums sm:m-0 sm:min-h-0 sm:p-0 sm:text-sm ${c.iso === today ? "font-semibold text-brand" : "text-muted"} hover:text-brand`}>
                 <span aria-hidden="true">{c.day}</span>
                 <span className="sr-only">
                   {new Date(`${c.iso}T00:00:00Z`).toLocaleDateString(locale, { weekday: "long", day: "numeric", month: "long", timeZone: "UTC" })}
                   {c.iso === today ? `, ${t.calendar.today}` : ""}, {t.twin.eventsCount(c.events.length)}
                 </span>
-              </span>
-              {/* phones: dots only (decorative; the agenda below is the accessible list) */}
-              {c.events.length > 0 && (
-                <span aria-hidden="true" className="mt-auto flex flex-wrap gap-0.5 sm:hidden">
-                  {c.events.slice(0, 3).map((e) => <span key={e.id} className={`h-1.5 w-1.5 rounded-full ${dotClass(e)}`} />)}
-                </span>
-              )}
+                {/* phones: dots only; the whole day is the link to its list */}
+                {c.events.length > 0 && (
+                  <span aria-hidden="true" className="mt-auto flex flex-wrap gap-0.5 sm:hidden">
+                    {c.events.slice(0, 3).map((e) => <span key={e.id} className={`h-1.5 w-1.5 rounded-full ${dotClass(e)}`} />)}
+                  </span>
+                )}
+              </Link>
               <ul className="mt-1 hidden min-w-0 space-y-1 sm:block">
                 {c.events.slice(0, 2).map((e) => (
                   <li key={e.id}>
@@ -80,7 +86,9 @@ export function MonthGrid({
                     </Link>
                   </li>
                 ))}
-                {c.events.length > 2 && <li className="px-1.5 text-xs text-muted">{t.calendar.more(c.events.length - 2)}</li>}
+                {c.events.length > 2 && (
+                  <li><Link to={dayHref(c.iso)} preventScrollReset className="px-1.5 text-xs text-muted underline-offset-2 hover:text-brand hover:underline">{t.calendar.more(c.events.length - 2)}</Link></li>
+                )}
               </ul>
             </li>
           ),
