@@ -78,7 +78,8 @@ _SPELLING = {"jewellery": "jewelry", "theatre": "theater", "centre": "center", "
 
 # Arabic names of events that are known in English, for comparing titles across languages
 # (keyed on the stem, so prefixed forms match too: "للسمعيات والبصريات" contains "سمعيات والبصريات")
-_SAME_NAME = {"الرجل الحديدي": "ironman", "سمعيات والبصريات": "audiovisual", "سمعية والبصرية": "audiovisual"}
+_SAME_NAME = {"الرجل الحديدي": "ironman", "سمعيات والبصريات": "audiovisual", "سمعية والبصرية": "audiovisual",
+              "مستشفى السلطاني": "royal hospital", "العوابي": "awabi", "عوابي": "awabi"}
 
 
 def same_spelling(text):
@@ -293,6 +294,10 @@ _PUBLIC_EVENT = re.compile(
     r"|مؤتمر|معرض|ملتقى|منتدى|مهرجان|بطولة|سباق|حفل|ندوة|ورشة", re.I)
 
 
+_REAL_VENUE = re.compile(r"convention|exhibition|centre|center|hotel|resort|theat|opera|complex|arena|stadium|"
+                         r"museum|gallery|hall\b|مركز|فندق|مسرح|مجمع|قاعة|متحف", re.I)
+
+
 _READABLE = re.compile(r"[A-Za-z\u0600-\u06FF]")
 
 
@@ -310,8 +315,9 @@ def excluded(event, rules):
         return True
     # aggregator posts that are not public events ("Sabir Zaman", "Show case your Talent", a school's "Open Day"):
     # no relevance, no ticket, and no word in the title that names a kind of public event
+    # (a listing at a real venue stays: "Light Oman" at the Convention & Exhibition Centre is a trade show)
     if event.tier == "C" and score(event, rules)[0] == 0 and not event.ticket_price \
-            and not _PUBLIC_EVENT.search(event.title):
+            and not _PUBLIC_EVENT.search(event.title) and not _REAL_VENUE.search(event.venue):
         return True
     max_days = rules.get("max_duration_days")
     long_listing = max_days and (event.last_day - event.start).days > max_days
@@ -502,6 +508,8 @@ def _pair_dates(a, b, place):
     if a.start == b.start and a.last_day == b.last_day:
         # in a busy city a same-day pair may be two events; a shared run of 5 days or more is not a coincidence
         return not place.get("busy") or (a.last_day - a.start).days >= 4
+    if a.start == b.start and abs((a.last_day - b.last_day).days) <= 2 and not place.get("busy"):
+        return True                                    # one story says "a two-day symposium", the other only its start
     # a season-long festival reported with different opening days ("15 November" / "19 November") but one closing day
     return (a.last_day == b.last_day and abs((a.start - b.start).days) <= 7
             and min((a.last_day - a.start).days, (b.last_day - b.start).days) >= 14)

@@ -956,3 +956,19 @@ class SmartDetectors(unittest.TestCase):
         a = ev("New Year's Eve at Kempinski Hotel Muscat", D(2026, 12, 31), city="Muscat", tier="B", source="hotels")
         b = ev("New Year's Eve at Al Bustan Palace, a Ritz-Carlton Hotel", D(2026, 12, 31), city="Muscat", tier="B", source="hotels")
         self.assertEqual(len(model.dedupe([a, b])), 2)
+
+    def test_trade_show_at_a_real_venue_kept(self):
+        self.assertFalse(model.excluded(ev("Light Oman", D(2027, 1, 10), end=D(2027, 1, 12),
+                                           venue="Oman Convention & Exhibition Centre", tier="C", description="x" * 200), RULES))
+
+    def test_more_cross_language_pairs(self):
+        aliases, places = CFG["news"]["venue_aliases"], CFG["places"]
+        en = ev("3rd Royal Hospital International Congress", D(2026, 12, 13), end=D(2026, 12, 17),
+                venue="Oman Convention & Exhibition Centre", tier="D", source="news:observer-local")
+        ar = ev("الكونجرس الطبي للمستشفى السلطاني", D(2026, 12, 13), end=D(2026, 12, 17),
+                venue="Oman Convention & Exhibition Centre", tier="D", source="news:omandaily")
+        self.assertEqual(len(model.dedupe([en, ar], aliases, places)), 1)
+        en = ev("Symposium to explore Al Awabi’s historical legacy", D(2026, 12, 1), end=D(2026, 12, 2), tier="D", source="news:observer-local")
+        ar = ev("ندوة العوابي عبر التاريخ", D(2026, 12, 1), tier="D", source="news:alroya")
+        [one] = model.dedupe([en, ar], aliases, places)
+        self.assertEqual((one.start, one.end), (D(2026, 12, 1), D(2026, 12, 2)))

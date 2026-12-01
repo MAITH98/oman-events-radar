@@ -754,6 +754,12 @@
         "url": "https://www.omanobserver.om/rssFeed/13"
       },
       {
+        "name": "observer-sports",
+        "label": "Oman Observer · Sports",
+        "lang": "en",
+        "url": "https://www.omanobserver.om/rssFeed/3"
+      },
+      {
         "name": "alroya",
         "label": "الرؤية",
         "lang": "ar",
