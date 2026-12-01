@@ -984,3 +984,8 @@ class SmartDetectors(unittest.TestCase):
         # a one-source talk with no size signal stays where its topic puts it
         talk = ev("Book talk", D(2026, 12, 4), tier="D", sources=["news:alroya"])
         self.assertEqual(model.rate(talk, RULES, aliases)[1], "Low")
+
+    def test_more_countries_screened(self):
+        from radar import news
+        self.assertEqual(news.screen("6 لاعبين يمثلون منتخبنا المدرسي في الجمنزياد العالمي بالبرازيل", "العُمانية: يشارك",
+                                     "ar", CFG["news"]), "abroad")
