@@ -287,6 +287,12 @@ def names_an_event(title):
     return bool(_EVENT_WORD.search(title))
 
 
+_PUBLIC_EVENT = re.compile(
+    r"\b(summit|expo|exhibition|conference|congress|forum|festival|concert|marathon|championship|rally|hackathon|"
+    r"workshop|seminar|symposium|gala|fair|tournament|race|carnival|competition|bootcamp|meetup|show)\b(?!\s+case)"
+    r"|مؤتمر|معرض|ملتقى|منتدى|مهرجان|بطولة|سباق|حفل|ندوة|ورشة", re.I)
+
+
 _READABLE = re.compile(r"[A-Za-z\u0600-\u06FF]")
 
 
@@ -301,6 +307,11 @@ def excluded(event, rules):
     # (a ticketing site's listing has no description but a price: "Muscat Eat at Sultan Qaboos Sports Complex")
     if event.tier == "C" and len(event.description) < rules.get("aggregator_min_description", 0) \
             and score(event, rules)[0] == 0 and not names_an_event(event.title) and not event.ticket_price:
+        return True
+    # aggregator posts that are not public events ("Sabir Zaman", "Show case your Talent", a school's "Open Day"):
+    # no relevance, no ticket, and no word in the title that names a kind of public event
+    if event.tier == "C" and score(event, rules)[0] == 0 and not event.ticket_price \
+            and not _PUBLIC_EVENT.search(event.title):
         return True
     max_days = rules.get("max_duration_days")
     long_listing = max_days and (event.last_day - event.start).days > max_days

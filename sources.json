@@ -781,6 +781,36 @@
         "label": "العُمانية · رياضة",
         "lang": "ar",
         "url": "https://www.omannews.gov.om/rss.ona?rsslang=ar&cat=8"
+      },
+      {
+        "name": "omandaily-today",
+        "label": "جريدة عُمان · عُمان اليوم",
+        "lang": "ar",
+        "url": "https://www.omandaily.om/rssFeed/38"
+      },
+      {
+        "name": "omandaily-sport",
+        "label": "جريدة عُمان · الرياضية",
+        "lang": "ar",
+        "url": "https://www.omandaily.om/rssFeed/40"
+      },
+      {
+        "name": "omandaily-culture",
+        "label": "جريدة عُمان · ثقافة",
+        "lang": "ar",
+        "url": "https://www.omandaily.om/rssFeed/42"
+      },
+      {
+        "name": "omandaily-wilayat",
+        "label": "جريدة عُمان · ولايات",
+        "lang": "ar",
+        "url": "https://www.omandaily.om/rssFeed/44"
+      },
+      {
+        "name": "omandaily-governorates",
+        "label": "جريدة عُمان · المحافظات",
+        "lang": "ar",
+        "url": "https://www.omandaily.om/rssFeed/103"
       }
     ],
     "keywords_en": [

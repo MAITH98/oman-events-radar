@@ -205,7 +205,11 @@ _TRAILING_DATE = re.compile(r"\s+(?:on|from|between|starting|until|in)\s+(?:\d{1
 _GENERIC_FIRST = {"international", "literary", "annual", "regional", "national", "global", "cultural", "scientific",
                   "medical", "public", "open", "grand", "first", "second", "third", "new", "special", "youth", "women",
                   "community", "technical", "academic", "educational", "the", "a", "an", "host", "hold"}
-_LEADING_VERB = re.compile(r"^(?:to\s+)?(?:hosts?|holds?|organi[sz]es?|launch(?:es)?|opens?|announces?|unveils?|kicks?\s+off)\s+", re.I)
+_LEADING_VERB = re.compile(r"^(?:(?:oman|muscat|sultanate)\s+)?(?:to\s+)?(?:hosts?|holds?|organi[sz]es?|launch(?:es)?|opens?|"
+                           r"announces?|unveils?|kicks?\s+off)\s+", re.I)
+# "Duqm Sports Forum Begins" / "Sohar Festival set to open on Nov 19 with …": the headline's news, not the name
+_HEADLINE_TAIL = re.compile(r"\s+(?:(?:is\s+)?set\s+to\s+(?:open|begin|start|kick\s+off|return)|begins|opens|starts|kicks\s+off|"
+                            r"concludes|ends|continues|gets\s+under\s*way|launched|returns)\b.*$", re.I)
 
 
 def event_name(title, body, lang):
@@ -218,10 +222,13 @@ def event_name(title, body, lang):
         name = from_body
     else:
         name = from_title or from_body
-    name = _LEADING_VERB.sub("", name)
-    # "Literary Forum" / "International Conference" say less than the headline; "Sohar Festival" is a real name
-    if not name or (lang == "en" and len(name.split()) <= 2 and name.split()[0].lower() in _GENERIC_FIRST):
-        return _TRAILING_DATE.sub("", clean(title))
+    name = _HEADLINE_TAIL.sub("", _LEADING_VERB.sub("", name)) if lang == "en" else name
+    headline = _HEADLINE_TAIL.sub("", _LEADING_VERB.sub("", _TRAILING_DATE.sub("", clean(title)))) if lang == "en" \
+        else _TRAILING_DATE.sub("", clean(title))
+    # "Forum" / "Literary Forum" / "International Conference" say less than the headline; "Sohar Festival" is a name
+    if not name or (lang == "en" and (len(name.split()) == 1 or
+                                      (len(name.split()) == 2 and name.split()[0].lower() in _GENERIC_FIRST))):
+        return headline or clean(title)
     return name
 
 
@@ -366,11 +373,31 @@ def pick_dates(text, published, today, horizon_days=400, lang="en", title=""):
     ends = until_targets(text, ref)                 # "… until 31 January 2027" is an end, never the start
     for start, end, _ in find_dates(text):
         if ok(start) and start not in ends:
-            return start, (end or until_date(text, start, ref))
+            return start, (end or until_date(text, start, ref) or lasting(text, start))
     for start, end in _range_dates(text, ref):
         if ok(start) and start not in ends:
-            return start, (end or until_date(text, start, ref))
+            return start, (end or until_date(text, start, ref) or lasting(text, start))
     return None, None
+
+
+# "a two-day symposium" / "على مدى يومين" / "لمدة ثلاثة أيام": the length written instead of the end date
+_NUM = {"two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "يومين": 2, "ثلاثة": 3, "أربعة": 4, "خمسة": 5,
+        "ستة": 6, "سبعة": 7}
+_LASTING_EN = re.compile(r"\b(two|three|four|five|six|seven|[2-7])[- ]day\b", re.I)
+_LASTING_AR = re.compile(r"(?:على\s+مدى|لمدة|ويستمر|وتستمر|يستمر|تستمر)\s+(يومين|(ثلاثة|أربعة|خمسة|ستة|سبعة|[2-7])\s+أيام)")
+
+
+def lasting(text, start):
+    m = _LASTING_EN.search(text or "")
+    if m:
+        n = _NUM.get(m.group(1).lower()) or int(m.group(1))
+        return start + dt.timedelta(days=n - 1)
+    m = _LASTING_AR.search((text or "").translate(str.maketrans("٠١٢٣٤٥٦٧٨٩", "0123456789")))
+    if m:
+        word = m.group(2) or m.group(1)
+        n = _NUM.get(word) or (int(word) if word.isdigit() else 0)
+        return start + dt.timedelta(days=n - 1) if n else None
+    return None
 
 
 # "… opens on 19 November and will continue until 31 January": the end written apart from the start. Guards (from
@@ -410,7 +437,7 @@ def until_date(text, start, published):
 
 # ---------- collection ----------
 
-RULES_VERSION = 8  # bump when extraction rules change: cached articles are then read again
+RULES_VERSION = 9  # bump when extraction rules change: cached articles are then read again
 
 def collect(fetcher, cfg, state, today):
     """Returns (articles, events). `state` maps article url → cached extraction."""

@@ -896,3 +896,21 @@ class SmartDetectors(unittest.TestCase):
         self.assertEqual(news.event_name("Sohar Festival set to open on Nov 19 with expanded attractions", "", "en"), "Sohar Festival")
         self.assertEqual(news.event_name("Symposium to explore Al Awabi’s historical legacy", "at the Literary Forum", "en"),
                          "Symposium to explore Al Awabi’s historical legacy")
+
+    def test_headline_titles_and_lengths(self):
+        from radar import news
+        self.assertEqual(news.event_name("Duqm Sports Forum Begins", "", "en"), "Duqm Sports Forum")
+        self.assertEqual(news.event_name('Oman Hosts Regional Workshop on Enhancing Capacity of "One Health"', "", "en"),
+                         'Regional Workshop on Enhancing Capacity of "One Health"')
+        self.assertEqual(news.event_name("Sohar Festival set to open on Nov 19 with expanded attractions", "", "en"), "Sohar Festival")
+        pub = D(2026, 11, 29)
+        self.assertEqual(news.pick_dates("explored at a two-day symposium opening on December 1", pub, pub),
+                         (D(2026, 12, 1), D(2026, 12, 2)))
+        self.assertEqual(news.pick_dates("تنطلق الندوة يوم 1 ديسمبر على مدى يومين", pub, pub, lang="ar"),
+                         (D(2026, 12, 1), D(2026, 12, 2)))
+
+    def test_aggregator_posts_that_are_not_events(self):
+        for t, venue in [("Sabir Zaman", "Hamriyah"), ("Show case your Talent", "Ghala"), ("Open Day - December 5", "Mawaleh")]:
+            self.assertTrue(model.excluded(ev(t, D(2026, 12, 5), venue=venue, tier="C", description="x" * 200), RULES), t)
+        self.assertFalse(model.excluded(ev("Cut SME Software Costs: Build Your Own App", D(2026, 12, 15), tier="C"), RULES))
+        self.assertFalse(model.excluded(ev("Winter Art Festival", D(2026, 12, 15), tier="C", description="x" * 200), RULES))
