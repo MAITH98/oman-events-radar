@@ -72,7 +72,7 @@ export function TwinDashboard({ events, generatedAt, today, health, news }: Prop
       <div className="grid grid-cols-1 gap-4 lg:grid-cols-12">
         {/* ---- row 2: one connected card — map (with its own venues / events list) | picture ---- */}
         <Panel id="map" className="scroll-mt-28 lg:col-span-12" title={t.twin.map} hideTitle>
-          <div className="grid gap-5 lg:grid-cols-[minmax(0,8fr)_minmax(0,4fr)]">
+          <div className="grid grid-cols-1 gap-5 lg:grid-cols-[minmax(0,8fr)_minmax(0,4fr)]">
             <div className="min-w-0">
               <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
                 <Segmented label={t.twin.layerLabel} value={layer} onChange={(v) => { setLayer(v); setListOpen(false); }}
