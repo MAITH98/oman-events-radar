@@ -64,8 +64,8 @@
       "url": "https://www.omandaily.om/article/1209686",
       "label": "سباقات الهجن الأهلية",
       "organizer": "Oman Camel Racing Federation",
-      "oman_only": false,
-      "note": "The federation has no website; its 2026–27 season programme was published as an ONA story (Oman Daily). Replace the URL when next season's programme is out."
+      "note": "The federation has no website; its 2026–27 season programme was published as an ONA story (Oman Daily). Replace the URL when next season's programme is out.",
+      "in_oman": true
     },
     {
       "name": "hotels-new-years-eve",

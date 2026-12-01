@@ -222,7 +222,8 @@ def run(config_path, offline=False, today=None):
         ev.score, ev.relevance, ev.category = model.rate(ev, rules, cfg.get("news", {}).get("venue_aliases"))
         if ev.kind == "occasion":
             ev.category, ev.relevance = "National occasion", "High"
-        ev.region = ev.region or model.region(ev, cfg["regions"])
+        if ev.region in ("", "Unknown"):              # the place list may have filled in the city after normalising
+            ev.region = model.region(ev, cfg["regions"], cfg.get("places"))
         ev.confidence = model.confidence(ev)
         ev.id = model.assign_id(ev, {k: v for k, v in known.items() if k not in seen_ids})
         if ev.id in seen_ids:                       # two events claimed the same id: keep both apart
