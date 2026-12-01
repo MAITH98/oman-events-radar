@@ -372,17 +372,18 @@ def fold_news_leads(events, aliases):
 
 
 def place_of(text, places):
-    """The first place from the place list named in a text (English whole words; Arabic with a one-letter prefix
-    such as بـ / و / لـ / فـ allowed, never inside another word)."""
+    """The place from the place list that a text names (English whole words; Arabic with a one-letter prefix
+    such as بـ / و / لـ / فـ allowed, never inside another word). A specific place wins over a busy city."""
     low = (text or "").lower()
+    named = []
     for place in places or []:
         for a in place["aliases"]:
-            if a.isascii():
-                if re.search(r"(?<!\w)" + re.escape(a) + r"(?!\w)", low):
-                    return place
-            elif re.search(r"(?<![\u0600-\u06FF])[وبلف]?" + re.escape(a) + r"(?![\u0600-\u06FF])", text):
-                return place
-    return None
+            if (re.search(r"(?<!\w)" + re.escape(a) + r"(?!\w)", low) if a.isascii() else
+                    re.search(r"(?<![\u0600-\u06FF])[وبلف]?" + re.escape(a) + r"(?![\u0600-\u06FF])", text)):
+                named.append(place)
+                break
+    # a specific place beats a busy city: "MUSCAT: … the Wilayat of Al Awabi" is about Al Awabi
+    return next((p for p in named if not p.get("busy")), named[0] if named else None)
 
 
 def _arabic(text):

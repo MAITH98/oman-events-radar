@@ -56,6 +56,17 @@ def dates_on_page(lines, start, slack):
     return (best[1], best[2]) if best else (None, None)
 
 
+MANUAL = re.compile(r"\bmanual entry\b", re.I)
+
+
+def dates_from_site(page, entry, start, slack):
+    """Structured event data on the event's own page first (schema.org, calendar links), then dates in its text."""
+    for ev in adapters.parse_structured(page, "annual", entry.get("url", "")):
+        if _named(ev.title, entry["aliases"]) and abs((ev.start - start).days) <= slack:
+            return ev.start, ev.end
+    return dates_on_page(adapters.page_text_lines(page), start, slack)
+
+
 def check(fetcher, entries, records, today, offline=False):
     """Returns (events, report). report: one row per entry for the watchlist, with an alert flag."""
     events, report = [], []
@@ -67,15 +78,22 @@ def check(fetcher, entries, records, today, offline=False):
         row = {"entity": entry["name"], "type": "annual event", "expected": f"{start.isoformat()} – {end.isoformat()}",
                "url": entry.get("url", "")}
         hits = confirmed_by(records, entry, start, end, slack)
-        if hits:
+        # a row the team typed in by hand does not stop the search for an automatic source (it still stops the alert)
+        by_hand = [h for h in hits if MANUAL.search(h.get("description", ""))]
+        found_by_scraper = [h for h in hits if h not in by_hand]
+        if found_by_scraper or (by_hand and not entry.get("url")):
             report.append(dict(row, status="confirmed", by=hits[0]["title"]))
             continue
         found = (None, None)
         if entry.get("url") and not offline:
             try:
-                found = dates_on_page(adapters.page_text_lines(fetcher.get(entry["url"])), start, slack)
+                found = dates_from_site(fetcher.get(entry["url"]), entry, start, slack)
             except Exception as exc:                   # the site being down is reported, not fatal
                 row["error"] = f"{type(exc).__name__}"
+        if by_hand and not found[0]:
+            report.append(dict(row, status="confirmed (added by hand)", by=by_hand[0]["title"],
+                               **({"note": f"website: {row['error']}"} if row.get("error") else {})))
+            continue
         if found[0]:
             s, e = found
             events.append(Event(title=f"{entry['name']} {s.year}", start=s, end=e, url=entry["url"],

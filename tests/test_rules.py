@@ -723,3 +723,30 @@ class SmartDetectors(unittest.TestCase):
         en = ev("Book talk in Muscat", D(2026, 12, 1), tier="D", source="news:observer-local")
         ar = ev("أمسية شعرية في مسقط", D(2026, 12, 1), tier="D", source="news:alroya")
         self.assertEqual(len(model.dedupe([en, ar], {}, places)), 2)
+
+    def test_place_prefers_specific_over_busy_city(self):
+        self.assertEqual(model.place_of("MUSCAT: the legacy of the Wilayat of Al Awabi will be explored", CFG["places"])["name"], "Al Awabi")
+        en = ev("Symposium to explore Al Awabi’s historical legacy", D(2026, 12, 1), tier="D", source="news:observer-local",
+                description="MUSCAT: The historical legacy of the Wilayat of Al Awabi will be explored")
+        ar = ev("ندوة العوابي عبر التاريخ", D(2026, 12, 1), tier="D", source="news:alroya")
+        self.assertEqual(len(model.dedupe([en, ar], {}, CFG["places"])), 1)
+
+    def test_annual_hand_row_still_looks_for_the_site(self):
+        from radar import annual
+
+        class Site:
+            def get(self, url):
+                return ('<script type="application/ld+json">{"@type": "Event", "name": "Rimal Bidiyah Carnival 2026", '
+                        '"startDate": "2026-11-19T16:00:00+04:00", "endDate": "2026-12-19T23:00:00+04:00"}</script>')
+        entry = {"name": "Bidiyah Sands Carnival", "aliases": ["bidiyah sands carnival", "rimal bidiyah"], "month": 11,
+                 "day": 19, "days": 31, "url": "https://experienceoman.om/events/rimal-bidiyah-carnival-2026"}
+        hand = {"title": "Bidiyah Sands Carnival 2026", "description": "Team – manual entry, 1 Dec 2026", "start": "2026-11-19",
+                "end": "2026-12-19", "kind": "event", "status": ""}
+        [e], report = annual.check(Site(), [entry], [hand], D(2026, 12, 1))
+        self.assertEqual((e.start, e.end, e.tier, report[0]["status"]), (D(2026, 11, 19), D(2026, 12, 19), "B", "found on its website"))
+        # site down: the hand row still confirms it, no alert
+        class Down:
+            def get(self, url):
+                raise TimeoutError()
+        events, report = annual.check(Down(), [entry], [hand], D(2026, 12, 1))
+        self.assertEqual((events, report[0]["status"]), ([], "confirmed (added by hand)"))
