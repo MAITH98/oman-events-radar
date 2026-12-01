@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "latest_sequence": 350,
+ "latest_sequence": 363,
  "changes": [
   {
    "schema_version": "1.0",
@@ -18418,6 +18418,689 @@
      "#TheSilentBookClub"
     ],
     "removed_on": "2026-11-30"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 351,
+   "type": "event.updated",
+   "occurred_at": "2026-12-01T20:46:22+00:00",
+   "event_id": "ec2337037cae",
+   "event_version": 4,
+   "idempotency_key": "ec2337037cae:4:event.updated",
+   "event": {
+    "schema_version": "1.0",
+    "id": "ec2337037cae",
+    "version": 4,
+    "kind": "event",
+    "title": "Oman’s Data Protection Reforms: From Legal Change to Practical Compliance",
+    "start": "2026-11-30",
+    "end": "2026-11-30",
+    "start_time": "09:30",
+    "end_time": "11:30",
+    "previous_start": "",
+    "venue": "Vodafone Hub - Mall of Oman",
+    "city": "Muscat",
+    "region": "Oman",
+    "organizer": "Decree",
+    "organizer_url": "https://allevents.in/org/decree/22638200",
+    "audience": "",
+    "url": "https://allevents.in/muscat/omans-data-protection-reforms-from-legal-change-to-practical-compliance/100002004943707601",
+    "description": "A practical look at the recent amendments to Oman’s Personal Data Protection Law and what they mean for compliance.",
+    "ticket_deadline": "",
+    "ticket_price": "Free",
+    "category": "Tech & AI",
+    "relevance": "High",
+    "score": 6,
+    "confidence": 75,
+    "status": "Past",
+    "sources": [
+     "allevents-muscat",
+     "eventbrite-muscat"
+    ],
+    "tiers": [
+     "C"
+    ],
+    "first_seen": "2026-11-19",
+    "last_seen": "2026-12-01",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان",
+     "#OmanTech",
+     "#DigitalOman",
+     "#التحول_الرقمي"
+    ],
+    "_fp": "f9198ff5621d5d93f9ee1fa183e96c0a3fcc0d24"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 352,
+   "type": "event.updated",
+   "occurred_at": "2026-12-01T20:46:22+00:00",
+   "event_id": "beee3f82e59d",
+   "event_version": 3,
+   "idempotency_key": "beee3f82e59d:3:event.updated",
+   "event": {
+    "schema_version": "1.0",
+    "id": "beee3f82e59d",
+    "version": 3,
+    "kind": "event",
+    "title": "IORA Aquaculture & Fisheries Business Forum & Exhibition",
+    "start": "2026-12-01",
+    "end": "2026-12-03",
+    "start_time": "11:00",
+    "end_time": "19:00",
+    "previous_start": "",
+    "venue": "OCEC",
+    "city": "Muscat",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://ioraoman.com/",
+    "description": "The IORA Fisheries and Aquaculture Exhibition aims to foster sustainable growth, promote innovation, and build international collaboration within the industry. It serves as a dynamic platform for discussing key issues, showcasing cutting-edge technologies, and connecting stakeholders including government officials, buyers, traders, and technology providers. Facebook | Instagram | Twitter |…",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "Industry & Energy",
+    "relevance": "Medium",
+    "score": 4,
+    "confidence": 75,
+    "status": "Ongoing",
+    "sources": [
+     "venue:Oman Convention & Exhibition Centre (OCEC)"
+    ],
+    "tiers": [
+     "A"
+    ],
+    "first_seen": "2026-10-25",
+    "last_seen": "2026-12-01",
+    "workflow": {
+     "brief": "2026-11-21",
+     "announce": "2026-11-24",
+     "reminder": "2026-11-29"
+    },
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان",
+     "#OmanEnergy",
+     "#OmanSustainability"
+    ],
+    "_fp": "f19d919c6f0b2d0444f5ec6211f51a587c89ce54"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 353,
+   "type": "event.created",
+   "occurred_at": "2026-12-01T20:46:22+00:00",
+   "event_id": "602b3c1f56d7",
+   "event_version": 1,
+   "idempotency_key": "602b3c1f56d7:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "602b3c1f56d7",
+    "version": 1,
+    "kind": "event",
+    "title": "Literary Forum",
+    "start": "2026-12-01",
+    "end": "2026-12-01",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "",
+    "city": "",
+    "region": "Unknown",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://www.omanobserver.om/article/1200474/oman/symposium-to-explore-al-awabis-historical-legacy",
+    "description": "MUSCAT: The historical, political and intellectual legacy of the Wilayat of Al Awabi will be explored at a two-day symposium opening in Al Batinah...",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "General",
+    "relevance": "Low",
+    "score": 0,
+    "confidence": 25,
+    "status": "Lead – verify",
+    "sources": [
+     "news:observer-local"
+    ],
+    "tiers": [
+     "D"
+    ],
+    "first_seen": "2026-12-01",
+    "last_seen": "2026-12-01",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان",
+     "#LiteraryForum"
+    ],
+    "_fp": "d4db1af40c78ae5243c28f1089b18e40a5222b1a"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 354,
+   "type": "event.updated",
+   "occurred_at": "2026-12-01T20:46:22+00:00",
+   "event_id": "004b9276829a",
+   "event_version": 3,
+   "idempotency_key": "004b9276829a:3:event.updated",
+   "event": {
+    "schema_version": "1.0",
+    "id": "004b9276829a",
+    "version": 3,
+    "kind": "event",
+    "title": "Oman Agrofood",
+    "start": "2026-12-01",
+    "end": "2026-12-03",
+    "start_time": "11:00",
+    "end_time": "19:00",
+    "previous_start": "",
+    "venue": "OCEC",
+    "city": "Muscat",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://omanagrofood.com/",
+    "description": "Oman AgroFood, the 8th International Trade Exhibition for Agriculture, Food and Fisheries, taking place 1–3 December 2026 at the Oman Convention & Exhibition Centre, Muscat. The event will bring together government decision-makers, international stakeholders, regional buyers, traders, and technology providers, creating a strategic platform for collaboration, knowledge exchange, and investment.…",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "Industry & Energy",
+    "relevance": "Low",
+    "score": 2,
+    "confidence": 100,
+    "status": "Ongoing",
+    "sources": [
+     "team-seed-2026",
+     "venue:Oman Convention & Exhibition Centre (OCEC)"
+    ],
+    "tiers": [
+     "A",
+     "B"
+    ],
+    "first_seen": "2026-10-25",
+    "last_seen": "2026-12-01",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان",
+     "#OmanEnergy",
+     "#OmanSustainability",
+     "#OmanAgrofood"
+    ],
+    "_fp": "20b25b77f0584eea8519dc2cd3dba9efc7e086a1"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 355,
+   "type": "event.created",
+   "occurred_at": "2026-12-01T20:46:22+00:00",
+   "event_id": "d661abb74b1f",
+   "event_version": 1,
+   "idempotency_key": "d661abb74b1f:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "d661abb74b1f",
+    "version": 1,
+    "kind": "event",
+    "title": "مؤتمر الأول للرابطة العمانية للأوعية الدموية",
+    "start": "2026-12-02",
+    "end": "2026-12-02",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "",
+    "city": "",
+    "region": "Unknown",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://alroya.om/post/399222/%D8%BA%D8%AF-%D8%A7-%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9-%D9%85%D8%AD%D9%84%D9%8A%D8%A9-%D9%88%D8%AF%D9%88%D9%84%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D8%A4%D8%AA%D9%85%D8%B1-%D8%A7%D9%84%D8%A3%D9%88%D9%84-%D9%84%D9%84%D8%B1%D8%A7%D8%A8%D8%B7%D8%A9-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D9%86%D9%8A%D8%A9-%D9%84%D9%84%D8%A3%D9%88%D8%B9%D9%8A%D8%A9-%D8%A7%D9%84%D8%AF%D9%85%D9%88%D9%8A%D8%A9",
+    "description": "مسقط- الرؤية تنطلق، غدًا الأربعاء، أعمال المؤتمر الأول للرابطة العمانية للأوعية الدموية والمؤتمر الخامس للرابطة العربية لجراحة الأوعية الدموية اللذين تنظمهما الرابطة العمانية للأوعية الدموية والجمع",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "General",
+    "relevance": "Low",
+    "score": 0,
+    "confidence": 25,
+    "status": "Lead – verify",
+    "sources": [
+     "news:alroya"
+    ],
+    "tiers": [
+     "D"
+    ],
+    "first_seen": "2026-12-01",
+    "last_seen": "2026-12-01",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان"
+    ],
+    "_fp": "257226518acafded39d1c50c2b40a4b1951c60e3"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 356,
+   "type": "event.rescheduled",
+   "occurred_at": "2026-12-01T20:46:22+00:00",
+   "event_id": "0d7906c9992e",
+   "event_version": 2,
+   "idempotency_key": "0d7906c9992e:2:event.rescheduled",
+   "event": {
+    "schema_version": "1.0",
+    "id": "0d7906c9992e",
+    "version": 2,
+    "kind": "event",
+    "title": "المهرجان السنوي لذوي الإعاقة",
+    "start": "2026-12-03",
+    "end": "2026-12-03",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "2026-11-30",
+    "venue": "",
+    "city": "",
+    "region": "Unknown",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://alroya.om/post/399183/%D8%A7%D9%84%D8%AA%D8%B9%D8%B1%D9%8A%D9%81-%D8%A8%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D9%88%D9%85%D9%86%D8%A7%D9%81%D8%B9-%D8%B5%D9%86%D8%AF%D9%88%D9%82-%D8%A7%D9%84%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A%D8%A9-%D8%A8%D9%80-%D8%A7%D9%84%D9%85%D9%87%D8%B1%D8%AC%D8%A7%D9%86-%D8%A7%D9%84%D8%B3%D9%86%D9%88%D9%8A-%D9%84%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9",
+    "description": "مسقط- الرؤية يشارك صندوق الحماية الاجتماعية في فعاليات المهرجان السنوي السابع للأشخاص ذوي الإعاقة، خلال الفترة من 30 نوفمبر إلى 3 ديسمبر 2026م، بمجمع بوشر الرياضي، وذلك في",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "General",
+    "relevance": "Low",
+    "score": 0,
+    "confidence": 25,
+    "status": "Lead – verify",
+    "sources": [
+     "news:alroya"
+    ],
+    "tiers": [
+     "D"
+    ],
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان"
+    ],
+    "_fp": "fae0aa64b912e01764bf3f288a3992d9ff0d702e"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 357,
+   "type": "event.created",
+   "occurred_at": "2026-12-01T20:46:22+00:00",
+   "event_id": "880ea3bb9c51",
+   "event_version": 1,
+   "idempotency_key": "880ea3bb9c51:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "880ea3bb9c51",
+    "version": 1,
+    "kind": "event",
+    "title": "Open Day - December 5",
+    "start": "2026-12-05",
+    "end": "2026-12-05",
+    "start_time": "10:30",
+    "end_time": "13:00",
+    "previous_start": "",
+    "venue": "Mawaleh, Muscat, Oman",
+    "city": "Muscat",
+    "region": "Oman",
+    "organizer": "The International School of Choueifat - Muscat",
+    "organizer_url": "https://allevents.in/org/the-international-school-of-choueifat-muscat/10689936",
+    "audience": "",
+    "url": "https://allevents.in/muscat/open-day-december-5/200031173149025",
+    "description": "Calling all interested parents! Join us this open day to learn more about ISC - Muscat. Register now: https://crm-muscat.sabis.net/event/open-day-december-5-2026-21/register #OpenDay #ISCMuscat #School #RegistrationOpen",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "General",
+    "relevance": "Low",
+    "score": 0,
+    "confidence": 50,
+    "status": "Needs review",
+    "sources": [
+     "allevents-muscat"
+    ],
+    "tiers": [
+     "C"
+    ],
+    "first_seen": "2026-12-01",
+    "last_seen": "2026-12-01",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان",
+     "#OpenDayDecember5"
+    ],
+    "_fp": "9eec54488287b25b95020c152f0e66f5c131a114"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 358,
+   "type": "event.created",
+   "occurred_at": "2026-12-01T20:46:22+00:00",
+   "event_id": "4989b763ca12",
+   "event_version": 1,
+   "idempotency_key": "4989b763ca12:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "4989b763ca12",
+    "version": 1,
+    "kind": "event",
+    "title": "جائزة اليونسكو - السلطان هيثم وآلياتها التنفيذية",
+    "start": "2026-12-05",
+    "end": "2026-12-05",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "",
+    "city": "",
+    "region": "Unknown",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://www.omandaily.om/article/1216084",
+    "description": "شيامن ـ \"العُمانية\": نظمت سلطنة عُمان ممثلة في وزارة الثقافة والرياضة والشباب والمندوبية الدائمة لسلطنة عُمان لدى منظمة اليونسكو اليوم فعالية تعريفية بجائزة اليونسكو- السلطان هيثم لصون التراث...",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "General",
+    "relevance": "Low",
+    "score": 0,
+    "confidence": 25,
+    "status": "Lead – verify",
+    "sources": [
+     "news:omandaily"
+    ],
+    "tiers": [
+     "D"
+    ],
+    "first_seen": "2026-12-01",
+    "last_seen": "2026-12-01",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان"
+    ],
+    "_fp": "e8d2abc37a4d115ffdd943fcdeaea55e00df9842"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 359,
+   "type": "event.created",
+   "occurred_at": "2026-12-01T20:46:22+00:00",
+   "event_id": "0326dceced3d",
+   "event_version": 1,
+   "idempotency_key": "0326dceced3d:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "0326dceced3d",
+    "version": 1,
+    "kind": "event",
+    "title": "مهرجان حمراء الدروع للإبل والموروث الشعبي",
+    "start": "2026-12-12",
+    "end": "2026-12-12",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "",
+    "city": "",
+    "region": "Unknown",
+    "organizer": "اللجنة الرئيسية للمهرج",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://alroya.om/post/399136/%D8%A7%D9%86%D8%B7%D9%84%D8%A7%D9%82-%D9%85%D9%87%D8%B1%D8%AC%D8%A7%D9%86-%D8%AD%D9%85%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D8%AF%D8%B1%D9%88%D8%B9-%D9%84%D9%84%D8%A5%D8%A8%D9%84-%D9%88%D8%A7%D9%84%D9%85%D9%88%D8%B1%D9%88%D8%AB-%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A-12-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1",
+    "description": "عبري- ناصر العبري تنطلق فعاليات مهرجان حمراء الدروع للإبل والموروث الشعبي في نسخته الثانية عشرة بنيابة حمراء الدروع بولاية عبري بمحافظة الظاهرة، 12 ديسمبر المقبل، والذي تنظمه اللجنة الرئيسية للمهرج",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "General",
+    "relevance": "Low",
+    "score": 0,
+    "confidence": 30,
+    "status": "Lead – verify",
+    "sources": [
+     "news:alroya"
+    ],
+    "tiers": [
+     "D"
+    ],
+    "first_seen": "2026-12-01",
+    "last_seen": "2026-12-01",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان"
+    ],
+    "_fp": "22bdb1c6673f3d04e8c314c90b41fc50c167d3cb"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 360,
+   "type": "event.created",
+   "occurred_at": "2026-12-01T20:46:22+00:00",
+   "event_id": "50398c3a4eb4",
+   "event_version": 1,
+   "idempotency_key": "50398c3a4eb4:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "50398c3a4eb4",
+    "version": 1,
+    "kind": "event",
+    "title": "3rd Royal Hospital International Congress",
+    "start": "2026-12-13",
+    "end": "2026-12-17",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "Oman Convention & Exhibition Centre",
+    "city": "Muscat",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://www.omanobserver.om/article/1200512/oman/royal-hospital-congress-to-bring-together-883-speakers",
+    "description": "MUSCAT: The 3rd Royal Hospital International Congress (RHIC) 2026 will be held in Muscat from December 13 to 17 at the Oman Convention and Exhibition...",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "General",
+    "relevance": "Low",
+    "score": 0,
+    "confidence": 30,
+    "status": "Lead – verify",
+    "sources": [
+     "news:observer-local"
+    ],
+    "tiers": [
+     "D"
+    ],
+    "first_seen": "2026-12-01",
+    "last_seen": "2026-12-01",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان"
+    ],
+    "_fp": "987f725500761fdaa812d2146fd891288d284a7d"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 361,
+   "type": "event.created",
+   "occurred_at": "2026-12-01T20:46:22+00:00",
+   "event_id": "aad4e153e21c",
+   "event_version": 1,
+   "idempotency_key": "aad4e153e21c:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "aad4e153e21c",
+    "version": 1,
+    "kind": "event",
+    "title": "مهرجان مسقط المسرحي",
+    "start": "2027-01-17",
+    "end": "2027-01-24",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "",
+    "city": "",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://alroya.om/post/399104/17-%D9%8A%D9%86%D8%A7%D9%8A%D8%B1-%D8%A7%D9%86%D8%B7%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89-%D9%85%D9%86-%D9%85%D9%87%D8%B1%D8%AC%D8%A7%D9%86-%D9%85%D8%B3%D9%82%D8%B7-%D8%A7%D9%84%D9%85%D8%B3%D8%B1%D8%AD%D9%8A",
+    "description": "مسقط- الرؤية تنطلق فعاليات مهرجان مسقط المسرحي في نسخته الأولى خلال الفترة من 17 إلى 24 يناير 2027، بمشاركة 10 عروض مسرحية تمثل عددا من الفرق المسرحية العُمانية. وكشفت الجمعي",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "General",
+    "relevance": "Low",
+    "score": 0,
+    "confidence": 25,
+    "status": "Lead – verify",
+    "sources": [
+     "news:alroya"
+    ],
+    "tiers": [
+     "D"
+    ],
+    "first_seen": "2026-12-01",
+    "last_seen": "2026-12-01",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان"
+    ],
+    "_fp": "0e804b1649eb2bb185759ff9bfe2d7e9f995b7e4"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 362,
+   "type": "event.created",
+   "occurred_at": "2026-12-01T20:46:22+00:00",
+   "event_id": "44d7e237cd82",
+   "event_version": 1,
+   "idempotency_key": "44d7e237cd82:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "44d7e237cd82",
+    "version": 1,
+    "kind": "event",
+    "title": "منتدى إيكا الجامعي",
+    "start": "2027-03-18",
+    "end": "2027-03-18",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "",
+    "city": "",
+    "region": "Unknown",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://www.omandaily.om/article/1216114",
+    "description": "العُمانية: نظّمت وزارة التراث والسياحة، بالتعاون مع الجامعة الألمانية للتكنولوجيا في عُمان والجمعية الدولية للمؤتمرات والاجتماعات (إيكّا)، اليوم، النسخة الثانية من منتدى «إيكّا الجامعي» تحت...",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "General",
+    "relevance": "Low",
+    "score": 0,
+    "confidence": 25,
+    "status": "Lead – verify",
+    "sources": [
+     "news:omandaily"
+    ],
+    "tiers": [
+     "D"
+    ],
+    "first_seen": "2026-12-01",
+    "last_seen": "2026-12-01",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان"
+    ],
+    "_fp": "5e6ee4759162f65f83b09023af76b4c1245f8a65"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 363,
+   "type": "event.created",
+   "occurred_at": "2026-12-01T20:46:22+00:00",
+   "event_id": "63b9f97d1ee5",
+   "event_version": 1,
+   "idempotency_key": "63b9f97d1ee5:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "63b9f97d1ee5",
+    "version": 1,
+    "kind": "expected",
+    "title": "Oman’s Data Protection Reforms: From Legal Change to Practical Compliance",
+    "start": "2027-11-29",
+    "end": "2027-11-29",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "Vodafone Hub - Mall of Oman",
+    "city": "",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://allevents.in/muscat/omans-data-protection-reforms-from-legal-change-to-practical-compliance/100002004943707601",
+    "description": "Predicted from the 2026 edition (2026-11-30). Confirm dates.",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "Tech & AI",
+    "relevance": "High",
+    "score": 6,
+    "confidence": 30,
+    "status": "Expected – confirm",
+    "sources": [
+     "recurrence"
+    ],
+    "tiers": [
+     "D"
+    ],
+    "first_seen": "2026-12-01",
+    "last_seen": "2026-12-01",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان",
+     "#OmanTech",
+     "#DigitalOman",
+     "#التحول_الرقمي"
+    ],
+    "_fp": "44889f91e4055d17e362e70c201a9b76f6cbcafb"
    }
   }
  ]

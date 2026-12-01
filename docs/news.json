@@ -1,51 +1,518 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-11-30T13:18:13+00:00",
- "count": 39,
+ "generated_at": "2026-12-01T20:46:22+00:00",
+ "count": 47,
  "articles": [
   {
-   "id": "c5a0f6298e94",
-   "title": "Oman participates in International Cultural Festival of Miniatures & Decorative Arts in Algeria",
-   "url": "https://timesofoman.com//article/179781-oman-participates-in-international-cultural-festival-of-miniatures-decorative-arts-in-algeria",
+   "id": "3a2f535a859b",
+   "title": "Forum of UNESCO and ALECSO Associated Schools commences",
+   "url": "https://timesofoman.com//article/179829-forum-of-unesco-and-alecso-associated-schools-commences",
    "source": "Times of Oman",
    "lang": "en",
-   "published": "2026-11-30",
-   "summary": "In this edition, India has been invited to serve as Guest of Honour",
+   "published": "2026-12-01",
+   "summary": "The forum witnesses the participation of a number of experts",
    "event": null,
-   "image": "https://shabiba.eu-central-1.linodeobjects.com/2026/11/1796044220-1796044220-qibupauwpt8b-700x400.jpeg"
+   "image": "https://shabiba.eu-central-1.linodeobjects.com/2026/12/1796139606-1796139606-bfyjv50wdbvi-700x400.jpeg"
   },
   {
-   "id": "1760b5aa0116",
-   "title": "Education Ministry organises workshop on developing school sports",
-   "url": "https://timesofoman.com//article/179778-education-ministry-organises-workshop-on-developing-school-sports",
+   "id": "b814296d8807",
+   "title": "Oman AgroFood 2026 Exhibition kicks off",
+   "url": "https://timesofoman.com//article/179826-oman-agrofood-2026-exhibition-kicks-off",
    "source": "Times of Oman",
    "lang": "en",
-   "published": "2026-11-30",
-   "summary": "The workshop will outline objectives for developing school sports",
+   "published": "2026-12-01",
+   "summary": "The event sees the participation of more than 250 exhibitors from 15 countries",
    "event": null,
-   "image": "https://shabiba.eu-central-1.linodeobjects.com/2026/11/1796043286-1796043286-0ohmrowfmuff-700x400.jpg"
+   "image": "https://shabiba.eu-central-1.linodeobjects.com/2026/12/1796139256-1796139256-ihy5lzw5z8ku-700x400.jfif"
   },
   {
-   "id": "d1107bb4af70",
-   "title": "Oman joins International Forum of Independent Audit Regulators",
-   "url": "https://timesofoman.com//article/179775-oman-joins-international-forum-of-independent-audit-regulators",
+   "id": "bd9205f63274",
+   "title": "Oman participates in Advanced Air Mobility Symposium in Thailand",
+   "url": "https://timesofoman.com//article/179825-oman-participates-in-advanced-air-mobility-symposium-in-thailand",
    "source": "Times of Oman",
    "lang": "en",
-   "published": "2026-11-30",
-   "summary": "The Sultanate of Oman, represented by the Financial Services Authority (FSA), joined the membership of the International Forum of Independent Audit Regulators",
+   "published": "2026-12-01",
+   "summary": "The Sultanate of Oman’s participation in this symposium underscores its keenness to keep pace with rapid developments in the civil aviation sector",
    "event": null,
-   "image": "https://shabiba.eu-central-1.linodeobjects.com/2026/11/1796042428-1796042428-htt9tug0odgo.jpg"
+   "image": "https://shabiba.eu-central-1.linodeobjects.com/2026/12/1796137485-1796137485-7tctljmebtgz-700x400.jpeg"
   },
   {
-   "id": "fff1f173dd22",
-   "title": "Foreign Ministry hosts exhibition on climate change",
-   "url": "https://timesofoman.com//article/179767-foreign-ministry-hosts-exhibition-on-climate-change",
+   "id": "b1f26b36f2d1",
+   "title": "Workshop explores promoting festival tourism development",
+   "url": "https://timesofoman.com//article/179817-workshop-explores-promoting-festival-tourism-development",
    "source": "Times of Oman",
    "lang": "en",
-   "published": "2026-11-30",
-   "summary": "The event was attended by Ambassadors to Oman",
+   "published": "2026-12-01",
+   "summary": "The first day",
    "event": null,
-   "image": "https://shabiba.eu-central-1.linodeobjects.com/2026/11/1796035796-1796035796-vlu3wtdbrd6f-700x400.jpg"
+   "image": "https://shabiba.eu-central-1.linodeobjects.com/2026/12/1796128553-1796128553-okgtyyfmgplo-700x400.jpg",
+   "also": [
+    {
+     "source": "Oman Observer",
+     "url": "https://www.omanobserver.om/article/1200520/oman/workshop-explores-tourism-development",
+     "title": "Workshop explores tourism development"
+    }
+   ]
+  },
+  {
+   "id": "3a0160895f15",
+   "title": "Social Protection Fund launches Braille edition of children’s story",
+   "url": "https://www.omanobserver.om/article/1200513/oman/social-protection-fund-launches-braille-edition-of-childrens-story",
+   "source": "Oman Observer",
+   "lang": "en",
+   "published": "2026-12-01",
+   "summary": "MUSCAT: The Social Protection Fund (SPF) is participating in the seventh annual Festival for Persons with Disabilities, being held from November 30 to...",
+   "event": {
+    "name": "Social Protection Fund launches Braille edition of children’s story",
+    "start": "2026-11-30",
+    "end": "2026-11-30",
+    "venue": "",
+    "organizer": ""
+   },
+   "image": "https://www.omanobserver.om/omanobserver/uploads/images/2026/12/01/thumbs/600x600/3597062.jpg"
+  },
+  {
+   "id": "160232524d12",
+   "title": "Royal Hospital congress to bring together 883 speakers",
+   "url": "https://www.omanobserver.om/article/1200512/oman/royal-hospital-congress-to-bring-together-883-speakers",
+   "source": "Oman Observer",
+   "lang": "en",
+   "published": "2026-12-01",
+   "summary": "MUSCAT: The 3rd Royal Hospital International Congress (RHIC) 2026 will be held in Muscat from December 13 to 17 at the Oman Convention and Exhibition...",
+   "event": {
+    "name": "3rd Royal Hospital International Congress",
+    "start": "2026-12-13",
+    "end": "2026-12-17",
+    "venue": "Oman Convention & Exhibition Centre",
+    "organizer": ""
+   },
+   "image": "https://www.omanobserver.om/omanobserver/uploads/images/2026/12/01/thumbs/600x600/3597059.jpg"
+  },
+  {
+   "id": "1b70db05c02d",
+   "title": "استعراض جهود تعزيز تنمية سياحة المهرجانات عبر الملكية الفكرية",
+   "url": "https://alroya.om/post/399224/%D8%A7%D8%B3%D8%AA%D8%B9%D8%B1%D8%A7%D8%B6-%D8%AC%D9%87%D9%88%D8%AF-%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%AA%D9%86%D9%85%D9%8A%D8%A9-%D8%B3%D9%8A%D8%A7%D8%AD%D8%A9-%D8%A7%D9%84%D9%85%D9%87%D8%B1%D8%AC%D8%A7%D9%86%D8%A7%D8%AA-%D8%B9%D8%A8%D8%B1-%D8%A7%D9%84%D9%85%D9%84%D9%83%D9%8A%D8%A9-%D8%A7%D9%84%D9%81%D9%83%D8%B1%D9%8A%D8%A9",
+   "source": "الرؤية",
+   "lang": "ar",
+   "published": "2026-12-01",
+   "summary": "السيب- العُمانية نظمت وزارة التراث والسياحة حلقة عمل تدريبية بعنوان «تعزيز تنمية سياحة المهرجانات من خلال الملكية الفكرية» بالتعاون مع المنظمة العالمية للملكية الفكرية (الويبو)، ووزارة التجارة",
+   "event": null,
+   "image": "https://alroya.om/thumb/830x506/uploads/images/2026/12/uMUKI.jpeg"
+  },
+  {
+   "id": "16deffcfce22",
+   "title": "غدًا.. مشاركة محلية ودولية في المؤتمر الأول للرابطة العمانية للأوعية الدموية",
+   "url": "https://alroya.om/post/399222/%D8%BA%D8%AF-%D8%A7-%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9-%D9%85%D8%AD%D9%84%D9%8A%D8%A9-%D9%88%D8%AF%D9%88%D9%84%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D8%A4%D8%AA%D9%85%D8%B1-%D8%A7%D9%84%D8%A3%D9%88%D9%84-%D9%84%D9%84%D8%B1%D8%A7%D8%A8%D8%B7%D8%A9-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D9%86%D9%8A%D8%A9-%D9%84%D9%84%D8%A3%D9%88%D8%B9%D9%8A%D8%A9-%D8%A7%D9%84%D8%AF%D9%85%D9%88%D9%8A%D8%A9",
+   "source": "الرؤية",
+   "lang": "ar",
+   "published": "2026-12-01",
+   "summary": "مسقط- الرؤية تنطلق، غدًا الأربعاء، أعمال المؤتمر الأول للرابطة العمانية للأوعية الدموية والمؤتمر الخامس للرابطة العربية لجراحة الأوعية الدموية اللذين تنظمهما الرابطة العمانية للأوعية الدموية والجمع",
+   "event": {
+    "name": "مؤتمر الأول للرابطة العمانية للأوعية الدموية",
+    "start": "2026-12-02",
+    "end": "2026-12-02",
+    "venue": "",
+    "organizer": ""
+   },
+   "image": "https://alroya.om/thumb/830x506/uploads/images/2026/08/tHdUh.jpeg"
+  },
+  {
+   "id": "a11d1e268681",
+   "title": "انطلاق ملتقى المدارس العمانية المنتسبة لـ\"اليونسكو\" و\"الألكسو\"",
+   "url": "https://alroya.om/post/399219/%D8%A7%D9%86%D8%B7%D9%84%D8%A7%D9%82-%D9%85%D9%84%D8%AA%D9%82%D9%89-%D8%A7%D9%84%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%B3%D8%A8%D8%A9-%D9%84%D9%80-%D8%A7%D9%84%D9%8A%D9%88%D9%86%D8%B3%D9%83%D9%88-%D9%88-%D8%A7%D9%84%D8%A3%D9%84%D9%83%D8%B3%D9%88",
+   "source": "الرؤية",
+   "lang": "ar",
+   "published": "2026-12-01",
+   "summary": "مسقط- الرؤية انطلقت، اليوم الثلاثاء، ملتقى المدارس المنتسبة لمنظمتي اليونسكو والألكسو تحت شعار بناء مستقبل سلمي ومستدام من خلال تحويل التعلم، والذي تنظمه وزارة التعليم ممثلة في اللجنة الوطنية العُم",
+   "event": null,
+   "image": "https://alroya.om/thumb/830x506/uploads/images/2026/12/lNzaU.jpeg",
+   "also": [
+    {
+     "source": "جريدة عُمان",
+     "url": "https://www.omandaily.om/article/1216071",
+     "title": "ملتقى المدارس المنتسبة لليونسكو والألكسو يستعرض المنجزات وآفاق تطويرها"
+    }
+   ]
+  },
+  {
+   "id": "1b5649fef052",
+   "title": "100 عمل فني بمعرض \"جسور 2\" في مسقط لإبراز التراث العماني",
+   "url": "https://alroya.om/post/399218/100-%D8%B9%D9%85%D9%84-%D9%81%D9%86%D9%8A-%D8%A8%D9%85%D8%B9%D8%B1%D8%B6-%D8%AC%D8%B3%D9%88%D8%B1-2-%D9%81%D9%8A-%D9%85%D8%B3%D9%82%D8%B7-%D9%84%D8%A5%D8%A8%D8%B1%D8%A7%D8%B2-%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%AB-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D9%86%D9%8A",
+   "source": "الرؤية",
+   "lang": "ar",
+   "published": "2026-12-01",
+   "summary": "مسقط- عبدالله الرحبي افتُتح بمقر الجمعية العُمانية للفنون التشكيلية المعرض الفني «جسور 2» تحت عنوان «هوية تلهم.. وإبداع يتجدد»، بتنظيم من المديرية العامة للتعليم بمحافظة مسقط ممثلة بدائرة تطوير ال",
+   "event": null,
+   "image": "https://alroya.om/thumb/830x506/uploads/images/2026/12/dYaBl.jpeg"
+  },
+  {
+   "id": "cfe403ea24c0",
+   "title": "5 مبادرات تطويرية في الندوة الوطنية حول \"التعليم المهني والتقني المبكر\"",
+   "url": "https://alroya.om/post/399201/5-%D9%85%D8%A8%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%86%D8%AF%D9%88%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D8%AD%D9%88%D9%84-%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D8%A7%D9%84%D9%85%D9%87%D9%86%D9%8A-%D9%88%D8%A7%D9%84%D8%AA%D9%82%D9%86%D9%8A-%D8%A7%D9%84%D9%85%D8%A8%D9%83%D8%B1",
+   "source": "الرؤية",
+   "lang": "ar",
+   "published": "2026-12-01",
+   "summary": "مسقط- العُمانية اختتم مركز الدراسات الإستراتيجية والدفاعية بأكاديمية الدراسات الإستراتيجية والدفاعية أعمال الندوة الوطنية \"أهمية التعليم المهني والتقني المبكر في دعم التنمية الاقتصاد",
+   "event": null,
+   "image": "https://alroya.om/thumb/830x506/uploads/images/2026/12/aI2DT.jpeg",
+   "also": [
+    {
+     "source": "جريدة عُمان",
+     "url": "https://www.omandaily.om/article/1216064",
+     "title": "ندوة التعليم المهني والتقني المبكر تختتم أعمالها بخمس مبادرات تطويرية"
+    }
+   ]
+  },
+  {
+   "id": "16f59aa46cf9",
+   "title": "سلطنة عُمان تستعرض الإمكانات والخبرات الوطنية في الطيران والتقنيات الحديثة والابتكار",
+   "url": "https://alroya.om/post/399200/%D8%B3%D9%84%D8%B7%D9%86%D8%A9-%D8%B9-%D9%85%D8%A7%D9%86-%D8%AA%D8%B3%D8%AA%D8%B9%D8%B1%D8%B6-%D8%A7%D9%84%D8%A5%D9%85%D9%83%D8%A7%D9%86%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%AE%D8%A8%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B7%D9%8A%D8%B1%D8%A7%D9%86-%D9%88%D8%A7%D9%84%D8%AA%D9%82%D9%86%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB%D8%A9-%D9%88%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D9%83%D8%A7%D8%B1",
+   "source": "الرؤية",
+   "lang": "ar",
+   "published": "2026-12-01",
+   "summary": "بانكوك- العُمانية تُشارك سلطنة عُمان ممثلةً بهيئة الطيران المدني وعددٍ من الجهات والمؤسسات في أعمال الندوة الدولية الثانية للتنقل الجوي المتقدم التي بدأت أمس بالعاصمة التاي",
+   "event": null,
+   "image": "https://alroya.om/thumb/830x506/uploads/images/2026/12/z8kq6.jpeg"
+  },
+  {
+   "id": "7b8d3fb889be",
+   "title": "التعريف بخدمات ومنافع صندوق الحماية الاجتماعية بـ\"المهرجان السنوي لذوي الإعاقة\"",
+   "url": "https://alroya.om/post/399183/%D8%A7%D9%84%D8%AA%D8%B9%D8%B1%D9%8A%D9%81-%D8%A8%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D9%88%D9%85%D9%86%D8%A7%D9%81%D8%B9-%D8%B5%D9%86%D8%AF%D9%88%D9%82-%D8%A7%D9%84%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A%D8%A9-%D8%A8%D9%80-%D8%A7%D9%84%D9%85%D9%87%D8%B1%D8%AC%D8%A7%D9%86-%D8%A7%D9%84%D8%B3%D9%86%D9%88%D9%8A-%D9%84%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9",
+   "source": "الرؤية",
+   "lang": "ar",
+   "published": "2026-12-01",
+   "summary": "مسقط- الرؤية يشارك صندوق الحماية الاجتماعية في فعاليات المهرجان السنوي السابع للأشخاص ذوي الإعاقة، خلال الفترة من 30 نوفمبر إلى 3 ديسمبر 2026م، بمجمع بوشر الرياضي، وذلك في",
+   "event": {
+    "name": "المهرجان السنوي لذوي الإعاقة",
+    "start": "2026-12-03",
+    "end": "2026-12-03",
+    "venue": "",
+    "organizer": ""
+   },
+   "image": "https://alroya.om/thumb/830x506/uploads/images/2026/12/uP0sc.jpeg"
+  },
+  {
+   "id": "045d0f664781",
+   "title": "البنك الوطني العُماني يحصد جائزة \"التميز في أداء الصناديق الاستثمارية متعددة الفئات\"",
+   "url": "https://alroya.om/post/399170/%D8%A7%D9%84%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D8%A7%D9%84%D8%B9-%D9%85%D8%A7%D9%86%D9%8A-%D9%8A%D8%AD%D8%B5%D8%AF-%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9-%D8%A7%D9%84%D8%AA%D9%85%D9%8A%D8%B2-%D9%81%D9%8A-%D8%A3%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D8%AF%D9%8A%D9%82-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1%D9%8A%D8%A9-%D9%85%D8%AA%D8%B9%D8%AF%D8%AF%D8%A9-%D8%A7%D9%84%D9%81%D8%A6%D8%A7%D8%AA",
+   "source": "الرؤية",
+   "lang": "ar",
+   "published": "2026-12-01",
+   "summary": "مسقط- الرؤية حصل البنك الوطني العُماني على جائزة \"التميز في أداء الصناديق الاستثمارية متعددة الفئات\" ضمن ملتقى وجوائز الريادة والإجادة في قطاع سوق المال العُماني، الذي تنظمه الجمعية العُم",
+   "event": null,
+   "image": "https://alroya.om/thumb/830x506/uploads/images/2026/12/GsXd9.png"
+  },
+  {
+   "id": "ea3326961390",
+   "title": "سلطنة عُمان تشارك في افتتاح المؤتمر الثاني لليوم العربي للملكية الفكرية في عمّان",
+   "url": "https://alroya.om/post/399163/%D8%B3%D9%84%D8%B7%D9%86%D8%A9-%D8%B9-%D9%85%D8%A7%D9%86-%D8%AA%D8%B4%D8%A7%D8%B1%D9%83-%D9%81%D9%8A-%D8%A7%D9%81%D8%AA%D8%AA%D8%A7%D8%AD-%D8%A7%D9%84%D9%85%D8%A4%D8%AA%D9%85%D8%B1-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D9%84%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A-%D9%84%D9%84%D9%85%D9%84%D9%83%D9%8A%D8%A9-%D8%A7%D9%84%D9%81%D9%83%D8%B1%D9%8A%D8%A9-%D9%81%D9%8A-%D8%B9%D9%85-%D8%A7%D9%86",
+   "source": "الرؤية",
+   "lang": "ar",
+   "published": "2026-12-01",
+   "summary": "مسقط - الرؤية شاركت الجمعية العُمانية للملكية الفكرية، اليوم الثلاثاء، الموافق الأول من ديسمبر 2026م، في افتتاح أعمال المؤتمر الثاني لليوم العربي للملكية الفكرية، الذي تستضيفه العاصمة الأ",
+   "event": null,
+   "image": "https://alroya.om/thumb/830x506/uploads/images/2026/12/7m1NR.jpeg"
+  },
+  {
+   "id": "ffa05935c0c3",
+   "title": "مشاركة واسعة للباحثين العُمانيين في المؤتمر الـ37 للاتحاد العربي للمكتبات والمعلومات حول حوكمة المستقبل الرقمي",
+   "url": "https://alroya.om/post/399161/%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9-%D9%88%D8%A7%D8%B3%D8%B9%D8%A9-%D9%84%D9%84%D8%A8%D8%A7%D8%AD%D8%AB%D9%8A%D9%86-%D8%A7%D9%84%D8%B9-%D9%85%D8%A7%D9%86%D9%8A%D9%8A%D9%86-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D8%A4%D8%AA%D9%85%D8%B1-%D8%A7%D9%84%D9%8037-%D9%84%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A-%D9%84%D9%84%D9%85%D9%83%D8%AA%D8%A8%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A7%D8%AA-%D8%AD%D9%88%D9%84-%D8%AD%D9%88%D9%83%D9%85%D8%A9-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A",
+   "source": "الرؤية",
+   "lang": "ar",
+   "published": "2026-12-01",
+   "summary": "متابعة – ماجد المحرزي انطلقت صباح أمس الاثنين، بالعاصمة المغربية الرباط، أعمال المؤتمر السابع والثلاثين للاتحاد العربي للمكتبات والمعلومات، تحت عنوان «حوكمة المستقبل الرقمي لمؤسسات المعلومات والأرش",
+   "event": null,
+   "image": "https://alroya.om/thumb/830x506/uploads/images/2026/12/Lxw9P.jpeg"
+  },
+  {
+   "id": "c34f99b89515",
+   "title": "تتويج الفائزين بجوائز الريادة والإجادة في قطاع سوق المال العُماني.. و\"المتحدة\" تحصد \"أفضل شركة وساطة من حيث الأداء\"",
+   "url": "https://alroya.om/post/399145/%D8%AA%D8%AA%D9%88%D9%8A%D8%AC-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%B2%D9%8A%D9%86-%D8%A8%D8%AC%D9%88%D8%A7%D8%A6%D8%B2-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%AF%D8%A9-%D9%88%D8%A7%D9%84%D8%A5%D8%AC%D8%A7%D8%AF%D8%A9-%D9%81%D9%8A-%D9%82%D8%B7%D8%A7%D8%B9-%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D8%B9-%D9%85%D8%A7%D9%86%D9%8A-%D9%88-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9-%D8%AA%D8%AD%D8%B5%D8%AF-%D8%A3%D9%81%D8%B6%D9%84-%D8%B4%D8%B1%D9%83%D8%A9-%D9%88%D8%B3%D8%A7%D8%B7%D8%A9-%D9%85%D9%86-%D8%AD%D9%8A%D8%AB-%D8%A7%D9%84%D8%A3%D8%AF%D8%A7%D8%A1",
+   "source": "الرؤية",
+   "lang": "ar",
+   "published": "2026-12-01",
+   "summary": "الرؤية- سارة العبري تصوير/ راشد الكندي رعى معالي ناصر بن خميس بن علي الجشمي، رئيس جهاز الضرائب، مساء أمس حفل ملتقى وجوائز الريادة والإجادة في قطاع سوق المال العُماني 2026، الذي نظمته ا",
+   "event": null,
+   "image": "https://alroya.om/thumb/830x506/uploads/images/2026/12/ZOnkG.jpeg",
+   "also": [
+    {
+     "source": "الرؤية",
+     "url": "https://alroya.om/post/399137/%D8%AA%D8%AA%D9%88%D9%8A%D8%AC-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%B2%D9%8A%D9%86-%D8%A8%D8%AC%D9%88%D8%A7%D8%A6%D8%B2-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%AF%D8%A9-%D9%88%D8%A7%D9%84%D8%A5%D8%AC%D8%A7%D8%AF%D8%A9-%D9%81%D9%8A-%D9%82%D8%B7%D8%A7%D8%B9-%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D8%B9-%D9%85%D8%A7%D9%86%D9%8A",
+     "title": "تتويج الفائزين بجوائز الريادة والإجادة في قطاع سوق المال العُماني"
+    }
+   ]
+  },
+  {
+   "id": "227971d8c914",
+   "title": "\"ليڤا للتأمين\" تحصد جائزة \"الريادة المؤسسية في تمكين المرأة\"",
+   "url": "https://alroya.om/post/399144/%D9%84%D9%8A%DA%A4%D8%A7-%D9%84%D9%84%D8%AA%D8%A3%D9%85%D9%8A%D9%86-%D8%AA%D8%AD%D8%B5%D8%AF-%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D9%85%D8%A4%D8%B3%D8%B3%D9%8A%D8%A9-%D9%81%D9%8A-%D8%AA%D9%85%D9%83%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D8%B1%D8%A3%D8%A9",
+   "source": "الرؤية",
+   "lang": "ar",
+   "published": "2026-12-01",
+   "summary": "مسقط- الرؤية حصدت ليڤا للتأمين جائزة «الريادة المؤسسية في تمكين المرأة» ضمن جوائز (HerStory) في نسختها لهذا العام، تقديراً لالتزامها بدعم نمو وتقدّم المرأة في بيئة العمل، حيث تتولّى النساء مناصب قي",
+   "event": null,
+   "image": "https://alroya.om/thumb/830x506/uploads/images/2026/12/O2Rpn.jpeg"
+  },
+  {
+   "id": "ad801a074ad7",
+   "title": "فوز \"ترانزُم\" بجائزة \"الأفضل للمناولة الأرضية\"",
+   "url": "https://alroya.om/post/399143/%D9%81%D9%88%D8%B2-%D8%AA%D8%B1%D8%A7%D9%86%D8%B2-%D9%85-%D8%A8%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9-%D8%A7%D9%84%D8%A3%D9%81%D8%B6%D9%84-%D9%84%D9%84%D9%85%D9%86%D8%A7%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D8%A3%D8%B1%D8%B6%D9%8A%D8%A9",
+   "source": "الرؤية",
+   "lang": "ar",
+   "published": "2026-12-01",
+   "summary": "مسقط- الرؤية فازت «ترانزم للمناولة» بجائزة «أفضل شركة للمناولة الأرضية – سلطنة عُمان» ضمن جوائز \"ترافل ديلي ميديا\" للتميّز في قطاع السفر 2026 بالشرق الأوسط. ويأتي هذا الفوز تتويجًا لمسيرة تحوّل تشغ",
+   "event": null,
+   "image": "https://alroya.om/thumb/830x506/uploads/images/2026/12/RrQsP.jpeg"
+  },
+  {
+   "id": "a71910d02b39",
+   "title": "وزارة التراث والسياحة تنظم النسخة الثانية من منتدى «إيكا الجامعي»",
+   "url": "https://www.omandaily.om/article/1216114",
+   "source": "جريدة عُمان",
+   "lang": "ar",
+   "published": "2026-12-01",
+   "summary": "العُمانية: نظّمت وزارة التراث والسياحة، بالتعاون مع الجامعة الألمانية للتكنولوجيا في عُمان والجمعية الدولية للمؤتمرات والاجتماعات (إيكّا)، اليوم، النسخة الثانية من منتدى «إيكّا الجامعي» تحت...",
+   "event": {
+    "name": "منتدى إيكا الجامعي",
+    "start": "2027-03-18",
+    "end": "2027-03-18",
+    "venue": "",
+    "organizer": ""
+   },
+   "image": "https://www.omandaily.om/omandaily/uploads/images/2026/12/01/thumbs/400x400/3597201.jpg"
+  },
+  {
+   "id": "3f20cebf797a",
+   "title": "ندوة العوابي عبر التاريخ تستعرض العمق الحضاري والموروث العلمي للولاية",
+   "url": "https://www.omandaily.om/article/1216086",
+   "source": "جريدة عُمان",
+   "lang": "ar",
+   "published": "2026-12-01",
+   "summary": "العوابي – حارث البحري انطلقت اليوم بولاية العوابي في محافظة جنوب الباطنة فعاليات ندوة «العوابي عبر التاريخ»، التي تقام على مدى يومين، تحت رعاية سعادة المهندس مسعود بن سعيد الهاشمي محافظ جنوب...",
+   "event": null,
+   "image": "https://www.omandaily.om/omandaily/uploads/images/2026/12/01/thumbs/400x400/3596905.jpg"
+  },
+  {
+   "id": "fffd8df443f2",
+   "title": "الخطاطة أنوار الحسني تشارك في المهرجان الدّولي للمنمنمات وفنون الزخرفة بالجزائر",
+   "url": "https://www.omandaily.om/article/1216085",
+   "source": "جريدة عُمان",
+   "lang": "ar",
+   "published": "2026-12-01",
+   "summary": "الجزائر ـ \"العُمانية\": تشارك الفنانة العُمانية أنوار بنت خليفة الحسني في فعاليات الدورة السادسة عشرة من المهرجان الثقافي الدولي للمنمنمات وفنون الزخرفة، التي بدأت امس في قصر الثقافة عبد الكريم...",
+   "event": null,
+   "image": "https://www.omandaily.om/omandaily/uploads/images/2026/12/01/thumbs/400x400/3596895.jpg"
+  },
+  {
+   "id": "da92ea269916",
+   "title": "سلطنة عُمان تستعرض أهداف جائزة اليونسكو - السلطان هيثم وآلياتها التنفيذية في شيامن",
+   "url": "https://www.omandaily.om/article/1216084",
+   "source": "جريدة عُمان",
+   "lang": "ar",
+   "published": "2026-12-01",
+   "summary": "شيامن ـ \"العُمانية\": نظمت سلطنة عُمان ممثلة في وزارة الثقافة والرياضة والشباب والمندوبية الدائمة لسلطنة عُمان لدى منظمة اليونسكو اليوم فعالية تعريفية بجائزة اليونسكو- السلطان هيثم لصون التراث...",
+   "event": {
+    "name": "جائزة اليونسكو - السلطان هيثم وآلياتها التنفيذية",
+    "start": "2026-12-05",
+    "end": "2026-12-05",
+    "venue": "",
+    "organizer": ""
+   },
+   "image": "https://www.omandaily.om/omandaily/uploads/images/2026/12/01/thumbs/400x400/3596893.jpg"
+  },
+  {
+   "id": "65ee4953c27d",
+   "title": "100 لوحة فنية تستلهم البيئة العُمانية في معرض «جسور 2»",
+   "url": "https://www.omandaily.om/article/1216083",
+   "source": "جريدة عُمان",
+   "lang": "ar",
+   "published": "2026-12-01",
+   "summary": "استلهمت لوحات معرض \"جسور 2\" ملامح البيئة العُمانية ومفردات التراث الأصيل وتفاصيل البيئة والطبيعة العُمانية في استحضار للهوية الوطنية العُمانية، وذلك في المعرض الذي افتُتح بمقر الجمعية العُمانية...",
+   "event": null,
+   "image": "https://www.omandaily.om/omandaily/uploads/images/2026/12/01/thumbs/400x400/3596884.jpg"
+  },
+  {
+   "id": "3f85f5fec89e",
+   "title": "أعمال فنية وحرفية تجسد مواهب الأشخاص ذوي الإعاقة بولاية بهلا",
+   "url": "https://www.omandaily.om/article/1216079",
+   "source": "جريدة عُمان",
+   "lang": "ar",
+   "published": "2026-12-01",
+   "summary": "افتُتح صباح اليوم بقاعة بوابة بهلا معرض المواهب للأشخاص ذوي الإعاقة، تحت رعاية سعادة الشيخ سعيد بن علي بن أحمد الصلف النعيمي، والي بهلا، وبمشاركة طلاب الدمج وعدد من الأشخاص ذوي الإعاقة، الذين...",
+   "event": null,
+   "image": "https://www.omandaily.om/omandaily/uploads/images/2026/12/01/thumbs/400x400/3596648.jpg"
+  },
+  {
+   "id": "caa563fb8412",
+   "title": "ملتقى يناقش تطوير منظومة العمل الوقفي بولاية بهلا",
+   "url": "https://www.omandaily.om/article/1216074",
+   "source": "جريدة عُمان",
+   "lang": "ar",
+   "published": "2026-12-01",
+   "summary": "أقام مكتب الأوقاف والشؤون الدينية بولاية بهلا مساء أمس الملتقى الوقفي الرابع بعنوان «إتقان الإدارة وترشيد الطاقة والشراكة المجتمعية»، بساحة جامع السلطان قابوس ببهلا، تحت رعاية علي بن ناصر...",
+   "event": null,
+   "image": "https://www.omandaily.om/omandaily/uploads/images/2026/12/01/thumbs/400x400/3596584.jpg"
+  },
+  {
+   "id": "37633e81ee32",
+   "title": "ندوة علمية تبحث بناء الملكة الفقهية وتعزيز التكوين العلمي لطلبة العلوم الشرعية",
+   "url": "https://www.omandaily.om/article/1216070",
+   "source": "جريدة عُمان",
+   "lang": "ar",
+   "published": "2026-12-01",
+   "summary": "ناقشت ندوة علمية نظمتها كلية العلوم الشرعية بمسقط اليوم، وحملت عنوان «الدراسة المقارنة في التعليم الفقهي الجامعي: الأهمية والتحديات وآفاق التطوير»، أهمية الدراسات الفقهية المقارنة في تكوين طالب...",
+   "event": null,
+   "image": "https://www.omandaily.om/omandaily/uploads/images/2026/12/01/thumbs/400x400/3596540.jpg"
+  },
+  {
+   "id": "37b36564cc95",
+   "title": "Omani artist joins miniatures festival in Algeria",
+   "url": "https://www.omanobserver.om/article/1200475/oman/omani-artist-joins-miniatures-festival-in-algeria",
+   "source": "Oman Observer",
+   "lang": "en",
+   "published": "2026-11-30",
+   "summary": "ALGIERS: Omani artist Anwar bint Khalifa al Hasani is taking part in the 16th edition of the International Cultural Festival of Miniatures and...",
+   "event": null,
+   "image": "https://www.omanobserver.om/omanobserver/uploads/images/2026/11/30/thumbs/600x600/3595857.jpg"
+  },
+  {
+   "id": "6f221cf648fd",
+   "title": "Symposium to explore Al Awabi’s historical legacy",
+   "url": "https://www.omanobserver.om/article/1200474/oman/symposium-to-explore-al-awabis-historical-legacy",
+   "source": "Oman Observer",
+   "lang": "en",
+   "published": "2026-11-30",
+   "summary": "MUSCAT: The historical, political and intellectual legacy of the Wilayat of Al Awabi will be explored at a two-day symposium opening in Al Batinah...",
+   "event": {
+    "name": "Literary Forum",
+    "start": "2026-12-01",
+    "end": "2026-12-01",
+    "venue": "",
+    "organizer": ""
+   },
+   "image": "https://www.omanobserver.om/omanobserver/uploads/images/2026/11/30/thumbs/600x600/3595851.jpg"
+  },
+  {
+   "id": "b969b4207378",
+   "title": "Education ministry launches drive to develop school sports",
+   "url": "https://www.omanobserver.om/article/1200471/oman/education-ministry-launches-drive-to-develop-school-sports",
+   "source": "Oman Observer",
+   "lang": "en",
+   "published": "2026-11-30",
+   "summary": "MUSCAT: THE Ministry of Education has launched a seven-day national workshop to develop school sports in government schools across the Sultanate of...",
+   "event": null,
+   "image": "https://www.omanobserver.om/omanobserver/uploads/images/2026/11/30/thumbs/600x600/3595842.jpg"
+  },
+  {
+   "id": "54b8f1e87524",
+   "title": "Oman joins international forum of independent audit regulators",
+   "url": "https://www.omanobserver.om/article/1200447/business/oman-joins-international-forum-of-independent-audit-regulators",
+   "source": "Oman Observer · Business",
+   "lang": "en",
+   "published": "2026-11-30",
+   "summary": "MUSCAT: Oman’s Financial Services Authority has joined the International Forum of Independent Audit Regulators (IFIAR), giving the country access to...",
+   "event": null,
+   "image": "https://www.omanobserver.om/omanobserver/uploads/images/2026/11/30/thumbs/600x600/3595694.jpg"
+  },
+  {
+   "id": "7e4a42106072",
+   "title": "انطلاق مهرجان حمراء الدروع للإبل والموروث الشعبي.. 12 ديسمبر",
+   "url": "https://alroya.om/post/399136/%D8%A7%D9%86%D8%B7%D9%84%D8%A7%D9%82-%D9%85%D9%87%D8%B1%D8%AC%D8%A7%D9%86-%D8%AD%D9%85%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D8%AF%D8%B1%D9%88%D8%B9-%D9%84%D9%84%D8%A5%D8%A8%D9%84-%D9%88%D8%A7%D9%84%D9%85%D9%88%D8%B1%D9%88%D8%AB-%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A-12-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1",
+   "source": "الرؤية",
+   "lang": "ar",
+   "published": "2026-11-30",
+   "summary": "عبري- ناصر العبري تنطلق فعاليات مهرجان حمراء الدروع للإبل والموروث الشعبي في نسخته الثانية عشرة بنيابة حمراء الدروع بولاية عبري بمحافظة الظاهرة، 12 ديسمبر المقبل، والذي تنظمه اللجنة الرئيسية للمهرج",
+   "event": {
+    "name": "مهرجان حمراء الدروع للإبل والموروث الشعبي",
+    "start": "2026-12-12",
+    "end": "2026-12-12",
+    "venue": "",
+    "organizer": "اللجنة الرئيسية للمهرج"
+   },
+   "image": "https://alroya.om/thumb/830x506/uploads/images/2026/11/CDG8i.jpeg"
+  },
+  {
+   "id": "e0519f8e94e8",
+   "title": "ملتقى \"من الدار\" بساحة قلعة نزوى يساهم في تمكين الأسر المنتجة",
+   "url": "https://alroya.om/post/399135/%D9%85%D9%84%D8%AA%D9%82%D9%89-%D9%85%D9%86-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1-%D8%A8%D8%B3%D8%A7%D8%AD%D8%A9-%D9%82%D9%84%D8%B9%D8%A9-%D9%86%D8%B2%D9%88%D9%89-%D9%8A%D8%B3%D8%A7%D9%87%D9%85-%D9%81%D9%8A-%D8%AA%D9%85%D9%83%D9%8A%D9%86-%D8%A7%D9%84%D8%A3%D8%B3%D8%B1-%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%AC%D8%A9",
+   "source": "الرؤية",
+   "lang": "ar",
+   "published": "2026-11-30",
+   "summary": "نزوى- ناصر العبري نظمت المديرية العامة للتنمية الاجتماعية بمحافظة الداخلية ممثلة بدائرة الشراكة ومؤسسات المجتمع المدني ملتقى \"من الدار\" بساحة قلعة نزوى، وذلك في إطار جهودها الرامية إلى تمكين ودعم",
+   "event": null,
+   "image": "https://alroya.om/thumb/830x506/uploads/images/2026/11/hz9Ri.jpeg"
+  },
+  {
+   "id": "aaa3966ca38c",
+   "title": "ندوة \"خلي البداية صح\" بشمال الشرقية تعزز الوعي بالفحص الطبي قبل الزواج",
+   "url": "https://alroya.om/post/399133/%D9%86%D8%AF%D9%88%D8%A9-%D8%AE%D9%84%D9%8A-%D8%A7%D9%84%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9-%D8%B5%D8%AD-%D8%A8%D8%B4%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D8%B4%D8%B1%D9%82%D9%8A%D8%A9-%D8%AA%D8%B9%D8%B2%D8%B2-%D8%A7%D9%84%D9%88%D8%B9%D9%8A-%D8%A8%D8%A7%D9%84%D9%81%D8%AD%D8%B5-%D8%A7%D9%84%D8%B7%D8%A8%D9%8A-%D9%82%D8%A8%D9%84-%D8%A7%D9%84%D8%B2%D9%88%D8%A7%D8%AC",
+   "source": "الرؤية",
+   "lang": "ar",
+   "published": "2026-11-30",
+   "summary": "إبراء- وليد الحسني نظّمت المديرية العامة للخدمات الصحية بمحافظة شمال الشرقية، ممثلة بقسم الصحة الإنجابية بدائرة صحة المرأة والطفل، ندوة توعوية بعنوان «خلي البداية صح»، وذلك تحت رعاية سعادة الشيخ حم",
+   "event": null,
+   "image": "https://alroya.om/thumb/830x506/uploads/images/2026/11/n1R6L.jpeg"
+  },
+  {
+   "id": "3bf662272354",
+   "title": "جامعة مسقط تخرّج أكبر دفعة منذ تأسيسها بـ961 خريجا",
+   "url": "https://alroya.om/post/399107/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D9%85%D8%B3%D9%82%D8%B7-%D8%AA%D8%AE%D8%B1-%D8%AC-%D8%A3%D9%83%D8%A8%D8%B1-%D8%AF%D9%81%D8%B9%D8%A9-%D9%85%D9%86%D8%B0-%D8%AA%D8%A3%D8%B3%D9%8A%D8%B3%D9%87%D8%A7-%D8%A8%D9%80961-%D8%AE%D8%B1%D9%8A%D8%AC%D8%A7",
+   "source": "الرؤية",
+   "lang": "ar",
+   "published": "2026-11-30",
+   "summary": "مسقط- الرؤية تحتفي جامعة مسقط، اليوم الثلاثاء، بتخريج 961 خريجا وخريجة يمثلون أكبر دفعة من خريجيها منذ تأسيسها، وذلك خلال حفل التخرج السنوي السادس، الذي سيقام بمركز عُمان للمؤتمرات والمعا",
+   "event": null,
+   "image": "https://alroya.om/thumb/830x506/uploads/images/2026/11/04o51.jpeg"
+  },
+  {
+   "id": "96f209e4f12a",
+   "title": "\"ملتقى الكفاءات المهنية\" بصور يساهم في جهود ربط التدريب بسوق العمل",
+   "url": "https://alroya.om/post/399106/%D9%85%D9%84%D8%AA%D9%82%D9%89-%D8%A7%D9%84%D9%83%D9%81%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D9%87%D9%86%D9%8A%D8%A9-%D8%A8%D8%B5%D9%88%D8%B1-%D9%8A%D8%B3%D8%A7%D9%87%D9%85-%D9%81%D9%8A-%D8%AC%D9%87%D9%88%D8%AF-%D8%B1%D8%A8%D8%B7-%D8%A7%D9%84%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D8%A8%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%B9%D9%85%D9%84",
+   "source": "الرؤية",
+   "lang": "ar",
+   "published": "2026-11-30",
+   "summary": "صور- الرؤية نظمت المديرية العامة للعمل بمحافظة جنوب الشرقية وبالتعاون مع الكلية المهنية بصور، ملتقى الكفاءات المهنية، بمشاركة عدد من مؤسسات وشركات القطاع الخاص، بهدف تعزيز الشراكة بين الق",
+   "event": null,
+   "image": "https://alroya.om/thumb/830x506/uploads/images/2026/11/Bd1pn.jpeg"
+  },
+  {
+   "id": "49cbaacab4c0",
+   "title": "17 يناير.. انطلاق النسخة الأولى من مهرجان مسقط المسرحي",
+   "url": "https://alroya.om/post/399104/17-%D9%8A%D9%86%D8%A7%D9%8A%D8%B1-%D8%A7%D9%86%D8%B7%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89-%D9%85%D9%86-%D9%85%D9%87%D8%B1%D8%AC%D8%A7%D9%86-%D9%85%D8%B3%D9%82%D8%B7-%D8%A7%D9%84%D9%85%D8%B3%D8%B1%D8%AD%D9%8A",
+   "source": "الرؤية",
+   "lang": "ar",
+   "published": "2026-11-30",
+   "summary": "مسقط- الرؤية تنطلق فعاليات مهرجان مسقط المسرحي في نسخته الأولى خلال الفترة من 17 إلى 24 يناير 2027، بمشاركة 10 عروض مسرحية تمثل عددا من الفرق المسرحية العُمانية. وكشفت الجمعي",
+   "event": {
+    "name": "مهرجان مسقط المسرحي",
+    "start": "2027-01-17",
+    "end": "2027-01-24",
+    "venue": "",
+    "organizer": ""
+   },
+   "image": "https://alroya.om/thumb/830x506/uploads/images/2026/11/Lkf5F.jpeg"
+  },
+  {
+   "id": "c1cb16bae41a",
+   "title": "كلية الزهراء للبنات تستضيف ورشة متطلبات حول متطلبات إدراج المؤهلات ضمن \"الإطار الوطني\"",
+   "url": "https://alroya.om/post/399098/%D9%83%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%B2%D9%87%D8%B1%D8%A7%D8%A1-%D9%84%D9%84%D8%A8%D9%86%D8%A7%D8%AA-%D8%AA%D8%B3%D8%AA%D8%B6%D9%8A%D9%81-%D9%88%D8%B1%D8%B4%D8%A9-%D9%85%D8%AA%D8%B7%D9%84%D8%A8%D8%A7%D8%AA-%D8%AD%D9%88%D9%84-%D9%85%D8%AA%D8%B7%D9%84%D8%A8%D8%A7%D8%AA-%D8%A5%D8%AF%D8%B1%D8%A7%D8%AC-%D8%A7%D9%84%D9%85%D8%A4%D9%87%D9%84%D8%A7%D8%AA-%D8%B6%D9%85%D9%86-%D8%A7%D9%84%D8%A5%D8%B7%D8%A7%D8%B1-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A",
+   "source": "الرؤية",
+   "lang": "ar",
+   "published": "2026-11-30",
+   "summary": "مسقط- الرؤية استضافت كلية الزهراء للبنات فريقاً من المديرية العامة للإطار الوطني للمؤهلات بالهيئة العُمانية لضمان جودة التعليم، وذلك في إطار جهود الهيئة الرامية إلى تعزيز الوعي المؤسسي وب",
+   "event": null,
+   "image": "https://alroya.om/thumb/830x506/uploads/images/2026/11/LsLGt.jpeg"
+  },
+  {
+   "id": "e2df6522d7db",
+   "title": "انطلاق ندوة \"بوشر قصة الإنسان والمكان\".. الربعاء",
+   "url": "https://alroya.om/post/399095/%D8%A7%D9%86%D8%B7%D9%84%D8%A7%D9%82-%D9%86%D8%AF%D9%88%D8%A9-%D8%A8%D9%88%D8%B4%D8%B1-%D9%82%D8%B5%D8%A9-%D8%A7%D9%84%D8%A5%D9%86%D8%B3%D8%A7%D9%86-%D9%88%D8%A7%D9%84%D9%85%D9%83%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%D8%A7%D8%A1",
+   "source": "الرؤية",
+   "lang": "ar",
+   "published": "2026-11-30",
+   "summary": "مسقط- الرؤية تنطلق، غدا الأربعاء بفندق جراند حياة مسقط، ندوة \"بوشر قصة الإنسان والمكان\"، تحت رعاية معالي الشيخ عبدالملك بن عبدالله الخليلي رئيس مجلس الدولة، والتي تتضمن أوراق عمل حول ولاي",
+   "event": null,
+   "image": "https://alroya.om/thumb/830x506/uploads///images/2024/11/3DRQO.jpeg"
   },
   {
    "id": "5c45cd3e6096",
@@ -87,152 +554,6 @@
    "image": "https://alroya.om/thumb/830x506/uploads/images/2026/11/3j7j9.jpeg"
   },
   {
-   "id": "56189730ab09",
-   "title": "ندوة بشناص تناقش تعزيز الهوية والمواطنة في المجتمع",
-   "url": "https://www.omandaily.om/article/1216006",
-   "source": "جريدة عُمان",
-   "lang": "ar",
-   "published": "2026-11-30",
-   "summary": "العُمانية: نظّم مكتب والي شناص، بالتعاون مع جامعة التقنية والعلوم التطبيقية بشناص، اليوم ندوة الهوية والمواطنة لتعزيز قيم الانتماء الوطني والهوية العُمانية لدى المجتمع، بمشاركة عددٍ من الباحثين...",
-   "event": null,
-   "image": "https://www.omandaily.om/omandaily/uploads/images/2026/11/30/thumbs/400x400/3595469.jpg"
-  },
-  {
-   "id": "dbfec40f01c5",
-   "title": "حلقة عمل بصلالة تستعرض التشريعات المنظمة لقطاع الإسكان والتخطيط العمراني",
-   "url": "https://www.omandaily.om/article/1216003",
-   "source": "جريدة عُمان",
-   "lang": "ar",
-   "published": "2026-11-30",
-   "summary": "استعرضت حلقة عمل تعريفية متخصصة نفذتها أمانة السجل العقاري بوزارة الإسكان والتخطيط العمراني اليوم بمجمع السلطان قابوس الشبابي للثقافة والترفيه بصلالة، القوانين والتشريعات المنظمة لقطاع الإسكان...",
-   "event": null,
-   "image": "https://www.omandaily.om/omandaily/uploads/images/2026/11/30/thumbs/400x400/3595430.jpg"
-  },
-  {
-   "id": "7b4bac626138",
-   "title": "«إدارة البيئة» بشمال الباطنة تحتفي برواد البيئة وصنّاع الأثر وتكرّم الجهات الفائزة",
-   "url": "https://www.omandaily.om/article/1216000",
-   "source": "جريدة عُمان",
-   "lang": "ar",
-   "published": "2026-11-30",
-   "summary": "احتفت إدارة البيئة بمحافظة شمال الباطنة برواد العمل البيئي وصنّاع الأثر، وكرّمت الجهات الحكومية الفائزة في مشروعاتها ومبادراتها البيئية لعام 2026، وذلك خلال ملتقى «رواد البيئة وصنّاع الأثر 2026»...",
-   "event": null,
-   "image": "https://www.omandaily.om/omandaily/uploads/images/2026/11/30/thumbs/400x400/3595411.jpg"
-  },
-  {
-   "id": "29982a399f7b",
-   "title": "45 دولة و9 منظمات تشارك في الكونجرس الطبي للمستشفى السلطاني",
-   "url": "https://www.omandaily.om/article/1215991",
-   "source": "جريدة عُمان",
-   "lang": "ar",
-   "published": "2026-11-30",
-   "summary": "\"تصوير: فيصل البلوشي\" تستضيف سلطنة عُمان خلال الفترة من 13 إلى 17 ديسمبر الجاري أعمال الكونجرس الدولي للمستشفى السلطاني 2026، بمركز عُمان للمؤتمرات والمعارض، بحضور 4500 مشارك من 45 دولة، و 800 متحدث، بينهم...",
-   "event": {
-    "name": "معرض طبي مصاحب يمتد على مساحة 3500",
-    "start": "2026-12-13",
-    "end": "2026-12-17",
-    "venue": "Oman Convention & Exhibition Centre",
-    "organizer": "الكونجرس امتدادًا لمسيرة المستشفى السلطاني في مجالات الرعاية"
-   },
-   "image": "https://www.omandaily.om/omandaily/uploads/images/2026/11/30/thumbs/400x400/3595372.jpg"
-  },
-  {
-   "id": "5daba364256f",
-   "title": "الأربعاء .. بدء فعاليات ندوة \"بوشر: قصة الإنسان والمكان\"",
-   "url": "https://www.omandaily.om/article/1215989",
-   "source": "جريدة عُمان",
-   "lang": "ar",
-   "published": "2026-11-30",
-   "summary": "ينظم مركز بوشر الثقافي بالتعاون مع مكتب والي بوشر الأربعاء المقبل الندوة العلمية \"بوشر: قصة الإنسان والمكان\" بفندق جراند حياة مسقط، تحت رعاية معالي الشيخ عبدالملك بن عبدالله الخليلي رئيس مجلس...",
-   "event": null,
-   "image": "https://www.omandaily.om/omandaily/uploads/images/2026/11/30/thumbs/400x400/3595328.jpg"
-  },
-  {
-   "id": "c36c4755aa9f",
-   "title": "30 أسرة منتجة تعرض مشاريعها في ملتقى «من الدار» بقلعة نزوى",
-   "url": "https://www.omandaily.om/article/1215978",
-   "source": "جريدة عُمان",
-   "lang": "ar",
-   "published": "2026-11-30",
-   "summary": "تشارك 30 أسرةً منتجةً من محافظة الداخلية في ملتقى الأسر المنتجة «من الدار»، الذي تنظّمه المديرية العامة للتنمية الاجتماعية بمحافظة الداخلية، ممثلةً بدائرة الشراكة ومؤسسات المجتمع المدني، في إطار...",
-   "event": null,
-   "image": "https://www.omandaily.om/omandaily/uploads/images/2026/11/30/thumbs/400x400/3595283.jpg"
-  },
-  {
-   "id": "32082483767f",
-   "title": "\"التعليم\" تنظم ورشة وطنية لتطوير منظومة الرياضة المدرسية بالمدارس الحكومية",
-   "url": "https://www.omandaily.om/article/1215973",
-   "source": "جريدة عُمان",
-   "lang": "ar",
-   "published": "2026-11-30",
-   "summary": "تصوير: إبراهيم القاسمي تهدف الورشة الوطنية لتطوير الرياضة المدرسية في المدارس الحكومية بسلطنة عُمان التي يحتضنها فندق معاني بولاية السيب في الفترة من 29 نوفمبر لغاية 3 ديسمبر الجاري إلى تعزيز...",
-   "event": {
-    "name": "\"التعليم\" تنظم ورشة وطنية لتطوير منظومة الرياضة المدرسية بالمدارس الحكومية",
-    "start": "2026-11-29",
-    "end": "2026-11-29",
-    "venue": "",
-    "organizer": "وزارة التعليم وبشراكة وطنية مع وحدة متابعة تنفيذ رؤية عُمان"
-   },
-   "image": "https://www.omandaily.om/omandaily/uploads/images/2026/11/30/thumbs/400x400/3595266.jpg",
-   "also": [
-    {
-     "source": "جريدة عُمان",
-     "url": "https://www.omandaily.om/article/1215946",
-     "title": "وزارة التعليم تنظم حلقة عمل لتطوير الرياضة المدرسية"
-    }
-   ]
-  },
-  {
-   "id": "cfdf2516e054",
-   "title": "ندوة بشمال الشرقية تستعرض أهمية الفحص الطبي قبل الزواج",
-   "url": "https://www.omandaily.om/article/1215961",
-   "source": "جريدة عُمان",
-   "lang": "ar",
-   "published": "2026-11-30",
-   "summary": "العُمانية: نظّمت المديرية العامة للخدمات الصحية بمحافظة شمال الشرقية، اليوم، الندوة المجتمعية للفحص الطبي قبل الزواج بعنوان \"خلي البداية صح\" بمشاركة عدد من المختصين والخبراء وممثلي الجهات...",
-   "event": null,
-   "image": "https://www.omandaily.om/omandaily/uploads/images/2026/11/30/thumbs/400x400/3595143.jpg"
-  },
-  {
-   "id": "3ed42c5cf8fb",
-   "title": "سلطنة عمان تنضمّ إلى المنتدى الدولي لمنظمي مهنة التدقيق المستقلين",
-   "url": "https://www.omandaily.om/article/1215957",
-   "source": "جريدة عُمان",
-   "lang": "ar",
-   "published": "2026-11-30",
-   "summary": "العُمانية: انضمت سلطنة عُمان ممثلةً بهيئة الخدمات المالية إلى عضوية المنتدى الدولي لمنظمي مهنة التدقيق المستقلين، في خطوة تعزز حضورها في المحافل الرقابية الدولية، وتدعم جهود الهيئة الرامية إلى...",
-   "event": null,
-   "image": "https://www.omandaily.om/omandaily/uploads/images/2026/11/30/thumbs/400x400/3595077.jpg"
-  },
-  {
-   "id": "8259e2ff75f5",
-   "title": "مشاركة عُمانية في المهرجان الدولي للمنمنمات وفنون الزخرفة بالجزائر",
-   "url": "https://www.omandaily.om/article/1215949",
-   "source": "جريدة عُمان",
-   "lang": "ar",
-   "published": "2026-11-30",
-   "summary": "العُمانية: تشارك الفنانة العُمانية أنوار بنت خليفة الحسني في فعاليات الدورة السادسة عشرة من المهرجان الثقافي الدولي للمنمنمات وفنون الزخرفة، التي تبدأ اليوم في قصر الثقافة عبد الكريم دالي بولاية...",
-   "event": {
-    "name": "مهرجان الدولي للمنمنمات وفنون الزخرفة بالجزائر",
-    "start": "2026-12-03",
-    "end": "2026-12-03",
-    "venue": "",
-    "organizer": "ورشات متخصّصة في تقنيات التذهيب وتحضير الأصباغ الطبيعية والز"
-   },
-   "image": "https://www.omandaily.om/omandaily/uploads/images/2026/11/30/thumbs/400x400/3594902.jpg"
-  },
-  {
-   "id": "04a97e50b5eb",
-   "title": "وزارة الثقافة والرياضة والشباب تثري المكتبة العمانية بإصدارات علمية ومعرفية جديدة",
-   "url": "https://www.omandaily.om/article/1215947",
-   "source": "جريدة عُمان",
-   "lang": "ar",
-   "published": "2026-11-30",
-   "summary": "العُمانية: صدرت عن وزارة الثقافة والرياضة والشباب ممثلةً في المنتدى الأدبي، كتب جديدة في مجالات متنوعة من بينها التاريخ المروي والتراث الثقافي والفنون والرياضة والدراسات اللغوية في إطار جهودها...",
-   "event": null,
-   "image": "https://www.omandaily.om/omandaily/uploads/images/2026/11/30/thumbs/400x400/3594878.jpg"
-  },
-  {
    "id": "4126607c20d4",
    "title": "Conference of audiovisuals from December 7 to 9",
    "url": "https://www.omanobserver.om/article/1200413/oman/conference-of-audiovisuals-from-december-7-to-9",
@@ -248,186 +569,6 @@
     "organizer": ""
    },
    "image": "https://www.omanobserver.om/omanobserver/uploads/images/2026/11/29/thumbs/600x600/3594779.jpg"
-  },
-  {
-   "id": "4832c1d51324",
-   "title": "غدًا.. افتتاح معرض \"عُمان أجروفود\" بمشاركة مؤسسات محلية وعالمية",
-   "url": "https://alroya.om/post/399039/%D8%BA%D8%AF-%D8%A7-%D8%A7%D9%81%D8%AA%D8%AA%D8%A7%D8%AD-%D9%85%D8%B9%D8%B1%D8%B6-%D8%B9-%D9%85%D8%A7%D9%86-%D8%A3%D8%AC%D8%B1%D9%88%D9%81%D9%88%D8%AF-%D8%A8%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9-%D9%85%D8%A4%D8%B3%D8%B3%D8%A7%D8%AA-%D9%85%D8%AD%D9%84%D9%8A%D8%A9-%D9%88%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9",
-   "source": "الرؤية",
-   "lang": "ar",
-   "published": "2026-11-29",
-   "summary": "مسقط- الرؤية يبدأ، غدا الثلاثاء بمركز عُمان للمؤتمرات والمعارض، فعاليات معرض عُمان للزراعة والثروة السمكية والغذاء \"عُمان أجروفود 2026\"، والذي تُنظِّمه وزارة الثروة الزراعي",
-   "event": {
-    "name": "معرض عُمان أجروفود",
-    "start": "2026-11-30",
-    "end": "2026-11-30",
-    "venue": "Oman Convention & Exhibition Centre",
-    "organizer": ""
-   },
-   "image": "https://alroya.om/thumb/830x506/uploads/images/2026/11/nqcD1.jpeg"
-  },
-  {
-   "id": "0c6425f4f659",
-   "title": "\"الخدمات المالية\" تنظم في المغرب الندوة الإقليمية لتعزيز مرونة الإشراف على أسواق التأمين.. الثلاثاء",
-   "url": "https://alroya.om/post/399038/%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D8%AA%D9%86%D8%B8%D9%85-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D8%A7%D9%84%D9%86%D8%AF%D9%88%D8%A9-%D8%A7%D9%84%D8%A5%D9%82%D9%84%D9%8A%D9%85%D9%8A%D8%A9-%D9%84%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D9%85%D8%B1%D9%88%D9%86%D8%A9-%D8%A7%D9%84%D8%A5%D8%B4%D8%B1%D8%A7%D9%81-%D8%B9%D9%84%D9%89-%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D8%A7%D9%84%D8%AA%D8%A3%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%D8%A7%D8%A1",
-   "source": "الرؤية",
-   "lang": "ar",
-   "published": "2026-11-29",
-   "summary": "مسقط- الرؤية تنظم هيئة الخدمات المالية، وبالتعاون مع هيئة مراقبة التأمينات والاحتياط الاجتماعي في المملكة المغربية الشقيقة، النسخة الرابعة من الندوة الإقليمية المشتركة تحت عنوان: تعز",
-   "event": {
-    "name": "ندوة الإقليمية لتعزيز مرونة الإشراف على أسواق",
-    "start": "2026-12-01",
-    "end": "2026-12-01",
-    "venue": "",
-    "organizer": ""
-   },
-   "image": "https://alroya.om/thumb/830x506/uploads//images/2026/08/zFkRh.jpeg"
-  },
-  {
-   "id": "61e06a411ba0",
-   "title": "ورشة تدريبية لإعداد فريق دراسة أوضاع صفوف التهيئة بالمدارس",
-   "url": "https://alroya.om/post/399015/%D9%88%D8%B1%D8%B4%D8%A9-%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8%D9%8A%D8%A9-%D9%84%D8%A5%D8%B9%D8%AF%D8%A7%D8%AF-%D9%81%D8%B1%D9%8A%D9%82-%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D8%A3%D9%88%D8%B6%D8%A7%D8%B9-%D8%B5%D9%81%D9%88%D9%81-%D8%A7%D9%84%D8%AA%D9%87%D9%8A%D8%A6%D8%A9-%D8%A8%D8%A7%D9%84%D9%85%D8%AF%D8%A7%D8%B1%D8%B3",
-   "source": "الرؤية",
-   "lang": "ar",
-   "published": "2026-11-29",
-   "summary": "مسقط- الرؤية نظمت وزارة التعليم، ممثلةً بدائرة التعليم المبكر، وبالتعاون مع منظمة الأمم المتحدة للطفولة (اليونيسف)، ورشة تدريبية لفريق دراسة أوضاع صفوف التهيئة بمدارس التعليم ال",
-   "event": null,
-   "image": "https://alroya.om/thumb/830x506/uploads/images/2026/11/RnhKG.jpeg"
-  },
-  {
-   "id": "8a3bad06cfe6",
-   "title": "وزير الصحة يرعى افتتاح النسخة السابعة من \"المهرجان السنوي لذوي الإعاقة\".. الإثنين",
-   "url": "https://alroya.om/post/399014/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D9%8A%D8%B1%D8%B9%D9%89-%D8%A7%D9%81%D8%AA%D8%AA%D8%A7%D8%AD-%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9-%D8%A7%D9%84%D8%B3%D8%A7%D8%A8%D8%B9%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D9%87%D8%B1%D8%AC%D8%A7%D9%86-%D8%A7%D9%84%D8%B3%D9%86%D9%88%D9%8A-%D9%84%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D8%A7%D9%84%D8%A5%D8%AB%D9%86%D9%8A%D9%86",
-   "source": "الرؤية",
-   "lang": "ar",
-   "published": "2026-11-29",
-   "summary": "مسقط- الرؤية تنطلق، اليوم الإثنين، فعاليات النسخة السابعة من مهرجان ذوي الإعاقة السنوي، الذي تنظمه وزارة الثقافة والرياضة والشباب بمجمع السلطان قابوس الرياضي ببوشر، على أن يُقام",
-   "event": {
-    "name": "المهرجان السنوي لذوي الإعاقة",
-    "start": "2026-11-30",
-    "end": "2026-11-30",
-    "venue": "",
-    "organizer": "وزارة الثقافة والرياضة والشباب بمجمع السلطان قابوس الرياضي ب"
-   },
-   "image": "https://alroya.om/thumb/830x506/uploads/images/2026/11/idxq2.jpeg",
-   "also": [
-    {
-     "source": "الرؤية",
-     "url": "https://alroya.om/post/398939/%D8%A7%D9%84%D8%A7%D8%AB%D9%86%D9%8A%D9%86-%D8%A7%D9%81%D8%AA%D8%AA%D8%A7%D8%AD-%D9%81%D8%B9%D8%A7%D9%84%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D9%87%D8%B1%D8%AC%D8%A7%D9%86-%D8%A7%D9%84%D8%B3%D9%86%D9%88%D9%8A-%D8%A7%D9%84%D8%B3%D8%A7%D8%A8%D8%B9-%D9%84%D9%80-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9",
-     "title": "الاثنين.. افتتاح فعاليات المهرجان السنوي السابع لـ\"ذوي الإعاقة\""
-    }
-   ]
-  },
-  {
-   "id": "86ad6fc9c2f2",
-   "title": "غدا.. ندوة \"العوابي عبر التاريخ\" تستعرض الإرث الحضاري للولاية",
-   "url": "https://alroya.om/post/399011/%D8%BA%D8%AF%D8%A7-%D9%86%D8%AF%D9%88%D8%A9-%D8%A7%D9%84%D8%B9%D9%88%D8%A7%D8%A8%D9%8A-%D8%B9%D8%A8%D8%B1-%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-%D8%AA%D8%B3%D8%AA%D8%B9%D8%B1%D8%B6-%D8%A7%D9%84%D8%A5%D8%B1%D8%AB-%D8%A7%D9%84%D8%AD%D8%B6%D8%A7%D8%B1%D9%8A-%D9%84%D9%84%D9%88%D9%84%D8%A7%D9%8A%D8%A9",
-   "source": "الرؤية",
-   "lang": "ar",
-   "published": "2026-11-29",
-   "summary": "العوابي- خالد بن سالم السيابي تنطلق، غدا الثلاثاء، الندوة العلمية «العوابي عبر التاريخ»، بقاعة مكتب والي العوابي بمحافظة جنوب الباطنة، تحت رعاية سعادة المهندس مسعود بن سعيد بن هاشم الهاش",
-   "event": {
-    "name": "ندوة العوابي عبر التاريخ",
-    "start": "2026-11-30",
-    "end": "2026-11-30",
-    "venue": "",
-    "organizer": ""
-   },
-   "image": "https://alroya.om/thumb/830x506/uploads/images/2026/11/qKESX.jpeg"
-  },
-  {
-   "id": "456d6a1da710",
-   "title": "\"المدينة تكافل\" تحصد جائزة \"الريادة الإقليمية في التأمين التكافلي\"",
-   "url": "https://alroya.om/post/399009/%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%AA%D9%83%D8%A7%D9%81%D9%84-%D8%AA%D8%AD%D8%B5%D8%AF-%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D8%A5%D9%82%D9%84%D9%8A%D9%85%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%AA%D8%A3%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D8%AA%D9%83%D8%A7%D9%81%D9%84%D9%8A",
-   "source": "الرؤية",
-   "lang": "ar",
-   "published": "2026-11-29",
-   "summary": "مسقط- الرؤية حصدت شركة المدينة للتأمين \"المدينة تكافل\" جائزة \"الريادة الإقليمية في التأمين التكافلي\" ضمن جوائز OER للتميز المؤسسي 2026، والتي أُقيمت في 18 نوفمبر 2026 بفندق شيرا",
-   "event": null,
-   "image": "https://alroya.om/thumb/830x506/uploads/images/2026/11/WyBpZ.png"
-  },
-  {
-   "id": "96e5202c8121",
-   "title": "فوز \"ليڤا\" بجائزة \"الأفضل أداء\" ضمن فئة الشركات الكبيرة",
-   "url": "https://alroya.om/post/399004/%D9%81%D9%88%D8%B2-%D9%84%D9%8A%DA%A4%D8%A7-%D8%A8%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9-%D8%A7%D9%84%D8%A3%D9%81%D8%B6%D9%84-%D8%A3%D8%AF%D8%A7%D8%A1-%D8%B6%D9%85%D9%86-%D9%81%D8%A6%D8%A9-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1%D8%A9",
-   "source": "الرؤية",
-   "lang": "ar",
-   "published": "2026-11-29",
-   "summary": "مسقط- الرؤية ‏حلت مجموعة \"ليڤا\"- إحدى شركات التأمين الرائدة في دول مجلس التعاون الخليجي- ضمن الشركات الأفضل أداءً في فئة الشركات الكبيرة في جوائز OER للتميّز المؤسسي 2026. وتسلّمت نضال آل",
-   "event": null,
-   "image": "https://alroya.om/thumb/830x506/uploads/images/2026/11/nsozH.png"
-  },
-  {
-   "id": "455b247cea02",
-   "title": "Indian Science Forum names Sastra Pratibhas 2026",
-   "url": "https://www.omanobserver.om/article/1200320/oman/community/indian-science-forum-names-sastra-pratibhas-2026",
-   "source": "Oman Observer",
-   "lang": "en",
-   "published": "2026-11-28",
-   "summary": "Muscat: The Indian Science Forum (ISF) has announced seven students from five Indian schools in Oman as Sastra Pratibhas 2026. Students in the grade 5...",
-   "event": null,
-   "image": "https://www.omanobserver.om/omanobserver/uploads/images/2026/11/28/thumbs/600x600/3592969.jpg"
-  },
-  {
-   "id": "3c86a2160bc9",
-   "title": "إعلامي صيني لـ\"الرؤية\": الدبلوماسية العُمانية تحظى باحترام دولي.. والحوار بين القوى الكبرى ضرورة استراتيجية",
-   "url": "https://alroya.om/post/398977/%D8%A5%D8%B9%D9%84%D8%A7%D9%85%D9%8A-%D8%B5%D9%8A%D9%86%D9%8A-%D9%84%D9%80-%D8%A7%D9%84%D8%B1%D8%A4%D9%8A%D8%A9-%D8%A7%D9%84%D8%AF%D8%A8%D9%84%D9%88%D9%85%D8%A7%D8%B3%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9-%D9%85%D8%A7%D9%86%D9%8A%D8%A9-%D8%AA%D8%AD%D8%B8%D9%89-%D8%A8%D8%A7%D8%AD%D8%AA%D8%B1%D8%A7%D9%85-%D8%AF%D9%88%D9%84%D9%8A-%D9%88%D8%A7%D9%84%D8%AD%D9%88%D8%A7%D8%B1-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D9%82%D9%88%D9%89-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D8%B6%D8%B1%D9%88%D8%B1%D8%A9-%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%D9%8A%D8%AC%D9%8A%D8%A9",
-   "source": "الرؤية",
-   "lang": "ar",
-   "published": "2026-11-28",
-   "summary": "شنتشن (الصين)- الطليعة الشحرية في مدينة شنتشن الصينية، بينما كانت الأنظار تتجه إلى مستقبل الاقتصاد العالمي من خلال اجتماعات منتدى التعاون الاقتصادي لآسيا والمحيط الهادئ \"أبيك 2026\"،",
-   "event": null,
-   "image": "https://alroya.om/thumb/830x506/uploads/images/2026/11/PjMYm.jpeg"
-  },
-  {
-   "id": "82e4b912d13e",
-   "title": "فتح الباب أمام أبناء الداخلية وشمال الباطنة للتسجيل والمشاركة في \"معًا نتقدم\"",
-   "url": "https://alroya.om/post/398975/%D9%81%D8%AA%D8%AD-%D8%A7%D9%84%D8%A8%D8%A7%D8%A8-%D8%A3%D9%85%D8%A7%D9%85-%D8%A3%D8%A8%D9%86%D8%A7%D8%A1-%D8%A7%D9%84%D8%AF%D8%A7%D8%AE%D9%84%D9%8A%D8%A9-%D9%88%D8%B4%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D8%A8%D8%A7%D8%B7%D9%86%D8%A9-%D9%84%D9%84%D8%AA%D8%B3%D8%AC%D9%8A%D9%84-%D9%88%D8%A7%D9%84%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9-%D9%81%D9%8A-%D9%85%D8%B9-%D8%A7-%D9%86%D8%AA%D9%82%D8%AF%D9%85",
-   "source": "الرؤية",
-   "lang": "ar",
-   "published": "2026-11-28",
-   "summary": "مسقط- العُمانية بدأت اليوم مرحلة التسجيل للمشاركة في ملتقى \"معًا نتقدم\" للراغبين من محافظتي الداخلية وشمال الباطنة، الذي تنظمه سنويًّا الأمانة العامة لمجلس الوزراء، والذي سيُقام العام المقبل 2027",
-   "event": null,
-   "image": "https://alroya.om/thumb/830x506/uploads/images/2025/12/qsJrS.png"
-  },
-  {
-   "id": "3fe03b376de7",
-   "title": "الإثنين.. تتويج الفائزين بجوائز الريادة والإجادة في قطاع سوق المال العُماني",
-   "url": "https://alroya.om/post/398969/%D8%A7%D9%84%D8%A5%D8%AB%D9%86%D9%8A%D9%86-%D8%AA%D8%AA%D9%88%D9%8A%D8%AC-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%B2%D9%8A%D9%86-%D8%A8%D8%AC%D9%88%D8%A7%D8%A6%D8%B2-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%AF%D8%A9-%D9%88%D8%A7%D9%84%D8%A5%D8%AC%D8%A7%D8%AF%D8%A9-%D9%81%D9%8A-%D9%82%D8%B7%D8%A7%D8%B9-%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D8%B9-%D9%85%D8%A7%D9%86%D9%8A",
-   "source": "الرؤية",
-   "lang": "ar",
-   "published": "2026-11-28",
-   "summary": "مسقط- الرؤية يرعى معالي ناصر بن خميس الجشمي رئيس جهاز الضرائب، غدًا الاثنين، ملتقى وجوائز الريادة والإجادة في قطاع سوق المال العُماني 2026، الذي تنظمه الجمعية العُمانية للأوراق المالية، في فندق كمب",
-   "event": null,
-   "image": "https://alroya.om/thumb/830x506/uploads/images/2023/05/wdW1n.jpeg"
-  },
-  {
-   "id": "dff661d1ac3f",
-   "title": "العلوم الصحية تعزز حضورها الدولي وتبحث فرص التعاون الأكاديمي عبر قمة «كيو إس 2026»",
-   "url": "https://alroya.om/post/398930/%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%A9-%D8%AA%D8%B9%D8%B2%D8%B2-%D8%AD%D8%B6%D9%88%D8%B1%D9%87%D8%A7-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A-%D9%88%D8%AA%D8%A8%D8%AD%D8%AB-%D9%81%D8%B1%D8%B5-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A-%D8%B9%D8%A8%D8%B1-%D9%82%D9%85%D8%A9-%D9%83%D9%8A%D9%88-%D8%A5%D8%B3-2026",
-   "source": "الرؤية",
-   "lang": "ar",
-   "published": "2026-11-28",
-   "summary": "الرؤية - إبراهيم الهادي بحثت كلية عُمان للعلوم الصحية فرص توسيع تعاونها الأكاديمي مع مؤسسات التعليم العالي الدولية، والاستفادة من الخبرات العالمية في مجالات التصنيف الجامعي وضمان الجودة،",
-   "event": null,
-   "image": "https://alroya.om/thumb/830x506/uploads/images/2026/11/chMDc.jpeg"
-  },
-  {
-   "id": "b815ea0f0031",
-   "title": "Marafi 2 builds cultural bridge between Oman and the UK",
-   "url": "https://www.omanobserver.om/article/1200280/oman/marafi-2-builds-cultural-bridge-between-oman-and-the-uk",
-   "source": "Oman Observer",
-   "lang": "en",
-   "published": "2026-11-26",
-   "summary": "MANCHESTER: The Omani visual arts exhibition \"Marafi 2\" opened in the United Kingdom’s (UK) capital, London. The opening ceremony was held under the...",
-   "event": {
-    "name": "Marafi 2 builds cultural bridge between Oman and the UK",
-    "start": "2027-03-02",
-    "end": "2027-03-02",
-    "venue": "",
-    "organizer": ""
-   },
-   "image": "https://www.omanobserver.om/omanobserver/uploads/images/2026/11/26/thumbs/600x600/3592380.jpg"
   },
   {
    "id": "cca0295eda9b",
@@ -447,23 +588,6 @@
    "image": "https://www.omanobserver.om/omanobserver/uploads/images/2026/11/25/thumbs/600x600/3591594.jpg"
   },
   {
-   "id": "0eb4e3fcd3f3",
-   "title": "Omani firms sign $11m worth pacts at Africa Tech Festival",
-   "url": "https://www.omanobserver.om/article/1200178/business/economy/omani-firms-sign-11m-worth-pacts-at-africa-tech-festival",
-   "source": "Oman Observer · Business",
-   "lang": "en",
-   "published": "2026-11-24",
-   "summary": "CAPE TOWN, NOV 24 Omani technology companies have signed three cooperation agreements worth a total of approximately $11 million at the 29th Africa...",
-   "event": {
-    "name": "29th Africa Tech Festival",
-    "start": "2026-11-24",
-    "end": "2026-11-24",
-    "venue": "",
-    "organizer": ""
-   },
-   "image": "https://www.omanobserver.om/omanobserver/uploads/images/2026/11/24/thumbs/600x600/3590825.jpg"
-  },
-  {
    "id": "1f82e6fd98d7",
    "title": "Ruwi’s Stories Through a Lens",
    "url": "https://www.omanobserver.om/article/1200197/features/arts/ruwis-stories-through-a-lens",
@@ -479,23 +603,6 @@
     "organizer": ""
    },
    "image": "https://www.omanobserver.om/omanobserver/uploads/images/2026/11/24/thumbs/600x600/3591054.jpg"
-  },
-  {
-   "id": "6a059b37485b",
-   "title": "Governments back global agenda for sustainable air transport industry",
-   "url": "https://www.omanobserver.om/article/1200093/business/aviation/governments-back-global-agenda-for-sustainable-air-transport-industry",
-   "source": "Oman Observer · Business",
-   "lang": "en",
-   "published": "2026-11-23",
-   "summary": "The International Air Transport Association (IATA) welcomed the conclusion of the 7th International Civil Aviation Organization (ICAO) Worldwide Air...",
-   "event": {
-    "name": "Worldwide Air Transport Conference",
-    "start": "2026-11-16",
-    "end": "2026-11-20",
-    "venue": "",
-    "organizer": ""
-   },
-   "image": "https://www.omanobserver.om/omanobserver/uploads/images/2026/11/23/thumbs/600x600/3588575.jpg"
   },
   {
    "id": "5c062d4ad0fc",
@@ -524,17 +631,6 @@
     "organizer": ""
    },
    "image": "https://www.omanobserver.om/omanobserver/uploads/images/2026/11/18/thumbs/600x600/3583903.jpg"
-  },
-  {
-   "id": "9601096bbf95",
-   "title": "Kids' Choice Awards honor Chris Pratt, BTS",
-   "url": "https://www.omanobserver.om/article/1199714/features/filmstv/kids-choice-awards-honor-chris-pratt-bts",
-   "source": "Oman Observer · Lifestyle",
-   "lang": "en",
-   "published": "2026-11-15",
-   "summary": "The Nickelodeon Kids' Choice Awards on Saturday honored Chris Pratt ​with the \"King of Comedy\" ​title, while South Korean boy band BTS took...",
-   "event": null,
-   "image": "https://www.omanobserver.om/omanobserver/uploads/images/2026/11/15/thumbs/600x600/3579527.jpg"
   }
  ]
 }
