@@ -336,7 +336,10 @@ def fix_end_year(event, max_days):
 
 _GENERIC = {"concert", "live", "show", "night", "nights", "festival", "season", "race", "tour", "presents", "event",
             "with", "ft", "feat", "day", "days", "edition", "championship", "round", "cup", "open", "series",
-            "theatre", "theater", "experience", "adventure", "party", "music", "gala", "evening"}
+            "theatre", "theater", "experience", "adventure", "party", "music", "gala", "evening",
+            # the same occasion at different places is different events: New Year's Eve at two hotels
+            "year", "years", "eve", "hotel", "hotels", "resort", "christmas", "brunch", "dinner", "celebration",
+            "celebrations", "festive", "national", "holiday"}
 
 
 def _distinct_words(title, exclude=()):

@@ -951,3 +951,8 @@ class SmartDetectors(unittest.TestCase):
         pub = D(2026, 11, 29)
         self.assertEqual(news.pick_dates("Muscat, 29 November 2026 (ONA) --- The authority will organise a conference "
                                          "from 7 to 9 December 2026.", pub, pub), (D(2026, 12, 7), D(2026, 12, 9)))
+
+    def test_new_years_eve_at_two_hotels_stay_apart(self):
+        a = ev("New Year's Eve at Kempinski Hotel Muscat", D(2026, 12, 31), city="Muscat", tier="B", source="hotels")
+        b = ev("New Year's Eve at Al Bustan Palace, a Ritz-Carlton Hotel", D(2026, 12, 31), city="Muscat", tier="B", source="hotels")
+        self.assertEqual(len(model.dedupe([a, b])), 2)
