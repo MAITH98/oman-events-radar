@@ -709,6 +709,78 @@
         "label": "وكالة الأنباء العُمانية",
         "lang": "ar",
         "url": "https://www.omannews.gov.om/rss.ona?rsslang=ar"
+      },
+      {
+        "name": "ona-muscat",
+        "label": "العُمانية · محافظة مسقط",
+        "lang": "ar",
+        "url": "https://www.omannews.gov.om/rss.ona?rsslang=ar&cat=115"
+      },
+      {
+        "name": "ona-dhofar",
+        "label": "العُمانية · محافظة ظفار",
+        "lang": "ar",
+        "url": "https://www.omannews.gov.om/rss.ona?rsslang=ar&cat=116"
+      },
+      {
+        "name": "ona-musandam",
+        "label": "العُمانية · محافظة مسندم",
+        "lang": "ar",
+        "url": "https://www.omannews.gov.om/rss.ona?rsslang=ar&cat=117"
+      },
+      {
+        "name": "ona-buraimi",
+        "label": "العُمانية · محافظة البريمي",
+        "lang": "ar",
+        "url": "https://www.omannews.gov.om/rss.ona?rsslang=ar&cat=118"
+      },
+      {
+        "name": "ona-dakhiliyah",
+        "label": "العُمانية · محافظة الداخلية",
+        "lang": "ar",
+        "url": "https://www.omannews.gov.om/rss.ona?rsslang=ar&cat=119"
+      },
+      {
+        "name": "ona-north-batinah",
+        "label": "العُمانية · محافظة شمال الباطنة",
+        "lang": "ar",
+        "url": "https://www.omannews.gov.om/rss.ona?rsslang=ar&cat=120"
+      },
+      {
+        "name": "ona-south-batinah",
+        "label": "العُمانية · محافظة جنوب الباطنة",
+        "lang": "ar",
+        "url": "https://www.omannews.gov.om/rss.ona?rsslang=ar&cat=121"
+      },
+      {
+        "name": "ona-north-sharqiyah",
+        "label": "العُمانية · محافظة شمال الشرقية",
+        "lang": "ar",
+        "url": "https://www.omannews.gov.om/rss.ona?rsslang=ar&cat=126"
+      },
+      {
+        "name": "ona-south-sharqiyah",
+        "label": "العُمانية · محافظة جنوب الشرقية",
+        "lang": "ar",
+        "url": "https://www.omannews.gov.om/rss.ona?rsslang=ar&cat=122"
+      },
+      {
+        "name": "ona-dhahirah",
+        "label": "العُمانية · محافظة الظاهرة",
+        "lang": "ar",
+        "url": "https://www.omannews.gov.om/rss.ona?rsslang=ar&cat=124"
+      },
+      {
+        "name": "ona-wusta",
+        "label": "العُمانية · محافظة الوسطى",
+        "lang": "ar",
+        "url": "https://www.omannews.gov.om/rss.ona?rsslang=ar&cat=125"
+      },
+      {
+        "name": "ona-sport",
+        "label": "العُمانية · رياضة",
+        "lang": "ar",
+        "url": "https://www.omannews.gov.om/rss.ona?rsslang=ar&cat=8"
       }
     ],
     "keywords_en": [
