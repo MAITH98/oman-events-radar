@@ -864,3 +864,14 @@ class SmartDetectors(unittest.TestCase):
         self.assertEqual(model.hijri_to_gregorian(1447, 10, 1), D(2026, 3, 20))
         # the windows move about 11 days earlier each year
         self.assertEqual(model.hijri_dates(9, 1, D(2026, 12, 1), D(2028, 12, 1)), [D(2027, 2, 8), D(2028, 1, 28)])
+
+    def test_season_festival_pair_with_different_openings(self):
+        en = ev("Sohar Festival set to open on Nov 19 with expanded attractions", D(2026, 11, 19), end=D(2027, 1, 31),
+                venue="Sohar", tier="D", source="news:observer-local")
+        ar = ev("مهرجان صحار", D(2026, 11, 15), end=D(2027, 1, 31), venue="Sohar", tier="D", source="news:alroya")
+        [one] = model.dedupe([en, ar], CFG["news"]["venue_aliases"], CFG["places"])
+        self.assertEqual((one.start, one.end, one.city), (D(2026, 11, 19), D(2027, 1, 31), "Sohar"))
+        # a two-day event a week apart is not the same thing
+        a = ev("Sohar book talk", D(2026, 12, 1), end=D(2026, 12, 2), venue="Sohar", tier="D", source="news:observer-local")
+        b = ev("أمسية في صحار", D(2026, 12, 7), end=D(2026, 12, 8), venue="Sohar", tier="D", source="news:alroya")
+        self.assertEqual(len(model.dedupe([a, b], CFG["news"]["venue_aliases"], CFG["places"])), 2)

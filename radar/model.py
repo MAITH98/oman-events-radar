@@ -452,22 +452,35 @@ def _arabic(text):
     return bool(re.search(r"[\u0600-\u06FF]", text or ""))
 
 
-def fold_news_pairs(events, places):
-    """Two news leads, one Arabic and one English, with the same dates and naming the same place outside a busy city
-    ("Symposium to explore Al Awabi's historical legacy" / "ندوة العوابي عبر التاريخ", both 1 Dec) are one event.
-    Only an unambiguous pair folds: a third lead at that place and date keeps all of them apart."""
-    groups = {}
-    for ev in events:
-        if ev.kind != "event" or not _news_only(ev):
-            continue
-        place = place_of(f"{ev.title} {ev.description}", places)
+def _pair_dates(a, b, place):
+    """Dates that make two news leads (one Arabic, one English) about the same place one event."""
+    if a.start == b.start and a.last_day == b.last_day:
         # in a busy city a same-day pair may be two events; a shared run of 5 days or more is not a coincidence
-        if place and (not place.get("busy") or (ev.last_day - ev.start).days >= 4):
-            groups.setdefault((place["name"], ev.start, ev.last_day), []).append(ev)
+        return not place.get("busy") or (a.last_day - a.start).days >= 4
+    # a season-long festival reported with different opening days ("15 November" / "19 November") but one closing day
+    return (a.last_day == b.last_day and abs((a.start - b.start).days) <= 7
+            and min((a.last_day - a.start).days, (b.last_day - b.start).days) >= 14)
+
+
+def fold_news_pairs(events, places):
+    """Two news leads, one Arabic and one English, naming the same place with matching dates
+    ("Symposium to explore Al Awabi's historical legacy" / "ندوة العوابي عبر التاريخ", both 1 Dec) are one event.
+    Only an unambiguous pair folds: a lead with two possible partners keeps all of them apart. The English title
+    and its dates lead."""
+    cands = []
+    for ev in events:
+        if ev.kind == "event" and _news_only(ev):
+            place = place_of(f"{ev.title} {ev.venue} {ev.description}", places)
+            if place:
+                cands.append((place, ev))
     gone = set()
-    for group in groups.values():
-        if len(group) == 2 and _arabic(group[0].title) != _arabic(group[1].title):
-            keep, other = sorted(group, key=lambda e: _arabic(e.title))     # the English title leads
+    for i, (place, a) in enumerate(cands):
+        if id(a) in gone:
+            continue
+        partners = [b for p, b in cands[i + 1:] if id(b) not in gone and p["name"] == place["name"]
+                    and _arabic(a.title) != _arabic(b.title) and _pair_dates(a, b, place)]
+        if len(partners) == 1:
+            keep, other = sorted([a, partners[0]], key=lambda e: _arabic(e.title))
             merge(keep, other)
             gone.add(id(other))
     return [e for e in events if id(e) not in gone]
