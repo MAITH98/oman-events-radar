@@ -499,7 +499,7 @@ def collect(fetcher, cfg, state, today):
         if remembered:
             title = title or cached.get("title", "")
             ev = cached.get("event")
-            if ev and title and not screen(title, cached.get("summary", ""), feed["lang"], ncfg) and ev["start"] >= today.isoformat():
+            if ev and title and not screen(title, cached.get("summary", ""), feed["lang"], ncfg) and ev["end"] >= today.isoformat():
                 events.append(Event(
                     title=ev["name"], start=dt.date.fromisoformat(ev["start"]), end=dt.date.fromisoformat(ev["end"]),
                     venue=ev["venue"], organizer=ev["organizer"], url=link, description=cached.get("summary", ""),
@@ -515,7 +515,7 @@ def collect(fetcher, cfg, state, today):
         }
         articles.append(art)
         ev = art["event"]
-        if ev and ev["start"] >= today.isoformat():
+        if ev and ev["end"] >= today.isoformat():
             events.append(Event(
                 title=ev["name"], start=dt.date.fromisoformat(ev["start"]), end=dt.date.fromisoformat(ev["end"]),
                 venue=ev["venue"], organizer=ev["organizer"], url=link, description=art["summary"],

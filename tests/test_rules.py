@@ -825,3 +825,21 @@ class SmartDetectors(unittest.TestCase):
         events, report = annual.check(News(), [entry], [], D(2026, 12, 1))
         # 2 Nov is the story's date (past) and 20 Dec sits next to another story: neither is taken; an alert instead
         self.assertEqual((report[0]["status"], [e.kind for e in events]), ("due – no dates found", ["expected"]))
+
+    def test_ongoing_news_event_is_kept(self):
+        from radar import news
+
+        class EmptyFeed:
+            def get(self, url):
+                return "<rss><channel></channel></rss>"
+        cfg = {"news": dict(CFG["news"], feeds=[{"name": "timesofoman", "label": "Times of Oman", "lang": "en",
+                                                 "url": "https://www.timesofoman.com/feed"}])}
+        state = {"https://timesofoman.com/article/sohar": {
+            "rules": news.RULES_VERSION, "checked": "2026-11-16", "published": "2026-11-16", "sections": [],
+            "title": "Sohar Festival set to open on Nov 19 with expanded attractions", "summary": "SOHAR: the fifth Sohar Festival",
+            "event": {"name": "Sohar Festival", "start": "2026-11-19", "end": "2027-01-31", "venue": "Sohar", "organizer": ""}}}
+        _, events, _ = news.collect(EmptyFeed(), cfg, state, D(2026, 12, 1))
+        [e] = events
+        self.assertEqual((e.start, e.end), (D(2026, 11, 19), D(2027, 1, 31)))
+        e.tier = "D"
+        self.assertFalse(model.excluded(e, RULES))          # a 73-day festival is not an always-on listing
