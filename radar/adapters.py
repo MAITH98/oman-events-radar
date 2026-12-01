@@ -185,15 +185,17 @@ def _stamp(value):
     return parse_date(value), parse_time(value)
 
 
-def calendar_links(page, source, url):
+def calendar_links(page, source, url, local_times=False):
     """"Add to calendar" buttons carry an event's own dates: Google (action=TEMPLATE, text, dates=start/end) and
-    Outlook (subject, startdt, enddt). Google's all-day end date is exclusive."""
+    Outlook (subject, startdt, enddt). Google's all-day end date is exclusive. `local_times`: the site writes Muscat
+    wall-clock times but marks them UTC ("…T160000Z" for a 4 pm start, seen on experienceoman.om)."""
+    fix = (lambda v: v.rstrip("Z")) if local_times else (lambda v: v)
     events = []
     for link in _GCAL.findall(page):
         q = _query(link)
         if q.get("action", "TEMPLATE").upper() != "TEMPLATE" or "/" not in q.get("dates", "") or not q.get("text"):
             continue
-        a, b = q["dates"].split("/", 1)
+        a, b = (fix(x) for x in q["dates"].split("/", 1))
         (start, t1), (end, t2) = _stamp(a), _stamp(b)
         if end and "T" not in b and start and end > start:
             end -= dt.timedelta(days=1)
@@ -203,7 +205,7 @@ def calendar_links(page, source, url):
                                 description=clean(q.get("details", ""), 300), source=source))
     for link in _OUTLOOK.findall(page):
         q = _query(link)
-        (start, t1), (end, t2) = _stamp(q.get("startdt", "")), _stamp(q.get("enddt", ""))
+        (start, t1), (end, t2) = _stamp(fix(q.get("startdt", ""))), _stamp(fix(q.get("enddt", "")))
         if start and q.get("subject"):
             events.append(Event(title=clean(q["subject"]), start=start, end=end if end and end != start else None,
                                 start_time=t1, end_time=t2, venue=clean(q.get("location", ""), 120), url=url,
@@ -211,10 +213,10 @@ def calendar_links(page, source, url):
     return events
 
 
-def parse_structured(page, source, url, fetcher=None):
+def parse_structured(page, source, url, fetcher=None, local_times=False):
     """Every kind of machine-readable event data on a page: schema.org Event (JSON-LD), "add to calendar" links,
     and .ics files it links to on the same site (when a fetcher is given). One event per title and start date."""
-    events = parse_jsonld(page, source, url) + calendar_links(page, source, url)
+    events = parse_jsonld(page, source, url) + calendar_links(page, source, url, local_times)
     if fetcher is not None:
         host = urllib.parse.urlsplit(url).hostname
         for link in list(dict.fromkeys(_ICS_LINK.findall(page)))[:3]:
@@ -236,10 +238,11 @@ def parse_structured(page, source, url, fetcher=None):
 
 def jsonld(fetcher, src):
     page = fetcher.get(src["url"])
-    events = parse_structured(page, src["name"], src["url"], fetcher)
+    local = src.get("local_times", False)
+    events = parse_structured(page, src["name"], src["url"], fetcher, local)
     for more in src.get("more_urls", []):           # further listing pages ("?page=2" …)
         try:
-            events += parse_structured(fetcher.get(more), src["name"], more, fetcher)
+            events += parse_structured(fetcher.get(more), src["name"], more, fetcher, local)
         except Exception as exc:  # one broken page must not stop the run
             print(f"  ! {more}: {exc}")
     pattern = src.get("link_pattern")

@@ -126,6 +126,8 @@ def run(config_path, offline=False, today=None):
             got, err = [], f"{type(exc).__name__}: {str(exc)[:120]}"
         for ev in got:
             ev.source, ev.tier = src["name"], src.get("tier", "C")
+            if src.get("in_oman"):                     # a source that lists only events in Oman (the tourism portal)
+                ev.region = "Oman"
         dated = [e for e in got if e.start]
         leads += [{"title": e.title, "url": e.url, "source": src["name"], "found": today.isoformat()}
                   for e in got if not e.start]
@@ -173,7 +175,7 @@ def run(config_path, offline=False, today=None):
         model.fix_end_year(ev, rules.get("max_duration_days"))
     collected = [e for e in collected if back <= e.last_day and e.start <= fwd and not model.excluded(e, rules)]
     for ev in collected:
-        ev.region = ev.region or model.region(ev, cfg["regions"])
+        ev.region = ev.region or model.region(ev, cfg["regions"], cfg.get("places"))
     # aggregators and ticket sellers list online and overseas events on their Muscat pages too
     # (eventbrite.co.uk webinars, Dubai concerts on muscat.platinumlist.net)
     oman_only = {s["name"] for s in sources if s.get("oman_only")}
@@ -192,8 +194,10 @@ def run(config_path, offline=False, today=None):
                             "relevance": model.score(e, rules)[1]})
     collected += model.expected_editions(history, collected, today, cfg.get("expect_horizon_days", 400))
     for occ in cfg.get("occasions", []):
-        for year in (today.year, today.year + 1):
-            d = dt.date(year, occ["month"], occ["day"])
+        # a fixed-date occasion recurs every year; a Hijri one ("date") is listed for the year it was worked out for
+        dates = [dt.date.fromisoformat(occ["date"])] if occ.get("date") else \
+            [dt.date(y, occ["month"], occ["day"]) for y in (today.year, today.year + 1)]
+        for d in dates:
             if today - dt.timedelta(days=30) <= d <= fwd:
                 collected.append(model.Event(title=occ["title"], start=d, source="occasions", tier="A",
                                              kind="occasion", city="Oman", description=occ.get("note", "")))

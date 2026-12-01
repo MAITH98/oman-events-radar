@@ -761,3 +761,29 @@ class SmartDetectors(unittest.TestCase):
         agro = ev("Oman Agrofood", D(2026, 12, 1), end=D(2026, 12, 3), venue="OCEC", tier="A", source="venue:OCEC")
         iora = ev("IORA Aquaculture & Fisheries Business Forum", D(2026, 12, 1), end=D(2026, 12, 3), venue="OCEC", tier="A", source="venue:OCEC")
         self.assertEqual(len(model.dedupe([agro, iora])), 2)
+
+    def test_experience_oman_local_times_and_places(self):
+        page = ('<a href="https://www.google.com/calendar/render?action=TEMPLATE&amp;text=Saint+Levant+Live+in+Concert'
+                '&amp;dates=20261212T160000Z/20261212T230000Z&amp;location=Oman+Automobile+Association,+Muscat">x</a>')
+        [utc] = adapters.parse_structured(page, "s", "u")
+        [local] = adapters.parse_structured(page, "s", "u", local_times=True)
+        self.assertEqual((utc.start_time, local.start_time, local.end_time, local.start), ("20:00", "16:00", "23:00", D(2026, 12, 12)))
+        # places outside the region list are still in Oman
+        for venue in ["Bidiya Dunes, Bidiya", "Jebel Sifah", "Wadi Bani Kharas, Nakhl", "Khadra Bani Daffa - Almudaibi",
+                      "Qurum Beach Walkway, Madinat Al Sultan Qaboos"]:
+            self.assertEqual(model.region(ev("X", D(2026, 12, 4), venue=venue), CFG["regions"], CFG["places"]), "Oman", venue)
+
+    def test_one_night_two_names(self):
+        eo = ev("Saint Levant Live in Concert", D(2026, 12, 12), venue="Oman Automobile Association, Muscat", tier="B", source="experience-oman")
+        pl = ev("Muscat Eat - Saint Levant Concert Live in Muscat", D(2026, 12, 12), venue="Oman Automobile Association", tier="B", source="platinumlist-muscat")
+        self.assertEqual(len(model.dedupe([eo, pl])), 1)
+        a = ev("Spacetoon Concert – Muscat", D(2026, 12, 4), venue="Oman Convention & Exhibition Centre (OCEC)", tier="B", source="experience-oman")
+        b = ev("The Golden Voice of Spacetoon – Rasha Rizk Live in Muscat", D(2026, 12, 4), venue="Oman Convention & Exhibition Centre", tier="A", source="venue:OCEC")
+        self.assertEqual(len(model.dedupe([a, b])), 1)
+        # two different concerts at the same venue on one night stay apart
+        c = ev("Jazz Night Live", D(2026, 12, 4), venue="Oman Convention & Exhibition Centre", tier="B", source="x")
+        self.assertEqual(len(model.dedupe([b, c])), 2)
+
+    def test_hijri_occasion_only_in_its_year(self):
+        occ = {"title": "Isra' and Mi'raj", "date": "2027-01-05"}
+        self.assertEqual(dt.date.fromisoformat(occ["date"]), D(2027, 1, 5))

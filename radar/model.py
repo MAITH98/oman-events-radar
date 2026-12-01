@@ -224,11 +224,13 @@ def score(event, rules):
     return total, label, best_cat
 
 
-def region(event, regions):
+def region(event, regions, places=None):
     text = f"{event.city} {event.venue} {event.title}".lower()
-    for name, places in regions.items():
-        if _hits(places, text):
+    for name, words in regions.items():
+        if _hits(words, text):
             return name
+    if place_of(f"{event.city} {event.venue} {event.title}", places):
+        return "Oman"                                  # a wilayat or village on the place list
     return "Other" if (event.city or event.venue) else "Unknown"
 
 
@@ -281,18 +283,28 @@ def fix_end_year(event, max_days):
 
 # ---------- de-duplication ----------
 
+_GENERIC = {"concert", "live", "show", "night", "nights", "festival", "season", "race", "tour", "presents", "event",
+            "with", "ft", "feat", "day", "days", "edition", "championship", "round", "cup", "open", "series",
+            "theatre", "theater", "experience", "adventure", "party", "music", "gala", "evening"}
+
+
 def _same_run_same_place(a, b):
-    """Two listings of one multi-day event under different names ("Muscat Eat at Sultan Qaboos Sports Complex" /
-    "Muscat Eat Season 9"): exactly the same dates (3 days or more), the same venue, and a title word in common that
-    is not part of the venue's name. Two different shows at one venue on the same dates share no such word."""
-    if not (a.end and b.end and a.start == b.start and a.end == b.end and (a.end - a.start).days >= 2):
+    """One event listed under two names: exactly the same dates, the same venue, and a distinctive title word in
+    common that is not part of the venue's name ("Muscat Eat at Sultan Qaboos Sports Complex" / "Muscat Eat Season 9";
+    "Saint Levant Live in Concert" / "Muscat Eat - Saint Levant Concert Live in Muscat"). Generic words ("concert",
+    "live", "season" …) do not count, so two different shows at one venue on one night stay apart."""
+    if a.start != b.start or (a.end or a.start) != (b.end or b.start):
         return False
     va, vb = normalize_title(a.venue).split(), normalize_title(b.venue).split()
-    if not va or not vb or va[:3] != vb[:3]:
+    n = min(3, len(va), len(vb))
+    if not n or va[:n] != vb[:n]:                      # "Convention Centre (OCEC)" = "Convention Centre"
         return False
     venue_words = set(va) | set(vb)
-    words = lambda t: {w for w in normalize_title(t).split() if len(w) >= 3 and w not in venue_words and not w.isdigit()}
-    return bool(words(a.title) & words(b.title))
+    words = lambda t: {w for w in normalize_title(t).split()
+                       if len(w) >= 3 and w not in venue_words and w not in _GENERIC and not w.isdigit()}
+    shared = words(a.title) & words(b.title)
+    # a multi-day run needs one shared word; a single day (busier: several shows a night) needs a longer one
+    return any(len(w) >= 6 for w in shared) if a.start == (a.end or a.start) else bool(shared)
 
 
 def same_event(a, b, ratio=0.82):

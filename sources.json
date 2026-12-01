@@ -53,7 +53,9 @@
         "https://experienceoman.om/events?page=3",
         "https://experienceoman.om/events?page=4"
       ],
-      "note": "Oman's tourism portal; schema.org Event data on its listing pages. Robots.txt allows it; use confirmed by the maintainer on 2026-12-01."
+      "note": "Oman's tourism portal; schema.org Event data on its listing pages. Robots.txt allows it; use confirmed by the maintainer on 2026-12-01.",
+      "local_times": true,
+      "in_oman": true
     }
   ],
   "watch": {
@@ -301,6 +303,11 @@
       "month": 11,
       "day": 20,
       "note": "Islamic holidays follow the Hijri calendar and are added by hand each year."
+    },
+    {
+      "title": "Isra' and Mi'raj",
+      "date": "2027-01-05",
+      "note": "Hijri date (27 Rajab 1448) by astronomical calculation; confirm when announced."
     }
   ],
   "rules": {
@@ -1371,6 +1378,71 @@
       "aliases": [
         "buraimi",
         "البريمي"
+      ]
+    },
+    {
+      "name": "Qurum",
+      "governorate": "Muscat",
+      "aliases": [
+        "qurum",
+        "القرم"
+      ],
+      "busy": true
+    },
+    {
+      "name": "Jebel Sifah",
+      "governorate": "Muscat",
+      "aliases": [
+        "jebel sifah",
+        "jabal sifah",
+        "السيفة"
+      ]
+    },
+    {
+      "name": "Al Mudhaibi",
+      "governorate": "North Al Sharqiyah",
+      "aliases": [
+        "mudhaibi",
+        "mudaibi",
+        "almudaibi",
+        "al mudhaibi",
+        "المضيبي"
+      ]
+    },
+    {
+      "name": "Khadra Bani Daffa",
+      "governorate": "North Al Sharqiyah",
+      "wilayat": "Al Mudhaibi",
+      "aliases": [
+        "khadra bani daffa",
+        "al khadra"
+      ]
+    },
+    {
+      "name": "Dhofar",
+      "governorate": "Dhofar",
+      "aliases": [
+        "dhofar",
+        "ظفار",
+        "shaleem",
+        "hallaniyat",
+        "الحلانيات"
+      ]
+    },
+    {
+      "name": "Dibba",
+      "governorate": "Musandam",
+      "aliases": [
+        "dibba",
+        "دبا"
+      ]
+    },
+    {
+      "name": "Musandam",
+      "governorate": "Musandam",
+      "aliases": [
+        "musandam",
+        "مسندم"
       ]
     }
   ]
