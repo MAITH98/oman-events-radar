@@ -36,7 +36,16 @@ export default function Calendar({ loaderData }: Route.ComponentProps) {
   const filters = readFilters(params);
   const month = readMonth(params, loaderData.today);
   const shown = filterEvents(loaderData.events, filters);
-  const groups = groupByMonth(shown, locale);
+  // the agenda starts today: past events only on request; events placed outside Oman stay on the month grid only
+  const showPast = params.get("past") === "1";
+  const agenda = shown.filter((e) => (showPast || e.end >= loaderData.today) && (!e.region || e.region === "Oman" || e.region === "Unknown"));
+  const groups = groupByMonth(agenda, locale);
+  const pastHref = (() => {
+    const next = new URLSearchParams(params);
+    if (showPast) next.delete("past");
+    else next.set("past", "1");
+    return `?${next}`;
+  })();
   const suggestions = useMemo(
     () => buildSuggestions(loaderData.events, loaderData.today, locale, t.twin.eventsCount, (c) => t.category[c] ?? c),
     [loaderData.events, loaderData.today, locale, t],
@@ -62,7 +71,10 @@ export default function Calendar({ loaderData }: Route.ComponentProps) {
       <MonthGrid month={month} events={shown} today={loaderData.today} prevHref={hrefFor(shiftMonth(month, -1))} nextHref={hrefFor(shiftMonth(month, 1))} />
 
       <Panel title={t.calendar.agenda}
-        sub={<span aria-live="polite">{navigation.state === "loading" ? t.home.updating : t.home.count(shown.length)}</span>}>
+        sub={<span className="flex flex-wrap items-center gap-x-3 gap-y-1">
+          <span aria-live="polite">{navigation.state === "loading" ? t.home.updating : t.home.count(agenda.length)}</span>
+          <a href={pastHref} className="text-accent underline-offset-4 hover:underline">{showPast ? t.calendar.hidePast : t.calendar.showPast}</a>
+        </span>}>
         {groups.length === 0 ? (
           <p className="well rounded-[var(--radius-card)] p-8 text-center text-muted">{t.home.noMatch}</p>
         ) : (

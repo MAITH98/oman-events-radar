@@ -209,6 +209,8 @@ export const en = {
     eyebrow: "Calendar",
     title: "Events calendar",
     agenda: "Agenda",
+    showPast: "Show past events",
+    hidePast: "Hide past events",
     prev: "Previous month",
     next: "Next month",
     today: "today",

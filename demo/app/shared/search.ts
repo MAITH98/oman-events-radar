@@ -19,7 +19,75 @@ export function normalizeForSearch(text: string): string {
 }
 
 /**
- * How well `query` matches (every query word must be found somewhere):
+ * The same thing said in Arabic and English, so an Arabic search finds the English titles most sources publish (and
+ * the other way round). One group per idea; a governorate group also holds its wilayats ("ظفار" finds Salalah).
+ * Words are normalised on load, so spelling variants (أ/ا, ة/ه) need no extra entries.
+ */
+const SYNONYM_GROUPS: string[][] = [
+  ["حفل", "حفلة", "حفلات", "concert", "concerts", "live"],
+  ["معرض", "معارض", "exhibition", "expo", "exhibitions"],
+  ["مهرجان", "مهرجانات", "festival", "carnival", "كرنفال"],
+  ["مؤتمر", "conference", "congress", "كونجرس", "summit", "قمة"],
+  ["منتدى", "ملتقى", "forum"],
+  ["ندوة", "symposium", "seminar"],
+  ["ورشة", "workshop"],
+  ["سباق", "race", "racing", "run"],
+  ["ماراثون", "marathon"],
+  ["هجن", "camel", "camels", "الهجن"],
+  ["خيل", "خيول", "horse", "cavalry", "الخيالة"],
+  ["رالي", "rally", "باها", "baja"],
+  ["أوبرا", "opera", "دار الأوبرا"],
+  ["مسرح", "theatre", "theater"],
+  ["رياضة", "sports", "sport"],
+  ["رأس السنة", "new year", "new year's eve", "nye"],
+  ["رمضان", "ramadan"],
+  ["عيد", "eid"],
+  ["أطفال", "عائلة", "kids", "family", "children"],
+  ["فن", "فنون", "art", "arts", "gallery"],
+  ["متحف", "museum"],
+  ["مسقط", "muscat", "مطرح", "muttrah", "السيب", "seeb", "بوشر", "bawshar", "القرم", "qurum"],
+  ["ظفار", "dhofar", "صلالة", "salalah", "ثمريت", "thumrait", "شليم", "shaleem"],
+  ["صلالة", "salalah"],
+  ["الداخلية", "dakhiliyah", "نزوى", "nizwa", "بهلاء", "bahla", "أدم", "adam", "بركة الموز", "birkat al mouz", "الجبل الأخضر", "jabal akhdar"],
+  ["نزوى", "nizwa"],
+  ["شمال الباطنة", "north batinah", "صحار", "sohar", "شناص", "shinas"],
+  ["صحار", "sohar"],
+  ["جنوب الباطنة", "south batinah", "بركاء", "barka", "الرستاق", "rustaq", "العوابي", "awabi", "المصنعة", "musanaah", "نخل", "nakhal"],
+  ["شمال الشرقية", "north sharqiyah", "بدية", "bidiyah", "bidiya", "إبراء", "ibra", "المضيبي", "mudhaibi"],
+  ["بدية", "bidiyah", "bidiya"],
+  ["جنوب الشرقية", "south sharqiyah", "صور", "sur", "مصيرة", "masirah"],
+  ["الظاهرة", "dhahirah", "عبري", "ibri", "حمراء الدروع"],
+  ["الوسطى", "wusta", "الدقم", "duqm"],
+  ["مسندم", "musandam", "خصب", "khasab", "دبا", "dibba"],
+  ["البريمي", "buraimi"],
+];
+
+const SYNONYMS = new Map<string, string[]>();
+for (const group of SYNONYM_GROUPS) {
+  const forms = group.map(normalizeForSearch);
+  for (const form of forms) SYNONYMS.set(form, [...new Set([...(SYNONYMS.get(form) ?? []), ...forms])]);
+}
+
+/** Phrases first ("رأس السنة", "new year"), then words; each comes back with every form it may be written in. */
+function queryTerms(q: string): string[][] {
+  let rest = ` ${q} `;
+  const terms: string[][] = [];
+  const phrases = [...SYNONYMS.keys()].filter((k) => k.includes(" ")).sort((a, b) => b.length - a.length);
+  for (const phrase of phrases) {
+    if (rest.includes(` ${phrase} `)) {
+      terms.push(SYNONYMS.get(phrase)!);
+      rest = rest.replace(` ${phrase} `, " ");
+    }
+  }
+  for (const word of rest.trim().split(" ").filter(Boolean)) {
+    const bare = word.length > 4 && word.startsWith("ال") ? word.slice(2) : word; // a leading "ال" is optional
+    terms.push([...new Set([word, bare, ...(SYNONYMS.get(word) ?? []), ...(SYNONYMS.get(bare) ?? []), ...(SYNONYMS.get(`ال${word}`) ?? [])])]);
+  }
+  return terms;
+}
+
+/**
+ * How well `query` matches (every query word must be found somewhere, in Arabic or English):
  *   0 label starts with it · 1 a word in the label starts with it · 2 label contains it, or all its words in any order
  *   3 some words only in the extra keywords · null no match
  */
@@ -28,10 +96,14 @@ export function matchRank(label: string, query: string, keywords = ""): number |
   if (!q) return null;
   const l = normalizeForSearch(label);
   const all = `${l} ${normalizeForSearch(keywords)}`;
-  const words = q.split(" ");
-  if (!words.every((word) => all.includes(word))) return null;
+  const terms = queryTerms(q);
+  const typed = new Set(q.split(" "));
+  // the word typed matches anywhere ("ealth"); a short Latin synonym only as a whole word ("art" is not in "start")
+  const has = (text: string, f: string) =>
+    typed.has(f) || !/^[a-z' ]{1,4}$/.test(f) ? text.includes(f) : new RegExp(`(^|[^a-z])${f}($|[^a-z])`).test(text);
+  if (!terms.every((forms) => forms.some((f) => has(all, f)))) return null;
   if (l.startsWith(q)) return 0;
   if (l.split(/[\s\-–—·,()/&]+/).some((w) => w.startsWith(q))) return 1;
-  if (l.includes(q) || words.every((word) => l.includes(word))) return 2; // all words in the label, any order
+  if (l.includes(q) || terms.every((forms) => forms.some((f) => has(l, f)))) return 2; // all words in the label
   return 3;
 }

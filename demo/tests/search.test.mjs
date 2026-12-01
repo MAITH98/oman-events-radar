@@ -19,3 +19,22 @@ test("ranking: starts-with < word-start < contains < keyword-only; every word mu
   assert.equal(matchRank("Oman Health Exhibition", "health dubai"), null);
   assert.equal(matchRank("Oman Health Exhibition", "   "), null);
 });
+
+test("Arabic searches find English titles, and a governorate finds its wilayats", () => {
+  assert.notEqual(matchRank("Muscat International Jewellery Exhibition", "معرض"), null);
+  assert.notEqual(matchRank("Saint Levant Live in Concert", "حفل"), null);
+  assert.notEqual(matchRank("New Year's Eve at Kempinski Hotel Muscat", "رأس السنة"), null);
+  assert.notEqual(matchRank("Dhofar Marathon 2026", "ماراثون"), null);
+  assert.notEqual(matchRank("Oman International Baja", "باها"), null);
+  assert.notEqual(matchRank("Sindbad: The Omani Sailor", "الأوبرا", "Royal Opera House Muscat"), null);
+  assert.notEqual(matchRank("Dhofar Marathon 2026", "صلالة", "Salalah"), null);
+  assert.notEqual(matchRank("سباق ثمريت التنافسي", "ظفار"), null);           // governorate → wilayat
+  assert.notEqual(matchRank("Ramadan Nights Bazaar", "رمضان"), null);
+  assert.notEqual(matchRank("Rasha Rizk", "concert", "Lifestyle & Culture concert"), null);
+});
+
+test("short synonyms match whole words only", () => {
+  assert.equal(matchRank("Startup Pitch Night", "فن"), null);                 // "art" is not inside "startup"
+  assert.notEqual(matchRank("Contemporary Art Show", "فن"), null);
+  assert.equal(matchRank("Measure twice", "صور"), null);                      // "sur" is not inside "measure"
+});
