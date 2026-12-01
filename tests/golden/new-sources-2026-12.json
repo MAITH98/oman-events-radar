@@ -1,0 +1,138 @@
+{
+  "name": "New-sources set, Dec 2026 – Jan 2027",
+  "built": "2026-12-01",
+  "note": "13 events the tester found in places the radar did not read on 1 Dec (camel federation programme, National Museum, Fine Arts Society, hotel festive pages). The radar scored 1.5 of 13 before this round.",
+  "events": [
+    {
+      "name": "Camel racing – fifth Barka/Adam race",
+      "aliases": [
+        "السباق الخامس"
+      ],
+      "start": "2026-12-01",
+      "end": "2026-12-03",
+      "category": "Sports",
+      "governorate": "South Al Batinah"
+    },
+    {
+      "name": "Camel racing – Al Wusta race",
+      "aliases": [
+        "محافظة الوسطى"
+      ],
+      "start": "2026-12-09",
+      "end": "2026-12-10",
+      "category": "Sports",
+      "governorate": "Al Wusta"
+    },
+    {
+      "name": "Camel Racing Federation annual festival",
+      "aliases": [
+        "المهرجان السنوي للاتحاد"
+      ],
+      "start": "2027-01-03",
+      "end": "2027-01-07",
+      "category": "Sports",
+      "governorate": "Oman"
+    },
+    {
+      "name": "Camel beauty contest (Al Ardha), Al Fulaij",
+      "aliases": [
+        "العرضة"
+      ],
+      "start": "2027-01-09",
+      "end": "2027-01-13",
+      "category": "Sports",
+      "governorate": "South Al Batinah"
+    },
+    {
+      "name": "Camel beauty contest (Al Mazayna), Al Fulaij",
+      "aliases": [
+        "المزاينة بولاية بركاء"
+      ],
+      "start": "2027-01-17",
+      "end": "2027-01-21",
+      "category": "Sports",
+      "governorate": "South Al Batinah"
+    },
+    {
+      "name": "Camel beauty contest, Al Musanaah",
+      "aliases": [
+        "المصنعة"
+      ],
+      "start": "2027-01-31",
+      "end": "2027-02-04",
+      "category": "Sports",
+      "governorate": "South Al Batinah"
+    },
+    {
+      "name": "Wonders of the World, National Museum",
+      "aliases": [
+        "wonders of the world"
+      ],
+      "start": "2026-12-02",
+      "end": "2027-03-02",
+      "category": "Festival or culture",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "Jusoor 2, Omani Society for Fine Arts",
+      "aliases": [
+        "jusoor"
+      ],
+      "start": "2026-12-01",
+      "end": "2026-12-08",
+      "category": "Festival or culture",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "New Year's Eve at Kempinski Muscat",
+      "aliases": [
+        "kempinski"
+      ],
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "category": "Concert or show",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "New Year's Eve at Mandarin Oriental Muscat",
+      "aliases": [
+        "mandarin oriental"
+      ],
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "category": "Concert or show",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "New Year's Eve at Jumeirah Muscat Bay",
+      "aliases": [
+        "jumeirah muscat bay"
+      ],
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "category": "Concert or show",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "Saint Levant concert",
+      "aliases": [
+        "saint levant"
+      ],
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "category": "Concert or show",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "Muscat Arbitration & Mediation Days",
+      "aliases": [
+        "arbitration",
+        "mamd"
+      ],
+      "start": "2026-12-07",
+      "end": "2026-12-09",
+      "category": "Trade show",
+      "governorate": "Muscat"
+    }
+  ]
+}

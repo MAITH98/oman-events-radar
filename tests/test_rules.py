@@ -914,3 +914,40 @@ class SmartDetectors(unittest.TestCase):
             self.assertTrue(model.excluded(ev(t, D(2026, 12, 5), venue=venue, tier="C", description="x" * 200), RULES), t)
         self.assertFalse(model.excluded(ev("Cut SME Software Costs: Build Your Own App", D(2026, 12, 15), tier="C"), RULES))
         self.assertFalse(model.excluded(ev("Winter Art Festival", D(2026, 12, 15), tier="C", description="x" * 200), RULES))
+
+    def test_season_programme_article(self):
+        body = ("<article><p>ويتضمن البرنامج السنوي خمسة سباقات متتالية في ولايتي بركاء وأدم، حيث يقام السباق الأول خلال الفترة من "
+                "29 سبتمبر إلى 1 أكتوبر 2026م، والسباق الثاني من 13 إلى 15 أكتوبر، والسباق الخامس من 1 إلى 3 ديسمبر 2026م.</p>"
+                "<p>إضافة إلى مسابقة المزاينة بولاية المصنعة (طوي الشاوي) خلال الفترة من 31 يناير إلى 4 فبراير 2027م، "
+                "ومسابقة المزاينة بولاية بركاء (الفليج) خلال الفترة من 17 إلى 21 يناير.</p>"
+                "<p>ويشتمل البرنامج كذلك على المهرجان السنوي للاتحاد، المقرر إقامته خلال الفترة من 3 إلى 7 يناير 2027م.</p>"
+                "<p>وتقام هذه السباقات في عدد من المحطات، من بينها سباق في محافظة الداخلية خلال الفترة من 7 إلى 8 أكتوبر 2026م، "
+                "وسباق في محافظة الوسطى خلال الفترة من 9 إلى 10 ديسمبر.</p><p>" + "نص " * 200 + "</p></article>")
+        got = [(e.title, e.start, e.end) for e in adapters.parse_programme(
+            body, {"name": "camel", "url": "u", "label": "سباقات الهجن الأهلية"}, D(2026, 9, 1))]
+        self.assertEqual(got, [
+            ("سباقات الهجن الأهلية – السباق الأول", D(2026, 9, 29), D(2026, 10, 1)),
+            ("سباقات الهجن الأهلية – السباق الثاني", D(2026, 10, 13), D(2026, 10, 15)),
+            ("سباقات الهجن الأهلية – السباق الخامس", D(2026, 12, 1), D(2026, 12, 3)),
+            ("مسابقة المزاينة بولاية المصنعة (طوي الشاوي)", D(2027, 1, 31), D(2027, 2, 4)),
+            ("مسابقة المزاينة بولاية بركاء (الفليج)", D(2027, 1, 17), D(2027, 1, 21)),
+            ("المهرجان السنوي للاتحاد", D(2027, 1, 3), D(2027, 1, 7)),
+            ("سباق في محافظة الداخلية", D(2026, 10, 7), D(2026, 10, 8)),
+            ("سباق في محافظة الوسطى", D(2026, 12, 9), D(2026, 12, 10))])
+
+    def test_festive_pages_by_year(self):
+        pages = {"a": "<p>Ring in 2027 with a gala dinner</p>", "b": "<p>New Year's Eve gala dinner</p>",
+                 "c": "<p>Celebrate 31 December 2025 with us</p><p>© 2026 Hotel</p>"}
+
+        class F:
+            def get(self, url):
+                return pages[url]
+        src = {"name": "nye", "pages": [{"hotel": "A", "url": "a"}, {"hotel": "B", "url": "b"}, {"hotel": "C", "url": "c"}]}
+        got = [(e.title, e.start, e.kind) for e in adapters.festive_pages(F(), src, D(2026, 12, 1))]
+        self.assertEqual(got, [("New Year's Eve at A", D(2026, 12, 31), "event"), ("New Year's Eve at B", D(2026, 12, 31), "expected")])
+
+    def test_dateline_is_not_the_event_date(self):
+        from radar import news
+        pub = D(2026, 11, 29)
+        self.assertEqual(news.pick_dates("Muscat, 29 November 2026 (ONA) --- The authority will organise a conference "
+                                         "from 7 to 9 December 2026.", pub, pub), (D(2026, 12, 7), D(2026, 12, 9)))

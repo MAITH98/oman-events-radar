@@ -360,6 +360,7 @@ def pick_dates(text, published, today, horizon_days=400, lang="en", title=""):
     Only dates from 10 days before publication up to the horizon count. A body range that starts on the
     headline's day keeps its end ("tomorrow … 26–28 October")."""
     ref = published or today
+    text = _DATELINE_DATE.sub(" ", text or "")      # "Muscat, 29 November 2026 (ONA) ---" is when it was filed
     earliest = ref - dt.timedelta(days=10)
     latest = today + dt.timedelta(days=horizon_days)
     ok = lambda d: d and earliest <= d <= latest
@@ -398,6 +399,10 @@ def lasting(text, start):
         n = _NUM.get(word) or (int(word) if word.isdigit() else 0)
         return start + dt.timedelta(days=n - 1) if n else None
     return None
+
+
+_DATELINE_DATE = re.compile(r"\b[A-Z][A-Za-z' -]{2,30},\s*\d{1,2}\s+[A-Z][a-z]+\s+20\d{2}\s*\((?:ONA|Reuters|AFP|AP|WAM|SPA|QNA|KUNA)\)"
+                            r"|[\u0600-\u06FF]+\s+في\s+[\d٠-٩]{1,2}\s+[\u0600-\u06FF]+\s*/\s*العُ?مانية\s*/")
 
 
 # "… opens on 19 November and will continue until 31 January": the end written apart from the start. Guards (from

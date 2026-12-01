@@ -116,7 +116,7 @@ def run(config_path, offline=False, today=None):
         h = health.setdefault(src["name"], {})
         try:
             kwargs = {"root": ROOT} if src["type"] == "csv" else {}
-            if src["type"] == "wp_tribe":
+            if src["type"] in ("wp_tribe", "festive_pages"):
                 kwargs["today"] = today
             got = adapters.ADAPTERS[src["type"]](fetcher, src, **kwargs)
             err = ""

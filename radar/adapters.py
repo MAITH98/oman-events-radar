@@ -13,6 +13,8 @@ Adapter types (set as "type" in sources.json):
   csv       - a local CSV (seed list or community submissions)
   rohm      - Royal Opera House Muscat's upcoming-performances page (season data in its page script)
   platinumlist - a Platinumlist city page and its event pages (times from the "add to calendar" link)
+  programme - one article that lists a whole season (dates per clause, year carried forward)
+  festive_pages - hotels' New Year's Eve pages (this season's year → event; no year → expected; older → skipped)
 """
 
 import csv
@@ -465,6 +467,111 @@ def platinumlist(fetcher, src):
     return events
 
 
+# ---------- a season programme in one article (camel racing federation, festival calendars) ----------
+
+_PROG_LEAD = re.compile(r"^(?:(?:و|ف)?(?:حيث|فيما|كما|إضافة\s+إلى|إلى\s+جانب|من\s+بينها|يتضمن\s+البرنامج|يشتمل\s+البرنامج|"
+                        r"ويتضمن\s+البرنامج|ويشتمل\s+البرنامج|كذلك|على|يقام|تقام|ويقام|وتقام)\s*)+", re.U)
+_PROG_DATES = re.compile(r"\s*(?:المقرر\s+إقامته[ا]?\s+)?(?:خلال\s+(?:الفترة\s+)?)?(?:من\s+)?[\d٠-٩]{1,2}\s.*$")
+_PROG_AND = re.compile(r"^و(?=ال|مسابقة|سباق|مهرجان|بطولة|ملتقى|معرض)")
+_PROG_KIND = ("مهرجان", "مسابقة", "بطولة", "سباق", "ملتقى", "معرض", "فعالية")
+
+
+def _programme_name(clause, previous):
+    name = clean(_PROG_DATES.sub("", _PROG_LEAD.sub("", clause.strip())))
+    name = _PROG_AND.sub("", name)
+    if (not name or name.startswith("المقرر")) and previous:            # "…المهرجان السنوي للاتحاد، المقرر إقامته من 3…"
+        name = _PROG_AND.sub("", clean(_PROG_LEAD.sub("", previous.strip())))
+    return name
+
+
+def parse_programme(page, src, published=None):
+    """One article that lists a season ("… مسابقة المزاينة بولاية بركاء (الفليج) خلال الفترة من 17 إلى 21 يناير"): every
+    clause with a date range becomes an event, its name the clause before the dates. Each sentence anchors its own
+    year: a date without a year takes the year written in that sentence, moving on a year when the months wrap
+    (… 1 to 3 December 2026 … 9 to 13 January 2027). A programme overview ("ويبدأ البرنامج في …") is skipped. Names that
+    do not say what they are get the programme's label in front ("السباق الخامس" → "سباقات الهجن الأهلية – السباق الخامس")."""
+    from .news import read_article, _range_dates
+    from .model import find_dates
+    meta, body = read_article(page)
+    ref = published or parse_date(meta.get("article:published_time", "")) or dt.date.today()
+    label = src.get("label", "")
+    events = []
+    for sentence in re.split(r"[.؛]\s*", body.translate(str.maketrans("٠١٢٣٤٥٦٧٨٩", "0123456789"))):
+        years = [int(y) for y in re.findall(r"\b(20\d{2})\s*م?", sentence)]
+        year, prev_month, previous = (years[0] if years else ref.year), None, ""
+        for clause in re.split(r"،\s*", sentence):
+            if re.search(r"(?:يبدأ|ويبدأ)\s+البرنامج|البرنامج\s+في|^\s*و?(?:يستمر|تستمر|تتواصل|يتواصل)\b", clause):
+                previous = clause
+                continue
+            explicit = find_dates(clause)
+            across = _range_dates(clause, dt.date(year, 6, 30))
+            if across and across[0][1] and across[0][1].month != across[0][0].month:
+                # "من 29 سبتمبر إلى 1 أكتوبر 2026م": a range across two months, its year from the clause
+                y = explicit[0][0].year if explicit else year
+                start, end = across[0]
+                end = end.replace(year=y)
+                start = start.replace(year=y if start.month <= end.month else y - 1)
+                year = end.year
+            elif explicit:
+                start, end, _ = explicit[0]
+                year = start.year
+            else:
+                ranges = _range_dates(clause, dt.date(year, 6, 30))
+                if not ranges:
+                    previous = clause
+                    continue
+                start, end = ranges[0]
+                start = start.replace(year=year)
+                end = end.replace(year=year + (1 if end.month < start.month else 0)) if end else None
+                if prev_month and prev_month - start.month >= 6:          # the months wrapped (Dec → Jan): next year
+                    start = start.replace(year=year + 1)
+                    end = end.replace(year=end.year + 1) if end else None
+                    year += 1
+            prev_month = (end or start).month
+            name = _programme_name(clause, previous)
+            previous = clause
+            if not name or len(name) < 4:
+                continue
+            if label and (not any(w in name for w in _PROG_KIND) or len(name.split()) <= 2):
+                name = f"{label} – {name}"
+            events.append(Event(title=name, start=start, end=end if end and end != start else None,
+                                url=src["url"], organizer=src.get("organizer", ""), source=src["name"],
+                                description=clean(f"From the season programme: {meta.get('og:title', '')}", 300)))
+    return events
+
+
+def programme(fetcher, src):
+    return parse_programme(fetcher.get(src["url"]), src)
+
+
+# ---------- hotels' New Year's Eve pages ----------
+
+def festive_pages(fetcher, src, today=None):
+    """Each hotel's festive page, read for this season's New Year's Eve: a page naming this season's year (or the next)
+    gives an event on 31 December; a page with no year gives an "Expected" item; a page naming only an older year is
+    last season's and is skipped. Copyright lines do not count as a year."""
+    today = today or dt.date.today()
+    season = today.year if today.month >= 3 else today.year - 1         # the coming 31 December
+    events = []
+    for page in src.get("pages", []):
+        try:
+            lines = [l for l in page_text_lines(fetcher.get(page["url"])) if not re.search(r"©|copyright", l, re.I)]
+        except Exception as exc:  # one hotel's page failing must not stop the others
+            print(f"  ! {page['url']}: {type(exc).__name__}")
+            continue
+        years = {int(y) for y in re.findall(r"\b(20\d{2})\b", " ".join(lines))}
+        if years and max(years) < season:
+            continue                                                    # last season's page
+        current = bool(years & {season, season + 1})
+        events.append(Event(title=f"New Year's Eve at {page['hotel']}", start=dt.date(season, 12, 31),
+                            venue=page.get("venue", page["hotel"]), city=page.get("city", "Muscat"),
+                            url=page["url"], organizer=page["hotel"], source=src["name"],
+                            kind="event" if current else "expected",
+                            description="New Year's Eve programme on the hotel's festive page." if current else
+                            "The hotel's festive page names no year yet; usual New Year's Eve programme. Confirm."))
+    return events
+
+
 # ---------- CSV (seed list, community submissions) ----------
 
 SHEET_COLUMNS = ["START DATE", "END DATE", "EVENT", "AVENUE", "ORGANIZED BY", "ORGANIZED FOR",
@@ -503,4 +610,4 @@ def csv_file(fetcher, src, root="."):
 
 ADAPTERS = {"ical": ical, "wp_tribe": wp_tribe, "jsonld": jsonld, "rss_leads": rss_leads,
             "page_watch": page_watch, "csv": csv_file, "rohm": rohm,
-            "platinumlist": platinumlist}
+            "platinumlist": platinumlist, "programme": programme, "festive_pages": festive_pages}

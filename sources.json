@@ -56,6 +56,62 @@
       "note": "Oman's tourism portal; schema.org Event data on its listing pages. Robots.txt allows it; use confirmed by the maintainer on 2026-12-01.",
       "local_times": true,
       "in_oman": true
+    },
+    {
+      "name": "camel-racing-season-2026-27",
+      "type": "programme",
+      "tier": "B",
+      "url": "https://www.omandaily.om/article/1209686",
+      "label": "سباقات الهجن الأهلية",
+      "organizer": "Oman Camel Racing Federation",
+      "oman_only": false,
+      "note": "The federation has no website; its 2026–27 season programme was published as an ONA story (Oman Daily). Replace the URL when next season's programme is out."
+    },
+    {
+      "name": "hotels-new-years-eve",
+      "type": "festive_pages",
+      "tier": "B",
+      "in_oman": true,
+      "note": "Hotels' festive pages, read for this season's 31 December (year on the page → event; no year → expected; older → skipped). Robots.txt is honoured per hotel.",
+      "pages": [
+        {
+          "hotel": "Kempinski Hotel Muscat",
+          "venue": "Zale, Kempinski Hotel Muscat",
+          "url": "https://www.kempinski.com/en/kempinski-hotel-muscat/festive-season/new-years-specials"
+        },
+        {
+          "hotel": "Mandarin Oriental, Muscat",
+          "url": "https://mandarinoriental.com/en/muscat/shatti-al-qurum/festive-season"
+        },
+        {
+          "hotel": "Jumeirah Muscat Bay",
+          "url": "https://www.jumeirah.com/en/offers/category-offers/stay/jumeirah-muscat-bay/exceptional-festive-escape"
+        },
+        {
+          "hotel": "The Chedi Muscat",
+          "url": "https://ghmhotels.com/en/muscat/packages-promotions/new-year-eves-dinner"
+        },
+        {
+          "hotel": "Shangri-La Barr Al Jissah",
+          "url": "https://www.shangri-la.com/muscat/barraljissahresort/offer-detail/dining/new-years-eve-celebrations"
+        },
+        {
+          "hotel": "Al Bustan Palace, a Ritz-Carlton Hotel",
+          "url": "https://www.ritzcarlton.com/en/hotels/mctrz-al-bustan-palace-a-ritz-carlton-hotel/experiences/holidays"
+        },
+        {
+          "hotel": "The St. Regis Al Mouj Muscat",
+          "url": "https://www.marriott.com/en-us/hotels/mctxr-the-st-regis-al-mouj-muscat-resort/experiences/holidays"
+        }
+      ]
+    },
+    {
+      "name": "team-curated-2026-27",
+      "type": "csv",
+      "tier": "B",
+      "path": "data/curated_2026-27.csv",
+      "default_year": 2026,
+      "note": "Events confirmed by hand from sources the radar cannot read (no website or an outdated one). Each row names its source."
     }
   ],
   "watch": {
@@ -90,6 +146,17 @@
             "url": "https://kom.om/",
             "city": "Muscat",
             "enabled": false
+          }
+        ]
+      },
+      {
+        "name": "National Museum",
+        "note": "Exhibitions page; it was last updated with 2025 exhibitions, so new ones may appear late.",
+        "sources": [
+          {
+            "type": "page_watch",
+            "url": "https://www.nm.gov.om/en/events-and-exhibition",
+            "city": "Muscat"
           }
         ]
       }
@@ -1358,6 +1425,17 @@
       "url": "https://www.omannews.gov.om/topics/en/129/page/1",
       "near_alias": true,
       "note": "Season runs Nov–Apr; no official calendar. Watches ONA's Musandam news for the first (Dibba) festival's dates."
+    },
+    {
+      "name": "Royal Cavalry Horse Race",
+      "aliases": [
+        "royal cavalry",
+        "الخيالة السلطانية"
+      ],
+      "month": 1,
+      "day": 7,
+      "days": 1,
+      "note": "Annual, early January; the host city changes (Seeb 2025, Barka 2026)."
     }
   ],
   "alert_after_failures": 3,
@@ -1613,6 +1691,40 @@
       "aliases": [
         "musandam",
         "مسندم"
+      ]
+    },
+    {
+      "name": "Al Fulaij",
+      "governorate": "South Al Batinah",
+      "wilayat": "Barka",
+      "aliases": [
+        "al fulaij",
+        "الفليج"
+      ]
+    },
+    {
+      "name": "Adam",
+      "governorate": "Ad Dakhiliyah",
+      "aliases": [
+        "adam",
+        "أدم"
+      ]
+    },
+    {
+      "name": "Thumrait",
+      "governorate": "Dhofar",
+      "aliases": [
+        "thumrait",
+        "ثمريت"
+      ]
+    },
+    {
+      "name": "Al Musanaah",
+      "governorate": "South Al Batinah",
+      "aliases": [
+        "musanaah",
+        "musanaa",
+        "المصنعة"
       ]
     }
   ]
