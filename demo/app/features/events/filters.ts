@@ -4,15 +4,10 @@ import type { RadarEvent, Relevance } from "./types";
 // "all" first: the calendar opens on every record; the other views narrow it down.
 export const VIEWS = {
   all: "All",
-  calendar: "Team calendar",
-  review: "Review queue",
-  expected: "Expected next editions",
   occasion: "National occasions",
 } as const;
 export type View = keyof typeof VIEWS;
 
-const CALENDAR = new Set(["Upcoming", "Ongoing", "Rescheduled", "Cancelled", "Occasion"]);
-const REVIEW = new Set(["Needs review", "Lead – verify"]);
 
 export interface EventFilters {
   q: string;
@@ -38,9 +33,6 @@ export function filterEvents(events: RadarEvent[], f: EventFilters): RadarEvent[
     if (e.status === "Removed") return false; // a removed listing is history (Changes page), not something to attend
     if (f.relevance && e.relevance !== f.relevance) return false;
     if (f.category && e.category !== f.category) return false;
-    if (f.view === "calendar" && !CALENDAR.has(e.status)) return false;
-    if (f.view === "review" && !REVIEW.has(e.status)) return false;
-    if (f.view === "expected" && e.kind !== "expected") return false;
     if (f.view === "occasion" && e.kind !== "occasion") return false;
     if (!q) return true;
     // the same matching as the search page and the suggestions (Arabic and English, places, synonyms)

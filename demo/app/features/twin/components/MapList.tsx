@@ -81,7 +81,6 @@ export function MapList({
         <select id={`${id}-f`} value={filter} onChange={(e) => setFilter(e.target.value as Filter)} className={`${field} min-[380px]:max-w-[9.5rem]`}>
           <option value="all">{l.all}</option>
           <option value="confirmed">{l.confirmed}</option>
-          <option value="review">{l.review}</option>
           {layer === "events" && <option value="high">{l.high}</option>}
         </select>
       </div>

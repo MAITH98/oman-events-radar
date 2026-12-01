@@ -141,6 +141,12 @@ function toEvent(raw: unknown): RadarEvent | null {
   };
 }
 
+/**
+ * The site is a public event guide: visitors see confirmed events only. Leads still to verify, items for review,
+ * forecasts of next editions and removed listings stay in the radar's data files and API for the team.
+ */
+export const PUBLIC_STATUSES = new Set(["Upcoming", "Ongoing", "Rescheduled", "Cancelled", "Occasion", "Past"]);
+
 export async function fetchEvents() {
   const data = (await getJson("events.json")) as Record<string, unknown> | null;
   if (!data || !Array.isArray(data.events)) {
@@ -148,7 +154,7 @@ export async function fetchEvents() {
   }
   return {
     generatedAt: str(data.generated_at, 40),
-    events: data.events.map(toEvent).filter((e): e is RadarEvent => e !== null),
+    events: data.events.map(toEvent).filter((e): e is RadarEvent => e !== null && PUBLIC_STATUSES.has(e.status)),
   };
 }
 

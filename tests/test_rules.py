@@ -989,3 +989,15 @@ class SmartDetectors(unittest.TestCase):
         from radar import news
         self.assertEqual(news.screen("6 لاعبين يمثلون منتخبنا المدرسي في الجمنزياد العالمي بالبرازيل", "العُمانية: يشارك المنتخب في بطولة الجمنزياد",
                                      "ar", CFG["news"]), "abroad")
+
+    def test_two_papers_confirm_a_news_event(self):
+        two = ev("Muscat Theatre Festival", D(2027, 1, 17), end=D(2027, 1, 24), tier="D",
+                 sources=["news:ona-en", "news:timesofoman"], tiers=["D"])
+        two.confidence = model.confidence(two)
+        self.assertEqual(model.status(two, D(2026, 12, 1), 60, 40), "Upcoming")
+        one = ev("Hamra Al Duru festival", D(2026, 12, 12), tier="D", sources=["news:alroya", "news:alroya"], tiers=["D"])
+        one.confidence = model.confidence(one)
+        self.assertNotEqual(model.status(one, D(2026, 12, 1), 60, 40), "Upcoming")
+        sections = ev("X", D(2026, 12, 12), tier="D", sources=["news:ona-en", "news:ona-sport"], tiers=["D"])
+        sections.confidence = model.confidence(sections)
+        self.assertNotEqual(model.status(sections, D(2026, 12, 1), 60, 40), "Upcoming")   # one paper, two sections

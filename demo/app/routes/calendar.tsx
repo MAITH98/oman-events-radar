@@ -7,7 +7,6 @@ import { ApiErrorState } from "../features/events/components/ApiErrorState";
 import { EventCard } from "../features/events/components/EventCard";
 import { EventFiltersBar } from "../features/events/components/EventFiltersBar";
 import { MonthGrid } from "../features/events/components/MonthGrid";
-import { PostReminders } from "../features/events/components/PostReminders";
 import { categoriesOf, filterEvents, groupByMonth, readFilters } from "../features/events/filters";
 import { buildSuggestions } from "../features/events/suggestions";
 import { todayInMuscat } from "../features/twin/stats";
@@ -110,7 +109,6 @@ export default function Calendar({ loaderData }: Route.ComponentProps) {
     // Home's rhythm: cards 16 px apart
     <div className="space-y-4">
       <PageHeader eyebrow={t.calendar.eyebrow} title={t.calendar.title} lead={t.home.intro(loaderData.events.length)}>
-        <PostReminders events={loaderData.events} today={loaderData.today} />
       </PageHeader>
 
       {/* key resets the uncontrolled fields when the URL changes (back/forward buttons) */}

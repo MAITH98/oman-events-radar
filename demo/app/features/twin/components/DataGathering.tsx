@@ -92,8 +92,6 @@ export function DataGathering({
   const outputs = [
     { key: "calendar", title: o.calendar, value: o.calendarV(live.length),
       icon: <><rect x="3.5" y="5" width="17" height="15" rx="2.5" /><path d="M3.5 10h17M8 3v4M16 3v4" /></> },
-    { key: "posts", title: o.posts, value: o.postsV(planned),
-      icon: <><path d="M5 4h14v16l-7-4-7 4z" /></> },
     { key: "map", title: o.map, value: o.mapV(places.length),
       icon: <><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z" /><circle cx="12" cy="9.5" r="2.5" /></> },
     { key: "trust", title: o.trust, value: o.trustV(Math.round(avgConfidence)),

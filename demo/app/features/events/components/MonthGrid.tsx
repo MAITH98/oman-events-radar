@@ -6,8 +6,7 @@ import type { RadarEvent } from "../types";
 
 function dotClass(e: RadarEvent) {
   if (e.status === "Cancelled") return "bg-ember";
-  if (e.relevance === "High") return "bg-accent";
-  return "bg-[var(--logo-line)] opacity-70";
+  return "bg-accent";
 }
 
 /**
@@ -95,8 +94,6 @@ export function MonthGrid({
         )}
       </ol>
       <p className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-xs text-muted">
-        <span className="flex items-center gap-1.5"><span aria-hidden="true" className="h-2 w-2 rounded-full bg-accent" />{t.calendar.legendHigh}</span>
-        <span className="flex items-center gap-1.5"><span aria-hidden="true" className="h-2 w-2 rounded-full bg-[var(--logo-line)] opacity-70" />{t.calendar.legendOther}</span>
         <span className="flex items-center gap-1.5"><span aria-hidden="true" className="h-2 w-2 rounded-full bg-ember" />{t.calendar.legendCancelled}</span>
       </p>
     </section>

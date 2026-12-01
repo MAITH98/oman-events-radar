@@ -42,17 +42,6 @@ export function EventFiltersBar({ filters, categories, keep = {}, suggestions }:
         </select>
       </label>
       <label className={field}>
-        {t.filters.relevance}
-        <select name="relevance" defaultValue={filters.relevance} onChange={onSelect} className={control}>
-          <option value="">{t.filters.all}</option>
-          {(["High", "Medium", "Low"] as const).map((r) => (
-            <option key={r} value={r}>
-              {t.relevance[r]}
-            </option>
-          ))}
-        </select>
-      </label>
-      <label className={field}>
         {t.filters.category}
         <select name="category" defaultValue={filters.category} onChange={onSelect} className={control}>
           <option value="">{t.filters.all}</option>

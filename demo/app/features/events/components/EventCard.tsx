@@ -2,7 +2,7 @@ import { Link } from "react-router";
 import { useI18n } from "../../../shared/i18n";
 import { formatRange } from "../filters";
 import type { RadarEvent } from "../types";
-import { Badge, CategoryBadge, RelevanceBadge, StatusBadge } from "./Badges";
+import { Badge, CategoryBadge, StatusBadge } from "./Badges";
 
 export function EventCard({ event }: { event: RadarEvent }) {
   const { t, locale } = useI18n();
@@ -28,7 +28,6 @@ export function EventCard({ event }: { event: RadarEvent }) {
         <p className="min-h-[1lh] truncate text-sm text-muted" title={place || undefined}>{place && <bdi>{place}</bdi>}</p>
         {/* one line of badges at every width (equal card heights); relevance never shortens, a long category does */}
         <div className="mt-auto flex gap-1.5 overflow-hidden pt-2 [&>*:first-child]:shrink-0">
-          <RelevanceBadge relevance={event.relevance} />
           <CategoryBadge category={event.category} />
           {event.region && event.region !== "Oman" && <Badge>{t.region[event.region] ?? event.region}</Badge>}
           <StatusBadge status={event.status} />

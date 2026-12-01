@@ -610,6 +610,10 @@ def confidence(event):
         pts += 5
     if event.organizer:
         pts += 5
+    # two independent newspapers reporting the same event confirm it (sections of one paper count once)
+    papers = {s.split("-")[0] for s in event.sources if s.startswith("news:")}
+    if len(papers) >= 2 and all(t == "D" for t in event.tiers or [event.tier]):
+        pts += 10
     if event.kind == "expected":
         pts = min(pts, 35)
     return min(pts, 100)

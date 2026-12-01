@@ -1,11 +1,10 @@
 import { data, isRouteErrorResponse, Link } from "react-router";
 import type { Route } from "./+types/event";
-import { describeSource, fetchChanges, fetchEvents, RadarApiError, safeUrl } from "../features/events/api";
+import { describeSource, fetchEvents, RadarApiError, safeUrl } from "../features/events/api";
 import { ApiErrorState } from "../features/events/components/ApiErrorState";
-import { CategoryBadge, RelevanceBadge, StatusBadge } from "../features/events/components/Badges";
+import { CategoryBadge, StatusBadge } from "../features/events/components/Badges";
 import { EventActions } from "../features/events/components/EventActions";
 import { StoryImage } from "../features/events/components/StoryImage";
-import { WorkflowTimeline } from "../features/events/components/WorkflowTimeline";
 import { SourceLogo } from "../features/twin/components/SourceLogo";
 import { formatDay, formatLongRange } from "../features/events/filters";
 import { dict, langFromMatches, useI18n } from "../shared/i18n";
@@ -19,13 +18,10 @@ export function meta({ loaderData, matches }: Route.MetaArgs) {
 
 export async function loader({ params }: Route.LoaderArgs) {
   try {
-    // Two API calls in parallel: the event list and its change history.
-    const [{ events }, { changes }] = await Promise.all([fetchEvents(), fetchChanges()]);
+    const { events } = await fetchEvents();
     const event = events.find((e) => e.id === params.id);
     if (!event) throw data("not-found", { status: 404 });
-    const history = changes.filter((c) => c.eventId === event.id);
-    const today = new Date().toLocaleDateString("en-CA", { timeZone: "Asia/Muscat" });
-    return { event, history, today };
+    return { event };
   } catch (err) {
     if (err instanceof RadarApiError) throw data(err.message, { status: err.status });
     throw err;
@@ -34,7 +30,7 @@ export async function loader({ params }: Route.LoaderArgs) {
 
 export default function EventPage({ loaderData }: Route.ComponentProps) {
   const { t, locale } = useI18n();
-  const { event, history, today } = loaderData;
+  const { event } = loaderData;
   const link = safeUrl(event.url);
   const place = [event.venue, event.city].filter(Boolean).join(", ");
   // the published time, when the source gives one (Muscat time)
@@ -49,7 +45,6 @@ export default function EventPage({ loaderData }: Route.ComponentProps) {
     [t.event.organiser, event.organizer],
     [t.event.tickets, event.ticket_price],
     [t.event.region, event.region ? t.region[event.region] ?? event.region : ""],
-    [t.event.confidence, `${event.confidence} / 100`],
   ];
 
   return (
@@ -64,7 +59,6 @@ export default function EventPage({ loaderData }: Route.ComponentProps) {
           </Link>
           <h1 className="mt-2 text-h1 text-ink [overflow-wrap:anywhere] [text-wrap:balance]"><bdi>{event.title}</bdi></h1>
           <div className="mt-4 flex flex-wrap gap-1.5">
-            <RelevanceBadge relevance={event.relevance} />
             <CategoryBadge category={event.category} />
             <StatusBadge status={event.status} />
           </div>
@@ -88,7 +82,7 @@ export default function EventPage({ loaderData }: Route.ComponentProps) {
 
       {/* ---- details | content plan ---- */}
       <div className="grid gap-4 lg:grid-cols-12">
-        <Panel title={t.event.details} className="lg:col-span-5">
+        <Panel title={t.event.details} className="lg:col-span-12">
           <dl className="divide-y divide-line">
             {rows.filter(([, v]) => v).map(([k, v]) => (
               <div key={k} className="grid grid-cols-[8rem_minmax(0,1fr)] gap-3 py-2.5 text-sm">
@@ -112,38 +106,8 @@ export default function EventPage({ loaderData }: Route.ComponentProps) {
           </dl>
         </Panel>
 
-        <Panel title={t.event.contentPlan} className="lg:col-span-7">
-          <WorkflowTimeline workflow={event.workflow} today={today} />
-        </Panel>
       </div>
 
-      {/* ---- hashtags | change history ---- */}
-      <div className="grid gap-4 lg:grid-cols-12">
-        {event.hashtags.length > 0 && (
-          <Panel title={t.event.hashtags} className="lg:col-span-5">
-            <ul className="flex flex-wrap gap-2">
-              {event.hashtags.map((h) => (
-                <li key={h} className="rounded-full bg-raised px-3 py-1 text-sm text-ink"><bdi>{h}</bdi></li>
-              ))}
-            </ul>
-          </Panel>
-        )}
-        <Panel title={t.event.history} className={event.hashtags.length > 0 ? "lg:col-span-7" : "lg:col-span-12"}>
-          {history.length === 0 ? (
-            <p className="well grid flex-1 place-items-center rounded-[var(--radius-control)] p-6 text-center text-sm text-muted">{t.event.noHistory}</p>
-          ) : (
-            <ol className="divide-y divide-line text-sm">
-              {history.map((c) => (
-                <li key={c.sequence} className="flex flex-wrap items-center gap-x-3 gap-y-1 py-2.5">
-                  <span className="w-14 tabular-nums text-muted"><bdi>#{c.sequence}</bdi></span>
-                  <span className="text-ink">{t.changeType[c.type] ?? c.type}</span>
-                  <span className="ms-auto text-muted">{formatDay(c.occurredAt.slice(0, 10), locale)} · v{c.eventVersion}</span>
-                </li>
-              ))}
-            </ol>
-          )}
-        </Panel>
-      </div>
     </article>
   );
 }
