@@ -987,5 +987,5 @@ class SmartDetectors(unittest.TestCase):
 
     def test_more_countries_screened(self):
         from radar import news
-        self.assertEqual(news.screen("6 لاعبين يمثلون منتخبنا المدرسي في الجمنزياد العالمي بالبرازيل", "العُمانية: يشارك",
+        self.assertEqual(news.screen("6 لاعبين يمثلون منتخبنا المدرسي في الجمنزياد العالمي بالبرازيل", "العُمانية: يشارك المنتخب في بطولة الجمنزياد",
                                      "ar", CFG["news"]), "abroad")
