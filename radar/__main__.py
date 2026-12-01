@@ -185,6 +185,13 @@ def run(config_path, offline=False, today=None):
     if not offline:
         discover(fetcher, collected, sources, discovered, cfg, today)
 
+    # ---- ANNUAL EVENTS (watchlist: confirm each edition, else read its own website, else alert) ----
+    # (before the recurrence forecast: an edition found here stops a forecast from an older one)
+    seen_now = [{"title": e.title, "description": e.description, "start": e.start.isoformat(),
+                 "end": e.last_day.isoformat(), "kind": e.kind, "status": ""} for e in collected]
+    annual_events, annual_report = annual.check(fetcher, cfg.get("annual", []), seen_now, today, offline)
+    collected += annual_events
+
     # ---- RECURRENCE + OCCASIONS ----
     history = [r for r in known.values() if r.get("kind") == "event" and r["start"] < today.isoformat()]
     for e in collected:                     # past events seen in this run count as history too
@@ -201,12 +208,6 @@ def run(config_path, offline=False, today=None):
             if today - dt.timedelta(days=30) <= d <= fwd:
                 collected.append(model.Event(title=occ["title"], start=d, source="occasions", tier="A",
                                              kind="occasion", city="Oman", description=occ.get("note", "")))
-
-    # ---- ANNUAL EVENTS (watchlist: confirm each edition, else read its own website, else alert) ----
-    seen_now = [{"title": e.title, "description": e.description, "start": e.start.isoformat(),
-                 "end": e.last_day.isoformat(), "kind": e.kind, "status": ""} for e in collected]
-    annual_events, annual_report = annual.check(fetcher, cfg.get("annual", []), seen_now, today, offline)
-    collected += annual_events
 
     # ---- DE-DUPLICATE / SCORE / VERIFY ----
     events = model.dedupe(collected, cfg.get("news", {}).get("venue_aliases"), cfg.get("places"))

@@ -787,3 +787,41 @@ class SmartDetectors(unittest.TestCase):
     def test_hijri_occasion_only_in_its_year(self):
         occ = {"title": "Isra' and Mi'raj", "date": "2027-01-05"}
         self.assertEqual(dt.date.fromisoformat(occ["date"]), D(2027, 1, 5))
+
+    def test_spelling_and_venue_aliases_merge(self):
+        aliases = CFG["news"]["venue_aliases"]
+        a = ev("Muscat International Jewellery Exhibition", D(2026, 12, 3), end=D(2026, 12, 7), venue="Oman Convention & Exhibition Centre (OCEC)", tier="B", source="experience-oman")
+        b = ev("The 15th Muscat International Jewelry Exhibition – MIJEX", D(2026, 12, 3), end=D(2026, 12, 7), venue="OCEC", tier="A", source="venue:OCEC")
+        self.assertEqual(len(model.dedupe([a, b], aliases)), 1)
+        a = ev("Spacetoon Concert – Muscat", D(2026, 12, 4), venue="Madinat Al Irfan Theater, Oman Convention & Exhibition Centre (OCEC)", tier="B", source="experience-oman")
+        b = ev("The Golden Voice of Spacetoon – Rasha Rizk Live in Muscat", D(2026, 12, 4), venue="OCEC Oman Convention & Exhibition Centre", tier="A", source="venue:OCEC")
+        self.assertEqual(len(model.dedupe([a, b], aliases)), 1)
+
+    def test_dates_written_apart(self):
+        from radar import news
+        self.assertEqual(model.find_date_range("2nd & 3rd December 2026 - Sheraton, Muscat"), (D(2026, 12, 2), D(2026, 12, 3)))
+        self.assertEqual(model.find_date_range("will take place from 17 to 24 January 2027"), (D(2027, 1, 17), D(2027, 1, 24)))
+        pub = D(2026, 11, 18)
+        self.assertEqual(news.pick_dates("The fifth Sohar Festival opens on 19 November and will continue until 31 January 2027.",
+                                         pub, pub), (D(2026, 11, 19), D(2027, 1, 31)))
+        pub = D(2026, 12, 1)
+        self.assertEqual(news.pick_dates("تنطلق فعاليات مهرجان حمراء الدروع للإبل يوم 12 ديسمبر وتستمر حتى 19 ديسمبر",
+                                         pub, pub, lang="ar"), (D(2026, 12, 12), D(2026, 12, 19)))
+        # an entry deadline is not the event's end
+        self.assertEqual(news.pick_dates("يقام المهرجان يوم 12 ديسمبر، ويستمر باب التسجيل حتى 20 ديسمبر", pub, pub, lang="ar"),
+                         (D(2026, 12, 12), None))
+        self.assertEqual(news.pick_dates("The Baja runs on 17 December 2026; entries continue until 30 December 2026.", pub, pub),
+                         (D(2026, 12, 17), None))
+
+    def test_annual_news_list_needs_the_name_and_a_future_date(self):
+        from radar import annual
+
+        class News:
+            def get(self, url):
+                return ("<li>Musandam Winter to feature 75 events</li><li>2 November 2026</li>"
+                        "<li>Khasab port upgrade</li><li>20 December 2026</li>")
+        entry = {"name": "Musandam Winter", "aliases": ["musandam winter"], "month": 12, "day": 1, "days": 31,
+                 "url": "https://www.omannews.gov.om/topics/en/129/page/1", "near_alias": True}
+        events, report = annual.check(News(), [entry], [], D(2026, 12, 1))
+        # 2 Nov is the story's date (past) and 20 Dec sits next to another story: neither is taken; an alert instead
+        self.assertEqual((report[0]["status"], [e.kind for e in events]), ("due – no dates found", ["expected"]))

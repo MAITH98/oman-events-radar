@@ -45,10 +45,14 @@ def confirmed_by(records, entry, start, end, slack):
             and _named(f"{r['title']} {r.get('description', '')}", entry["aliases"])]
 
 
-def dates_on_page(lines, start, slack):
-    """The date range written on the event's own page that starts closest to the expected start (within slack)."""
+def dates_on_page(lines, start, slack, aliases=None):
+    """The date range written on the event's own page that starts closest to the expected start (within slack).
+    With `aliases` (a news list rather than the event's own page), only dates on a line that names the event, or
+    within the two lines after such a line, count."""
     best = None
-    for line in lines:
+    for i, line in enumerate(lines):
+        if aliases and not any(_named(x, aliases) for x in lines[max(0, i - 2):i + 1]):
+            continue
         for s, e, _ in find_dates(line):
             gap = abs((s - start).days)
             if gap <= slack and (best is None or gap < best[0]):
@@ -64,7 +68,8 @@ def dates_from_site(page, entry, start, slack):
     for ev in adapters.parse_structured(page, "annual", entry.get("url", "")):
         if _named(ev.title, entry["aliases"]) and abs((ev.start - start).days) <= slack:
             return ev.start, ev.end
-    return dates_on_page(adapters.page_text_lines(page), start, slack)
+    return dates_on_page(adapters.page_text_lines(page), start, slack,
+                         entry["aliases"] if entry.get("near_alias") else None)
 
 
 def check(fetcher, entries, records, today, offline=False):
@@ -90,6 +95,8 @@ def check(fetcher, entries, records, today, offline=False):
                 found = dates_from_site(fetcher.get(entry["url"]), entry, start, slack)
             except Exception as exc:                   # the site being down is reported, not fatal
                 row["error"] = f"{type(exc).__name__}"
+            if found[0] and (found[1] or found[0]) < today:
+                found = (None, None)                   # a date already past: a publication date or last year's edition
         if by_hand and not found[0]:
             report.append(dict(row, status="confirmed (added by hand)", by=by_hand[0]["title"],
                                **({"note": f"website: {row['error']}"} if row.get("error") else {})))

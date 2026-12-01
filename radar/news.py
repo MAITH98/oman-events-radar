@@ -359,18 +359,54 @@ def pick_dates(text, published, today, horizon_days=400, lang="en", title=""):
                 if start == d:
                     return start, end
             return d, None
+    ends = until_targets(text, ref)                 # "… until 31 January 2027" is an end, never the start
     for start, end, _ in find_dates(text):
-        if ok(start):
-            return start, end
+        if ok(start) and start not in ends:
+            return start, (end or until_date(text, start, ref))
     for start, end in _range_dates(text, ref):
-        if ok(start):
-            return start, end
+        if ok(start) and start not in ends:
+            return start, (end or until_date(text, start, ref))
     return None, None
+
+
+# "… opens on 19 November and will continue until 31 January": the end written apart from the start. Guards (from
+# the tester's review): the "until" must belong to the event (a continuing verb just before it), registration and
+# ticket clauses are skipped, the end must fall 1–120 days after the start and not before publication.
+_UNTIL_EN = re.compile(r"\b(?:run|runs|running|continue|continues|continuing|last|lasts|going|extend|extends|open|held|"
+                       r"take place|takes place)\b[^.!?\n]{0,40}?\b(?:until|till|through|to)\s+(?:the\s+)?", re.I)
+_UNTIL_AR = re.compile(r"(?:يستمر|تستمر|ويستمر|وتستمر|تتواصل|يتواصل|وتتواصل|ويتواصل|تمتد|يمتد|وتمتد|ويمتد)[^.!؟\n]{0,40}?حتى\s+")
+_NOT_THE_EVENT = re.compile(r"registration|register|entries|entry|deadline|ticket|submission|apply|booking|"
+                            r"التسجيل|المشاركة|باب|الحجز|التذاكر|الطلبات|الترشح", re.I)
+
+
+def _until_dates(text, ref):
+    """Dates written right after an event's own "until" phrase (registration and ticket clauses skipped)."""
+    text = (text or "").translate(str.maketrans("٠١٢٣٤٥٦٧٨٩", "0123456789"))
+    out = []
+    for m in list(_UNTIL_EN.finditer(text)) + list(_UNTIL_AR.finditer(text)):
+        if _NOT_THE_EVENT.search(text[max(0, m.start() - 60):m.end()]):
+            continue
+        tail = text[m.end():m.end() + 40]
+        dates = [s for s, _, _ in find_dates(tail)] + [s for s, _ in _range_dates(tail, ref)]
+        if dates:
+            out.append(dates[0])
+    return out
+
+
+def until_targets(text, ref):
+    return set(_until_dates(text, ref))
+
+
+def until_date(text, start, published):
+    for d in _until_dates(text, start):
+        if 1 <= (d - start).days <= 120 and d >= published:
+            return d
+    return None
 
 
 # ---------- collection ----------
 
-RULES_VERSION = 6  # bump when extraction rules change: cached articles are then read again
+RULES_VERSION = 7  # bump when extraction rules change: cached articles are then read again
 
 def collect(fetcher, cfg, state, today):
     """Returns (articles, events). `state` maps article url → cached extraction."""

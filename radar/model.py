@@ -71,6 +71,16 @@ def clean(text, limit=None):
 _STOP = r"\b(the|annual|edition|summit|conference|exhibition|expo|forum|event|and|of|in|at|oman|muscat|international)\b"
 
 
+_SPELLING = {"jewellery": "jewelry", "theatre": "theater", "centre": "center", "programme": "program",
+             "organisation": "organization", "colour": "color", "catalogue": "catalog"}
+
+
+def same_spelling(text):
+    """British and American spellings made one ("Jewellery" = "Jewelry"), for comparing two titles only — never in a
+    series key, so no existing record changes its id."""
+    return re.sub(r"\b(" + "|".join(_SPELLING) + r")\b", lambda m: _SPELLING[m.group(1)], (text or "").lower())
+
+
 def normalize_title(title):
     """Core tokens of a title: years, ordinals, punctuation and generic event words removed."""
     t = clean(title).lower()
@@ -158,8 +168,8 @@ def parse_date(value, default_year=None):
 
 
 _DATE_IN_TEXT = re.compile(
-    r"\b(\d{1,2})(?:\s*[-–]\s*(\d{1,2}))?\s+(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.?,?\s+(20\d{2})\b"
-    r"|\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.?\s+(\d{1,2})(?:\s*[-–]\s*(\d{1,2}))?,?\s+(20\d{2})\b",
+    r"\b(\d{1,2})(?:\s*(?:[-–]|&|and|to)\s*(\d{1,2}))?\s+(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.?,?\s+(20\d{2})\b"
+    r"|\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.?\s+(\d{1,2})(?:\s*(?:[-–]|&|and|to)\s*(\d{1,2}))?,?\s+(20\d{2})\b",
     re.I)
 AR_MONTHS = {"يناير": 1, "فبراير": 2, "مارس": 3, "أبريل": 4, "ابريل": 4, "إبريل": 4, "مايو": 5,
              "يونيو": 6, "يوليو": 7, "أغسطس": 8, "اغسطس": 8, "سبتمبر": 9, "أكتوبر": 10,
@@ -169,8 +179,9 @@ _AR_DIGITS = str.maketrans("٠١٢٣٤٥٦٧٨٩", "0123456789")
 
 
 def find_dates(text):
-    """All (start, end, position) date ranges written in free text (English or Arabic)."""
-    text = (text or "").translate(_AR_DIGITS)
+    """All (start, end, position) date ranges written in free text (English or Arabic).
+    Ordinals and joined days count: "2nd & 3rd December 2026", "from 17 to 24 January 2027"."""
+    text = re.sub(r"\b(\d{1,2})(?:st|nd|rd|th)\b", r"\1", (text or "").translate(_AR_DIGITS))
     found = []
     for m in _DATE_IN_TEXT.finditer(text):
         if m.group(3):
@@ -288,7 +299,7 @@ _GENERIC = {"concert", "live", "show", "night", "nights", "festival", "season", 
             "theatre", "theater", "experience", "adventure", "party", "music", "gala", "evening"}
 
 
-def _same_run_same_place(a, b):
+def _same_run_same_place(a, b, aliases=None):
     """One event listed under two names: exactly the same dates, the same venue, and a distinctive title word in
     common that is not part of the venue's name ("Muscat Eat at Sultan Qaboos Sports Complex" / "Muscat Eat Season 9";
     "Saint Levant Live in Concert" / "Muscat Eat - Saint Levant Concert Live in Muscat"). Generic words ("concert",
@@ -297,27 +308,31 @@ def _same_run_same_place(a, b):
         return False
     va, vb = normalize_title(a.venue).split(), normalize_title(b.venue).split()
     n = min(3, len(va), len(vb))
-    if not n or va[:n] != vb[:n]:                      # "Convention Centre (OCEC)" = "Convention Centre"
+    same_venue = n and va[:n] == vb[:n]                # "Convention Centre (OCEC)" = "Convention Centre"
+    if not same_venue and aliases:                     # "Madinat Al Irfan Theater, OCEC" = "OCEC" by the alias list
+        ca = canonical_venue(a.venue, aliases)
+        same_venue = bool(ca) and ca == canonical_venue(b.venue, aliases)
+    if not same_venue:
         return False
     venue_words = set(va) | set(vb)
-    words = lambda t: {w for w in normalize_title(t).split()
+    words = lambda t: {w for w in normalize_title(same_spelling(t)).split()
                        if len(w) >= 3 and w not in venue_words and w not in _GENERIC and not w.isdigit()}
     shared = words(a.title) & words(b.title)
     # a multi-day run needs one shared word; a single day (busier: several shows a night) needs a longer one
     return any(len(w) >= 6 for w in shared) if a.start == (a.end or a.start) else bool(shared)
 
 
-def same_event(a, b, ratio=0.82):
+def same_event(a, b, ratio=0.82, aliases=None):
     """Candidates come from a ±14 day window; merging needs stronger evidence the further apart."""
     gap = abs((a.start - b.start).days)
     if gap > 14:
         return False
-    if _same_run_same_place(a, b):
+    if _same_run_same_place(a, b, aliases):
         return True
     ya, yb = title_years(a.title), title_years(b.title)
     if ya and yb and not ya & yb:
         return False                                   # "COMEX 2026" is not "COMEX 2027"
-    na, nb = normalize_title(a.title), normalize_title(b.title)
+    na, nb = normalize_title(same_spelling(a.title)), normalize_title(same_spelling(b.title))
     if not na or not nb:
         return False
     title_match = na == nb or (min(len(na), len(nb)) >= 4 and (na in nb or nb in na)) \
@@ -427,7 +442,8 @@ def fold_news_pairs(events, places):
         if ev.kind != "event" or not _news_only(ev):
             continue
         place = place_of(f"{ev.title} {ev.description}", places)
-        if place and not place.get("busy"):
+        # in a busy city a same-day pair may be two events; a shared run of 5 days or more is not a coincidence
+        if place and (not place.get("busy") or (ev.last_day - ev.start).days >= 4):
             groups.setdefault((place["name"], ev.start, ev.last_day), []).append(ev)
     gone = set()
     for group in groups.values():
@@ -455,7 +471,7 @@ def dedupe(events, venue_aliases=None, places=None):
         ev.sources = ev.sources or [ev.source]
         ev.tiers = ev.tiers or [ev.tier]
         for k in kept:
-            if same_event(k, ev):
+            if same_event(k, ev, aliases=venue_aliases):
                 merge(k, ev)
                 break
         else:

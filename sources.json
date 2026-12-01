@@ -1188,6 +1188,34 @@
       "city": "Muscat",
       "venue": "Oman Convention & Exhibition Centre",
       "url": "https://mamd.om/"
+    },
+    {
+      "name": "Enterprise AI Expo",
+      "aliases": [
+        "enterprise ai expo"
+      ],
+      "month": 12,
+      "day": 2,
+      "days": 2,
+      "city": "Muscat",
+      "venue": "Sheraton Oman",
+      "url": "https://aienterpriseexpo.com/"
+    },
+    {
+      "name": "Musandam Winter",
+      "aliases": [
+        "musandam winter",
+        "شتاء مسندم",
+        "dibba festival",
+        "مهرجان دبا"
+      ],
+      "month": 12,
+      "day": 1,
+      "days": 31,
+      "city": "Dibba",
+      "url": "https://www.omannews.gov.om/topics/en/129/page/1",
+      "near_alias": true,
+      "note": "Season runs Nov–Apr; no official calendar. Watches ONA's Musandam news for the first (Dibba) festival's dates."
     }
   ],
   "alert_after_failures": 3,
