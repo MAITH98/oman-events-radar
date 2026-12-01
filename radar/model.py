@@ -529,7 +529,9 @@ def place_of(text, places):
                 named.append(place)
                 break
     # a specific place beats a busy city: "MUSCAT: … the Wilayat of Al Awabi" is about Al Awabi
-    return next((p for p in named if not p.get("busy")), named[0] if named else None)
+    # …and a neighbourhood beats the city it is in: "Qurum Beach, Muscat" is in Qurum
+    return next((p for p in named if not p.get("busy")),
+                next((p for p in named if p["name"] != p.get("governorate")), named[0] if named else None))
 
 
 def _arabic(text):
@@ -576,7 +578,9 @@ def locate(events, places):
     """A record with no city takes the place its title or description names."""
     for ev in events:
         if not ev.city:
-            place = place_of(f"{ev.title} {ev.venue} {ev.description}", places)
+            # the venue and title say where it is; the description only when they do not (IRONMAN's description
+            # mentions Barka, but its venue is Qurum Beach)
+            place = place_of(f"{ev.title} {ev.venue}", places) or place_of(ev.description, places)
             if place:
                 ev.city = place["name"]
     return events

@@ -1001,3 +1001,9 @@ class SmartDetectors(unittest.TestCase):
         sections = ev("X", D(2026, 12, 12), tier="D", sources=["news:ona-en", "news:ona-sport"], tiers=["D"])
         sections.confidence = model.confidence(sections)
         self.assertNotEqual(model.status(sections, D(2026, 12, 1), 60, 40), "Upcoming")   # one paper, two sections
+
+    def test_venue_wins_over_description_for_the_city(self):
+        e = ev("Experience Oman IRONMAN Oman", D(2026, 12, 5), venue="Qurum Beach (Shatti Al Qurum), Muscat",
+               description="The bike course runs to Barka and back")
+        [out] = model.locate([e], CFG["places"])
+        self.assertEqual(out.city, "Qurum")
