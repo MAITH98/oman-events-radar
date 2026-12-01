@@ -875,3 +875,24 @@ class SmartDetectors(unittest.TestCase):
         a = ev("Sohar book talk", D(2026, 12, 1), end=D(2026, 12, 2), venue="Sohar", tier="D", source="news:observer-local")
         b = ev("أمسية في صحار", D(2026, 12, 7), end=D(2026, 12, 8), venue="Sohar", tier="D", source="news:alroya")
         self.assertEqual(len(model.dedupe([a, b], CFG["news"]["venue_aliases"], CFG["places"])), 2)
+
+    def test_same_day_same_name_merges(self):
+        eo = ev("Abida Parveen Live in Concert", D(2026, 12, 11), city="Muscat", tier="B", source="experience-oman")
+        pl = ev("Muscat Eat - Abida Parveen Concert Live in Muscat", D(2026, 12, 11), city="Muscat", tier="B", source="platinumlist-muscat")
+        self.assertEqual(len(model.dedupe([eo, pl])), 1)
+        race = ev("Experience Oman IRONMAN Oman", D(2026, 12, 5), venue="Qurum Beach", tier="B", source="experience-oman")
+        lead = ev("السبت .. سلطنة عُمان تستضيف سباق الرجل الحديدي", D(2026, 12, 5), tier="D", source="news:ona-sport")
+        self.assertEqual(len(model.dedupe([race, lead])), 1)
+        a = ev("Conference of audiovisuals", D(2026, 12, 7), end=D(2026, 12, 9), tier="D", source="news:observer-local")
+        b = ev("المؤتمر الدولي للسمعيات والبصريات بعنوان", D(2026, 12, 7), end=D(2026, 12, 9), tier="D", source="news:alroya")
+        self.assertEqual(len(model.dedupe([a, b])), 1)
+        # one shared name word on the same night is not enough between two listings with venues
+        x = ev("Saad Ramadan Live", D(2026, 12, 17), venue="Hall A", city="Muscat", tier="B", source="p")
+        y = ev("Ramadan Nights Bazaar", D(2026, 12, 17), venue="Hall B", city="Muscat", tier="B", source="q")
+        self.assertEqual(len(model.dedupe([x, y])), 2)
+
+    def test_two_word_real_names_kept(self):
+        from radar import news
+        self.assertEqual(news.event_name("Sohar Festival set to open on Nov 19 with expanded attractions", "", "en"), "Sohar Festival")
+        self.assertEqual(news.event_name("Symposium to explore Al Awabi’s historical legacy", "at the Literary Forum", "en"),
+                         "Symposium to explore Al Awabi’s historical legacy")

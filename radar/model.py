@@ -76,10 +76,20 @@ _SPELLING = {"jewellery": "jewelry", "theatre": "theater", "centre": "center", "
              "organisation": "organization", "colour": "color", "catalogue": "catalog"}
 
 
+# Arabic names of events that are known in English, for comparing titles across languages
+# (keyed on the stem, so prefixed forms match too: "للسمعيات والبصريات" contains "سمعيات والبصريات")
+_SAME_NAME = {"الرجل الحديدي": "ironman", "سمعيات والبصريات": "audiovisual", "سمعية والبصرية": "audiovisual"}
+
+
 def same_spelling(text):
-    """British and American spellings made one ("Jewellery" = "Jewelry"), for comparing two titles only — never in a
-    series key, so no existing record changes its id."""
-    return re.sub(r"\b(" + "|".join(_SPELLING) + r")\b", lambda m: _SPELLING[m.group(1)], (text or "").lower())
+    """British and American spellings made one ("Jewellery" = "Jewelry"), a plural "audiovisuals" made singular, and a
+    few Arabic event names given their English word ("الرجل الحديدي" = "ironman") — for comparing two titles only,
+    never in a series key, so no existing record changes its id."""
+    t = text or ""
+    for ar, en in _SAME_NAME.items():
+        t = t.replace(ar, f" {en} ")
+    t = re.sub(r"\b(" + "|".join(_SPELLING) + r")\b", lambda m: _SPELLING[m.group(1)], t.lower())
+    return re.sub(r"\b([a-z]{6,})s\b", r"\1", t)
 
 
 def normalize_title(title):
@@ -318,6 +328,27 @@ _GENERIC = {"concert", "live", "show", "night", "nights", "festival", "season", 
             "theatre", "theater", "experience", "adventure", "party", "music", "gala", "evening"}
 
 
+def _distinct_words(title, exclude=()):
+    return {w for w in normalize_title(same_spelling(title)).split()
+            if len(w) >= 4 and w not in exclude and w not in _GENERIC and not w.isdigit()}
+
+
+def _same_day_same_name(a, b):
+    """The same dates and two distinctive title words in common ("Abida Parveen Live in Concert" / "Muscat Eat -
+    Abida Parveen Concert Live in Muscat"), or one long one when one side is a news lead without a venue
+    ("سلطنة عُمان تستضيف سباق الرجل الحديدي" / "Experience Oman IRONMAN Oman"). The places must not disagree."""
+    if a.start != b.start or (a.end or a.start) != (b.end or b.start):
+        return False
+    ca, cb = normalize_title(a.city), normalize_title(b.city)
+    if ca and cb and ca != cb:
+        return False
+    shared = _distinct_words(a.title) & _distinct_words(b.title)
+    if len(shared) >= 2:
+        return True
+    lead_without_venue = (a.tier == "D" and not a.venue) or (b.tier == "D" and not b.venue)
+    return lead_without_venue and any(len(w) >= 7 for w in shared)
+
+
 def _same_run_same_place(a, b, aliases=None):
     """One event listed under two names: exactly the same dates, the same venue, and a distinctive title word in
     common that is not part of the venue's name ("Muscat Eat at Sultan Qaboos Sports Complex" / "Muscat Eat Season 9";
@@ -346,7 +377,7 @@ def same_event(a, b, ratio=0.82, aliases=None):
     gap = abs((a.start - b.start).days)
     if gap > 14:
         return False
-    if _same_run_same_place(a, b, aliases):
+    if _same_run_same_place(a, b, aliases) or _same_day_same_name(a, b):
         return True
     ya, yb = title_years(a.title), title_years(b.title)
     if ya and yb and not ya & yb:

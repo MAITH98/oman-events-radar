@@ -202,6 +202,9 @@ _TRAILING_DATE = re.compile(r"\s+(?:on|from|between|starting|until|in)\s+(?:\d{1
 
 
 # "MCBS to Host International Conference …": the capitalised verb is part of the headline, not of the name
+_GENERIC_FIRST = {"international", "literary", "annual", "regional", "national", "global", "cultural", "scientific",
+                  "medical", "public", "open", "grand", "first", "second", "third", "new", "special", "youth", "women",
+                  "community", "technical", "academic", "educational", "the", "a", "an", "host", "hold"}
 _LEADING_VERB = re.compile(r"^(?:to\s+)?(?:hosts?|holds?|organi[sz]es?|launch(?:es)?|opens?|announces?|unveils?|kicks?\s+off)\s+", re.I)
 
 
@@ -216,7 +219,8 @@ def event_name(title, body, lang):
     else:
         name = from_title or from_body
     name = _LEADING_VERB.sub("", name)
-    if not name or (lang == "en" and len(name.split()) <= 2):
+    # "Literary Forum" / "International Conference" say less than the headline; "Sohar Festival" is a real name
+    if not name or (lang == "en" and len(name.split()) <= 2 and name.split()[0].lower() in _GENERIC_FIRST):
         return _TRAILING_DATE.sub("", clean(title))
     return name
 
@@ -406,7 +410,7 @@ def until_date(text, start, published):
 
 # ---------- collection ----------
 
-RULES_VERSION = 7  # bump when extraction rules change: cached articles are then read again
+RULES_VERSION = 8  # bump when extraction rules change: cached articles are then read again
 
 def collect(fetcher, cfg, state, today):
     """Returns (articles, events). `state` maps article url → cached extraction."""
