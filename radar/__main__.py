@@ -133,7 +133,10 @@ def run(config_path, offline=False, today=None):
         unhealthy = bool(err) or (not dated and h.get("last_count", 0) >= 3)
         if unhealthy:
             h["failures"] = h.get("failures", 0) + 1
-            h.setdefault("failing_since", today.isoformat())
+            if "failing_since" not in h:   # first failure seen: it began the day after the last good run, if known
+                last_ok = h.get("last_ok")
+                h["failing_since"] = ((dt.date.fromisoformat(last_ok) + dt.timedelta(days=1)).isoformat()
+                                      if last_ok and h["failures"] > 1 else today.isoformat())
             # carried records must still pass today's rules (a stricter rule can legitimately empty a watched page)
             carried = [_event_from_record(r) for r in known.values()
                        if src["name"] in r.get("sources", []) and r.get("kind") == "event"
@@ -240,7 +243,9 @@ def run(config_path, offline=False, today=None):
         if rid in seen_ids or prev.get("kind") != "event":
             continue
         if prev.get("sources") and all(s.startswith("news:") for s in prev["sources"]) and prev.get("status") != "Removed":
-            if prev["end"] >= today.isoformat():
+            merged_into = any(r.get("start") == prev["start"] and set(prev["sources"]) <= set(r.get("sources", []))
+                              for r in records)
+            if prev["end"] >= today.isoformat() and not merged_into:
                 # an upcoming lead known only from the news that is gone today: not a removal, but worth a look
                 vanished.append({"entity": prev["title"], "type": "vanished lead", "alert": True,
                                  "status": f"upcoming ({prev['start']}) but not in today's run", "url": prev.get("url", "")})
