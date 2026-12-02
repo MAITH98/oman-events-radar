@@ -3,18 +3,15 @@ import { Link } from "react-router";
 import { isoDate } from "../../../shared/dates";
 import { useI18n } from "../../../shared/i18n";
 import { matchRank } from "../../../shared/search";
-import { CONFIRMED_STATUSES } from "../../events/statuses";
 import type { RadarEvent } from "../../events/types";
 import { placeDistrict, placeName, type PlaceGroup } from "../places";
 import { distanceKm } from "../projection";
 import type { Layer, MapPin } from "./TwinMap";
 
-type Filter = "all" | "confirmed";
-
 /**
  * The list inside the venue map card (venues or upcoming events, following the map's layer), with its own mini
- * search and filter. They narrow the list only — the map keeps every pin. Search uses the site-wide matching
- * (case, accents and Arabic letter variants ignored); the filter is a dropdown so it never needs a sideways row.
+ * search. It narrows the list only — the map keeps every pin. Search uses the site-wide matching
+ * (case, accents and Arabic letter variants ignored).
  * With a pin on the map (dropped or "locate me"), both lists sort by distance from it and show it in km.
  */
 export function MapList({
@@ -45,7 +42,6 @@ export function MapList({
   const { t, lang, locale } = useI18n();
   const l = t.twin.mapList;
   const [q, setQ] = useState("");
-  const [filter, setFilter] = useState<Filter>("all");
   const has = (text: string, extra = "") => !q.trim() || matchRank(text, q, extra) !== null;
 
   const placeOf = new Map(places.flatMap((p) => p.events.map((e) => [e.id, p] as const)));
@@ -55,12 +51,10 @@ export function MapList({
   const fmtKm = (d: number) => l.km(d < 10 ? d.toFixed(1) : Math.round(d).toString());
 
   const venuesAll = places.filter((p) => {
-    if (filter === "confirmed" && p.confirmed === 0) return false;
     return has(`${p.place.name} ${p.place.nameAr}`, `${p.place.district} ${p.place.districtAr}`);
   });
   const venues = pin ? [...venuesAll].sort((a, b) => kmOfPlace(a) - kmOfPlace(b)) : venuesAll;
   const eventsAll = events.filter((e) => {
-    if (filter === "confirmed" && !CONFIRMED_STATUSES.has(e.status)) return false;
     return has(e.title, [e.venue, e.city, e.organizer, e.category, t.category[e.category] ?? ""].join(" "));
   });
   const shownEvents = pin ? [...eventsAll].sort((a, b) => kmOfEvent(a) - kmOfEvent(b) || a.start.localeCompare(b.start)) : eventsAll;
@@ -70,16 +64,11 @@ export function MapList({
 
   return (
     <div id={id} className="hud-panel mt-3 flex max-h-[26rem] flex-col p-2 sm:absolute sm:inset-y-2 sm:start-2 sm:mt-0 sm:max-h-none sm:w-80">
-      {/* mini search + filter (list only) */}
-      <div role="search" className="grid grid-cols-1 gap-2 p-1 min-[380px]:grid-cols-[minmax(0,1fr)_auto]">
+      {/* mini search (list only) */}
+      <div role="search" className="p-1">
         <label className="sr-only" htmlFor={`${id}-q`}>{l.search}</label>
         <input id={`${id}-q`} type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder={layer === "venues" ? l.placeholderVenues : l.placeholderEvents}
-          autoComplete="off" className={`${field} min-w-0`} />
-        <label className="sr-only" htmlFor={`${id}-f`}>{l.filter}</label>
-        <select id={`${id}-f`} value={filter} onChange={(e) => setFilter(e.target.value as Filter)} className={`${field} min-[380px]:max-w-[9.5rem]`}>
-          <option value="all">{l.all}</option>
-          <option value="confirmed">{l.confirmed}</option>
-        </select>
+          autoComplete="off" className={`${field} w-full min-w-0`} />
       </div>
       <p className="px-2 pb-1 pt-1 text-xs text-muted" aria-live="polite">{l.count(count, total)}{pin ? ` · ${pin.source === "me" ? l.byDistanceMe : l.byDistance}` : ""}</p>
       {pin && (

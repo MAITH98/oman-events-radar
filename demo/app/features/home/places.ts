@@ -1,4 +1,3 @@
-import { CONFIRMED_STATUSES } from "../events/statuses";
 import type { RadarEvent } from "../events/types";
 
 /**
@@ -55,8 +54,6 @@ export function locate(e: RadarEvent): Located {
 export interface PlaceGroup {
   place: Place;
   events: RadarEvent[];
-  /** How many of the events are confirmed (team calendar); the rest wait for review. */
-  confirmed: number;
 }
 
 /** Group events by mapped place, busiest first. */
@@ -67,9 +64,8 @@ export function groupByPlace(events: RadarEvent[]) {
   for (const e of events) {
     const loc = locate(e);
     if (loc.kind === "venue") {
-      const g = groups.get(loc.place.key) ?? { place: loc.place, events: [], confirmed: 0 };
+      const g = groups.get(loc.place.key) ?? { place: loc.place, events: [] };
       g.events.push(e);
-      if (CONFIRMED_STATUSES.has(e.status)) g.confirmed++;
       groups.set(loc.place.key, g);
     } else if (loc.kind === "abroad") abroad++;
     else unspecified++;

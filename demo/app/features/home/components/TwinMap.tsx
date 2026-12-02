@@ -5,7 +5,6 @@ import { OMAN_SVG_REGIONS, toSvg } from "../geo/omanSvg";
 import { MUSCAT_WILAYATS } from "../geo/regions";
 import { useI18n } from "../../../shared/i18n";
 import { Button } from "../../../shared/ui/Button";
-import { CONFIRMED_STATUSES } from "../../events/statuses";
 import type { RadarEvent } from "../../events/types";
 import { placeName, type PlaceGroup } from "../places";
 import { apply } from "../projection";
@@ -196,23 +195,21 @@ export function TwinMap({ layer, groups, selectedKey, selectedEventId, pin, area
             ? [...venueCells.values()].map((vc) => {
                 const [x, y] = apply(M, ...center(vc.gx, vc.gy));
                 const sel = vc.groups.some((g) => g.place.key === selectedKey);
-                const review = vc.groups.every((g) => g.confirmed === 0);
                 const r = (vc.groups.length > 1 ? 9 : 7) * u;
                 return (
                   <g key={`d${vc.gx}:${vc.gy}`}>
                     {sel && <circle cx={x} cy={y} r={r + 6 * u} fill="var(--map-event)" fillOpacity="0.18" />}
-                    <circle cx={x} cy={y} r={r} fill={review ? "var(--map-tag-bg)" : "var(--map-event)"} stroke={sel ? "var(--map-tag-ink)" : review ? "var(--map-event)" : "var(--map-tag-bg)"} strokeWidth={(sel ? 2.5 : 1.8) * u} />
+                    <circle cx={x} cy={y} r={r} fill="var(--map-event)" stroke={sel ? "var(--map-tag-ink)" : "var(--map-tag-bg)"} strokeWidth={(sel ? 2.5 : 1.8) * u} />
                   </g>
                 );
               })
             : eventDots.map((d) => {
                 const [x, y] = apply(M, ...center(d.gx, d.gy));
                 const sel = d.e.id === selectedEventId;
-                const review = !CONFIRMED_STATUSES.has(d.e.status);
                 return (
                   <g key={`d${d.e.id}`}>
                     {sel && <circle cx={x} cy={y} r={12 * u} fill="var(--map-event)" fillOpacity="0.2" />}
-                    <circle cx={x} cy={y} r={(sel ? 6.5 : 5) * u} fill={review ? "var(--map-tag-bg)" : "var(--map-event)"} stroke={sel ? "var(--map-tag-ink)" : review ? "var(--map-event)" : "var(--map-tag-bg)"} strokeWidth={(sel ? 2.2 : 1.4) * u} />
+                    <circle cx={x} cy={y} r={(sel ? 6.5 : 5) * u} fill="var(--map-event)" stroke={sel ? "var(--map-tag-ink)" : "var(--map-tag-bg)"} strokeWidth={(sel ? 2.2 : 1.4) * u} />
                   </g>
                 );
               })}
