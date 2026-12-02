@@ -539,7 +539,7 @@ def collect(fetcher, cfg, state, today):
                 events.append(Event(
                     title=ev["name"], start=dt.date.fromisoformat(ev["start"]), end=dt.date.fromisoformat(ev["end"]),
                     venue=ev["venue"], organizer=ev["organizer"], url=link, description=cached.get("summary", ""),
-                    source=f"news:{feed['name']}", tier="D", city="",
+                    source=f"news:{feed['name']}", tier=feed.get("tier", "D"), city="",
                     region="Oman" if in_oman(f"{title} {cached.get('summary', '')}", ncfg) else ""))
             continue  # the news page lists what is in the feeds today
         art = {
@@ -555,7 +555,7 @@ def collect(fetcher, cfg, state, today):
             events.append(Event(
                 title=ev["name"], start=dt.date.fromisoformat(ev["start"]), end=dt.date.fromisoformat(ev["end"]),
                 venue=ev["venue"], organizer=ev["organizer"], url=link, description=art["summary"],
-                source=f"news:{feed['name']}", tier="D", city="",
+                source=f"news:{feed['name']}", tier=feed.get("tier", "D"), city="",
                 region="Oman" if in_oman(f"{title} {art['summary']}", ncfg) else ""))
 
     # Forget cache entries for articles that dropped out of every feed long ago.

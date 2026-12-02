@@ -1007,3 +1007,13 @@ class SmartDetectors(unittest.TestCase):
                description="The bike course runs to Barka and back")
         [out] = model.locate([e], CFG["places"])
         self.assertEqual(out.city, "Qurum")
+
+    def test_state_news_agency_is_an_official_source(self):
+        ona = [f for f in CFG["news"]["feeds"] if f["name"].startswith("ona-")]
+        self.assertTrue(ona and all(f.get("tier") == "B" for f in ona))
+        e = ev("مهرجان حمراء الدروع", D(2026, 12, 12), tier="B", sources=["news:ona-dhahirah"], tiers=["B"])
+        e.confidence = model.confidence(e)
+        self.assertEqual(model.status(e, D(2026, 12, 1), 60, 40), "Upcoming")
+        paper = ev("مهرجان حمراء الدروع", D(2026, 12, 12), tier="D", sources=["news:alroya"], tiers=["D"])
+        paper.confidence = model.confidence(paper)
+        self.assertNotEqual(model.status(paper, D(2026, 12, 1), 60, 40), "Upcoming")

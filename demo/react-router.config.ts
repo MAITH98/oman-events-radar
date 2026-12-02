@@ -27,11 +27,16 @@ export default {
   basename: BASE,
   routeDiscovery: { mode: "initial" },
   prerender: {
-    concurrency: 4,
+    // two at a time: each picture needs DNS lookups on Node's small thread pool, and the build gives every request
+    // only 10 s (not configurable here); with four at once, slow sites queued past it and stopped the build
+    concurrency: 2,
     paths: async () => {
       const [events, news] = await Promise.all([radarJson("events.json"), radarJson("news.json")]);
       const { SOURCE_SITES } = await import("./app/features/events/sourceSites");
-      const eventIds = ids(events.events);
+      // only the events visitors can open (the same statuses the site shows; see PUBLIC_STATUSES in events/api.ts)
+      const PUBLIC = new Set(["Upcoming", "Ongoing", "Rescheduled", "Cancelled", "Occasion", "Past"]);
+      const eventIds = ids((Array.isArray(events.events) ? events.events : [])
+        .filter((e: { status?: string }) => PUBLIC.has(String(e.status))));
       const newsIds = ids(news.articles);
       const sites = [...new Set(Object.values(SOURCE_SITES as Record<string, string>))];
       return [
