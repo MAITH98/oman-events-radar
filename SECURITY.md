@@ -14,6 +14,10 @@ Please report vulnerabilities privately through GitHub's "Report a vulnerability
 - **Daily job.** The GitHub workflow is three jobs with the least permission each: only the fetch job can write to the repository, the website build (which runs third-party npm code) is read-only and keeps no token, and only the deploy job can publish to Pages. Actions are pinned to commit SHAs.
 - **Data.** Only public event facts are stored. Do not add personal contact details to any file in this repository.
 
-## Known limitation
+## Network isolation
 
-The address check happens before the connection is made, so a host whose DNS answer changes between the check and the connection (DNS rebinding) is not fully prevented. The scheduled job runs on GitHub-hosted runners with no access to internal Nahj systems, which limits the impact. Self-hosted deployments (for example inside an ERP network) should run the radar in an isolated network segment with outbound-only internet access.
+The fetcher resolves each host once, refuses it if any answer is not a public address, and then connects to that
+checked address (TLS is still verified against the real host name), so a DNS answer that changes between the check
+and the connection (DNS rebinding) cannot steer it to an internal address. The scheduled job runs on GitHub-hosted
+runners with no access to internal Nahj systems. Self-hosted deployments (for example inside an ERP network) should
+still run the radar in an isolated network segment with outbound-only internet access, as defence in depth.

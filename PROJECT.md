@@ -186,7 +186,7 @@ builds can get throttled and fall back to placeholders.
 
 ## 9. Security in short
 
-See [SECURITY.md](SECURITY.md). The radar only fetches public addresses, verifies TLS, honours robots.txt, caps size and
+See [SECURITY.md](SECURITY.md). The radar only fetches public addresses (connecting to the very address it checked, so DNS rebinding cannot redirect it), verifies TLS, honours robots.txt, caps size and
 time, keeps only http(s) links, guards CSV cells against formulas and signs webhooks (it refuses to send unsigned). The
 website renders data as text only, filters every link through `safeUrl`, and has no server. The GitHub job is split so
 only the fetch step can write to the repository and only the deploy step can publish; the website build runs read-only.

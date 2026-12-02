@@ -21,6 +21,28 @@ class FetchSafety(unittest.TestCase):
             with self.assertRaises(fetch.UnsafeURL, msg=bad):
                 fetch.check_public(bad)
 
+    def test_dns_rebinding_cannot_reach_an_internal_address(self):
+        # The host looks public when first checked, then answers 127.0.0.1 when the connection is made
+        import socket
+        answers = iter([[(socket.AF_INET, socket.SOCK_STREAM, 6, "", ("93.184.216.34", 80))],
+                        [(socket.AF_INET, socket.SOCK_STREAM, 6, "", ("127.0.0.1", 80))]])
+        connected = []
+        with mock.patch.object(fetch.socket, "getaddrinfo", lambda *a, **k: next(answers)), \
+                mock.patch.object(fetch.socket.socket, "connect", lambda self, addr: connected.append(addr)):
+            fetch.check_public("http://rebind.example/")
+            with self.assertRaises(fetch.UnsafeURL):
+                fetch._connect_public(("rebind.example", 80), 5)
+        self.assertEqual(connected, [])
+
+    def test_connection_uses_the_checked_address(self):
+        import socket
+        public = [(socket.AF_INET, socket.SOCK_STREAM, 6, "", ("93.184.216.34", 443))]
+        connected = []
+        with mock.patch.object(fetch.socket, "getaddrinfo", lambda *a, **k: public), \
+                mock.patch.object(fetch.socket.socket, "connect", lambda self, addr: connected.append(addr)):
+            fetch._connect_public(("site.example", 443), 5).close()
+        self.assertEqual(connected, [("93.184.216.34", 443)])
+
     def test_huge_crawl_delay_is_capped(self):
         class Robots:          # a robots.txt asking for an hour between requests
             def can_fetch(self, agent, url):

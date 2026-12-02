@@ -1,12 +1,14 @@
 """Polite, defensive HTTP fetching.
 
 * honours robots.txt and per-host crawl delays (capped at MAX_CRAWL_DELAY seconds)
-* only http/https, only public IP addresses (SSRF guard), re-checked on every redirect
+* only http/https, only public IP addresses (SSRF guard), re-checked on every redirect, and the connection is made
+  to the very address that passed the check (no second DNS lookup a rebinding server could answer differently)
 * response size cap, cookies kept per run (some sites redirect through a cookie check)
 * TLS is always verified; intermediates that some sites leave out of the handshake are supplied from
   certs/intermediates.pem (they only complete a chain to a system root — see that file)
 """
 
+import http.client
 import http.cookiejar
 import ipaddress
 import os
@@ -52,14 +54,62 @@ def check_public(url):
         raise UnsafeURL(url)
     if parts.username or parts.password:
         raise UnsafeURL(url)
+    public_addresses(parts.hostname, parts.port or (443 if parts.scheme == "https" else 80))
+
+
+def public_addresses(host, port):
+    """Resolve `host` once; every answer must be a public address, else UnsafeURL. Returns the getaddrinfo answers."""
     try:
-        infos = socket.getaddrinfo(parts.hostname, parts.port or (443 if parts.scheme == "https" else 80))
+        infos = socket.getaddrinfo(host, port, type=socket.SOCK_STREAM)
     except socket.gaierror as exc:
         raise urllib.error.URLError(exc)
     for info in infos:
         ip = ipaddress.ip_address(info[4][0].split("%")[0])
         if not ip.is_global or ip.is_multicast:
-            raise UnsafeURL(f"{url} resolves to non-public address {ip}")
+            raise UnsafeURL(f"{host} resolves to non-public address {ip}")
+    return infos
+
+
+def _connect_public(address, timeout=socket._GLOBAL_DEFAULT_TIMEOUT, source_address=None, **_):
+    """socket.create_connection, but it connects only to an address that has just passed the public check."""
+    host, port = address
+    error = None
+    for family, kind, proto, _name, sockaddr in public_addresses(host, port):
+        sock = socket.socket(family, kind, proto)
+        try:
+            if timeout is not socket._GLOBAL_DEFAULT_TIMEOUT:
+                sock.settimeout(timeout)
+            if source_address:
+                sock.bind(source_address)
+            sock.connect(sockaddr)
+            return sock
+        except OSError as exc:
+            error = exc
+            sock.close()
+    raise error or OSError(f"could not connect to {host}")
+
+
+class _PublicHTTPConnection(http.client.HTTPConnection):
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, **kwargs)
+        self._create_connection = _connect_public
+
+
+class _PublicHTTPSConnection(http.client.HTTPSConnection):
+    # TLS is wrapped by the parent with server_hostname=the real host name, so certificate and hostname checks hold
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, **kwargs)
+        self._create_connection = _connect_public
+
+
+class _PublicHTTPHandler(urllib.request.HTTPHandler):
+    def http_open(self, req):
+        return self.do_open(_PublicHTTPConnection, req)
+
+
+class _PublicHTTPSHandler(urllib.request.HTTPSHandler):
+    def https_open(self, req):
+        return self.do_open(_PublicHTTPSConnection, req, context=self._context)
 
 
 def _ascii_url(url):
@@ -88,7 +138,7 @@ class Fetcher:
         self._last_hit = {}
         self._opener = urllib.request.build_opener(
             _SafeRedirect(), urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()),
-            urllib.request.HTTPSHandler(context=tls_context()))
+            _PublicHTTPHandler(), _PublicHTTPSHandler(context=tls_context()))
 
     def _robots_for(self, url):
         parts = urllib.parse.urlsplit(url)
