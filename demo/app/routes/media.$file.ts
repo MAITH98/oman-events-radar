@@ -11,7 +11,7 @@ import { sourceLogo } from "../features/media/logoImage.server";
  */
 const PLACEHOLDER = Uint8Array.from(atob("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII="), (c) => c.charCodeAt(0));
 
-const DEADLINE_MS = 5_000; // well under the build's 10 s per request (pictures load 4 at a time): a slow site is skipped, never fatal
+const DEADLINE_MS = 8_500; // under the build's 10 s per request (a page and its picture: up to 7 s each); a slow site is skipped, never fatal
 
 async function find(file: string) {
   const m = /^(event|news)-([\w-]{1,40})\.jpg$|^logo-([a-z0-9.-]{1,100})\.png$/i.exec(file);
