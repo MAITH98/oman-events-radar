@@ -265,6 +265,12 @@ def run(config_path, offline=False, today=None):
                 records.append({"start_time": "", "end_time": ""} | {k: v for k, v in prev.items() if k != "series"}
                                | {"_fp": prev.get("fingerprint")})
             continue
+        if prev["start"] < today.isoformat() <= prev["end"] and prev.get("status") != "Cancelled":
+            # already under way: listings drop events once they have started (OCEC's calendar from today, Experience
+            # Oman's listing pages), so its absence is not a removal. Kept, unchanged, until it ends.
+            records.append({"start_time": "", "end_time": ""} | {k: v for k, v in prev.items() if k != "series"}
+                           | {"status": "Ongoing", "_fp": prev.get("fingerprint")})
+            continue
         if prev["end"] >= today.isoformat():
             tomb = {k: v for k, v in prev.items() if k not in ("fingerprint", "series")}
             tomb.setdefault("schema_version", export.SCHEMA_VERSION)

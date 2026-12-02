@@ -77,7 +77,8 @@ def ical(fetcher, src):
 def wp_tribe(fetcher, src, today=None):
     today = today or dt.date.today()
     url = src["url"] + ("&" if "?" in src["url"] else "?") + urllib.parse.urlencode(
-        {"per_page": 50, "start_date": today.isoformat()})
+        # from 45 days back: an event already under way is still listed (its start is before today)
+        {"per_page": 50, "start_date": (today - dt.timedelta(days=45)).isoformat()})
     events, pages = [], 0
     while url and pages < src.get("max_pages", 5):
         data = json.loads(fetcher.get(url))
