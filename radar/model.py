@@ -1,19 +1,33 @@
-"""Event model and the deterministic rules applied to it.
+"""The Event and the deterministic rules applied to it once collected: title normalisation, relevance score and
+scale, exclusion, de-duplication, confidence, stable ids, status, the recurrence forecast and the post plan.
 
-Everything here is rule-based: regular expressions, keyword weights, fixed
-point scores and string similarity. No machine-learning or generative models.
+Everything here is rule-based: regular expressions, keyword weights, fixed point scores and string similarity.
+No machine-learning or generative models. Dates live in dates.py, places in places.py, text helpers in text.py.
 """
 
 import dataclasses
 import datetime as dt
 import difflib
 import hashlib
-import html
-import math
 import re
 
-MONTHS = {m: i for i, m in enumerate(
-    ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
+from .places import canonical_venue, locate, place_of
+from .text import clean, count_words, is_arabic
+
+# Record statuses: the exact strings are the public API (events.json, the CSV, the ERP feed)
+UPCOMING = "Upcoming"
+ONGOING = "Ongoing"
+RESCHEDULED = "Rescheduled"
+CANCELLED = "Cancelled"
+PAST = "Past"
+REMOVED = "Removed"
+LEAD = "Lead – verify"
+NEEDS_REVIEW = "Needs review"
+EXPECTED = "Expected – confirm"
+OCCASION = "Occasion"
+
+# A row the team typed in by hand says so in its description ("Team – manual entry, 1 Dec 2026")
+MANUAL_ENTRY = re.compile(r"\bmanual entry\b", re.I)
 
 # Trust tiers:
 #   A official venue / organiser / government calendar   B official event website or maintainer-approved
@@ -59,15 +73,7 @@ class Event:
         return self.end or self.start
 
 
-# ---------- text helpers ----------
-
-def clean(text, limit=None):
-    text = html.unescape(re.sub(r"<[^>]+>", " ", str(text or "")))
-    text = re.sub(r"\s+", " ", text).strip()
-    if limit and len(text) > limit:
-        text = text[: limit - 1].rsplit(" ", 1)[0] + "…"
-    return text
-
+# ---------- titles ----------
 
 _STOP = r"\b(the|annual|edition|summit|conference|exhibition|expo|forum|event|and|of|in|at|oman|muscat|international)\b"
 
@@ -112,136 +118,7 @@ def series_key(title):
     return normalize_title(title) or clean(title).lower()
 
 
-# ---------- dates ----------
-
-MUSCAT = dt.timezone(dt.timedelta(hours=4))
-_ISO_DT = re.compile(r"(\d{4})-?(\d{2})-?(\d{2})[T ](\d{2}):?(\d{2})(?::?(\d{2}))?(?:\.\d+)?\s*(Z|[+-]\d{2}:?\d{2})?$")
-
-
-def _muscat_dt(value):
-    """An ISO / iCal date-time as a naive Muscat wall-clock datetime. With an offset ("Z", "+00:00") it is converted
-    to Muscat time (UTC+4, no daylight saving); without one, the time is kept as written."""
-    m = _ISO_DT.match(str(value or "").strip())
-    if not m:
-        return None
-    y, mo, d, h, mi, sec, off = m.groups()
-    try:
-        moment = dt.datetime(int(y), int(mo), int(d), int(h), int(mi), int(sec or 0))
-    except ValueError:
-        return None
-    if off:
-        sign = 1 if off[0] == "+" else -1
-        tz = dt.timezone.utc if off == "Z" else dt.timezone(sign * dt.timedelta(hours=int(off[1:3]), minutes=int(off[-2:])))
-        moment = moment.replace(tzinfo=tz).astimezone(MUSCAT).replace(tzinfo=None)
-    return moment
-
-
-def parse_time(value):
-    """'2026-11-02 11:00:00' / '2026-10-28T18:00+04:00' / '20261028T140000Z' → Muscat 'HH:MM'
-    ('…T140000Z' is 18:00 in Muscat). Midnight-only or date-only values → ''."""
-    moment = _muscat_dt(value)
-    if not moment or (moment.hour, moment.minute) == (0, 0):
-        return ""
-    return f"{moment:%H:%M}"
-
-
-def parse_date(value, default_year=None):
-    """Parse ISO dates/datetimes, iCal dates and '1 Jan' / 'Jan 1, 2026' style strings."""
-    if not value:
-        return None
-    if isinstance(value, dt.datetime):
-        return value.date()
-    if isinstance(value, dt.date):
-        return value
-    v = str(value).strip()
-    moment = _muscat_dt(v)
-    if moment and re.search(r"(Z|[+-]\d{2}:?\d{2})$", v):
-        return moment.date()   # a UTC time late in the evening is already the next day in Muscat
-    m = re.match(r"(\d{4})-?(\d{2})-?(\d{2})", v)
-    if m:
-        try:
-            return dt.date(*map(int, m.groups()))
-        except ValueError:
-            return None
-    for pattern, order in ((r"(\d{1,2})\s*([A-Za-z]{3,9})\.?,?\s*(\d{4})?", "dmy"),
-                           (r"([A-Za-z]{3,9})\.?\s+(\d{1,2})(?:\s*[-–]\s*\d{1,2})?,?\s*(\d{4})?", "mdy")):
-        m = re.match(pattern, v)
-        if m:
-            a, b, year = m.groups()
-            day, mon = (a, b) if order == "dmy" else (b, a)
-            mon = MONTHS.get(mon[:3].lower())
-            year = int(year) if year else default_year
-            if mon and year:
-                try:
-                    return dt.date(year, mon, int(day))
-                except ValueError:
-                    return None
-    return None
-
-
-_DATE_IN_TEXT = re.compile(
-    r"\b(\d{1,2})(?:\s*(?:[-–]|&|and|to)\s*(\d{1,2}))?\s+(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.?,?\s+(20\d{2})\b"
-    r"|\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.?\s+(\d{1,2})(?:\s*(?:[-–]|&|and|to)\s*(\d{1,2}))?,?\s+(20\d{2})\b",
-    re.I)
-AR_MONTHS = {"يناير": 1, "فبراير": 2, "مارس": 3, "أبريل": 4, "ابريل": 4, "إبريل": 4, "مايو": 5,
-             "يونيو": 6, "يوليو": 7, "أغسطس": 8, "اغسطس": 8, "سبتمبر": 9, "أكتوبر": 10,
-             "اكتوبر": 10, "نوفمبر": 11, "ديسمبر": 12}
-_AR_DATE = re.compile(r"(\d{1,2})(?:\s*[-–إلى]+\s*(\d{1,2}))?\s+(" + "|".join(AR_MONTHS) + r")\s+(20\d{2})")
-_AR_DIGITS = str.maketrans("٠١٢٣٤٥٦٧٨٩", "0123456789")
-
-
-def find_dates(text):
-    """All (start, end, position) date ranges written in free text (English or Arabic).
-    Ordinals and joined days count: "2nd & 3rd December 2026", "from 17 to 24 January 2027"."""
-    text = re.sub(r"\b(\d{1,2})(?:st|nd|rd|th)\b", r"\1", (text or "").translate(_AR_DIGITS))
-    found = []
-    for m in _DATE_IN_TEXT.finditer(text):
-        if m.group(3):
-            d1, d2, mon, year = m.group(1), m.group(2), m.group(3), m.group(4)
-        else:
-            mon, d1, d2, year = m.group(5), m.group(6), m.group(7), m.group(8)
-        found.append((int(year), MONTHS[mon[:3].lower()], d1, d2, m.start()))
-    for m in _AR_DATE.finditer(text):
-        found.append((int(m.group(4)), AR_MONTHS[m.group(3)], m.group(1), m.group(2), m.start()))
-    out = []
-    for year, mon, d1, d2, pos in sorted(found, key=lambda x: x[-1]):
-        try:
-            start = dt.date(year, mon, int(d1))
-            end = dt.date(year, mon, int(d2)) if d2 and int(d2) > int(d1) else None
-        except ValueError:
-            continue
-        out.append((start, end, pos))
-    return out
-
-
-def find_date_range(text):
-    dates = find_dates(text)
-    return (dates[0][0], dates[0][1]) if dates else (None, None)
-
-
-def hijri_to_gregorian(year, month, day):
-    """The tabular (arithmetic) Islamic calendar. Oman fixes Ramadan and the Eids by moon sighting, so the real date
-    can differ by a day or two: good enough for a forecast that says "confirm"."""
-    jd = day + math.ceil(29.5 * (month - 1)) + (year - 1) * 354 + (3 + 11 * year) // 30 + 1948439
-    return dt.date.fromordinal(jd - 1721425)
-
-
-def hijri_dates(month, day, start, end):
-    """Gregorian dates of a Hijri day-of-year falling between start and end."""
-    first = int((start.year - 622) * 1.0307) - 1            # Hijri years run about 11 days shorter
-    out = []
-    for y in range(first, first + 4):
-        d = hijri_to_gregorian(y, month, day)
-        if start <= d <= end:
-            out.append(d)
-    return out
-
-
-# ---------- relevance & region ----------
-
-def _hits(keywords, text):
-    return sum(1 for kw in keywords if re.search(r"(?<!\w)" + re.escape(kw.lower()) + r"(?!\w)", text))
-
+# ---------- relevance ----------
 
 def score(event, rules):
     """Business relevance from keyword weights. Returns (score, label, category).
@@ -254,8 +131,8 @@ def score(event, rules):
     body = f"{event.description} {event.organizer}".lower()
     total, best_cat, best = 0, "General", (0, 0)
     for category, spec in rules["categories"].items():
-        t_hits = min(2, _hits(spec["keywords"], title))       # synonyms must not stack up
-        b_hits = min(1, _hits(spec.get("core", spec["keywords"]), body))
+        t_hits = min(2, count_words(spec["keywords"], title))       # synonyms must not stack up
+        b_hits = min(1, count_words(spec.get("core", spec["keywords"]), body))
         hits = 2 * t_hits + b_hits
         total += hits * spec["weight"]
         if hits and (2 * t_hits, hits) > best:
@@ -298,16 +175,6 @@ def rate(event, rules, aliases=None):
     return total, "High" if total >= th["high"] else "Medium" if total >= th["medium"] else "Low", category
 
 
-def region(event, regions, places=None):
-    text = f"{event.city} {event.venue} {event.title}".lower()
-    for name, words in regions.items():
-        if _hits(words, text):
-            return name
-    if place_of(f"{event.city} {event.venue} {event.title}", places):
-        return "Oman"                                  # a wilayat or village on the place list
-    return "Other" if (event.city or event.venue) else "Unknown"
-
-
 # A dated line on an organiser's or venue's page is only a lead when its title names an event; otherwise it is
 # usually a news card, blog post or staff profile with its publication date ("OSW Feature by …", "Hilal … - Manager").
 _EVENT_WORD = re.compile(
@@ -337,7 +204,7 @@ _READABLE = re.compile(r"[A-Za-z\u0600-\u06FF]")
 def excluded(event, rules):
     """Rule-based filter for spam, and for always-on listings from aggregators/news only."""
     text = f"{event.title} {event.description}".lower()
-    if _hits(rules.get("exclude_keywords", []), text):
+    if count_words(rules.get("exclude_keywords", []), text):
         return True
     if not _READABLE.search(event.title):
         return True                                    # no Latin or Arabic letters: not for an EN/AR team (e.g. Bengali posts)
@@ -461,16 +328,6 @@ def merge(primary, other):
     return primary
 
 
-def canonical_venue(text, aliases):
-    """The venue's canonical name from the alias list ("OCEC" → "Oman Convention & Exhibition Centre"), or ""."""
-    low = (text or "").lower()
-    for name, words in (aliases or {}).items():
-        for w in [name] + list(words):
-            if (w.isascii() and re.search(r"(?<!\w)" + re.escape(w.lower()) + r"(?!\w)", low)) or (not w.isascii() and w in text):
-                return name
-    return ""
-
-
 def _news_only(event):
     return all(s.startswith("news:") for s in event.sources or [event.source])
 
@@ -517,27 +374,6 @@ def fold_news_leads(events, aliases):
     return kept
 
 
-def place_of(text, places):
-    """The place from the place list that a text names (English whole words; Arabic with a one-letter prefix
-    such as بـ / و / لـ / فـ allowed, never inside another word). A specific place wins over a busy city."""
-    low = (text or "").lower()
-    named = []
-    for place in places or []:
-        for a in place["aliases"]:
-            if (re.search(r"(?<!\w)" + re.escape(a) + r"(?!\w)", low) if a.isascii() else
-                    re.search(r"(?<![\u0600-\u06FF])[وبلف]?" + re.escape(a) + r"(?![\u0600-\u06FF])", text)):
-                named.append(place)
-                break
-    # a specific place beats a busy city: "MUSCAT: … the Wilayat of Al Awabi" is about Al Awabi
-    # …and a neighbourhood beats the city it is in: "Qurum Beach, Muscat" is in Qurum
-    return next((p for p in named if not p.get("busy")),
-                next((p for p in named if p["name"] != p.get("governorate")), named[0] if named else None))
-
-
-def _arabic(text):
-    return bool(re.search(r"[\u0600-\u06FF]", text or ""))
-
-
 def _pair_dates(a, b, place):
     """Dates that make two news leads (one Arabic, one English) about the same place one event."""
     if a.start == b.start and a.last_day == b.last_day:
@@ -566,24 +402,12 @@ def fold_news_pairs(events, places):
         if id(a) in gone:
             continue
         partners = [b for p, b in cands[i + 1:] if id(b) not in gone and p["name"] == place["name"]
-                    and _arabic(a.title) != _arabic(b.title) and _pair_dates(a, b, place)]
+                    and is_arabic(a.title) != is_arabic(b.title) and _pair_dates(a, b, place)]
         if len(partners) == 1:
-            keep, other = sorted([a, partners[0]], key=lambda e: _arabic(e.title))
+            keep, other = sorted([a, partners[0]], key=lambda e: is_arabic(e.title))
             merge(keep, other)
             gone.add(id(other))
     return [e for e in events if id(e) not in gone]
-
-
-def locate(events, places):
-    """A record with no city takes the place its title or description names."""
-    for ev in events:
-        if not ev.city:
-            # the venue and title say where it is; the description only when they do not (IRONMAN's description
-            # mentions Barka, but its venue is Qurum Beach)
-            place = place_of(f"{ev.title} {ev.venue}", places) or place_of(ev.description, places)
-            if place:
-                ev.city = place["name"]
-    return events
 
 
 def dedupe(events, venue_aliases=None, places=None):
@@ -647,22 +471,22 @@ def assign_id(event, known):
 
 def status(event, today, publish_at, review_at):
     if event.status_hint.endswith("Cancelled"):
-        return "Cancelled"
+        return CANCELLED
     if event.last_day < today:
-        return "Past"
+        return PAST
     if event.kind == "occasion":
-        return "Occasion"
+        return OCCASION
     if event.kind == "expected":
-        return "Expected – confirm"
+        return EXPECTED
     if event.confidence < review_at:
-        return "Lead – verify"
+        return LEAD
     if event.confidence < publish_at:
-        return "Needs review"
+        return NEEDS_REVIEW
     if event.previous_start or event.status_hint.endswith(("Postponed", "Rescheduled")):
-        return "Rescheduled"
+        return RESCHEDULED
     if event.start <= today:
-        return "Ongoing"
-    return "Upcoming"
+        return ONGOING
+    return UPCOMING
 
 
 # ---------- recurrence ("COMEX existed in 2026 → watch for COMEX 2027") ----------

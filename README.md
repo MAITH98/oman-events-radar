@@ -115,7 +115,7 @@ Submissions are leads until a maintainer merges them. Only public information â€
 
 ## Add a source, venue or organiser
 
-Edit [`sources.json`](sources.json): `sources` for feeds, `watch.venues` / `watch.organisers` for places and organisers to follow. Supported types: `ical`, `wp_tribe`, `jsonld`, `rss_leads`, `page_watch`, `csv`. See [CONTRIBUTING.md](CONTRIBUTING.md).
+Edit [`sources.json`](sources.json): `sources` for feeds, `watch.venues` / `watch.organisers` for places and organisers to follow. Supported types: `ical`, `wp_tribe`, `jsonld`, `page_watch`, `csv` (plus the single-site readers `rohm`, `platinumlist`, `programme`, `festive_pages`); news feeds go under `news`. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Run it
 

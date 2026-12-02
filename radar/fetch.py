@@ -1,6 +1,6 @@
 """Polite, defensive HTTP fetching.
 
-* honours robots.txt and per-host crawl delays
+* honours robots.txt and per-host crawl delays (capped at MAX_CRAWL_DELAY seconds)
 * only http/https, only public IP addresses (SSRF guard), re-checked on every redirect
 * response size cap, cookies kept per run (some sites redirect through a cookie check)
 * TLS is always verified; intermediates that some sites leave out of the handshake are supplied from
@@ -18,8 +18,12 @@ import urllib.parse
 import urllib.request
 import urllib.robotparser
 
-USER_AGENT = "OmanEventsRadar/0.2 (+https://github.com/MAITH98/oman-events-radar)"
+from . import __version__
+
+USER_AGENT = f"OmanEventsRadar/{__version__} (+https://github.com/MAITH98/oman-events-radar)"
 MAX_BYTES = 5 * 1024 * 1024
+# a robots.txt may ask for any Crawl-delay; one asking for an hour must not stall the whole daily run
+MAX_CRAWL_DELAY = 30
 
 
 INTERMEDIATES = os.path.join(os.path.dirname(os.path.abspath(__file__)), "certs", "intermediates.pem")
@@ -134,7 +138,7 @@ class Fetcher:
         host, rp = self._robots_for(url)
         if not rp.can_fetch(USER_AGENT, url):
             raise Blocked(url)
-        delay = max(self.min_delay, float(rp.crawl_delay(USER_AGENT) or 0))
+        delay = max(self.min_delay, min(MAX_CRAWL_DELAY, float(rp.crawl_delay(USER_AGENT) or 0)))
         wait = self._last_hit.get(host, 0) + delay - time.monotonic()
         if wait > 0:
             time.sleep(wait)

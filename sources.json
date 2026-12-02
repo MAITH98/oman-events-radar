@@ -979,98 +979,6 @@
       "جائزة",
       "قمة"
     ],
-    "venue_aliases": {
-      "Oman Convention & Exhibition Centre": [
-        "OCEC",
-        "Oman Convention and Exhibition Centre",
-        "Oman Convention & Exhibition Centre",
-        "Oman Convention and Exhibition Center",
-        "مركز عمان للمؤتمرات والمعارض",
-        "مركز عُمان للمؤتمرات والمعارض"
-      ],
-      "Knowledge Oasis Muscat": [
-        "Knowledge Oasis Muscat",
-        "KOM",
-        "واحة المعرفة"
-      ],
-      "Royal Opera House Muscat": [
-        "Royal Opera House",
-        "دار الأوبرا السلطانية"
-      ],
-      "Sheraton Oman": [
-        "Sheraton Oman",
-        "Sheraton Muscat",
-        "شيراتون"
-      ],
-      "Grand Millennium Muscat": [
-        "Grand Millennium",
-        "جراند ميلينيوم"
-      ],
-      "Crowne Plaza OCEC": [
-        "Crowne Plaza OCEC",
-        "Crowne Plaza Muscat OCEC"
-      ],
-      "JW Marriott Muscat": [
-        "JW Marriott"
-      ],
-      "InterContinental Muscat": [
-        "InterContinental Muscat",
-        "إنتركونتيننتال"
-      ],
-      "Kempinski Hotel Muscat": [
-        "Kempinski"
-      ],
-      "Al Bustan Palace": [
-        "Al Bustan Palace",
-        "قصر البستان"
-      ],
-      "Sultan Qaboos University": [
-        "Sultan Qaboos University",
-        "SQU",
-        "جامعة السلطان قابوس"
-      ],
-      "Oman Chamber of Commerce and Industry": [
-        "Oman Chamber of Commerce",
-        "OCCI",
-        "غرفة تجارة وصناعة عمان"
-      ],
-      "Innovation Park Muscat": [
-        "Innovation Park Muscat",
-        "مجمع الابتكار مسقط"
-      ],
-      "Bayt Al Falaj": [
-        "Bait Al Falaj",
-        "Bayt Al Falaj",
-        "بيت الفلج"
-      ],
-      "Salalah": [
-        "Salalah",
-        "صلالة"
-      ],
-      "Sohar": [
-        "Sohar",
-        "صحار"
-      ],
-      "Duqm": [
-        "Duqm",
-        "الدقم"
-      ],
-      "Nizwa": [
-        "Nizwa",
-        "نزوى"
-      ],
-      "Bidiyah": [
-        "Bidiyah",
-        "Bidiya",
-        "Bidiyyah",
-        "بدية"
-      ],
-      "Birkat Al Mouz": [
-        "Birkat Al Mouz",
-        "Birkat Al Mauz",
-        "بركة الموز"
-      ]
-    },
     "exclude_title_en": [
       "flight",
       "flights",
@@ -1567,6 +1475,98 @@
     }
   ],
   "alert_after_failures": 3,
+  "venue_aliases": {
+    "Oman Convention & Exhibition Centre": [
+      "OCEC",
+      "Oman Convention and Exhibition Centre",
+      "Oman Convention & Exhibition Centre",
+      "Oman Convention and Exhibition Center",
+      "مركز عمان للمؤتمرات والمعارض",
+      "مركز عُمان للمؤتمرات والمعارض"
+    ],
+    "Knowledge Oasis Muscat": [
+      "Knowledge Oasis Muscat",
+      "KOM",
+      "واحة المعرفة"
+    ],
+    "Royal Opera House Muscat": [
+      "Royal Opera House",
+      "دار الأوبرا السلطانية"
+    ],
+    "Sheraton Oman": [
+      "Sheraton Oman",
+      "Sheraton Muscat",
+      "شيراتون"
+    ],
+    "Grand Millennium Muscat": [
+      "Grand Millennium",
+      "جراند ميلينيوم"
+    ],
+    "Crowne Plaza OCEC": [
+      "Crowne Plaza OCEC",
+      "Crowne Plaza Muscat OCEC"
+    ],
+    "JW Marriott Muscat": [
+      "JW Marriott"
+    ],
+    "InterContinental Muscat": [
+      "InterContinental Muscat",
+      "إنتركونتيننتال"
+    ],
+    "Kempinski Hotel Muscat": [
+      "Kempinski"
+    ],
+    "Al Bustan Palace": [
+      "Al Bustan Palace",
+      "قصر البستان"
+    ],
+    "Sultan Qaboos University": [
+      "Sultan Qaboos University",
+      "SQU",
+      "جامعة السلطان قابوس"
+    ],
+    "Oman Chamber of Commerce and Industry": [
+      "Oman Chamber of Commerce",
+      "OCCI",
+      "غرفة تجارة وصناعة عمان"
+    ],
+    "Innovation Park Muscat": [
+      "Innovation Park Muscat",
+      "مجمع الابتكار مسقط"
+    ],
+    "Bayt Al Falaj": [
+      "Bait Al Falaj",
+      "Bayt Al Falaj",
+      "بيت الفلج"
+    ],
+    "Salalah": [
+      "Salalah",
+      "صلالة"
+    ],
+    "Sohar": [
+      "Sohar",
+      "صحار"
+    ],
+    "Duqm": [
+      "Duqm",
+      "الدقم"
+    ],
+    "Nizwa": [
+      "Nizwa",
+      "نزوى"
+    ],
+    "Bidiyah": [
+      "Bidiyah",
+      "Bidiya",
+      "Bidiyyah",
+      "بدية"
+    ],
+    "Birkat Al Mouz": [
+      "Birkat Al Mouz",
+      "Birkat Al Mauz",
+      "بركة الموز"
+    ]
+  },
   "places": [
     {
       "name": "Muscat",

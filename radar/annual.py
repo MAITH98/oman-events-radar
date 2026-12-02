@@ -10,16 +10,12 @@ No AI: aliases, a date window and the existing date parser.
 """
 
 import datetime as dt
-import re
 
-from . import adapters
-from .model import Event, clean, find_dates
-
-
-def _named(text, aliases):
-    low = (text or "").lower()
-    return any((re.search(r"(?<!\w)" + re.escape(a.lower()) + r"(?!\w)", low) if a.isascii() else a in text)
-               for a in aliases)
+from .adapters import parse_structured
+from .dates import find_dates
+from .model import CANCELLED, MANUAL_ENTRY, REMOVED, Event
+from .pages import page_text_lines
+from .text import clean, has_word
 
 
 def next_window(entry, today):
@@ -40,9 +36,9 @@ def confirmed_by(records, entry, start, end, slack):
     """Current records that name the event with dates near its window."""
     lo, hi = (start - dt.timedelta(days=slack)).isoformat(), (end + dt.timedelta(days=slack)).isoformat()
     return [r for r in records
-            if r.get("kind") == "event" and r.get("status") not in ("Removed", "Cancelled")
+            if r.get("kind") == "event" and r.get("status") not in (REMOVED, CANCELLED)
             and r["start"] <= hi and r["end"] >= lo
-            and _named(f"{r['title']} {r.get('description', '')}", entry["aliases"])]
+            and has_word(f"{r['title']} {r.get('description', '')}", entry["aliases"])]
 
 
 def dates_on_page(lines, start, slack, aliases=None):
@@ -51,7 +47,7 @@ def dates_on_page(lines, start, slack, aliases=None):
     within the two lines after such a line, count."""
     best = None
     for i, line in enumerate(lines):
-        if aliases and not any(_named(x, aliases) for x in lines[max(0, i - 2):i + 1]):
+        if aliases and not any(has_word(x, aliases) for x in lines[max(0, i - 2):i + 1]):
             continue
         for s, e, _ in find_dates(line):
             gap = abs((s - start).days)
@@ -60,15 +56,12 @@ def dates_on_page(lines, start, slack, aliases=None):
     return (best[1], best[2]) if best else (None, None)
 
 
-MANUAL = re.compile(r"\bmanual entry\b", re.I)
-
-
 def dates_from_site(page, entry, start, slack):
     """Structured event data on the event's own page first (schema.org, calendar links), then dates in its text."""
-    for ev in adapters.parse_structured(page, "annual", entry.get("url", "")):
-        if _named(ev.title, entry["aliases"]) and abs((ev.start - start).days) <= slack:
+    for ev in parse_structured(page, "annual", entry.get("url", "")):
+        if has_word(ev.title, entry["aliases"]) and abs((ev.start - start).days) <= slack:
             return ev.start, ev.end
-    return dates_on_page(adapters.page_text_lines(page), start, slack,
+    return dates_on_page(page_text_lines(page), start, slack,
                          entry["aliases"] if entry.get("near_alias") else None)
 
 
@@ -84,7 +77,7 @@ def check(fetcher, entries, records, today, offline=False):
                "url": entry.get("url", "")}
         hits = confirmed_by(records, entry, start, end, slack)
         # a row the team typed in by hand does not stop the search for an automatic source (it still stops the alert)
-        by_hand = [h for h in hits if MANUAL.search(h.get("description", ""))]
+        by_hand = [h for h in hits if MANUAL_ENTRY.search(h.get("description", ""))]
         found_by_scraper = [h for h in hits if h not in by_hand]
         if found_by_scraper or (by_hand and not entry.get("url")):
             report.append(dict(row, status="confirmed", by=hits[0]["title"]))

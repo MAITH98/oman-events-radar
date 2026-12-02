@@ -1,6 +1,6 @@
 """Coverage score against a reference set of events found by hand ("golden set").
 
-    python -m radar.score tests/golden/2026-12.json [docs/events.json]
+    python -m radar.coverage tests/golden/2026-12.json [docs/events.json]
 
 A reference event is found when a current record (not Removed) names one of its aliases as a whole word in its title
 or description and its dates overlap the event's dates. A find counts as automatic unless every matching record
@@ -8,37 +8,28 @@ comes only from rows the team added by hand ("manual entry", team sheet as its o
 the scrapers find on their own.
 """
 
-import datetime as dt
 import json
 import os
-import re
 import sys
 
-from .model import clean
+from .model import EXPECTED, MANUAL_ENTRY, REMOVED
+from .text import clean, has_word
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-MANUAL = re.compile(r"\bmanual entry\b", re.I)
-
-
-def _has(alias, text):
-    a = alias.lower()
-    if a.isascii():
-        return bool(re.search(r"(?<!\w)" + re.escape(a) + r"(?!\w)", text.lower()))
-    return a in text                              # Arabic words carry prefixes (بال، لل): substring
 
 
 def _by_hand(record):
     """A record that only the team's hand-added rows produced. Once any scraper also found it (its sources then
     include more than the team sheet), the find counts as automatic."""
     sources = record.get("sources") or []
-    return bool(MANUAL.search(record.get("description", ""))) and all(src.startswith("team-") for src in sources)
+    return bool(MANUAL_ENTRY.search(record.get("description", ""))) and all(src.startswith("team-") for src in sources)
 
 
 def matches(ref, records):
     start, end = ref["start"], ref["end"]
     return [r for r in records
-            if r.get("status") != "Removed" and r["start"] <= end and r["end"] >= start
-            and any(_has(a, clean(f"{r['title']} {r.get('description', '')}")) for a in ref["aliases"])]
+            if r.get("status") != REMOVED and r["start"] <= end and r["end"] >= start
+            and has_word(clean(f"{r['title']} {r.get('description', '')}"), ref["aliases"])]
 
 
 def score(golden, records):
@@ -46,7 +37,7 @@ def score(golden, records):
     for ref in golden["events"]:
         hits = matches(ref, records)
         if ref.get("expected_only"):                   # dates not announced yet: listed as a forecast or not at all
-            expected.append({"name": ref["name"], "flagged": any(h.get("kind") == "expected" or "Expected" in h.get("status", "")
+            expected.append({"name": ref["name"], "flagged": any(h.get("kind") == "expected" or h.get("status") == EXPECTED
                                                                  or h.get("kind") == "event" for h in hits)})
             continue
         manual = bool(hits) and all(_by_hand(h) for h in hits)

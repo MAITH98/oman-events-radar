@@ -11,6 +11,8 @@ import urllib.error
 import urllib.request
 
 from .fetch import USER_AGENT, check_public
+from .model import CANCELLED, OCCASION, ONGOING, RESCHEDULED, UPCOMING
+from .text import http_url
 
 SCHEMA_VERSION = "1.0"
 
@@ -25,14 +27,15 @@ EXTRA_COLUMNS = ["CATEGORY", "REGION", "CONFIDENCE", "SUGGESTED HASHTAGS", "SOUR
 
 
 def record(ev, plan, tags, status, version):
+    """The published record of an event. Links are kept only when they are http(s)."""
     return {
         "schema_version": SCHEMA_VERSION, "id": ev.id, "version": version, "kind": ev.kind,
         "title": ev.title, "start": ev.start.isoformat(), "end": ev.last_day.isoformat(),
         "start_time": ev.start_time, "end_time": ev.end_time,
         "previous_start": ev.previous_start,
         "venue": ev.venue, "city": ev.city, "region": ev.region,
-        "organizer": ev.organizer, "organizer_url": ev.organizer_url, "audience": ev.audience,
-        "url": ev.url, "description": ev.description,
+        "organizer": ev.organizer, "organizer_url": http_url(ev.organizer_url), "audience": ev.audience,
+        "url": http_url(ev.url), "description": ev.description,
         "ticket_deadline": ev.ticket_deadline, "ticket_price": ev.ticket_price,
         "category": ev.category, "relevance": ev.relevance, "score": ev.score,
         "confidence": ev.confidence, "status": status,
@@ -139,7 +142,7 @@ def _ics(name, items, stamp):
 
 LABELS = {"brief": "📝 Content brief due", "announce": "📣 Announce", "design_lock": "🎨 Design & copy lock",
           "reminder": "⏰ Reminder", "live": "🔴 Live coverage", "recap": "📸 Recap", "occasion": "🇴🇲 Occasion post"}
-CALENDAR_STATUSES = {"Upcoming", "Ongoing", "Rescheduled", "Cancelled", "Occasion"}
+CALENDAR_STATUSES = {UPCOMING, ONGOING, RESCHEDULED, CANCELLED, OCCASION}
 
 
 def write_ics(events_path, posts_path, records, stamp):
@@ -151,7 +154,7 @@ def write_ics(events_path, posts_path, records, stamp):
         desc = (f"{r['description']}\n\nRelevance: {r['relevance']} · {r['category']} · confidence "
                 f"{r['confidence']}\nSources: {', '.join(r['sources'])}")
         start, end = dt.date.fromisoformat(r["start"]), dt.date.fromisoformat(r["end"])
-        cancelled = r["status"] == "Cancelled"
+        cancelled = r["status"] == CANCELLED
         ev_items.append((r["id"], start, end, r["title"], desc, r["url"], loc, cancelled,
                          r.get("start_time", ""), r.get("end_time", "")))
         steps = dict(r["workflow"]) if r["kind"] != "occasion" else {"occasion": r["start"]}
@@ -196,19 +199,23 @@ def change(seq, kind, rec, occurred_at):
 
 
 def send_webhook(entries, attempts=3):
-    """POST change entries to RADAR_WEBHOOK_URL, signed with HMAC-SHA256 (RADAR_WEBHOOK_SECRET)."""
+    """POST change entries to RADAR_WEBHOOK_URL, signed with HMAC-SHA256 (RADAR_WEBHOOK_SECRET).
+    Nothing is sent without the secret: the receiver could not tell our changes from anyone else's."""
     url, secret = os.environ.get("RADAR_WEBHOOK_URL"), os.environ.get("RADAR_WEBHOOK_SECRET")
     if not url or not entries:
+        return None
+    if not secret:
+        print("webhook: RADAR_WEBHOOK_URL is set but RADAR_WEBHOOK_SECRET is not – changes not sent unsigned; "
+              "set the secret, or the ERP can pull docs/changes.json")
         return None
     if not url.startswith("https://"):
         raise ValueError("RADAR_WEBHOOK_URL must use https")
     check_public(url)
     body = json.dumps({"schema_version": SCHEMA_VERSION, "changes": entries}, ensure_ascii=False).encode()
     ts = str(int(time.time()))
-    headers = {"Content-Type": "application/json", "User-Agent": USER_AGENT, "X-Radar-Timestamp": ts}
-    if secret:
-        sig = hmac.new(secret.encode(), ts.encode() + b"." + body, hashlib.sha256).hexdigest()
-        headers["X-Radar-Signature"] = f"sha256={sig}"
+    sig = hmac.new(secret.encode(), ts.encode() + b"." + body, hashlib.sha256).hexdigest()
+    headers = {"Content-Type": "application/json", "User-Agent": USER_AGENT, "X-Radar-Timestamp": ts,
+               "X-Radar-Signature": f"sha256={sig}"}
     last = None
     for attempt in range(attempts):
         try:
