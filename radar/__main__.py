@@ -261,6 +261,12 @@ def run(config_path, offline=False, today=None):
                                  "status": f"upcoming ({prev['start']}) but not in today's run", "url": prev.get("url", "")})
             continue
         if prev.get("status") == "Removed":
+            if prev["start"] < prev.get("removed_on", "") and today.isoformat() <= prev["end"]:
+                # removed only because a listing dropped it after it began (the bug fixed above): restore it
+                records.append({"start_time": "", "end_time": ""}
+                               | {k: v for k, v in prev.items() if k not in ("series", "removed_on")}
+                               | {"status": "Ongoing", "version": prev.get("version", 0) + 1, "_fp": None})
+                continue
             if (today - dt.date.fromisoformat(prev.get("removed_on", today.isoformat()))).days <= 30:
                 records.append({"start_time": "", "end_time": ""} | {k: v for k, v in prev.items() if k != "series"}
                                | {"_fp": prev.get("fingerprint")})
