@@ -6,7 +6,7 @@ on:
   workflow_dispatch: {}
   push:
     branches: [main]
-    paths: ["sources.json", "community/**", "data/*.csv", "radar/**", "demo/**", "docs/team/**", ".github/workflows/daily.yml"]
+    paths: ["sources.json", "community/**", "data/input/**", "radar/**", "demo/**", "docs/team/**", ".github/workflows/daily.yml"]
 
 # Nothing by default; each job asks for only what it needs (least privilege). Actions are pinned to commits.
 permissions: {}
@@ -38,7 +38,7 @@ jobs:
         run: |
           git config user.name "events-radar-bot"
           git config user.email "events-radar-bot@users.noreply.github.com"
-          git add docs/*.json docs/*.csv docs/*.ics data/state.json data/discovered.json data/news_state.json
+          git add docs/*.json docs/*.csv docs/*.ics data/state/*.json
           git diff --cached --quiet && exit 0
           git commit -m "Daily update $(date -u +%F)"
           # someone may have pushed to main during the run: rebase onto it, so this run's state (and the change

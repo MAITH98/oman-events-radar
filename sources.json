@@ -8,7 +8,7 @@
       "name": "team-seed-2026",
       "type": "csv",
       "tier": "B",
-      "path": "data/seed_events_2026.csv",
+      "path": "data/input/seed_events_2026.csv",
       "default_year": 2026
     },
     {
@@ -109,7 +109,7 @@
       "name": "team-curated-2026-27",
       "type": "csv",
       "tier": "B",
-      "path": "data/curated_2026-27.csv",
+      "path": "data/input/curated_2026-27.csv",
       "default_year": 2026,
       "note": "Events confirmed by hand from sources the radar cannot read (no website or an outdated one). Each row names its source."
     }

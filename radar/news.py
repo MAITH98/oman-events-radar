@@ -5,7 +5,7 @@ a venue alias list). No AI.
 Flow per run:
   feeds → items whose title/summary contain event words (EN + AR), minus wire copy,
           off-topic headlines (markets, sport, weather, retail) and stories set abroad
-        → article page fetched once (remembered in data/news_state.json); opinion/sport sections dropped
+        → article page fetched once (remembered in data/state/news_state.json); opinion/sport sections dropped
         → stories about the same event folded into one (the others listed under "also")
         → dates, venue, organiser and event name extracted from the text
         → docs/news.json  +  dated future events become tier-D leads in the radar

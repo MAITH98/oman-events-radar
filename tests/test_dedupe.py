@@ -131,7 +131,7 @@ class NewsLeadsFold(unittest.TestCase):
         self.assertEqual((one.start, one.end), (D(2026, 12, 1), D(2026, 12, 2)))
 
     def test_manual_sports_rows_and_later_news(self):
-        src = {"name": "team-seed-2026", "type": "csv", "path": "data/seed_events_2026.csv", "default_year": 2026}
+        src = {"name": "team-seed-2026", "type": "csv", "path": "data/input/seed_events_2026.csv", "default_year": 2026}
         rows = {e.title: e for e in adapters.csv_file(None, src, CTX)}
         for title, start, end in [("Bidiyah Sands Carnival 2026", D(2026, 11, 19), D(2026, 12, 19)),
                                   ("Oman by UTMB", D(2026, 12, 10), D(2026, 12, 12)),

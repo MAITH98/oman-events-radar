@@ -22,7 +22,7 @@ from .fetch import Blocked, Fetcher
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DOCS = os.path.join(ROOT, "docs")
-DATA = os.path.join(ROOT, "data")
+STATE = os.path.join(ROOT, "data", "state")   # files the radar rewrites every run (inputs live in data/input/)
 
 # A source that usually returns at least this many events and suddenly returns none is treated as failing
 USUAL_COUNT = 3
@@ -403,12 +403,12 @@ def save_state(records, today, seq, health, pages, discovered, news_state):
     for r in records:
         full = {k: v for k, v in r.items() if not k.startswith("_") and k != "fingerprint"}
         new_known[r["id"]] = dict(full, series=model.series_key(r["title"]), fingerprint=r.get("_fp"))
-    os.makedirs(DATA, exist_ok=True)
-    export.write_json(os.path.join(DATA, "state.json"),
+    os.makedirs(STATE, exist_ok=True)
+    export.write_json(os.path.join(STATE, "state.json"),
                       {"updated": today.isoformat(), "sequence": seq, "records": new_known,
                        "sources": health, "pages": pages})
-    export.write_json(os.path.join(DATA, "discovered.json"), discovered)
-    export.write_json(os.path.join(DATA, "news_state.json"), news_state)
+    export.write_json(os.path.join(STATE, "discovered.json"), discovered)
+    export.write_json(os.path.join(STATE, "news_state.json"), news_state)
 
 
 def print_alerts(watch, report, public, changes, lead_list, discovered, articles):
@@ -439,13 +439,13 @@ def run(config_path, offline=False, today=None):
     today = today or dt.date.today()
     cfg = _load(config_path, None)
     fetcher = Fetcher(min_delay=cfg.get("min_delay_seconds", 2))
-    state = _load(os.path.join(DATA, "state.json"), {})
+    state = _load(os.path.join(STATE, "state.json"), {})
     known = state.get("records", {})
     health = state.get("sources", {})
     pages = state.get("pages", {})
     seq = state.get("sequence", 0)
-    discovered = _load(os.path.join(DATA, "discovered.json"), {})
-    news_state = _load(os.path.join(DATA, "news_state.json"), {})
+    discovered = _load(os.path.join(STATE, "discovered.json"), {})
+    news_state = _load(os.path.join(STATE, "news_state.json"), {})
     stamp = dt.datetime.now(dt.timezone.utc)
     occurred = stamp.isoformat(timespec="seconds")
     ctx = adapters.Context(today=today, root=ROOT)
