@@ -1,9 +1,9 @@
 import { useI18n } from "../../../shared/i18n";
-import { HeroBackdrop } from "../../../shared/ui/HeroBackdrop";
-import { Eyebrow } from "../../../shared/ui/PageHeader";
-import { KIND_ICONS } from "../../twin/components/kindIcons";
+import { Eyebrow } from "../../../shared/ui/Eyebrow";
+import { HeroCard } from "../../../shared/ui/HeroCard";
+import { KIND_ICONS } from "../../sources/kindIcons";
 import { Panel } from "../../../shared/ui/Panel";
-import { SourceLogo } from "../../twin/components/SourceLogo";
+import { SourceLogo } from "../../sources/SourceLogo";
 import type { SourceKind } from "../api";
 
 export interface CreditSource {
@@ -46,19 +46,18 @@ export function SourceCredits({ sources }: { sources: CreditSource[] }) {
     // Home's rhythm: cards 16 px apart
     <div className="space-y-4">
       {/* header: the site's hero card, compact */}
-      <section aria-labelledby="credits-title" className="relative isolate rounded-[2rem] border border-[var(--glass-edge)] px-5 py-10 sm:px-10 sm:py-12">
-        <HeroBackdrop />
-        <Eyebrow className="text-muted">{c.eyebrow}</Eyebrow>
+      <HeroCard aria-labelledby="credits-title" className="px-5 py-10 sm:px-10 sm:py-12">
+        <Eyebrow>{c.eyebrow}</Eyebrow>
         <h1 id="credits-title" className="mt-4 text-h1 text-ink">{c.title}</h1>
         <p className="mt-3 text-lead text-muted">{c.lead}</p>
         <p className="mt-6 text-sm text-muted">{c.summary(sources.length, groups.length)}</p>
-      </section>
+      </HeroCard>
 
       {/* sources by type */}
       <Panel title={c.sourcesTitle} sub={String(sources.length)}>
         <ul className="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
           {groups.map((g) => (
-            <li key={g.kind} className="rounded-2xl border border-[var(--glass-edge)] bg-[var(--color-surface)] shadow-[var(--neu-raised-sm)] flex flex-col p-4">
+            <li key={g.kind} className="neu-raised flex flex-col rounded-2xl p-4">
               <div className="mb-4 flex items-center gap-3">
                 <Icon>{KIND_ICONS[g.kind]}</Icon>
                 <h3 className="min-w-0 flex-1 text-base font-semibold text-ink">{t.gather.kind[g.kind]}</h3>
@@ -84,7 +83,7 @@ export function SourceCredits({ sources }: { sources: CreditSource[] }) {
       <Panel title={c.builtTitle}>
         <ul className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {built.map((b) => (
-            <li key={b.title} className="rounded-2xl border border-[var(--glass-edge)] bg-[var(--color-surface)] shadow-[var(--neu-raised-sm)] flex h-full flex-col gap-3 p-4">
+            <li key={b.title} className="neu-raised flex h-full flex-col gap-3 rounded-2xl p-4">
               <Icon>{b.icon}</Icon>
               <h3 className="text-base font-semibold text-ink">{b.title}</h3>
               <p className="text-sm text-muted [overflow-wrap:anywhere]">{b.body}</p>

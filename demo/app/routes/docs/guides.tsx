@@ -99,7 +99,7 @@ export default function Guides() {
         <H2 id="practices">{c.practices}</H2>
         <dl className="grid grid-cols-1 gap-3 sm:grid-cols-2">
           {c.practiceItems.map(([k, v]) => (
-            <div key={k} className="rounded-2xl border border-[var(--glass-edge)] bg-[var(--color-surface)] shadow-[var(--neu-raised-sm)] p-4">
+            <div key={k} className="neu-raised rounded-2xl p-4">
               <dt className="font-semibold">{k}</dt>
               <dd className="mt-1 text-sm text-muted">{v}</dd>
             </div>
@@ -109,7 +109,7 @@ export default function Guides() {
 
       <section aria-labelledby="errors" className="space-y-3">
         <H2 id="errors">{c.errors}</H2>
-        <dl className="rounded-2xl border border-[var(--glass-edge)] bg-[var(--color-surface)] shadow-[var(--neu-raised-sm)] divide-y divide-line">
+        <dl className="neu-raised rounded-2xl divide-y divide-line">
           {c.errorItems.map(([k, v]) => (
             <div key={k} className="grid grid-cols-1 gap-1 p-4 sm:grid-cols-[14rem_1fr] sm:gap-4">
               <dt className="font-medium">{k}</dt>
@@ -128,7 +128,7 @@ export default function Guides() {
         <H2 id="faq">{c.faq}</H2>
         <div className="space-y-2">
           {c.faqItems.map(([q, a]) => (
-            <details key={q} className="group rounded-2xl border border-[var(--glass-edge)] bg-[var(--color-surface)] shadow-[var(--neu-raised-sm)] p-4">
+            <details key={q} className="group neu-raised rounded-2xl p-4">
               <summary className="flex min-h-6 cursor-pointer list-none items-center justify-between gap-3 font-medium">
                 {q}
                 <span aria-hidden="true" className="text-muted transition group-open:rotate-45">+</span>

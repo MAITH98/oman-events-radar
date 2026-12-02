@@ -1,10 +1,11 @@
 import { Form, useSubmit } from "react-router";
 import { useI18n } from "../../../shared/i18n";
+import { Button } from "../../../shared/ui/Button";
 import { SuggestInput, type Suggestion } from "../../../shared/ui/SuggestInput";
 import { VIEWS, type EventFilters } from "../filters";
 
 const field = "flex flex-col gap-1 text-sm text-muted";
-const control = "neu-inset min-h-11 w-full rounded-[var(--radius-control)] px-3 text-base text-ink sm:text-sm";
+const control = "neu-inset min-h-11 w-full rounded-control px-3 text-base text-ink sm:text-sm";
 
 /**
  * Filters live in the URL (shareable, back-button friendly). Selects submit on change;
@@ -26,9 +27,9 @@ export function EventFiltersBar({ filters, categories, keep = {}, suggestions }:
         <span className="relative flex gap-2">
           <SuggestInput id="calendar-search" name="q" defaultValue={filters.q} placeholder={t.filters.placeholder}
             suggestions={suggestions} labels={t.suggest} className={control} />
-          <button type="submit" className="btn-primary min-h-11 shrink-0 rounded-[var(--radius-control)] px-4 text-sm font-medium">
+          <Button variant="primary" type="submit" className="shrink-0">
             {t.filters.searchButton}
-          </button>
+          </Button>
         </span>
       </div>
       <label className={field}>
@@ -37,17 +38,6 @@ export function EventFiltersBar({ filters, categories, keep = {}, suggestions }:
           {Object.keys(VIEWS).map((value) => (
             <option key={value} value={value}>
               {t.filters.views[value]}
-            </option>
-          ))}
-        </select>
-      </label>
-      <label className={field}>
-        {t.filters.relevance}
-        <select name="relevance" defaultValue={filters.relevance} onChange={onSelect} className={control}>
-          <option value="">{t.filters.all}</option>
-          {(["High", "Medium", "Low"] as const).map((r) => (
-            <option key={r} value={r}>
-              {t.relevance[r]}
             </option>
           ))}
         </select>

@@ -1,13 +1,13 @@
 import { useMemo } from "react";
-import { data, isRouteErrorResponse, useSearchParams } from "react-router";
+import { useSearchParams } from "react-router";
 import type { Route } from "./+types/home";
-import { fetchChanges, fetchEvents, fetchNews, fetchSourceHealth, RadarApiError } from "../features/events/api";
-import { ApiErrorState } from "../features/events/components/ApiErrorState";
+import { fetchChanges, fetchEvents, fetchNews, fetchSourceHealth, toRouteError } from "../features/events/api";
+import { RouteErrorState } from "../features/events/components/ApiErrorState";
 import { buildSuggestions } from "../features/events/suggestions";
-import { DataGathering } from "../features/twin/components/DataGathering";
-import { Hero } from "../features/twin/components/Hero";
-import { TwinDashboard } from "../features/twin/components/TwinDashboard";
-import { todayInMuscat } from "../features/twin/stats";
+import { DataGathering } from "../features/home/components/DataGathering";
+import { Hero } from "../features/home/components/Hero";
+import { TwinDashboard } from "../features/home/components/TwinDashboard";
+import { todayInMuscat } from "../shared/dates";
 import { dict, langFromMatches, useI18n } from "../shared/i18n";
 
 export function meta({ matches }: Route.MetaArgs) {
@@ -36,8 +36,7 @@ export async function loader({}: Route.LoaderArgs) {
     };
     return { ...events, health, latestNews, newsStats, latestSequence, today: todayInMuscat() };
   } catch (err) {
-    const status = err instanceof RadarApiError ? err.status : 502;
-    throw data(err instanceof RadarApiError ? err.message : "Unexpected error.", { status });
+    throw toRouteError(err);
   }
 }
 
@@ -52,16 +51,12 @@ export default function Home({ loaderData }: Route.ComponentProps) {
     // one rhythm: every card on Home sits 16 px from the next, as inside the dashboard
     <div className="space-y-4">
       <Hero query={(params.get("q") ?? "").slice(0, 100)} suggestions={suggestions} />
-      <TwinDashboard events={loaderData.events} generatedAt={loaderData.generatedAt} today={loaderData.today} health={loaderData.health}
-        news={loaderData.latestNews} />
+      <TwinDashboard events={loaderData.events} today={loaderData.today} health={loaderData.health} news={loaderData.latestNews} />
       <DataGathering events={loaderData.events} health={loaderData.health} news={loaderData.newsStats} latestSequence={loaderData.latestSequence} />
     </div>
   );
 }
 
 export function ErrorBoundary({ error }: Route.ErrorBoundaryProps) {
-  const { t, lang } = useI18n();
-  // API error texts are English; Arabic readers get the translated generic message.
-  const message = isRouteErrorResponse(error) && lang === "en" ? String(error.data) : t.common.unexpected;
-  return <ApiErrorState message={message} />;
+  return <RouteErrorState error={error} />;
 }

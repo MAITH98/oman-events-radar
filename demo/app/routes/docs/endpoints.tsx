@@ -59,7 +59,7 @@ export default function Endpoints() {
         <ul className="grid grid-cols-1 gap-1 sm:grid-cols-2">
           {ENDPOINTS.map((e) => (
             <li key={e.path}>
-              <a href={`#${e.path.replace(".", "-")}`} className="inline-flex min-h-8 items-center font-mono text-brand underline-offset-4 hover:underline" dir="ltr">
+              <a href={`#${e.path.replace(".", "-")}`} className="inline-flex min-h-11 items-center font-mono text-brand underline-offset-4 hover:underline" dir="ltr">
                 /{e.path}
               </a>
             </li>
@@ -76,7 +76,7 @@ export default function Endpoints() {
             <Badge className="bg-high-bg text-high">GET</Badge>
             <Badge>{e.format}</Badge>
             <a href={`${API_BASE}/${e.path}`} target="_blank" rel="noopener noreferrer" dir="ltr"
-              className="inline-flex min-h-6 items-center font-mono text-xs text-brand underline [overflow-wrap:anywhere]">
+              className="inline-flex min-h-11 items-center font-mono text-xs text-brand underline [overflow-wrap:anywhere]">
               {API_BASE}/{e.path} ↗
             </a>
           </div>

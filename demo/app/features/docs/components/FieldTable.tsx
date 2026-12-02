@@ -6,7 +6,7 @@ export function FieldTable({ fields, caption, typeHeader }: { fields: Field[]; c
   const { d, lang } = useDocsI18n();
   return (
     <>
-      <div className="rounded-2xl border border-[var(--glass-edge)] bg-[var(--color-surface)] shadow-[var(--neu-raised-sm)] hidden overflow-hidden sm:block">
+      <div className="neu-raised rounded-2xl hidden overflow-hidden sm:block">
       <table className="w-full border-collapse text-sm">
         <caption className="sr-only">{caption}</caption>
         <thead>
@@ -19,8 +19,8 @@ export function FieldTable({ fields, caption, typeHeader }: { fields: Field[]; c
         <tbody>
           {fields.map((f) => (
             <tr key={f.name} className="border-b border-line align-top last:border-0">
-              <th scope="row" className="px-3 py-2 text-start font-mono text-[13px] font-medium">{f.name}</th>
-              <td className="px-3 py-2 font-mono text-[13px] text-muted [overflow-wrap:anywhere]">{f.type}</td>
+              <th scope="row" className="px-3 py-2 text-start font-mono text-code font-medium">{f.name}</th>
+              <td className="px-3 py-2 font-mono text-code text-muted [overflow-wrap:anywhere]">{f.type}</td>
               <td className="px-3 py-2 leading-relaxed">{f.description[lang]}</td>
             </tr>
           ))}
@@ -30,8 +30,8 @@ export function FieldTable({ fields, caption, typeHeader }: { fields: Field[]; c
 
       <ul className="space-y-2 sm:hidden" aria-label={caption}>
         {fields.map((f) => (
-          <li key={f.name} className="rounded-2xl border border-[var(--glass-edge)] bg-[var(--color-surface)] shadow-[var(--neu-raised-sm)] p-4 text-sm">
-            <p className="font-mono text-[13px] font-medium [overflow-wrap:anywhere]">{f.name}</p>
+          <li key={f.name} className="neu-raised rounded-2xl p-4 text-sm">
+            <p className="font-mono text-code font-medium [overflow-wrap:anywhere]">{f.name}</p>
             <p className="font-mono text-xs text-muted [overflow-wrap:anywhere]">{f.type}</p>
             <p className="mt-1">{f.description[lang]}</p>
           </li>

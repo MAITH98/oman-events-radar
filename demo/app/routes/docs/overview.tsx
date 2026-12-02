@@ -121,7 +121,7 @@ export default function Overview() {
         <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2">
           {c.options.map(([title, text, to]) => (
             <li key={to}>
-              <Link to={to} className="rounded-2xl border border-[var(--glass-edge)] bg-[var(--color-surface)] shadow-[var(--neu-raised-sm)] block h-full p-4 transition hover:-translate-y-0.5 hover:border-brand">
+              <Link to={to} className="neu-raised rounded-2xl block h-full p-4 transition hover:-translate-y-0.5 hover:border-brand">
                 <span className="font-semibold">{title} <span className="rtl:hidden">→</span><span className="ltr:hidden">←</span></span>
                 <span className="mt-1 block text-sm text-muted">{text}</span>
               </Link>

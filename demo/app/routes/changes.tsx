@@ -1,9 +1,9 @@
-import { data, isRouteErrorResponse, Link } from "react-router";
+import { Link } from "react-router";
 import type { Route } from "./+types/changes";
-import { fetchChanges, fetchEvents, RadarApiError } from "../features/events/api";
-import { ApiErrorState } from "../features/events/components/ApiErrorState";
+import { fetchChanges, fetchEvents, toRouteError } from "../features/events/api";
+import { RouteErrorState } from "../features/events/components/ApiErrorState";
 import { Badge } from "../features/events/components/Badges";
-import { formatDay } from "../features/events/filters";
+import { formatDay } from "../shared/dates";
 import { dict, langFromMatches, useI18n } from "../shared/i18n";
 import { PageHeader } from "../shared/ui/PageHeader";
 import { Panel } from "../shared/ui/Panel";
@@ -27,8 +27,7 @@ export async function loader({}: Route.LoaderArgs) {
     const known = events.map((e) => e.id);
     return { latestSequence: feed.latestSequence, total: feed.changes.length, changes: feed.changes.slice(0, 50), known };
   } catch (err) {
-    if (err instanceof RadarApiError) throw data(err.message, { status: err.status });
-    throw err;
+    throw toRouteError(err);
   }
 }
 
@@ -64,7 +63,5 @@ export default function Changes({ loaderData }: Route.ComponentProps) {
 }
 
 export function ErrorBoundary({ error }: Route.ErrorBoundaryProps) {
-  const { t, lang } = useI18n();
-  const message = isRouteErrorResponse(error) && lang === "en" ? String(error.data) : t.common.unexpected;
-  return <ApiErrorState message={message} />;
+  return <RouteErrorState error={error} />;
 }

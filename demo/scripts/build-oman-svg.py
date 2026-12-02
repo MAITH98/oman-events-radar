@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """
-Builds app/features/twin/geo/omanSvg.ts from the simplemaps.com Oman SVG (free for commercial use,
+Builds app/features/home/geo/omanSvg.ts from the simplemaps.com Oman SVG (free for commercial use,
 https://simplemaps.com/resources/svg-license — attribution appreciated, credited on /credits).
 
 The SVG has no stated projection. Calibration: its outer extents are matched to Oman's extents from OpenStreetMap
-(app/features/twin/geo/regions.ts) with a Mercator latitude scale (a linear one put coastal cities offshore),
+(app/features/home/geo/regions.ts) with a Mercator latitude scale (a linear one put coastal cities offshore),
 then checked against 13 known cities, each of which must fall inside its own governorate.
 
   python3 scripts/build-oman-svg.py "<path to om.svg>"
@@ -14,7 +14,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SVG = Path(sys.argv[1]) if len(sys.argv) > 1 else Path.home() / "Downloads/om (1).svg"
-OUT = ROOT / "app/features/twin/geo/omanSvg.ts"
+OUT = ROOT / "app/features/home/geo/omanSvg.ts"
 # simplemaps id → OSM English name (regions.ts)
 OSM = {"OMMU": "Musandam Governorate", "OMBA": "Al Batinah North Governorate", "OMBU": "Al Buraimi Governorate",
        "OMZA": "Ad Dhahirah Governorate", "OMZU": "Dhofar Governorate", "OMWU": "Al Wusta Governorate",
@@ -62,7 +62,7 @@ paths += [(d, i, n) for i, n, d in re.findall(r'<path\b[^>]*\bid="(OM[A-Z]+)"[^>
 regions = {i: (n, d) for d, i, n in paths}
 assert len(regions) == 11, f"expected 11 governorates, found {len(regions)}"
 
-osm_src = (ROOT / "app/features/twin/geo/regions.ts").read_text(encoding="utf-8")
+osm_src = (ROOT / "app/features/home/geo/regions.ts").read_text(encoding="utf-8")
 osm = {m.group(1): json.loads(m.group(2)) for m in re.finditer(r'name: "([^"]+)", nameAr: "[^"]*", rings: (\[\[\[.*?\]\]\]) \}', osm_src)}
 
 import math

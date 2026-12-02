@@ -1,4 +1,7 @@
+import { data } from "react-router";
+import type { SourceKind } from "../sources/types";
 import { SOURCE_SITES } from "./sourceSites";
+import { PUBLIC_STATUSES } from "./statuses";
 import type {
   ChangesResponse,
   NewsArticle,
@@ -20,6 +23,17 @@ export class RadarApiError extends Error {
   ) {
     super(message);
   }
+}
+
+/**
+ * Every route loader turns a failure into the same route error with this: the API's own message and status for
+ * RadarApiError (the ErrorBoundary shows it in English), a generic 502 for anything else (never a raw stack or text).
+ * Use: `catch (err) { throw toRouteError(err); }`.
+ */
+export function toRouteError(err: unknown) {
+  return err instanceof RadarApiError
+    ? data(err.message, { status: err.status })
+    : data("Unexpected error.", { status: 502 });
 }
 
 // Server-side cache of the radar's files. The radar refreshes once a day, so 5 minutes is safe; pages themselves are
@@ -49,6 +63,19 @@ async function fetchJson(path: string): Promise<unknown> {
       return JSON.parse(await readFile(join(process.env.RADAR_DATA_DIR, path), "utf-8"));
     } catch {
       throw new RadarApiError(`${path} is missing or unreadable in RADAR_DATA_DIR.`);
+    }
+  }
+  // In the browser, read the data files served next to the page first (the deployed site, or a local preview of a
+  // build that is not deployed yet); fall back to the public API where they are not there (the dev server).
+  if (typeof window !== "undefined") {
+    try {
+      const local = await fetch(`${import.meta.env.BASE_URL}${path}`, {
+        headers: { Accept: "application/json" },
+        signal: AbortSignal.timeout(TIMEOUT_MS),
+      });
+      if (local.ok && (local.headers.get("content-type") ?? "").includes("json")) return await local.json();
+    } catch {
+      // not served here: use the public API below
     }
   }
   let res: Response;
@@ -135,7 +162,7 @@ export async function fetchEvents() {
   }
   return {
     generatedAt: str(data.generated_at, 40),
-    events: data.events.map(toEvent).filter((e): e is RadarEvent => e !== null),
+    events: data.events.map(toEvent).filter((e): e is RadarEvent => e !== null && PUBLIC_STATUSES.has(e.status)),
   };
 }
 
@@ -214,7 +241,7 @@ export async function fetchNews(): Promise<{ generatedAt: string; articles: News
   }
 }
 
-export type SourceKind = "venue" | "organiser" | "site" | "news" | "aggregator" | "team";
+export type { SourceKind };
 export type SourceState = "online" | "degraded" | "offline";
 
 export interface SourceRow {

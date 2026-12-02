@@ -26,7 +26,6 @@ In `sources.json`:
 | `ical` | The site offers an `.ics` / `?ical=1` calendar |
 | `wp_tribe` | WordPress site using "The Events Calendar" (`/wp-json/tribe/events/v1/events`) |
 | `jsonld` | Pages with schema.org `Event` markup; add `link_pattern` + `max_details` to follow detail pages from a listing |
-| `rss_leads` | News feeds; `must_include` keeps only items containing event words |
 | `page_watch` | Official pages with no machine-readable data — dates in the page text become leads for review |
 | `csv` | Local files |
 

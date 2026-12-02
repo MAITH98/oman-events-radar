@@ -8,7 +8,7 @@
       "name": "team-seed-2026",
       "type": "csv",
       "tier": "B",
-      "path": "data/seed_events_2026.csv",
+      "path": "data/input/seed_events_2026.csv",
       "default_year": 2026
     },
     {
@@ -31,7 +31,87 @@
       "name": "eventbrite-muscat",
       "type": "jsonld",
       "tier": "C",
-      "url": "https://www.eventbrite.com/d/oman--muscat/business--events/"
+      "url": "https://www.eventbrite.com/d/oman--muscat/events/"
+    },
+    {
+      "name": "platinumlist-muscat",
+      "type": "platinumlist",
+      "tier": "B",
+      "url": "https://muscat.platinumlist.net/",
+      "max_details": 30,
+      "note": "Official ticket seller, so tier B (a listing is the event's own sales page). Robots.txt allows it; use of its listings (title, dates, venue, price, link) confirmed by the maintainer on 2026-12-01.",
+      "oman_only": true
+    },
+    {
+      "name": "experience-oman",
+      "type": "jsonld",
+      "tier": "B",
+      "oman_only": true,
+      "url": "https://experienceoman.om/events",
+      "more_urls": [
+        "https://experienceoman.om/events?page=2",
+        "https://experienceoman.om/events?page=3",
+        "https://experienceoman.om/events?page=4"
+      ],
+      "note": "Oman's tourism portal; schema.org Event data on its listing pages. Robots.txt allows it; use confirmed by the maintainer on 2026-12-01.",
+      "local_times": true,
+      "in_oman": true
+    },
+    {
+      "name": "camel-racing-season-2026-27",
+      "type": "programme",
+      "tier": "B",
+      "url": "https://www.omandaily.om/article/1209686",
+      "label": "سباقات الهجن الأهلية",
+      "organizer": "Oman Camel Racing Federation",
+      "note": "The federation has no website; its 2026–27 season programme was published as an ONA story (Oman Daily). Replace the URL when next season's programme is out.",
+      "in_oman": true
+    },
+    {
+      "name": "hotels-new-years-eve",
+      "type": "festive_pages",
+      "tier": "B",
+      "in_oman": true,
+      "note": "Hotels' festive pages, read for this season's 31 December (year on the page → event; no year → expected; older → skipped). Robots.txt is honoured per hotel.",
+      "pages": [
+        {
+          "hotel": "Kempinski Hotel Muscat",
+          "venue": "Zale, Kempinski Hotel Muscat",
+          "url": "https://www.kempinski.com/en/kempinski-hotel-muscat/festive-season/new-years-specials"
+        },
+        {
+          "hotel": "Mandarin Oriental, Muscat",
+          "url": "https://mandarinoriental.com/en/muscat/shatti-al-qurum/festive-season"
+        },
+        {
+          "hotel": "Jumeirah Muscat Bay",
+          "url": "https://www.jumeirah.com/en/offers/category-offers/stay/jumeirah-muscat-bay/exceptional-festive-escape"
+        },
+        {
+          "hotel": "The Chedi Muscat",
+          "url": "https://ghmhotels.com/en/muscat/packages-promotions/new-year-eves-dinner"
+        },
+        {
+          "hotel": "Shangri-La Barr Al Jissah",
+          "url": "https://www.shangri-la.com/muscat/barraljissahresort/offer-detail/dining/new-years-eve-celebrations"
+        },
+        {
+          "hotel": "Al Bustan Palace, a Ritz-Carlton Hotel",
+          "url": "https://www.ritzcarlton.com/en/hotels/mctrz-al-bustan-palace-a-ritz-carlton-hotel/experiences/holidays"
+        },
+        {
+          "hotel": "The St. Regis Al Mouj Muscat",
+          "url": "https://www.marriott.com/en-us/hotels/mctxr-the-st-regis-al-mouj-muscat-resort/experiences/holidays"
+        }
+      ]
+    },
+    {
+      "name": "team-curated-2026-27",
+      "type": "csv",
+      "tier": "B",
+      "path": "data/input/curated_2026-27.csv",
+      "default_year": 2026,
+      "note": "Events confirmed by hand from sources the radar cannot read (no website or an outdated one). Each row names its source."
     }
   ],
   "watch": {
@@ -48,13 +128,12 @@
       },
       {
         "name": "Royal Opera House Muscat",
-        "note": "TLS certificate fails verification; enable when fixed",
+        "note": "Season read from the page's PERFORMANCES data (title, dates, venue, genre, link only). TLS works with radar/certs/intermediates.pem. Use confirmed by the maintainer on 2026-12-01.",
         "sources": [
           {
-            "type": "page_watch",
-            "url": "https://www.rohmuscat.org.om/en/events",
-            "city": "Muscat",
-            "enabled": false
+            "type": "rohm",
+            "url": "https://www.rohmuscat.org.om/en/performance/upcoming-performances",
+            "city": "Muscat"
           }
         ]
       },
@@ -67,6 +146,17 @@
             "url": "https://kom.om/",
             "city": "Muscat",
             "enabled": false
+          }
+        ]
+      },
+      {
+        "name": "National Museum",
+        "note": "Exhibitions page; it was last updated with 2025 exhibitions, so new ones may appear late.",
+        "sources": [
+          {
+            "type": "page_watch",
+            "url": "https://www.nm.gov.om/en/events-and-exhibition",
+            "city": "Muscat"
           }
         ]
       }
@@ -186,7 +276,11 @@
       "عمان",
       "مسقط",
       "صلالة",
-      "صحار"
+      "صحار",
+      "bidiyah",
+      "birkat al mouz",
+      "بدية",
+      "بركة الموز"
     ],
     "GCC": [
       "uae",
@@ -276,6 +370,51 @@
       "month": 11,
       "day": 20,
       "note": "Islamic holidays follow the Hijri calendar and are added by hand each year."
+    },
+    {
+      "title": "Isra' and Mi'raj",
+      "date": "2027-01-05",
+      "note": "Hijri date (27 Rajab 1448) by astronomical calculation; confirm when announced."
+    },
+    {
+      "title": "Start of Ramadan",
+      "hijri": [
+        9,
+        1
+      ],
+      "note": "Hijri date by the arithmetic calendar; Oman confirms it by moon sighting (may differ by a day or two)."
+    },
+    {
+      "title": "Eid al-Fitr",
+      "hijri": [
+        10,
+        1
+      ],
+      "note": "Hijri date by the arithmetic calendar; Oman confirms it by moon sighting (may differ by a day or two)."
+    },
+    {
+      "title": "Eid al-Adha",
+      "hijri": [
+        12,
+        10
+      ],
+      "note": "Hijri date by the arithmetic calendar; Oman confirms it by moon sighting (may differ by a day or two)."
+    },
+    {
+      "title": "Islamic New Year",
+      "hijri": [
+        1,
+        1
+      ],
+      "note": "Hijri date by the arithmetic calendar; Oman confirms it by moon sighting (may differ by a day or two)."
+    },
+    {
+      "title": "Prophet's Birthday (Mawlid)",
+      "hijri": [
+        3,
+        12
+      ],
+      "note": "Hijri date by the arithmetic calendar; Oman confirms it by moon sighting (may differ by a day or two)."
     }
   ],
   "rules": {
@@ -283,7 +422,7 @@
       "high": 6,
       "medium": 3
     },
-    "max_duration_days": 45,
+    "max_duration_days": 100,
     "exclude_keywords": [
       "house shifting",
       "movers",
@@ -518,7 +657,7 @@
         ]
       },
       "Lifestyle & Culture": {
-        "weight": 0,
+        "weight": 1,
         "hashtags": [
           "#VisitOman",
           "#Muscat"
@@ -551,11 +690,43 @@
           "live show"
         ],
         "core": []
+      },
+      "Sports": {
+        "weight": 1,
+        "hashtags": [
+          "#OmanSports",
+          "#رياضة_عمان"
+        ],
+        "keywords": [
+          "marathon",
+          "trail",
+          "ultra",
+          "race",
+          "rally",
+          "baja",
+          "triathlon",
+          "cycling",
+          "championship",
+          "tournament",
+          "ماراثون",
+          "سباق",
+          "رالي",
+          "بطولة"
+        ],
+        "core": [
+          "marathon",
+          "trail race",
+          "rally",
+          "triathlon",
+          "ماراثون",
+          "رالي"
+        ]
       }
-    }
+    },
+    "aggregator_min_description": 40
   },
   "news": {
-    "max_new_articles_per_run": 60,
+    "max_new_articles_per_run": 90,
     "keep_days": 45,
     "feeds": [
       {
@@ -583,6 +754,12 @@
         "url": "https://www.omanobserver.om/rssFeed/13"
       },
       {
+        "name": "observer-sports",
+        "label": "Oman Observer · Sports",
+        "lang": "en",
+        "url": "https://www.omanobserver.om/rssFeed/3"
+      },
+      {
         "name": "alroya",
         "label": "الرؤية",
         "lang": "ar",
@@ -593,6 +770,148 @@
         "label": "جريدة عُمان",
         "lang": "ar",
         "url": "https://www.omandaily.om/rssFeed/0"
+      },
+      {
+        "name": "ona-en",
+        "label": "Oman News Agency",
+        "lang": "en",
+        "url": "https://www.omannews.gov.om/rss.ona?rsslang=en",
+        "tier": "B",
+        "note": "Oman News Agency (the state news agency): an official source, so one story confirms an event."
+      },
+      {
+        "name": "ona-ar",
+        "label": "وكالة الأنباء العُمانية",
+        "lang": "ar",
+        "url": "https://www.omannews.gov.om/rss.ona?rsslang=ar",
+        "tier": "B",
+        "note": "Oman News Agency (the state news agency): an official source, so one story confirms an event."
+      },
+      {
+        "name": "ona-muscat",
+        "label": "العُمانية · محافظة مسقط",
+        "lang": "ar",
+        "url": "https://www.omannews.gov.om/rss.ona?rsslang=ar&cat=115",
+        "tier": "B",
+        "note": "Oman News Agency (the state news agency): an official source, so one story confirms an event."
+      },
+      {
+        "name": "ona-dhofar",
+        "label": "العُمانية · محافظة ظفار",
+        "lang": "ar",
+        "url": "https://www.omannews.gov.om/rss.ona?rsslang=ar&cat=116",
+        "tier": "B",
+        "note": "Oman News Agency (the state news agency): an official source, so one story confirms an event."
+      },
+      {
+        "name": "ona-musandam",
+        "label": "العُمانية · محافظة مسندم",
+        "lang": "ar",
+        "url": "https://www.omannews.gov.om/rss.ona?rsslang=ar&cat=117",
+        "tier": "B",
+        "note": "Oman News Agency (the state news agency): an official source, so one story confirms an event."
+      },
+      {
+        "name": "ona-buraimi",
+        "label": "العُمانية · محافظة البريمي",
+        "lang": "ar",
+        "url": "https://www.omannews.gov.om/rss.ona?rsslang=ar&cat=118",
+        "tier": "B",
+        "note": "Oman News Agency (the state news agency): an official source, so one story confirms an event."
+      },
+      {
+        "name": "ona-dakhiliyah",
+        "label": "العُمانية · محافظة الداخلية",
+        "lang": "ar",
+        "url": "https://www.omannews.gov.om/rss.ona?rsslang=ar&cat=119",
+        "tier": "B",
+        "note": "Oman News Agency (the state news agency): an official source, so one story confirms an event."
+      },
+      {
+        "name": "ona-north-batinah",
+        "label": "العُمانية · محافظة شمال الباطنة",
+        "lang": "ar",
+        "url": "https://www.omannews.gov.om/rss.ona?rsslang=ar&cat=120",
+        "tier": "B",
+        "note": "Oman News Agency (the state news agency): an official source, so one story confirms an event."
+      },
+      {
+        "name": "ona-south-batinah",
+        "label": "العُمانية · محافظة جنوب الباطنة",
+        "lang": "ar",
+        "url": "https://www.omannews.gov.om/rss.ona?rsslang=ar&cat=121",
+        "tier": "B",
+        "note": "Oman News Agency (the state news agency): an official source, so one story confirms an event."
+      },
+      {
+        "name": "ona-north-sharqiyah",
+        "label": "العُمانية · محافظة شمال الشرقية",
+        "lang": "ar",
+        "url": "https://www.omannews.gov.om/rss.ona?rsslang=ar&cat=126",
+        "tier": "B",
+        "note": "Oman News Agency (the state news agency): an official source, so one story confirms an event."
+      },
+      {
+        "name": "ona-south-sharqiyah",
+        "label": "العُمانية · محافظة جنوب الشرقية",
+        "lang": "ar",
+        "url": "https://www.omannews.gov.om/rss.ona?rsslang=ar&cat=122",
+        "tier": "B",
+        "note": "Oman News Agency (the state news agency): an official source, so one story confirms an event."
+      },
+      {
+        "name": "ona-dhahirah",
+        "label": "العُمانية · محافظة الظاهرة",
+        "lang": "ar",
+        "url": "https://www.omannews.gov.om/rss.ona?rsslang=ar&cat=124",
+        "tier": "B",
+        "note": "Oman News Agency (the state news agency): an official source, so one story confirms an event."
+      },
+      {
+        "name": "ona-wusta",
+        "label": "العُمانية · محافظة الوسطى",
+        "lang": "ar",
+        "url": "https://www.omannews.gov.om/rss.ona?rsslang=ar&cat=125",
+        "tier": "B",
+        "note": "Oman News Agency (the state news agency): an official source, so one story confirms an event."
+      },
+      {
+        "name": "ona-sport",
+        "label": "العُمانية · رياضة",
+        "lang": "ar",
+        "url": "https://www.omannews.gov.om/rss.ona?rsslang=ar&cat=8",
+        "tier": "B",
+        "note": "Oman News Agency (the state news agency): an official source, so one story confirms an event."
+      },
+      {
+        "name": "omandaily-today",
+        "label": "جريدة عُمان · عُمان اليوم",
+        "lang": "ar",
+        "url": "https://www.omandaily.om/rssFeed/38"
+      },
+      {
+        "name": "omandaily-sport",
+        "label": "جريدة عُمان · الرياضية",
+        "lang": "ar",
+        "url": "https://www.omandaily.om/rssFeed/40"
+      },
+      {
+        "name": "omandaily-culture",
+        "label": "جريدة عُمان · ثقافة",
+        "lang": "ar",
+        "url": "https://www.omandaily.om/rssFeed/42"
+      },
+      {
+        "name": "omandaily-wilayat",
+        "label": "جريدة عُمان · ولايات",
+        "lang": "ar",
+        "url": "https://www.omandaily.om/rssFeed/44"
+      },
+      {
+        "name": "omandaily-governorates",
+        "label": "جريدة عُمان · المحافظات",
+        "lang": "ar",
+        "url": "https://www.omandaily.om/rssFeed/103"
       }
     ],
     "keywords_en": [
@@ -617,7 +936,19 @@
       "career fair",
       "air show",
       "roadshow",
-      "job fair"
+      "job fair",
+      "marathon",
+      "rally",
+      "baja",
+      "carnival",
+      "championship",
+      "tournament",
+      "triathlon",
+      "trail race",
+      "concert",
+      "gala",
+      "recital",
+      "opera"
     ],
     "keywords_ar": [
       "مؤتمر",
@@ -628,7 +959,15 @@
       "هاكاثون",
       "ندوة",
       "ورشة",
-      "حلقة عمل"
+      "حلقة عمل",
+      "كونجرس",
+      "ماراثون",
+      "رالي",
+      "كرنفال",
+      "بطولة",
+      "سباق",
+      "حفل",
+      "أمسية"
     ],
     "title_only_en": [
       "week",
@@ -640,87 +979,6 @@
       "جائزة",
       "قمة"
     ],
-    "venue_aliases": {
-      "Oman Convention & Exhibition Centre": [
-        "OCEC",
-        "Oman Convention and Exhibition Centre",
-        "Oman Convention & Exhibition Centre",
-        "Oman Convention and Exhibition Center",
-        "مركز عمان للمؤتمرات والمعارض",
-        "مركز عُمان للمؤتمرات والمعارض"
-      ],
-      "Knowledge Oasis Muscat": [
-        "Knowledge Oasis Muscat",
-        "KOM",
-        "واحة المعرفة"
-      ],
-      "Royal Opera House Muscat": [
-        "Royal Opera House",
-        "دار الأوبرا السلطانية"
-      ],
-      "Sheraton Oman": [
-        "Sheraton Oman",
-        "Sheraton Muscat",
-        "شيراتون"
-      ],
-      "Grand Millennium Muscat": [
-        "Grand Millennium",
-        "جراند ميلينيوم"
-      ],
-      "Crowne Plaza OCEC": [
-        "Crowne Plaza OCEC",
-        "Crowne Plaza Muscat OCEC"
-      ],
-      "JW Marriott Muscat": [
-        "JW Marriott"
-      ],
-      "InterContinental Muscat": [
-        "InterContinental Muscat",
-        "إنتركونتيننتال"
-      ],
-      "Kempinski Hotel Muscat": [
-        "Kempinski"
-      ],
-      "Al Bustan Palace": [
-        "Al Bustan Palace",
-        "قصر البستان"
-      ],
-      "Sultan Qaboos University": [
-        "Sultan Qaboos University",
-        "SQU",
-        "جامعة السلطان قابوس"
-      ],
-      "Oman Chamber of Commerce and Industry": [
-        "Oman Chamber of Commerce",
-        "OCCI",
-        "غرفة تجارة وصناعة عمان"
-      ],
-      "Innovation Park Muscat": [
-        "Innovation Park Muscat",
-        "مجمع الابتكار مسقط"
-      ],
-      "Bayt Al Falaj": [
-        "Bait Al Falaj",
-        "Bayt Al Falaj",
-        "بيت الفلج"
-      ],
-      "Salalah": [
-        "Salalah",
-        "صلالة"
-      ],
-      "Sohar": [
-        "Sohar",
-        "صحار"
-      ],
-      "Duqm": [
-        "Duqm",
-        "الدقم"
-      ],
-      "Nizwa": [
-        "Nizwa",
-        "نزوى"
-      ]
-    },
     "exclude_title_en": [
       "flight",
       "flights",
@@ -806,8 +1064,6 @@
     ],
     "exclude_sections": [
       "opinion",
-      "sports",
-      "sport",
       "markets",
       "world",
       "المقالات",
@@ -815,8 +1071,6 @@
       "رأي",
       "الرأي",
       "آراء",
-      "رياضة",
-      "الرياضة",
       "عربي ودولي",
       "دولي"
     ],
@@ -899,7 +1153,110 @@
       "الكويت",
       "بيروت",
       "لبنان",
-      "الأردن"
+      "الأردن",
+      "algeria",
+      "algiers",
+      "tunisia",
+      "morocco",
+      "uk",
+      "manchester",
+      "الجزائر",
+      "تونس",
+      "مانشستر",
+      "brazil",
+      "argentina",
+      "mexico",
+      "canada",
+      "australia",
+      "japan",
+      "korea",
+      "indonesia",
+      "malaysia",
+      "singapore",
+      "thailand",
+      "philippines",
+      "vietnam",
+      "pakistan",
+      "bangladesh",
+      "sri lanka",
+      "iran",
+      "iraq",
+      "syria",
+      "turkey",
+      "greece",
+      "russia",
+      "ukraine",
+      "poland",
+      "netherlands",
+      "belgium",
+      "switzerland",
+      "austria",
+      "sweden",
+      "norway",
+      "denmark",
+      "portugal",
+      "ireland",
+      "scotland",
+      "south africa",
+      "kenya",
+      "nigeria",
+      "ethiopia",
+      "sudan",
+      "libya",
+      "yemen",
+      "palestine",
+      "gaza",
+      "saudi arabia",
+      "emirates",
+      "usa",
+      "america",
+      "البرازيل",
+      "الأرجنتين",
+      "المكسيك",
+      "كندا",
+      "أستراليا",
+      "اليابان",
+      "كوريا",
+      "إندونيسيا",
+      "ماليزيا",
+      "سنغافورة",
+      "تايلاند",
+      "الفلبين",
+      "فيتنام",
+      "باكستان",
+      "بنغلاديش",
+      "سريلانكا",
+      "إيران",
+      "العراق",
+      "سوريا",
+      "تركيا",
+      "اليونان",
+      "روسيا",
+      "أوكرانيا",
+      "بولندا",
+      "هولندا",
+      "بلجيكا",
+      "سويسرا",
+      "النمسا",
+      "السويد",
+      "النرويج",
+      "الدنمارك",
+      "البرتغال",
+      "أيرلندا",
+      "جنوب أفريقيا",
+      "كينيا",
+      "نيجيريا",
+      "إثيوبيا",
+      "السودان",
+      "ليبيا",
+      "اليمن",
+      "فلسطين",
+      "غزة",
+      "السعودية",
+      "الإمارات",
+      "أمريكا",
+      "موسكو",
+      "إسطنبول"
     ],
     "oman_places": [
       "oman",
@@ -942,7 +1299,561 @@
       "بهلاء",
       "بهلا",
       "السويق",
-      "العوابي"
+      "العوابي",
+      "wilayat",
+      "al awabi",
+      "bidiyah",
+      "birkat al mouz",
+      "jabal akhdar",
+      "khasab",
+      "masirah",
+      "dhofar"
     ]
-  }
+  },
+  "annual": [
+    {
+      "name": "Muscat Nights",
+      "aliases": [
+        "muscat nights",
+        "ليالي مسقط"
+      ],
+      "month": 1,
+      "day": 1,
+      "days": 31,
+      "city": "Muscat"
+    },
+    {
+      "name": "Muscat Eat",
+      "aliases": [
+        "muscat eat"
+      ],
+      "month": 12,
+      "day": 3,
+      "days": 10,
+      "city": "Muscat",
+      "venue": "Sultan Qaboos Sports Complex"
+    },
+    {
+      "name": "Bidiyah Sands Carnival",
+      "aliases": [
+        "bidiyah sands carnival",
+        "rimal bidiyah carnival",
+        "rimal bidiyah",
+        "bidiya carnival",
+        "كرنفال رمال بدية"
+      ],
+      "month": 11,
+      "day": 19,
+      "days": 31,
+      "city": "Bidiyah",
+      "url": "https://experienceoman.om/events/rimal-bidiyah-carnival-2026"
+    },
+    {
+      "name": "Experience Oman IRONMAN Oman",
+      "aliases": [
+        "ironman oman",
+        "ironman"
+      ],
+      "month": 12,
+      "day": 5,
+      "days": 2,
+      "city": "Muscat"
+    },
+    {
+      "name": "Oman by UTMB",
+      "aliases": [
+        "utmb"
+      ],
+      "month": 12,
+      "day": 10,
+      "days": 3,
+      "city": "Birkat Al Mouz",
+      "url": "https://oman.utmb.world/runners/event-schedule"
+    },
+    {
+      "name": "Oman International Baja",
+      "aliases": [
+        "oman international baja",
+        "baja",
+        "باها"
+      ],
+      "month": 12,
+      "day": 17,
+      "days": 3,
+      "city": "Bidiyah",
+      "organizer": "Oman Automobile Association",
+      "url": "https://www.omanauto.org"
+    },
+    {
+      "name": "Dhofar Marathon",
+      "aliases": [
+        "dhofar marathon",
+        "ماراثون ظفار"
+      ],
+      "month": 12,
+      "day": 17,
+      "days": 3,
+      "city": "Salalah"
+    },
+    {
+      "name": "Oman Desert Marathon",
+      "aliases": [
+        "oman desert marathon",
+        "desert marathon",
+        "ماراثون عمان الصحراوي"
+      ],
+      "month": 1,
+      "day": 9,
+      "days": 5,
+      "city": "Bidiyah",
+      "url": "https://www.omandesertmarathon.com/"
+    },
+    {
+      "name": "Muscat Marathon",
+      "aliases": [
+        "muscat marathon",
+        "ماراثون مسقط"
+      ],
+      "month": 1,
+      "day": 29,
+      "days": 2,
+      "city": "Muscat"
+    },
+    {
+      "name": "Muscat Arbitration & Mediation Days",
+      "aliases": [
+        "arbitration and mediation days",
+        "arbitration & mediation days",
+        "mamd",
+        "أيام مسقط للتحكيم"
+      ],
+      "month": 12,
+      "day": 7,
+      "days": 3,
+      "city": "Muscat",
+      "venue": "Oman Convention & Exhibition Centre",
+      "url": "https://mamd.om/"
+    },
+    {
+      "name": "Enterprise AI Expo",
+      "aliases": [
+        "enterprise ai expo"
+      ],
+      "month": 12,
+      "day": 2,
+      "days": 2,
+      "city": "Muscat",
+      "venue": "Sheraton Oman",
+      "url": "https://aienterpriseexpo.com/"
+    },
+    {
+      "name": "Musandam Winter",
+      "aliases": [
+        "musandam winter",
+        "شتاء مسندم",
+        "dibba festival",
+        "مهرجان دبا"
+      ],
+      "month": 12,
+      "day": 1,
+      "days": 31,
+      "city": "Dibba",
+      "url": "https://www.omannews.gov.om/topics/en/129/page/1",
+      "near_alias": true,
+      "note": "Season runs Nov–Apr; no official calendar. Watches ONA's Musandam news for the first (Dibba) festival's dates."
+    },
+    {
+      "name": "Royal Cavalry Horse Race",
+      "aliases": [
+        "royal cavalry",
+        "الخيالة السلطانية"
+      ],
+      "month": 1,
+      "day": 7,
+      "days": 1,
+      "note": "Annual, early January; the host city changes (Seeb 2025, Barka 2026)."
+    }
+  ],
+  "alert_after_failures": 3,
+  "venue_aliases": {
+    "Oman Convention & Exhibition Centre": [
+      "OCEC",
+      "Oman Convention and Exhibition Centre",
+      "Oman Convention & Exhibition Centre",
+      "Oman Convention and Exhibition Center",
+      "مركز عمان للمؤتمرات والمعارض",
+      "مركز عُمان للمؤتمرات والمعارض"
+    ],
+    "Knowledge Oasis Muscat": [
+      "Knowledge Oasis Muscat",
+      "KOM",
+      "واحة المعرفة"
+    ],
+    "Royal Opera House Muscat": [
+      "Royal Opera House",
+      "دار الأوبرا السلطانية"
+    ],
+    "Sheraton Oman": [
+      "Sheraton Oman",
+      "Sheraton Muscat",
+      "شيراتون"
+    ],
+    "Grand Millennium Muscat": [
+      "Grand Millennium",
+      "جراند ميلينيوم"
+    ],
+    "Crowne Plaza OCEC": [
+      "Crowne Plaza OCEC",
+      "Crowne Plaza Muscat OCEC"
+    ],
+    "JW Marriott Muscat": [
+      "JW Marriott"
+    ],
+    "InterContinental Muscat": [
+      "InterContinental Muscat",
+      "إنتركونتيننتال"
+    ],
+    "Kempinski Hotel Muscat": [
+      "Kempinski"
+    ],
+    "Al Bustan Palace": [
+      "Al Bustan Palace",
+      "قصر البستان"
+    ],
+    "Sultan Qaboos University": [
+      "Sultan Qaboos University",
+      "SQU",
+      "جامعة السلطان قابوس"
+    ],
+    "Oman Chamber of Commerce and Industry": [
+      "Oman Chamber of Commerce",
+      "OCCI",
+      "غرفة تجارة وصناعة عمان"
+    ],
+    "Innovation Park Muscat": [
+      "Innovation Park Muscat",
+      "مجمع الابتكار مسقط"
+    ],
+    "Bayt Al Falaj": [
+      "Bait Al Falaj",
+      "Bayt Al Falaj",
+      "بيت الفلج"
+    ],
+    "Salalah": [
+      "Salalah",
+      "صلالة"
+    ],
+    "Sohar": [
+      "Sohar",
+      "صحار"
+    ],
+    "Duqm": [
+      "Duqm",
+      "الدقم"
+    ],
+    "Nizwa": [
+      "Nizwa",
+      "نزوى"
+    ],
+    "Bidiyah": [
+      "Bidiyah",
+      "Bidiya",
+      "Bidiyyah",
+      "بدية"
+    ],
+    "Birkat Al Mouz": [
+      "Birkat Al Mouz",
+      "Birkat Al Mauz",
+      "بركة الموز"
+    ]
+  },
+  "places": [
+    {
+      "name": "Muscat",
+      "governorate": "Muscat",
+      "aliases": [
+        "muscat",
+        "مسقط"
+      ],
+      "busy": true
+    },
+    {
+      "name": "Seeb",
+      "governorate": "Muscat",
+      "aliases": [
+        "seeb",
+        "السيب"
+      ],
+      "busy": true
+    },
+    {
+      "name": "Bawshar",
+      "governorate": "Muscat",
+      "aliases": [
+        "bawshar",
+        "bousher",
+        "بوشر"
+      ],
+      "busy": true
+    },
+    {
+      "name": "Salalah",
+      "governorate": "Dhofar",
+      "aliases": [
+        "salalah",
+        "صلالة"
+      ]
+    },
+    {
+      "name": "Sohar",
+      "governorate": "North Al Batinah",
+      "aliases": [
+        "sohar",
+        "صحار"
+      ]
+    },
+    {
+      "name": "Nizwa",
+      "governorate": "Ad Dakhiliyah",
+      "aliases": [
+        "nizwa",
+        "نزوى"
+      ]
+    },
+    {
+      "name": "Birkat Al Mouz",
+      "governorate": "Ad Dakhiliyah",
+      "wilayat": "Nizwa",
+      "aliases": [
+        "birkat al mouz",
+        "birkat al mauz",
+        "بركة الموز"
+      ]
+    },
+    {
+      "name": "Jabal Akhdar",
+      "governorate": "Ad Dakhiliyah",
+      "aliases": [
+        "jabal akhdar",
+        "jebel akhdar",
+        "الجبل الأخضر"
+      ]
+    },
+    {
+      "name": "Bahla",
+      "governorate": "Ad Dakhiliyah",
+      "aliases": [
+        "bahla",
+        "بهلاء",
+        "بهلا"
+      ]
+    },
+    {
+      "name": "Sur",
+      "governorate": "South Al Sharqiyah",
+      "aliases": [
+        "sur",
+        "صور"
+      ]
+    },
+    {
+      "name": "Bidiyah",
+      "governorate": "North Al Sharqiyah",
+      "aliases": [
+        "bidiyah",
+        "bidiya",
+        "بدية"
+      ]
+    },
+    {
+      "name": "Ibra",
+      "governorate": "North Al Sharqiyah",
+      "aliases": [
+        "ibra",
+        "إبراء"
+      ]
+    },
+    {
+      "name": "Ibri",
+      "governorate": "Adh Dhahirah",
+      "aliases": [
+        "ibri",
+        "عبري"
+      ]
+    },
+    {
+      "name": "Hamra Al Duru",
+      "governorate": "Adh Dhahirah",
+      "wilayat": "Ibri",
+      "aliases": [
+        "hamra al duru",
+        "حمراء الدروع"
+      ]
+    },
+    {
+      "name": "Al Awabi",
+      "governorate": "South Al Batinah",
+      "aliases": [
+        "al awabi",
+        "awabi",
+        "العوابي"
+      ]
+    },
+    {
+      "name": "Rustaq",
+      "governorate": "South Al Batinah",
+      "aliases": [
+        "rustaq",
+        "الرستاق"
+      ]
+    },
+    {
+      "name": "Barka",
+      "governorate": "South Al Batinah",
+      "aliases": [
+        "barka",
+        "بركاء"
+      ]
+    },
+    {
+      "name": "Nakhal",
+      "governorate": "South Al Batinah",
+      "aliases": [
+        "nakhal",
+        "nakhl",
+        "نخل"
+      ]
+    },
+    {
+      "name": "Duqm",
+      "governorate": "Al Wusta",
+      "aliases": [
+        "duqm",
+        "الدقم"
+      ]
+    },
+    {
+      "name": "Masirah",
+      "governorate": "South Al Sharqiyah",
+      "aliases": [
+        "masirah",
+        "مصيرة"
+      ]
+    },
+    {
+      "name": "Khasab",
+      "governorate": "Musandam",
+      "aliases": [
+        "khasab",
+        "خصب"
+      ]
+    },
+    {
+      "name": "Buraimi",
+      "governorate": "Al Buraimi",
+      "aliases": [
+        "buraimi",
+        "البريمي"
+      ]
+    },
+    {
+      "name": "Qurum",
+      "governorate": "Muscat",
+      "aliases": [
+        "qurum",
+        "القرم"
+      ],
+      "busy": true
+    },
+    {
+      "name": "Jebel Sifah",
+      "governorate": "Muscat",
+      "aliases": [
+        "jebel sifah",
+        "jabal sifah",
+        "السيفة"
+      ]
+    },
+    {
+      "name": "Al Mudhaibi",
+      "governorate": "North Al Sharqiyah",
+      "aliases": [
+        "mudhaibi",
+        "mudaibi",
+        "almudaibi",
+        "al mudhaibi",
+        "المضيبي"
+      ]
+    },
+    {
+      "name": "Khadra Bani Daffa",
+      "governorate": "North Al Sharqiyah",
+      "wilayat": "Al Mudhaibi",
+      "aliases": [
+        "khadra bani daffa",
+        "al khadra"
+      ]
+    },
+    {
+      "name": "Dhofar",
+      "governorate": "Dhofar",
+      "aliases": [
+        "dhofar",
+        "ظفار",
+        "shaleem",
+        "hallaniyat",
+        "الحلانيات"
+      ]
+    },
+    {
+      "name": "Dibba",
+      "governorate": "Musandam",
+      "aliases": [
+        "dibba",
+        "دبا"
+      ]
+    },
+    {
+      "name": "Musandam",
+      "governorate": "Musandam",
+      "aliases": [
+        "musandam",
+        "مسندم"
+      ]
+    },
+    {
+      "name": "Al Fulaij",
+      "governorate": "South Al Batinah",
+      "wilayat": "Barka",
+      "aliases": [
+        "al fulaij",
+        "الفليج"
+      ]
+    },
+    {
+      "name": "Adam",
+      "governorate": "Ad Dakhiliyah",
+      "aliases": [
+        "adam",
+        "أدم"
+      ]
+    },
+    {
+      "name": "Thumrait",
+      "governorate": "Dhofar",
+      "aliases": [
+        "thumrait",
+        "ثمريت"
+      ]
+    },
+    {
+      "name": "Al Musanaah",
+      "governorate": "South Al Batinah",
+      "aliases": [
+        "musanaah",
+        "musanaa",
+        "المصنعة"
+      ]
+    }
+  ]
 }

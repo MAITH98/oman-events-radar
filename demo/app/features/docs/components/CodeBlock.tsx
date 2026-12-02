@@ -20,7 +20,7 @@ export function CodeBlock({ code, language, filename }: { code: string; language
   }
 
   return (
-    <figure className="well overflow-hidden rounded-[var(--radius-control)]" dir="ltr">
+    <figure className="well overflow-hidden rounded-control" dir="ltr">
       <figcaption className="flex items-center justify-between gap-3 border-b border-line px-3 py-1.5 text-xs text-muted">
         <span className="min-w-0 truncate font-mono">{filename ?? language}</span>
         <button
@@ -32,7 +32,7 @@ export function CodeBlock({ code, language, filename }: { code: string; language
           <span className="sr-only"> {filename ?? language} {d.code}</span>
         </button>
       </figcaption>
-      <pre className="whitespace-pre-wrap break-words p-4 font-mono text-[13px] leading-relaxed text-ink [overflow-wrap:anywhere]">
+      <pre className="whitespace-pre-wrap break-words p-4 font-mono text-code leading-relaxed text-ink [overflow-wrap:anywhere]">
         <code>{code.trimEnd()}</code>
       </pre>
     </figure>

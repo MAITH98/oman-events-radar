@@ -1,5 +1,5 @@
 import { matchRank } from "../../shared/search";
-import { formatDay, formatRange } from "./filters";
+import { formatDay, formatRange } from "../../shared/dates";
 import type { NewsArticle, RadarEvent } from "./types";
 import { safeUrl } from "./api";
 

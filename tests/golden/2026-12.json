@@ -1,0 +1,231 @@
+{
+  "name": "December 2026 reference set",
+  "built": "2026-12-01",
+  "note": "21 events confirmed online on 1 Dec 2026 (ticketing sites, organiser sites, OCEC, ROHM, news). Aliases are matched as whole words in a record's title or description; the record's dates must overlap the event's dates.",
+  "events": [
+    {
+      "name": "Oman Agrofood",
+      "aliases": [
+        "agrofood",
+        "أجروفود"
+      ],
+      "start": "2026-12-01",
+      "end": "2026-12-03",
+      "category": "Trade show",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "IORA Aquaculture & Fisheries Forum",
+      "aliases": [
+        "iora"
+      ],
+      "start": "2026-12-01",
+      "end": "2026-12-03",
+      "category": "Trade show",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "MIJEX jewellery exhibition",
+      "aliases": [
+        "mijex",
+        "jewelry exhibition",
+        "jewellery exhibition"
+      ],
+      "start": "2026-12-03",
+      "end": "2026-12-07",
+      "category": "Trade show",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "Rasha Rizk",
+      "aliases": [
+        "rasha rizk"
+      ],
+      "start": "2026-12-04",
+      "end": "2026-12-04",
+      "category": "Concert or show",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "Oman Plast",
+      "aliases": [
+        "oman plast"
+      ],
+      "start": "2026-12-08",
+      "end": "2026-12-10",
+      "category": "Trade show",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "LOGISTEX",
+      "aliases": [
+        "logistex"
+      ],
+      "start": "2026-12-08",
+      "end": "2026-12-09",
+      "category": "Trade show",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "OmanDerm",
+      "aliases": [
+        "omanderm"
+      ],
+      "start": "2026-12-12",
+      "end": "2026-12-13",
+      "category": "Trade show",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "Royal Hospital International Congress",
+      "aliases": [
+        "royal hospital",
+        "الكونجرس الطبي للمستشفى السلطاني",
+        "المستشفى السلطاني"
+      ],
+      "start": "2026-12-13",
+      "end": "2026-12-17",
+      "category": "Trade show",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "Muscat Arbitration & Mediation Days",
+      "aliases": [
+        "arbitration and mediation days",
+        "arbitration & mediation days",
+        "mamd",
+        "أيام مسقط للتحكيم"
+      ],
+      "start": "2026-12-07",
+      "end": "2026-12-09",
+      "category": "Trade show",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "Muscat Eat 9",
+      "aliases": [
+        "muscat eat at",
+        "muscat eat 9",
+        "muscat eat season"
+      ],
+      "start": "2026-12-03",
+      "end": "2026-12-12",
+      "category": "Concert or show",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "Abida Parveen",
+      "aliases": [
+        "abida parveen"
+      ],
+      "start": "2026-12-11",
+      "end": "2026-12-11",
+      "category": "Concert or show",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "Saint Levant",
+      "aliases": [
+        "saint levant"
+      ],
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "category": "Concert or show",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "Amit Tandon",
+      "aliases": [
+        "amit tandon"
+      ],
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "category": "Concert or show",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "Mentalist Anandhu",
+      "aliases": [
+        "anandhu"
+      ],
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "category": "Concert or show",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "Nabeel Shuail",
+      "aliases": [
+        "nabeel shuail"
+      ],
+      "start": "2026-12-03",
+      "end": "2026-12-04",
+      "category": "Concert or show",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "Sindbad: The Omani Sailor",
+      "aliases": [
+        "sindbad"
+      ],
+      "start": "2026-12-17",
+      "end": "2026-12-19",
+      "category": "Concert or show",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "Ksenija Sidorova",
+      "aliases": [
+        "sidorova"
+      ],
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "category": "Concert or show",
+      "governorate": "Muscat"
+    },
+    {
+      "name": "Bidiyah Sands Carnival",
+      "aliases": [
+        "bidiyah sands carnival",
+        "rimal bidiyah",
+        "كرنفال رمال بدية"
+      ],
+      "start": "2026-11-19",
+      "end": "2026-12-19",
+      "category": "Sports or regional",
+      "governorate": "North Al Sharqiyah"
+    },
+    {
+      "name": "Oman by UTMB",
+      "aliases": [
+        "utmb"
+      ],
+      "start": "2026-12-10",
+      "end": "2026-12-12",
+      "category": "Sports or regional",
+      "governorate": "Ad Dakhiliyah"
+    },
+    {
+      "name": "Oman International Baja",
+      "aliases": [
+        "baja",
+        "باها"
+      ],
+      "start": "2026-12-17",
+      "end": "2026-12-19",
+      "category": "Sports or regional",
+      "governorate": "North Al Sharqiyah"
+    },
+    {
+      "name": "Dhofar Marathon",
+      "aliases": [
+        "dhofar marathon",
+        "ماراثون ظفار"
+      ],
+      "start": "2026-12-17",
+      "end": "2026-12-19",
+      "category": "Sports or regional",
+      "governorate": "Dhofar"
+    }
+  ]
+}

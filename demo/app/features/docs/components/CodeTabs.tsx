@@ -32,7 +32,7 @@ export function CodeTabs({ snippets }: { snippets: Snippet[] }) {
         <select
           value={active}
           onChange={(e) => setActive(Number(e.target.value))}
-          className="neu-inset min-h-11 w-full rounded-[var(--radius-control)] px-3 text-base text-ink"
+          className="neu-inset min-h-11 w-full rounded-control px-3 text-base text-ink"
         >
           {snippets.map((s, i) => (
             <option key={s.label} value={i}>
@@ -69,7 +69,7 @@ export function CodeTabs({ snippets }: { snippets: Snippet[] }) {
         <CodeBlock code={current.code} language={current.language} filename={current.filename} />
         {current.run && (
           <p className="text-sm text-muted">
-            {d.run} <code dir="ltr" className="rounded bg-code px-1.5 py-0.5 font-mono text-[13px] text-ink [overflow-wrap:anywhere]">{current.run}</code>
+            {d.run} <code dir="ltr" className="rounded bg-code px-1.5 py-0.5 font-mono text-code text-ink [overflow-wrap:anywhere]">{current.run}</code>
           </p>
         )}
       </div>

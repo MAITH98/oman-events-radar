@@ -3,24 +3,42 @@
 Adapter types (set as "type" in sources.json):
   ical      - any .ics / ?ical=1 calendar feed
   wp_tribe  - WordPress "The Events Calendar" REST API (/wp-json/tribe/events/v1/events)
-  jsonld    - pages that publish schema.org Event markup; optionally follows
-              detail links on a listing page that match "link_pattern"
-  rss_leads - news RSS feeds filtered by event words; dated items become tier-D
-              events, undated items go to the lead queue (start=None)
+  jsonld    - pages with structured event data: schema.org Event markup, "add to calendar"
+              links (Google, Outlook) and linked .ics files; optionally follows detail
+              links on a listing page that match "link_pattern"
   page_watch- organiser/venue pages without any feed: dates written in the page
               text become tier-D leads; the page hash flags changes for review
   csv       - a local CSV (seed list or community submissions)
+  rohm, platinumlist, programme, festive_pages - single-site readers, see radar/sites.py
+
+Every adapter is called as adapter(fetcher, src, ctx): `src` is its sources.json entry, `ctx` a Context with
+today's date and the repository root.
 """
 
 import csv
+import dataclasses
 import datetime as dt
 import hashlib
+import html
 import json
+import logging
 import re
 import urllib.parse
-import xml.etree.ElementTree as ET
 
-from .model import Event, clean, find_date_range, find_dates, parse_date, parse_time
+from . import sites
+from .dates import find_dates, parse_date, parse_time
+from .model import Event, names_an_event
+from .pages import page_text_lines
+from .text import clean
+
+log = logging.getLogger(__name__)
+
+
+@dataclasses.dataclass(frozen=True)
+class Context:
+    """What an adapter may need besides its source entry: the run's date and the repository root (for local CSVs)."""
+    today: dt.date
+    root: str = "."
 
 
 # ---------- iCal ----------
@@ -61,16 +79,17 @@ def parse_ical(text, source):
     return events
 
 
-def ical(fetcher, src):
+def ical(fetcher, src, ctx):
     return parse_ical(fetcher.get(src["url"]), src["name"])
 
 
 # ---------- WordPress The Events Calendar ----------
 
-def wp_tribe(fetcher, src, today=None):
-    today = today or dt.date.today()
+def wp_tribe(fetcher, src, ctx):
+    today = ctx.today
     url = src["url"] + ("&" if "?" in src["url"] else "?") + urllib.parse.urlencode(
-        {"per_page": 50, "start_date": today.isoformat()})
+        # from 45 days back: an event already under way is still listed (its start is before today)
+        {"per_page": 50, "start_date": (today - dt.timedelta(days=45)).isoformat()})
     events, pages = [], 0
     while url and pages < src.get("max_pages", 5):
         data = json.loads(fetcher.get(url))
@@ -163,9 +182,83 @@ def parse_jsonld(page, source, base_url=""):
     return events
 
 
-def jsonld(fetcher, src):
+# ---------- any structured event data on a page ----------
+
+_GCAL = re.compile(r"""https?://(?:calendar\.google\.com/calendar/(?:render|event)|www\.google\.com/calendar/(?:render|event))\?[^"'\s<>]+""")
+_OUTLOOK = re.compile(r"""https?://outlook\.(?:live|office)\.com/[^"'\s<>]*?\?[^"'\s<>]*startdt=[^"'\s<>]+""")
+_ICS_LINK = re.compile(r"""href=["']([^"']+?(?:\.ics|[?&]ical=1|/ical/?)(?:\?[^"']*)?)["']""", re.I)
+
+
+def _query(link):
+    return {k: v[0] for k, v in urllib.parse.parse_qs(urllib.parse.urlsplit(html.unescape(link)).query).items()}
+
+
+def _stamp(value):
+    """Calendar-link time stamps: 20261210 (all day) or 20261210T153000Z (UTC) or 20261210T193000 (local)."""
+    value = (value or "").strip()
+    return parse_date(value), parse_time(value)
+
+
+def calendar_links(page, source, url, local_times=False):
+    """"Add to calendar" buttons carry an event's own dates: Google (action=TEMPLATE, text, dates=start/end) and
+    Outlook (subject, startdt, enddt). Google's all-day end date is exclusive. `local_times`: the site writes Muscat
+    wall-clock times but marks them UTC ("…T160000Z" for a 4 pm start, seen on experienceoman.om)."""
+    fix = (lambda v: v.rstrip("Z")) if local_times else (lambda v: v)
+    events = []
+    for link in _GCAL.findall(page):
+        q = _query(link)
+        if q.get("action", "TEMPLATE").upper() != "TEMPLATE" or "/" not in q.get("dates", "") or not q.get("text"):
+            continue
+        a, b = (fix(x) for x in q["dates"].split("/", 1))
+        (start, t1), (end, t2) = _stamp(a), _stamp(b)
+        if end and "T" not in b and start and end > start:
+            end -= dt.timedelta(days=1)
+        if start:
+            events.append(Event(title=clean(q["text"]), start=start, end=end if end and end != start else None,
+                                start_time=t1, end_time=t2, venue=clean(q.get("location", ""), 120), url=url,
+                                description=clean(q.get("details", ""), 300), source=source))
+    for link in _OUTLOOK.findall(page):
+        q = _query(link)
+        (start, t1), (end, t2) = _stamp(fix(q.get("startdt", ""))), _stamp(fix(q.get("enddt", "")))
+        if start and q.get("subject"):
+            events.append(Event(title=clean(q["subject"]), start=start, end=end if end and end != start else None,
+                                start_time=t1, end_time=t2, venue=clean(q.get("location", ""), 120), url=url,
+                                source=source))
+    return events
+
+
+def parse_structured(page, source, url, fetcher=None, local_times=False):
+    """Every kind of machine-readable event data on a page: schema.org Event (JSON-LD), "add to calendar" links,
+    and .ics files it links to on the same site (when a fetcher is given). One event per title and start date."""
+    events = parse_jsonld(page, source, url) + calendar_links(page, source, url, local_times)
+    if fetcher is not None:
+        host = urllib.parse.urlsplit(url).hostname
+        for link in list(dict.fromkeys(_ICS_LINK.findall(page)))[:3]:
+            link = urllib.parse.urljoin(url, html.unescape(link))
+            if urllib.parse.urlsplit(link).hostname != host:
+                continue
+            try:
+                events += [dataclasses.replace(e, url=e.url or url) for e in parse_ical(fetcher.get(link), source)]
+            except Exception as exc:  # a broken calendar file must not stop the page
+                log.warning("  ! %s: %s", link, exc)
+    seen, out = set(), []
+    for e in events:
+        key = (clean(e.title).lower(), e.start)
+        if key not in seen:
+            seen.add(key)
+            out.append(e)
+    return out
+
+
+def jsonld(fetcher, src, ctx):
     page = fetcher.get(src["url"])
-    events = parse_jsonld(page, src["name"], src["url"])
+    local = src.get("local_times", False)
+    events = parse_structured(page, src["name"], src["url"], fetcher, local)
+    for more in src.get("more_urls", []):           # further listing pages ("?page=2" …)
+        try:
+            events += parse_structured(fetcher.get(more), src["name"], more, fetcher, local)
+        except Exception as exc:  # one broken page must not stop the run
+            log.warning("  ! %s: %s", more, exc)
     pattern = src.get("link_pattern")
     if pattern:
         links = []
@@ -175,67 +268,13 @@ def jsonld(fetcher, src):
                 links.append(link)
         for link in links[: src.get("max_details", 20)]:
             try:
-                events += parse_jsonld(fetcher.get(link), src["name"], link)
+                events += parse_structured(fetcher.get(link), src["name"], link)
             except Exception as exc:  # one broken page must not stop the run
-                print(f"  ! {link}: {exc}")
-    return events
-
-
-# ---------- RSS leads ----------
-
-def rss_leads(fetcher, src):
-    """News feeds filtered by event words (the hashtag/keyword vocabulary in sources.json).
-    (Google News search RSS is disallowed by its robots.txt, so it is not used.)"""
-    urls = list(src.get("urls", [])) + ([src["url"]] if src.get("url") else [])
-    must = [k.lower() for k in src.get("must_include", [])]
-    events = []
-    for url in urls:
-        try:
-            events += _rss_items(fetcher.get(url), src, must)
-        except Exception as exc:  # one feed failing must not hide the others
-            print(f"  ! {url}: {type(exc).__name__}: {exc}")
-    return events
-
-
-def _items(text):
-    """Yield (title, link, description, pubDate). Falls back to regex for feeds that are not valid XML."""
-    try:
-        for item in ET.fromstring(text).iter("item"):
-            yield item.findtext("title"), item.findtext("link"), item.findtext("description"), item.findtext("pubDate")
-        return
-    except ET.ParseError:
-        pass
-    for block in re.findall(r"<item\b.*?</item>", text, re.S):
-        def tag(name):
-            m = re.search(rf"<{name}[^>]*>(.*?)</{name}>", block, re.S)
-            return re.sub(r"^<!\[CDATA\[|\]\]>$", "", m.group(1).strip()) if m else ""
-        yield tag("title"), tag("link"), tag("description"), tag("pubDate")
-
-
-def _rss_items(text, src, must):
-    events = []
-    for raw_title, link, desc, _pub in _items(text):
-        title = clean(raw_title)
-        if must and not any(k in title.lower() for k in must):
-            continue
-        start, end = find_date_range(title + " " + clean(desc))
-        # Undated announcements are kept too: they become leads (start=None) for the review queue.
-        events.append(Event(title=re.sub(r"\s+-\s+[^-]+$", "", title), start=start, end=end,
-                            url=(link or "").strip(), source=src["name"],
-                            description=clean(desc, 300), city=src.get("city", "")))
+                log.warning("  ! %s: %s", link, exc)
     return events
 
 
 # ---------- page watch (organiser / venue pages with no feed) ----------
-
-_BLOCK = re.compile(r"</?(p|div|li|h[1-6]|tr|td|section|article|br|span)\b[^>]*>", re.I)
-
-
-def page_text_lines(page):
-    page = re.sub(r"<(script|style|noscript)\b.*?</\1>", " ", page, flags=re.S | re.I)
-    lines = [clean(x) for x in _BLOCK.sub("\n", page).split("\n")]
-    return [x for x in lines if x]
-
 
 _PLACE_WORDS = {"muscat", "oman", "sultanate", "of", "the", "ocec", "venue", "date", "dates", "location",
                 "convention", "exhibition", "centre", "center", "&", "and", "مسقط", "عمان", "سلطنة"}
@@ -257,19 +296,6 @@ def _only_places(title):
             or bool(_UI_TEXT.match(title.strip())) or bool(_LABEL.match(title.strip())))
 
 
-# A dated line on an organiser's or venue's page is only a lead when its title names an event; otherwise it is
-# usually a news card, blog post or staff profile with its publication date ("OSW Feature by …", "Hilal … - Manager").
-_EVENT_WORD = re.compile(
-    r"\b(summit|expo|exhibition|show|week|forum|conference|congress|symposium|festival|fair|hackathon|awards?|"
-    r"convention|seminar|workshop|bootcamp|meetup|roadshow|gala|concert|championship|rally|marathon|tour|nights?|"
-    r"days?|ceremony|launch|career fair)\b|مؤتمر|معرض|ملتقى|منتدى|مهرجان|هاكاثون|أسبوع|قمة|جائزة|ندوة|حفل|بطولة",
-    re.I)
-
-
-def names_an_event(title):
-    return bool(_EVENT_WORD.search(title))
-
-
 _DATE_TEXT = re.compile(r"[\d٠-٩]{1,2}\s*[-–]?\s*[\d٠-٩]{0,2}\s+\S+\s+20\d{2}"
                         r"|\S+\s+\d{1,2}(\s*[-–]\s*\d{1,2})?,?\s+20\d{2}")
 
@@ -278,12 +304,12 @@ def _strip_dates(line):
     return clean(_DATE_TEXT.sub("", line)).strip(" -–|:,")
 
 
-def page_watch(fetcher, src):
+def page_watch(fetcher, src, ctx):
     """Every line that contains an explicit date and names an event becomes a lead; the title is that line with
     the date removed, or the previous line when the line is only a date."""
     page = fetcher.get(src["url"])
     src["_hash"] = hashlib.sha1("\n".join(page_text_lines(page)).encode()).hexdigest()[:16]
-    events = parse_jsonld(page, src["name"], src["url"])
+    events = parse_structured(page, src["name"], src["url"], fetcher)
     lines = page_text_lines(page)
     for i, line in enumerate(lines):
         if len(line) > 220:
@@ -301,12 +327,8 @@ def page_watch(fetcher, src):
 
 # ---------- CSV (seed list, community submissions) ----------
 
-SHEET_COLUMNS = ["START DATE", "END DATE", "EVENT", "AVENUE", "ORGANIZED BY", "ORGANIZED FOR",
-                 "WEBSITE", "GENERAL INFO", "TICKET DEADLINE", "TICKET PRICE"]
-
-
-def csv_file(fetcher, src, root="."):
-    path = src["path"] if src["path"].startswith("/") else f"{root}/{src['path']}"
+def csv_file(fetcher, src, ctx):
+    path = src["path"] if src["path"].startswith("/") else f"{ctx.root}/{src['path']}"
     year = src.get("default_year", dt.date.today().year)
     events = []
     with open(path, newline="", encoding="utf-8") as fh:
@@ -318,9 +340,9 @@ def csv_file(fetcher, src, root="."):
             if not title and url and src.get("follow_links"):
                 # Community submission with only a link: read its schema.org markup.
                 try:
-                    events += parse_jsonld(fetcher.get(url), src["name"], url)
+                    events += parse_structured(fetcher.get(url), src["name"], url, fetcher)
                 except Exception as exc:
-                    print(f"  ! {url}: {exc}")
+                    log.warning("  ! %s: %s", url, exc)
                 continue
             if not (title and start):
                 continue
@@ -335,5 +357,6 @@ def csv_file(fetcher, src, root="."):
     return events
 
 
-ADAPTERS = {"ical": ical, "wp_tribe": wp_tribe, "jsonld": jsonld, "rss_leads": rss_leads,
-            "page_watch": page_watch, "csv": csv_file}
+ADAPTERS = {"ical": ical, "wp_tribe": wp_tribe, "jsonld": jsonld, "page_watch": page_watch, "csv": csv_file,
+            "rohm": sites.rohm, "platinumlist": sites.platinumlist, "programme": sites.programme,
+            "festive_pages": sites.festive_pages}
