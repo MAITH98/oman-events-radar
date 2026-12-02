@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-01T20:46:22+00:00",
+ "generated_at": "2026-12-02T07:37:28+00:00",
  "entities": [
   {
    "entity": "team-seed-2026",
    "type": "source",
-   "events": 28,
+   "events": 32,
    "status": "ok",
    "page_changed": ""
   },
@@ -18,7 +18,7 @@
   {
    "entity": "allevents-muscat",
    "type": "source",
-   "events": 23,
+   "events": 25,
    "status": "ok",
    "page_changed": ""
   },
@@ -27,12 +27,64 @@
    "type": "source",
    "events": 0,
    "status": "HTTPError: HTTP Error 405: Not Allowed",
+   "page_changed": "",
+   "alert": true,
+   "failing_since": "2026-11-22",
+   "failures": 11
+  },
+  {
+   "entity": "platinumlist-muscat",
+   "type": "source",
+   "events": 17,
+   "status": "ok",
+   "page_changed": ""
+  },
+  {
+   "entity": "experience-oman",
+   "type": "source",
+   "events": 37,
+   "status": "ok",
+   "page_changed": ""
+  },
+  {
+   "entity": "camel-racing-season-2026-27",
+   "type": "source",
+   "events": 13,
+   "status": "ok",
+   "page_changed": ""
+  },
+  {
+   "entity": "hotels-new-years-eve",
+   "type": "source",
+   "events": 4,
+   "status": "ok",
+   "page_changed": ""
+  },
+  {
+   "entity": "team-curated-2026-27",
+   "type": "source",
+   "events": 2,
+   "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "venue:Oman Convention & Exhibition Centre (OCEC)",
    "type": "source",
-   "events": 11,
+   "events": 19,
+   "status": "ok",
+   "page_changed": ""
+  },
+  {
+   "entity": "venue:Royal Opera House Muscat",
+   "type": "source",
+   "events": 20,
+   "status": "ok",
+   "page_changed": ""
+  },
+  {
+   "entity": "venue:National Museum",
+   "type": "source",
+   "events": 0,
    "status": "ok",
    "page_changed": ""
   },
@@ -41,21 +93,27 @@
    "type": "source",
    "events": 0,
    "status": "returned 0 events (usually ≥3) – kept previous results",
-   "page_changed": "2026-10-29"
+   "page_changed": "2026-10-29",
+   "alert": true,
+   "failing_since": "2026-10-26",
+   "failures": 51
   },
   {
    "entity": "organiser:CONNECT (Sabco Group)#2",
    "type": "source",
    "events": 0,
    "status": "returned 0 events (usually ≥3) – kept previous results",
-   "page_changed": "2026-12-01"
+   "page_changed": "2026-12-01",
+   "alert": true,
+   "failing_since": "2026-10-28",
+   "failures": 39
   },
   {
    "entity": "organiser:CONNECT (Sabco Group)#3",
    "type": "source",
-   "events": 2,
+   "events": 1,
    "status": "ok",
-   "page_changed": "2026-11-30"
+   "page_changed": "2026-12-02"
   },
   {
    "entity": "organiser:Arabian Research Bureau / OITE",
@@ -97,7 +155,10 @@
    "type": "source",
    "events": 0,
    "status": "ValueError: response larger than 5242880 bytes",
-   "page_changed": "2026-11-12"
+   "page_changed": "2026-11-12",
+   "alert": true,
+   "failing_since": "2026-11-15",
+   "failures": 18
   },
   {
    "entity": "site:omanlegalsummit.com",
@@ -109,21 +170,21 @@
   {
    "entity": "site:project-oman.com",
    "type": "source",
-   "events": 1,
+   "events": 3,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:timesofoman",
    "type": "source",
-   "events": 4,
+   "events": 3,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:observer-local",
    "type": "source",
-   "events": 7,
+   "events": 5,
    "status": "ok",
    "page_changed": ""
   },
@@ -142,18 +203,269 @@
    "page_changed": ""
   },
   {
+   "entity": "news:observer-sports",
+   "type": "source",
+   "events": 5,
+   "status": "ok",
+   "page_changed": ""
+  },
+  {
    "entity": "news:alroya",
    "type": "source",
-   "events": 26,
+   "events": 40,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:omandaily",
    "type": "source",
+   "events": 12,
+   "status": "ok",
+   "page_changed": ""
+  },
+  {
+   "entity": "news:ona-en",
+   "type": "source",
+   "events": 15,
+   "status": "ok",
+   "page_changed": ""
+  },
+  {
+   "entity": "news:ona-ar",
+   "type": "source",
+   "events": 20,
+   "status": "ok",
+   "page_changed": ""
+  },
+  {
+   "entity": "news:ona-muscat",
+   "type": "source",
+   "events": 29,
+   "status": "ok",
+   "page_changed": ""
+  },
+  {
+   "entity": "news:ona-dhofar",
+   "type": "source",
+   "events": 22,
+   "status": "ok",
+   "page_changed": ""
+  },
+  {
+   "entity": "news:ona-musandam",
+   "type": "source",
+   "events": 1,
+   "status": "ok",
+   "page_changed": ""
+  },
+  {
+   "entity": "news:ona-buraimi",
+   "type": "source",
+   "events": 13,
+   "status": "ok",
+   "page_changed": ""
+  },
+  {
+   "entity": "news:ona-dakhiliyah",
+   "type": "source",
+   "events": 22,
+   "status": "ok",
+   "page_changed": ""
+  },
+  {
+   "entity": "news:ona-north-batinah",
+   "type": "source",
    "events": 10,
    "status": "ok",
    "page_changed": ""
+  },
+  {
+   "entity": "news:ona-south-batinah",
+   "type": "source",
+   "events": 20,
+   "status": "ok",
+   "page_changed": ""
+  },
+  {
+   "entity": "news:ona-north-sharqiyah",
+   "type": "source",
+   "events": 20,
+   "status": "ok",
+   "page_changed": ""
+  },
+  {
+   "entity": "news:ona-south-sharqiyah",
+   "type": "source",
+   "events": 1,
+   "status": "ok",
+   "page_changed": ""
+  },
+  {
+   "entity": "news:ona-dhahirah",
+   "type": "source",
+   "events": 3,
+   "status": "ok",
+   "page_changed": ""
+  },
+  {
+   "entity": "news:ona-wusta",
+   "type": "source",
+   "events": 3,
+   "status": "ok",
+   "page_changed": ""
+  },
+  {
+   "entity": "news:ona-sport",
+   "type": "source",
+   "events": 19,
+   "status": "ok",
+   "page_changed": ""
+  },
+  {
+   "entity": "news:omandaily-today",
+   "type": "source",
+   "events": 16,
+   "status": "ok",
+   "page_changed": ""
+  },
+  {
+   "entity": "news:omandaily-sport",
+   "type": "source",
+   "events": 10,
+   "status": "ok",
+   "page_changed": ""
+  },
+  {
+   "entity": "news:omandaily-culture",
+   "type": "source",
+   "events": 14,
+   "status": "ok",
+   "page_changed": ""
+  },
+  {
+   "entity": "news:omandaily-wilayat",
+   "type": "source",
+   "events": 0,
+   "status": "ok",
+   "page_changed": ""
+  },
+  {
+   "entity": "news:omandaily-governorates",
+   "type": "source",
+   "events": 0,
+   "status": "ok",
+   "page_changed": ""
+  },
+  {
+   "entity": "Muscat Nights",
+   "type": "annual event",
+   "expected": "2027-01-01 – 2027-01-31",
+   "url": "",
+   "status": "due – no dates found",
+   "alert": true
+  },
+  {
+   "entity": "Muscat Eat",
+   "type": "annual event",
+   "expected": "2026-12-03 – 2026-12-12",
+   "url": "",
+   "status": "confirmed",
+   "by": "Muscat Eat - Saint Levant Concert Live in Muscat"
+  },
+  {
+   "entity": "Bidiyah Sands Carnival",
+   "type": "annual event",
+   "expected": "2026-11-19 – 2026-12-19",
+   "url": "https://experienceoman.om/events/rimal-bidiyah-carnival-2026",
+   "status": "found on its website",
+   "dates": "2026-11-19 – 2026-12-20"
+  },
+  {
+   "entity": "Experience Oman IRONMAN Oman",
+   "type": "annual event",
+   "expected": "2026-12-05 – 2026-12-06",
+   "url": "",
+   "status": "confirmed",
+   "by": "Experience Oman IRONMAN Oman"
+  },
+  {
+   "entity": "Oman by UTMB",
+   "type": "annual event",
+   "expected": "2026-12-10 – 2026-12-12",
+   "url": "https://oman.utmb.world/runners/event-schedule",
+   "status": "confirmed",
+   "by": "Oman by UTMB"
+  },
+  {
+   "entity": "Oman International Baja",
+   "type": "annual event",
+   "expected": "2026-12-17 – 2026-12-19",
+   "url": "https://www.omanauto.org",
+   "status": "confirmed",
+   "by": "Oman International Baja"
+  },
+  {
+   "entity": "Dhofar Marathon",
+   "type": "annual event",
+   "expected": "2026-12-17 – 2026-12-19",
+   "url": "",
+   "status": "confirmed",
+   "by": "Dhofar Marathon 2026"
+  },
+  {
+   "entity": "Oman Desert Marathon",
+   "type": "annual event",
+   "expected": "2027-01-09 – 2027-01-13",
+   "url": "https://www.omandesertmarathon.com/",
+   "status": "found on its website",
+   "dates": "2027-01-09 – 2027-01-13"
+  },
+  {
+   "entity": "Muscat Marathon",
+   "type": "annual event",
+   "expected": "2027-01-29 – 2027-01-30",
+   "url": "",
+   "status": "confirmed",
+   "by": "Muscat Marathon"
+  },
+  {
+   "entity": "Muscat Arbitration & Mediation Days",
+   "type": "annual event",
+   "expected": "2026-12-07 – 2026-12-09",
+   "url": "https://mamd.om/",
+   "status": "found on its website",
+   "dates": "2026-12-07 – 2026-12-09"
+  },
+  {
+   "entity": "Enterprise AI Expo",
+   "type": "annual event",
+   "expected": "2026-12-02 – 2026-12-03",
+   "url": "https://aienterpriseexpo.com/",
+   "status": "found on its website",
+   "dates": "2026-12-02 – 2026-12-03"
+  },
+  {
+   "entity": "Musandam Winter",
+   "type": "annual event",
+   "expected": "2026-12-01 – 2026-12-31",
+   "url": "https://www.omannews.gov.om/topics/en/129/page/1",
+   "status": "due – no dates found",
+   "alert": true
+  },
+  {
+   "entity": "Royal Cavalry Horse Race",
+   "type": "annual event",
+   "expected": "2027-01-07 – 2027-01-07",
+   "url": "",
+   "status": "due – no dates found",
+   "alert": true
+  },
+  {
+   "entity": "Conference of audiovisuals from December 7 to 9",
+   "type": "vanished lead",
+   "alert": true,
+   "status": "upcoming (2026-12-07) but not in today's run",
+   "url": "https://www.omanobserver.om/article/1200413/oman/conference-of-audiovisuals-from-december-7-to-9"
   },
   {
    "entity": "aienterpriseexpo.com",
@@ -252,6 +564,30 @@
    "checked": "2026-11-30"
   },
   {
+   "entity": "jumeirah.com",
+   "type": "discovered site",
+   "events": 0,
+   "status": "no-feed",
+   "discovered_from": "New Year's Eve at Jumeirah Muscat Bay",
+   "checked": "2026-12-02"
+  },
+  {
+   "entity": "kempinski.com",
+   "type": "discovered site",
+   "events": 0,
+   "status": "no-feed",
+   "discovered_from": "New Year's Eve at Kempinski Hotel Muscat",
+   "checked": "2026-12-02"
+  },
+  {
+   "entity": "mandarinoriental.com",
+   "type": "discovered site",
+   "events": 0,
+   "status": "no-feed",
+   "discovered_from": "New Year's Eve at Mandarin Oriental, Muscat",
+   "checked": "2026-12-02"
+  },
+  {
    "entity": "mctbookfair.gov.om",
    "type": "discovered site",
    "events": 0,
@@ -266,6 +602,14 @@
    "status": "blocked",
    "discovered_from": "OFSEC",
    "checked": "2026-11-29"
+  },
+  {
+   "entity": "oman.utmb.world",
+   "type": "discovered site",
+   "events": 1,
+   "status": "ok",
+   "discovered_from": "Oman by UTMB",
+   "checked": "2026-12-02"
   },
   {
    "entity": "omanagrofood.com",
@@ -300,6 +644,14 @@
    "checked": "2026-11-29"
   },
   {
+   "entity": "omannews.gov.om",
+   "type": "discovered site",
+   "events": 0,
+   "status": "no-feed",
+   "discovered_from": "Food Exhibition Oman AgroFood",
+   "checked": "2026-12-02"
+  },
+  {
    "entity": "omanplast.net",
    "type": "discovered site",
    "events": 0,
@@ -316,6 +668,14 @@
    "checked": "2026-11-29"
   },
   {
+   "entity": "phoebusfoundation.org",
+   "type": "discovered site",
+   "events": 0,
+   "status": "no-feed",
+   "discovered_from": "Wonders of the World (exhibition)",
+   "checked": "2026-12-02"
+  },
+  {
    "entity": "project-oman.com",
    "type": "discovered site",
    "events": 1,
@@ -324,12 +684,28 @@
    "checked": "2026-11-29"
   },
   {
+   "entity": "ritzcarlton.com",
+   "type": "discovered site",
+   "events": 0,
+   "status": "no-feed",
+   "discovered_from": "New Year's Eve at Al Bustan Palace, a Ritz-Carlton Hotel",
+   "checked": "2026-12-02"
+  },
+  {
    "entity": "thefuture-event.com",
    "type": "discovered site",
    "events": 0,
    "status": "no-feed",
    "discovered_from": "Oman Legal Tech Summit 2026",
    "checked": "2026-11-30"
+  },
+  {
+   "entity": "wa-gulf.com",
+   "type": "discovered site",
+   "events": 0,
+   "status": "no-feed",
+   "discovered_from": "Jusoor 2 (art exhibition)",
+   "checked": "2026-12-02"
   }
  ]
 }

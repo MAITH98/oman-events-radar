@@ -173,5 +173,69 @@
   "status": "no-feed",
   "checked": "2026-11-28",
   "events": 0
+ },
+ "oman.utmb.world": {
+  "url": "https://oman.utmb.world/",
+  "from": "Oman by UTMB",
+  "first_seen": "2026-12-02",
+  "status": "ok",
+  "checked": "2026-12-02",
+  "events": 1
+ },
+ "kempinski.com": {
+  "url": "https://www.kempinski.com/",
+  "from": "New Year's Eve at Kempinski Hotel Muscat",
+  "first_seen": "2026-12-02",
+  "status": "no-feed",
+  "checked": "2026-12-02",
+  "events": 0
+ },
+ "mandarinoriental.com": {
+  "url": "https://mandarinoriental.com/",
+  "from": "New Year's Eve at Mandarin Oriental, Muscat",
+  "first_seen": "2026-12-02",
+  "status": "no-feed",
+  "checked": "2026-12-02",
+  "events": 0
+ },
+ "jumeirah.com": {
+  "url": "https://www.jumeirah.com/",
+  "from": "New Year's Eve at Jumeirah Muscat Bay",
+  "first_seen": "2026-12-02",
+  "status": "no-feed",
+  "checked": "2026-12-02",
+  "events": 0
+ },
+ "ritzcarlton.com": {
+  "url": "https://www.ritzcarlton.com/",
+  "from": "New Year's Eve at Al Bustan Palace, a Ritz-Carlton Hotel",
+  "first_seen": "2026-12-02",
+  "status": "no-feed",
+  "checked": "2026-12-02",
+  "events": 0
+ },
+ "phoebusfoundation.org": {
+  "url": "https://phoebusfoundation.org/",
+  "from": "Wonders of the World (exhibition)",
+  "first_seen": "2026-12-02",
+  "status": "no-feed",
+  "checked": "2026-12-02",
+  "events": 0
+ },
+ "wa-gulf.com": {
+  "url": "https://www.wa-gulf.com/",
+  "from": "Jusoor 2 (art exhibition)",
+  "first_seen": "2026-12-02",
+  "status": "no-feed",
+  "checked": "2026-12-02",
+  "events": 0
+ },
+ "omannews.gov.om": {
+  "url": "https://www.omannews.gov.om/",
+  "from": "Food Exhibition Oman AgroFood",
+  "first_seen": "2026-12-02",
+  "status": "no-feed",
+  "checked": "2026-12-02",
+  "events": 0
  }
 }

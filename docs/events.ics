@@ -16,8 +16,22 @@ TZNAME:+04
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:bd1fe6a21611@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261220
+SUMMARY:Bidiyah Sands Carnival 2026
+DESCRIPTION:Team – manual entry\, 1 Dec 2026 (source: Times of Oman)\n\n
+ Relevance: Low · General · confidence 90\nSources: annual:Bidiyah Sands 
+ Carnival\, team-seed-2026
+URL:https://timesofoman.com/article/176528-bidiyah-sands-carnival-2026-bri
+ ngs-together-motorsport-tourism-and-entertainment-in-the-heart-of-north-al
+ -sharqiyah
+LOCATION:Bidiyah\, North Al Sharqiyah\, Bidiyah
+END:VEVENT
+BEGIN:VEVENT
 UID:beee3f82e59d@oman-events-radar
-DTSTAMP:20261201T204622Z
+DTSTAMP:20261202T073728Z
 DTSTART;TZID=Asia/Muscat:20261201T110000
 DTEND;TZID=Asia/Muscat:20261203T190000
 SUMMARY:IORA Aquaculture & Fisheries Business Forum & Exhibition
@@ -26,15 +40,28 @@ DESCRIPTION:The IORA Fisheries and Aquaculture Exhibition aims to foster s
  tion within the industry. It serves as a dynamic platform for discussing k
  ey issues\, showcasing cutting-edge technologies\, and connecting stakehol
  ders including government officials\, buyers\, traders\, and technology pr
- oviders. Facebook | Instagram | Twitter |…\n\nRelevance: Medium · Indus
- try & Energy · confidence 75\nSources: venue:Oman Convention & Exhibition
-  Centre (OCEC)
+ oviders. Facebook | Instagram | Twitter |…\n\nRelevance: High · Industr
+ y & Energy · confidence 75\nSources: venue:Oman Convention & Exhibition C
+ entre (OCEC)
 URL:https://ioraoman.com/
 LOCATION:OCEC\, Muscat
 END:VEVENT
 BEGIN:VEVENT
+UID:2828d35d0e14@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261209
+SUMMARY:Jusoor 2 (art exhibition)
+DESCRIPTION:Team – manual entry\, 1 Dec 2026 (source: wa-gulf). The soci
+ ety has no website\; Oman Daily's culture feed reports its exhibitions.\n\
+ nRelevance: Medium · Lifestyle & Culture · confidence 70\nSources: team-
+ curated-2026-27
+URL:https://www.wa-gulf.com/1188390
+LOCATION:Omani Society for Fine Arts\, Muscat\, Muscat
+END:VEVENT
+BEGIN:VEVENT
 UID:004b9276829a@oman-events-radar
-DTSTAMP:20261201T204622Z
+DTSTAMP:20261202T073728Z
 DTSTART;TZID=Asia/Muscat:20261201T110000
 DTEND;TZID=Asia/Muscat:20261203T190000
 SUMMARY:Oman Agrofood
@@ -43,15 +70,104 @@ DESCRIPTION:Oman AgroFood\, the 8th International Trade Exhibition for Agr
  an Convention & Exhibition Centre\, Muscat. The event will bring together 
  government decision-makers\, international stakeholders\, regional buyers\
  , traders\, and technology providers\, creating a strategic platform for c
- ollaboration\, knowledge exchange\, and investment.…\n\nRelevance: Low 
- · Industry & Energy · confidence 100\nSources: team-seed-2026\, venue:Om
- an Convention & Exhibition Centre (OCEC)
+ ollaboration\, knowledge exchange\, and investment.…\n\nRelevance: High 
+ · Industry & Energy · confidence 100\nSources: news:ona-en\, team-seed-2
+ 026\, venue:Oman Convention & Exhibition Centre (OCEC)
 URL:https://omanagrofood.com/
 LOCATION:OCEC\, Muscat
 END:VEVENT
 BEGIN:VEVENT
+UID:adf78959b8b7@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261204
+SUMMARY:سباقات الهجن الأهلية – السباق الخام
+ س
+DESCRIPTION:ويتضمن البرنامج السنوي خمسة سباقا
+ ت متتالية في ولايتي بركاء وأدم، حيث يقام 
+ السباق الأول خلال الفترة من 29 سبتمبر إلى 
+ 1 أكتوبر 2026م، والسباق الثاني من 13 إلى 15 أك
+ توبر، والسباق الثالث من 27 إلى 29 أكتوبر، ف
+ يما يقام السباق الرابع خلال الفترة من 10 إ
+ لى 12 نوفمبر، والسباق الخامس من 1 إلى 3 ديس
+ مبر 2026م — الاتحاد العُماني لسباقات الهج
+ ن يطلق البرنامج السنوي لسباقات الهجن الأ
+ هلية\n\nRelevance: Low · General · confidence 65\nSources: camel-rac
+ ing-season-2026-27
+URL:https://www.omandaily.om/article/1209686
+LOCATION:Barka
+END:VEVENT
+BEGIN:VEVENT
+UID:047320a526e2@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261204
+SUMMARY:Enterprise AI Expo 2026
+DESCRIPTION:Dates read from the event's own website (https://aienterprisee
+ xpo.com/).\n\nRelevance: High · Tech & AI · confidence 65\nSources: annu
+ al:Enterprise AI Expo
+URL:https://aienterpriseexpo.com/
+LOCATION:Sheraton Oman\, Muscat
+END:VEVENT
+BEGIN:VEVENT
+UID:933ff88386a7@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20270303
+SUMMARY:Wonders of the World (exhibition)
+DESCRIPTION:Team – manual entry\, 1 Dec 2026 (sources: The Phoebus Found
+ ation\; ONA). The museum's own events page has not listed it yet.\n\nRelev
+ ance: Medium · General · confidence 70\nSources: team-curated-2026-27
+URL:https://phoebusfoundation.org/en/?p=17849
+LOCATION:National Museum\, Muscat\, Muscat
+END:VEVENT
+BEGIN:VEVENT
+UID:24972adc70ad@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:المؤتمر الأول للرابطة العُمانية للأ
+ وعية الدموية والمؤتمر
+DESCRIPTION:مسقط في 2 ديسمبر 2026 /العُمانية/ بدأ
+ ت اليوم بمركز عُمان للمؤتمرات والمعارض أ
+ عمال المؤتمر الأول للرابطة العُمانية لل
+ أوعية الدموية والمؤتمر الخامس للرابطة ا
+ لعربية لجراحة الأوعية الدموية، اللذين ت
+ نظمهما الرابطة ...\n\nRelevance: Low · General · confidence
+  95\nSources: news:alroya\, news:ona-ar
+URL:https://www.omannews.gov.om/topics/ar/3/show/477582/
+LOCATION:Oman Convention & Exhibition Centre\, Muscat
+END:VEVENT
+BEGIN:VEVENT
+UID:c449a8fe7c20@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;TZID=Asia/Muscat:20261203T160000
+DTEND;TZID=Asia/Muscat:20261212T235900
+SUMMARY:Muscat Eat at Sultan Qaboos Sports Complex in Muscat
+DESCRIPTION:One of Oman’s largest food\, culture and entertainment festi
+ vals\, featuring local and international F&B vendors\, live shows\, a dedi
+ cated kids’ area\, youth activities\, shopping and cultural experiences.
+  Open daily from 4:00 PM to 12:00 AM\, with approximately 150\,000 visitor
+ s expected over 10 days.\n\nRelevance: Medium · General · confidence 90\
+ nSources: experience-oman\, platinumlist-muscat
+URL:https://muscat.platinumlist.net/event-tickets/109695/muscat-eat-at-sul
+ tan-qaboos-sports-complex-in-muscat
+LOCATION:Sultan Qaboos Sports Complex\, Muscat
+END:VEVENT
+BEGIN:VEVENT
+UID:d9b236c2e7c6@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;TZID=Asia/Muscat:20261203T190000
+DTEND;TZID=Asia/Muscat:20261204T190000
+SUMMARY:Nabeel Shuail
+DESCRIPTION:Arabic Music\n\nRelevance: Low · General · confidence 100\nS
+ ources: experience-oman\, venue:Royal Opera House Muscat
+URL:https://www.rohmuscat.org.om/en/performance/performance-detail?i=636
+LOCATION:Royal Opera House of Musical Arts\, Muscat
+END:VEVENT
+BEGIN:VEVENT
 UID:0b04b5f013eb@oman-events-radar
-DTSTAMP:20261201T204622Z
+DTSTAMP:20261202T073728Z
 DTSTART;TZID=Asia/Muscat:20261203T140000
 DTEND;TZID=Asia/Muscat:20261207T220000
 SUMMARY:The 15th Muscat International Jewelry Exhibition – MIJEX
@@ -60,15 +176,138 @@ DESCRIPTION:Friday: 4:00 PM – 10:00 PM Other Days: 2:00 PM – 10:00 PM
  ition of the Muscat International Jewelry Exhibition. From 3–7 December 
  2026 \, experience a prestigious event that celebrates luxury and showcase
  s the perfect blend of exquisite craftsmanship and innovation. At the hear
- t of the Sultanate of Oman\, a dazzling…\n\nRelevance: Low · Lifestyle 
- & Culture · confidence 70\nSources: venue:Oman Convention & Exhibition Ce
- ntre (OCEC)
+ t of the Sultanate of Oman\, a dazzling…\n\nRelevance: High · Lifestyle
+  & Culture · confidence 100\nSources: experience-oman\, venue:Oman Conven
+ tion & Exhibition Centre (OCEC)
 URL:https://ocec.om/event/9870/
-LOCATION:Muscat
+LOCATION:Oman Convention & Exhibition Centre (OCEC)\, Muscat
+END:VEVENT
+BEGIN:VEVENT
+UID:1d81da3b8418@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;TZID=Asia/Muscat:20261203T160000
+DTEND;TZID=Asia/Muscat:20261204T160000
+SUMMARY:Zahia Rally – Oman's First Women's Rally
+DESCRIPTION:Bidiya hosts "Zahia Rally\," the first women's rally in the Su
+ ltanate of Oman\, celebrating the capabilities of Omani women and their pa
+ ssion for motorsports. The event highlights women's participation in excit
+ ing and unique sporting experiences\, bringing together adventure\, challe
+ nge\, and sporting…\n\nRelevance: Medium · Sports · confidence 65\nSou
+ rces: experience-oman
+URL:https://experienceoman.om/events
+LOCATION:Bidiya\, as part of Bidiya Carnival Festival\, Bidiyah
+END:VEVENT
+BEGIN:VEVENT
+UID:8f9eaec84407@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;TZID=Asia/Muscat:20261204T060000
+DTEND;TZID=Asia/Muscat:20261204T100000
+SUMMARY:Al-Fiq Village Adventure
+DESCRIPTION:Embark on an exciting adventure to Al-Fiq Village in Wadi Bani
+  Kharas\, Nakhl\, and explore Oman's beautiful natural landscapes\, surrou
+ nded by lush farms and stunning mountain scenery. The experience includes 
+ a 6-kilometre circular hiking route\, with breakfast and coffee provided a
+ fter completing…\n\nRelevance: Low · General · confidence 65\nSources:
+  experience-oman
+URL:https://experienceoman.om/events
+LOCATION:Wadi Bani Kharas\, Nakhl\, Nakhal
+END:VEVENT
+BEGIN:VEVENT
+UID:0b66f9b272d1@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;TZID=Asia/Muscat:20261204T130000
+DTEND;TZID=Asia/Muscat:20261204T170000
+SUMMARY:British Festive Christmas Brunch in Radisson Panorama Muscat
+DESCRIPTION:\n\nRelevance: Low · General · confidence 65\nSources: plati
+ numlist-muscat
+URL:https://muscat.platinumlist.net/event-tickets/110458/british-festive-c
+ hristmas-brunch-in-radisson-panorama-muscat
+LOCATION:Radisson Hotel Muscat Panorama\, Al Ghubrah St\, Muscat\, Oman\, 
+ Muscat
+END:VEVENT
+BEGIN:VEVENT
+UID:0a5336bc9aca@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;TZID=Asia/Muscat:20261204T160000
+DTEND;TZID=Asia/Muscat:20261204T220000
+SUMMARY:Champions Challenge
+DESCRIPTION:The golden sands of Bidiya host Oman's first and largest offic
+ ial cycling championship\, organised by the Oman Automobile Association\, 
+ 4x4 Champions Club\, and 4x4 Champions Rescue Team. The event promises an 
+ exciting sporting experience\, bringing together cycling enthusiasts and c
+ ompetitors in a…\n\nRelevance: Low · General · confidence 65\nSources:
+  experience-oman
+URL:https://experienceoman.om/events
+LOCATION:Bidiya Dunes\, Bidiya\, Bidiyah
+END:VEVENT
+BEGIN:VEVENT
+UID:cfc6e9c69213@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;TZID=Asia/Muscat:20261204T140000
+DTEND;TZID=Asia/Muscat:20261204T210000
+SUMMARY:Hall of Soul Vibe at Golden Tulip Muscat
+DESCRIPTION:\n\nRelevance: Low · General · confidence 65\nSources: plati
+ numlist-muscat
+URL:https://muscat.platinumlist.net/event-tickets/110264/hall-of-soul-vibe
+ -at-golden-tulip-muscat
+LOCATION:Golden Tulip Muscat Muscat\, Oman\, Muscat
+END:VEVENT
+BEGIN:VEVENT
+UID:b562c811356f@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;TZID=Asia/Muscat:20261204T210000
+DTEND;TZID=Asia/Muscat:20261205T023000
+SUMMARY:Inception 2 at Tonika\, JW Marriott Muscat
+DESCRIPTION:\n\nRelevance: Low · General · confidence 65\nSources: plati
+ numlist-muscat
+URL:https://muscat.platinumlist.net/event-tickets/inception-at-tonika-jw-m
+ arriott-muscat
+LOCATION:Madinat Al Irfan\, Airport Heights\, 113\, Oman\, Muscat
+END:VEVENT
+BEGIN:VEVENT
+UID:62e40d612e3e@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;TZID=Asia/Muscat:20261204T150000
+DTEND;TZID=Asia/Muscat:20261204T200000
+SUMMARY:IRONKIDS – Oman
+DESCRIPTION:Give your children the opportunity to experience IRONKIDS in O
+ man through an exciting sporting event filled with fun\, enthusiasm\, and 
+ challenges. The event encourages children to enjoy physical activities\, t
+ est their abilities\, and take part in an energetic and entertaining exper
+ ience.…\n\nRelevance: Low · General · confidence 65\nSources: experien
+ ce-oman
+URL:https://experienceoman.om/events
+LOCATION:Qurum Beach\, Muscat\, Qurum
+END:VEVENT
+BEGIN:VEVENT
+UID:62c29ccb6a16@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;TZID=Asia/Muscat:20261204T150000
+DTEND;TZID=Asia/Muscat:20261205T020000
+SUMMARY:Playa Tropicana at The Yacht Beach Club in Muscat
+DESCRIPTION:\n\nRelevance: Low · General · confidence 65\nSources: plati
+ numlist-muscat
+URL:https://muscat.platinumlist.net/event-tickets/110242/playa-tropicana-a
+ t-the-yacht-beach-club-in-muscat
+LOCATION:The Bank Beach Club at Jebal Sifa Resort\, Muscat
+END:VEVENT
+BEGIN:VEVENT
+UID:35bc9907a3af@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;TZID=Asia/Muscat:20261204T150000
+DTEND;TZID=Asia/Muscat:20261204T170000
+SUMMARY:RC Model Aircraft Air Show
+DESCRIPTION:Enjoy exciting and entertaining aerial displays presented by t
+ he Oman Air Sports Committee at the RC Model Aircraft Event. Watch impress
+ ive model aircraft performances and witness the pilots' skills in a festiv
+ e atmosphere celebrating Oman's National Day.\n\nRelevance: Low · General
+  · confidence 65\nSources: experience-oman
+URL:https://experienceoman.om/events
+LOCATION:Al Jafnain\, Muscat\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:56fb57cd5786@oman-events-radar
-DTSTAMP:20261201T204622Z
+DTSTAMP:20261202T073728Z
 DTSTART;TZID=Asia/Muscat:20261204T090000
 DTEND;TZID=Asia/Muscat:20261204T230000
 SUMMARY:The Golden Voice of Spacetoon – Rasha Rizk Live in Musca
@@ -77,48 +316,104 @@ DESCRIPTION:Muscat\, get ready to travel back to the golden era of your ch
  ng the legendary Golden Voice of Spacetoon—Rasha Rizk! Prepare to sing y
  our heart out to the timeless anthems that define a generation and shape o
  ur fondest childhood memories. From epic heroic themes to heartwarming mel
- odies\, this isn’t just a concert—it’s a…\n\nRelevance: Low · Lif
- estyle & Culture · confidence 70\nSources: venue:Oman Convention & Exhibi
- tion Centre (OCEC)
+ odies\, this isn’t just a concert—it’s a…\n\nRelevance: High · Li
+ festyle & Culture · confidence 100\nSources: experience-oman\, platinumli
+ st-muscat\, venue:Oman Convention & Exhibition Centre (OCEC)
 URL:https://ocec.om/event/the-golden-voice-of-spacetoon-rasha-rizk-live-in
  -musca/
+LOCATION:OCEC Oman Convention & Exhibition Centre\, Muscat
+END:VEVENT
+BEGIN:VEVENT
+UID:f881ff3826ac@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261212
+SUMMARY:Duqm Sports Forum
+DESCRIPTION:Second Edition of the Duqm Sports Forum Begins on 5 December D
+ uqm\, 1 December 2026 (ONA) --- The second edition of the Duqm Sports Foru
+ m\, organized by the Special Economic Zone at Duqm (SEZAD)\, will begin on
+  Saturday 5 December 2026. The week-long event\, which will run until 11 D
+ ecember 2026\, will…\n\nRelevance: Low · General · confidence 70\nSour
+ ces: news:ona-en
+URL:https://www.omannews.gov.om/topics/en/82/show/132276/
+LOCATION:Duqm\, Duqm
+END:VEVENT
+BEGIN:VEVENT
+UID:00fbab0537e1@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;TZID=Asia/Muscat:20261205T063000
+DTEND;TZID=Asia/Muscat:20261205T235000
+SUMMARY:Experience Oman IRONMAN Oman
+DESCRIPTION:Oman's first full-distance IRONMAN triathlon. Athletes swim 3.
+ 8 km at Qurum Beach\, cycle 180 km from Muscat to Barka and back\, then ru
+ n a 42.2 km marathon through Muscat's landmarks\, marking a historic miles
+ tone for sports tourism in the Sultanate.\n\nRelevance: Medium · Sports 
+ · confidence 90\nSources: experience-oman\, news:alroya
+URL:https://experienceoman.om/events
+LOCATION:Qurum Beach (Shatti Al Qurum)\, Muscat\, Qurum
+END:VEVENT
+BEGIN:VEVENT
+UID:d86acac9d784@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261210
+SUMMARY:International Conference of Audiovisuals from 7 to 9 December
+DESCRIPTION:Oman to Host International Conference of Audiovisuals from 7 t
+ o 9 December Muscat\, 29 November 2026 (ONA) --- The National Records and 
+ Archives Authority will organize an international conference of audiovisua
+ l\, titled “Audiovisual Archives: A National Memory”. The event\, whic
+ h will take place…\n\nRelevance: High · General · confidence 90\nSourc
+ es: news:alroya\, news:omandaily-culture\, news:ona-en
+URL:https://www.omannews.gov.om/topics/en/79/show/132217/
 LOCATION:Muscat
 END:VEVENT
 BEGIN:VEVENT
+UID:ff6ea80c4030@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261210
+SUMMARY:Muscat Arbitration & Mediation Days 2026
+DESCRIPTION:Dates read from the event's own website (https://mamd.om/).\n\
+ nRelevance: Low · General · confidence 65\nSources: annual:Muscat Arbitr
+ ation & Mediation Days
+URL:https://mamd.om/
+LOCATION:Oman Convention & Exhibition Centre\, Muscat
+END:VEVENT
+BEGIN:VEVENT
 UID:951e416dfce7@oman-events-radar
-DTSTAMP:20261201T204622Z
+DTSTAMP:20261202T073728Z
 DTSTART;TZID=Asia/Muscat:20261207T190000
 DTEND;TZID=Asia/Muscat:20261207T210000
 SUMMARY:Smart & Sustainable: Building Intelligent Ecosystems for Tomorrow
  ’s Cities
 DESCRIPTION:An in-person session on AI-driven decision-making and predicti
  ve tools fosters resilient\, regenerative projects through collaboration.\
- n\nRelevance: Medium · Industry & Energy · confidence 75\nSources: allev
- ents-muscat\, eventbrite-muscat
+ n\nRelevance: High · Industry & Energy · confidence 75\nSources: alleven
+ ts-muscat\, eventbrite-muscat
 URL:https://allevents.in/muscat/smart-and-sustainable-building-intelligent
  -ecosystems-for-tomorrows-cities/100002004572173332
 LOCATION:Crowne Plaza Muscat by IHG\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:e43bd1e311df@oman-events-radar
-DTSTAMP:20261201T204622Z
+DTSTAMP:20261202T073728Z
 DTSTART;TZID=Asia/Muscat:20261208T100000
-DTEND;TZID=Asia/Muscat:20271210T180000
+DTEND;TZID=Asia/Muscat:20261210T180000
 SUMMARY:10th OMAN PLAST 2026
 DESCRIPTION:10th INTERNATIONAL PLASTICS\, RUBBER\, PETROCHEMICALS\, CHEMIC
  ALS\, FERTILIZERS\, PLASTICS RECYCLING\, PRINTING AND PACKAGING INDUSTRY E
  XHIBITION 2026 10th OMAN PLAST 2026 is a three days event that plays an im
  portant role in developing the economy of the region. It will showcase the
   latest technologies and machineries necessary for the manufacturing of pl
- astic and petrochemicals. This show will bring…\n\nRelevance: Medium · 
- Industry & Energy · confidence 100\nSources: allevents-muscat\, eventbrit
- e-muscat\, venue:Oman Convention & Exhibition Centre (OCEC)
+ astic and petrochemicals. This show will bring…\n\nRelevance: High · In
+ dustry & Energy · confidence 100\nSources: allevents-muscat\, eventbrite-
+ muscat\, venue:Oman Convention & Exhibition Centre (OCEC)
 URL:https://www.omanplast.net
 LOCATION:Oman Convention & Exhibition Centre\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:b65a00e29286@oman-events-radar
-DTSTAMP:20261201T204622Z
+DTSTAMP:20261202T073728Z
 DTSTART;TZID=Asia/Muscat:20261208T100000
 DTEND;TZID=Asia/Muscat:20261209T200000
 SUMMARY:LOGISTEX
@@ -127,16 +422,438 @@ DESCRIPTION:As Oman strengthens its position as a leading global logistics
  ors\, and key stakeholders shaping the future of trade and supply chains.T
  aking place on 8–9 December 2026\, the exhibition showcases the latest a
  dvancements in logistics\, warehousing\, transportation\, maritime service
- s\, air cargo\, and cross-border trade. The event…\n\nRelevance: Medium 
- · Industry & Energy · confidence 100\nSources: allevents-muscat\, organi
- ser:Arabian Research Bureau / OITE#2\, venue:Oman Convention & Exhibition 
- Centre (OCEC)
+ s\, air cargo\, and cross-border trade. The event…\n\nRelevance: High ·
+  Industry & Energy · confidence 100\nSources: allevents-muscat\, experien
+ ce-oman\, organiser:Arabian Research Bureau / OITE#2\, venue:Oman Conventi
+ on & Exhibition Centre (OCEC)
 URL:https://logistex.global/
 LOCATION:Oman Convention & Exhibition Centre\, Muscat
 END:VEVENT
 BEGIN:VEVENT
+UID:2abf182d221e@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261211
+SUMMARY:سباق في محافظة الوسطى
+DESCRIPTION:وتقام هذه السباقات في عدد من المحط
+ ات، من بينها سباق في محافظة الداخلية خلا
+ ل الفترة من 7 إلى 8 أكتوبر 2026م، وسباق في مح
+ افظة الظاهرة خلال الفترة من 4 إلى 5 نوفمبر
+ ، وسباق في محافظة الوسطى خلال الفترة من 9 
+ إلى 10 ديسمبر، إلى جانب سباقات أخرى في محا
+ فظتي الداخلية والظاهرة، وختامها في محاف
+ ظة الوسطى خلال شهر مارس 2027م — الاتحاد ال
+ عُماني لسباقات الهجن يطلق البرنامج السن
+ وي لسباقات الهجن الأهلية\n\nRelevance: Low · Sports 
+ · confidence 65\nSources: camel-racing-season-2026-27
+URL:https://www.omandaily.om/article/1209686
+END:VEVENT
+BEGIN:VEVENT
+UID:dce3d01b86ab@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;TZID=Asia/Muscat:20261210T220000
+DTEND;TZID=Asia/Muscat:20261211T030000
+SUMMARY:Bollywood Blockbuster at LiquidSky
+DESCRIPTION:\n\nRelevance: Low · General · confidence 65\nSources: plati
+ numlist-muscat
+URL:https://muscat.platinumlist.net/event-tickets/110459/bollywood-blockbu
+ ster-at-liquidsky
+LOCATION:Liquidsky Restaurant And Lounge\, Muscat
+END:VEVENT
+BEGIN:VEVENT
+UID:6535f5cce66f@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;TZID=Asia/Muscat:20261210T080000
+DTEND;TZID=Asia/Muscat:20261212T080000
+SUMMARY:Oman by UTMB
+DESCRIPTION:Team – manual entry\, 1 Dec 2026 (source: oman.utmb.world). 
+ Trail race\; race-pack pickup 8–10 Dec at the village\n\nRelevance: Medi
+ um · Sports · confidence 90\nSources: experience-oman\, team-seed-2026
+URL:https://oman.utmb.world/runners/event-schedule
+LOCATION:Race Village\, Birkat Al Mouz (Nizwa)\, Nizwa
+END:VEVENT
+BEGIN:VEVENT
+UID:cef30d1bf88f@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;TZID=Asia/Muscat:20261211T193000
+DTEND;TZID=Asia/Muscat:20261211T230000
+SUMMARY:Muscat Eat - Abida Parveen Concert Live in Muscat
+DESCRIPTION:An exclusive\, fully seated concert by renowned Pakistani Sufi
+  artist Abida Parveen. The experience combines Sufi-inspired ambiance\, Pa
+ kistani culinary offerings\, premium hospitality and curated F&B activatio
+ ns. Capacity is 6\,500 guests across VVIP\, VIP\, Premium\, General and Gr
+ andstand seating.\n\nRelevance: High · Lifestyle & Culture · confidence 
+ 90\nSources: experience-oman\, platinumlist-muscat
+URL:https://muscat.platinumlist.net/event-tickets/109667/muscat-eat-abida-
+ parveen-concert-live-in-muscat
+LOCATION:Muscat Drift Arena ساحة مسقط للاستعراضات ال
+ سيارات\, Muscat\, Oman\, Muscat
+END:VEVENT
+BEGIN:VEVENT
+UID:f4798a814c27@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;TZID=Asia/Muscat:20261211T080000
+DTEND;TZID=Asia/Muscat:20261211T220000
+SUMMARY:Qantab Adventure SwimRun 2026
+DESCRIPTION:Nestled in a traditional fishing village just outside Muscat\,
+  this course offers a rugged blend of turquoise waters and steep limestone
+  ridges. Aim of the Event The Qantab Adventure SwimRun is designed to cele
+ brate the "Spirit of Exploration." Unlike a traditional triathlon\, there 
+ are no…\n\nRelevance: Low · Sports · confidence 65\nSources: experienc
+ e-oman
+URL:https://experienceoman.om/events?page=2
+LOCATION:Qantab Beach & Surrounding Ridges\, Muscat\, Muscat
+END:VEVENT
+BEGIN:VEVENT
+UID:9536a7e72ecc@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;TZID=Asia/Muscat:20261211T160000
+DTEND;TZID=Asia/Muscat:20261211T230000
+SUMMARY:RUN 3.0 Muscat Edition
+DESCRIPTION:RUN 3.0 Oman's first color run under the stars — where runne
+ rs move through cloud after cloud of vivid color powder by the coast\, the
+ n watch the whole route flip into a glowing neon playground as night falls
+ . With breathtaking sea views\, color stations along every kilometer\, imm
+ ersive lighting\,…\n\nRelevance: Medium · Tech & AI · confidence 65\nS
+ ources: experience-oman
+URL:https://experienceoman.om/events?page=2
+LOCATION:Muscat Bay\, Muscat
+END:VEVENT
+BEGIN:VEVENT
+UID:a7b9ad14f381@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;TZID=Asia/Muscat:20261211T160000
+DTEND;TZID=Asia/Muscat:20261211T230000
+SUMMARY:RUN – Muscat Bay
+DESCRIPTION:A one-day community sporting event bringing together running e
+ nthusiasts\, families and corporate participants. The race-day experience 
+ includes fitness\, wellness and partner activations at Muscat Bay.\n\nRele
+ vance: Low · General · confidence 60\nSources: experience-oman
+URL:https://experienceoman.om/events?page=2
+LOCATION:Muscat
+END:VEVENT
+BEGIN:VEVENT
+UID:68bb13b19d25@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;TZID=Asia/Muscat:20261212T193000
+DTEND;TZID=Asia/Muscat:20261212T220000
+SUMMARY:Aise Kaise - A Stand-Up Comedy Show ft. Amit Tandon in Muscat
+DESCRIPTION:\n\nRelevance: Medium · Lifestyle & Culture · confidence 65\
+ nSources: platinumlist-muscat
+URL:https://muscat.platinumlist.net/event-tickets/109924/aise-kaise-a-stan
+ d-up-comedy-show-ft-amit-tandon-in-muscat
+LOCATION:Way no. 3032 As Saruj St\, Muscat 133\, Oman\, Muscat
+END:VEVENT
+BEGIN:VEVENT
+UID:3a6605cae5df@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;TZID=Asia/Muscat:20261212T193000
+DTEND;TZID=Asia/Muscat:20261212T230000
+SUMMARY:Muscat Eat - Saint Levant Concert Live in Muscat
+DESCRIPTION:A major international live concert featuring Saint Levant at t
+ he Oman Automobile Association in Muscat. Designed for a young\, music-dri
+ ven audience\, with immersive brand activations and entertainment experien
+ ces.\n\nRelevance: High · Lifestyle & Culture · confidence 90\nSources: 
+ experience-oman\, platinumlist-muscat
+URL:https://muscat.platinumlist.net/event-tickets/107113/muscat-eat-saint-
+ levant-live-in-concert
+LOCATION:Oman Automobile Association\, Muscat
+END:VEVENT
+BEGIN:VEVENT
+UID:7e02c76ca8db@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;TZID=Asia/Muscat:20261217T060000
+DTEND;TZID=Asia/Muscat:20261219T060000
+SUMMARY:Dhofar Marathon 2026
+DESCRIPTION:Team – manual entry\, 1 Dec 2026 (source: Oman Observer). Fu
+ ll marathon 19 Dec\, 6 am\n\nRelevance: Medium · Sports · confidence 90\
+ nSources: experience-oman\, team-seed-2026
+URL:https://www.omanobserver.om/article/1196923/sports/other-sports/dhofar
+ s-first-full-marathon-to-take-runners-across-salalah
+LOCATION:Salalah\, Salalah
+END:VEVENT
+BEGIN:VEVENT
+UID:58da33e8f804@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261220
+SUMMARY:Oman International Baja
+DESCRIPTION:Team – manual entry\, 1 Dec 2026 (source: Times of Oman). Fi
+ rst edition\n\nRelevance: High · Sports · confidence 95\nSources: news:o
+ bserver-sports\, team-seed-2026
+URL:https://timesofoman.com/article/177492-oaa-announces-rescheduled-progr
+ amme-for-oman-international-baja
+LOCATION:Bidiyah (base: Jawharat Bidiyah Resort)\, Bidiyah
+END:VEVENT
+BEGIN:VEVENT
+UID:0275ef315834@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;TZID=Asia/Muscat:20261217T210000
+DTEND;TZID=Asia/Muscat:20261218T010000
+SUMMARY:Saad Ramadan - Live with Band | Presented by BRÜDER EVENTS in Mus
+ cat
+DESCRIPTION:\n\nRelevance: Low · General · confidence 65\nSources: plati
+ numlist-muscat
+URL:https://muscat.platinumlist.net/event-tickets/110436/saad-ramadan-live
+ -with-band-presented-by-bruder-events
+LOCATION:Madinat Al Irfan\, Airport Heights\, 113\, Oman\, Muscat
+END:VEVENT
+BEGIN:VEVENT
+UID:a8021312f354@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;TZID=Asia/Muscat:20261217T190000
+DTEND;TZID=Asia/Muscat:20261219T190000
+SUMMARY:Sindbad: The Omani Sailor
+DESCRIPTION:Opera · Music by Hisham Gabr\n\nRelevance: Medium · General 
+ · confidence 100\nSources: experience-oman\, venue:Royal Opera House Musc
+ at
+URL:https://www.rohmuscat.org.om/en/performance/performance-detail?i=637
+LOCATION:Royal Opera House Muscat\, Muscat
+END:VEVENT
+BEGIN:VEVENT
+UID:84bc07be7c8e@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;TZID=Asia/Muscat:20261218T120000
+DTEND;TZID=Asia/Muscat:20261218T180000
+SUMMARY:Jebel Sifah Race
+DESCRIPTION:Experience the beauty of Jebel Sifah in a running event set ag
+ ainst stunning coastal and mountain views. Combining the thrill of racing 
+ with the joy of being outdoors\, Jebel Sifah Race invites runners to chall
+ enge themselves\, take in the scenery\, and share an active day by the sea
+ .\n\nRelevance: Low · Sports · confidence 65\nSources: experience-oman
+URL:https://experienceoman.om/events?page=3
+LOCATION:Jebel Sifah\, Jebel Sifah
+END:VEVENT
+BEGIN:VEVENT
+UID:9bb35f16e3d0@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;TZID=Asia/Muscat:20261218T180000
+DTEND;TZID=Asia/Muscat:20261218T230000
+SUMMARY:Mentalist Anandhu's The Secret Letter Show at Grand Sphere Al Fala
+ j Hotel\, Ruwi
+DESCRIPTION:\n\nRelevance: Low · General · confidence 65\nSources: plati
+ numlist-muscat
+URL:https://muscat.platinumlist.net/event-tickets/109756/the-secret-letter
+ -at-the-grand-sphere
+LOCATION:The Grand Sphere\, Al Falaj Hotel\, Muscat
+END:VEVENT
+BEGIN:VEVENT
+UID:7a5ced55618e@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;TZID=Asia/Muscat:20261218T080000
+DTEND;TZID=Asia/Muscat:20261218T220000
+SUMMARY:Oman Triathlon Championship series 4 -Al Azaiba
+DESCRIPTION:The Oman Triathlon Championship is a season-long series of fiv
+ e triathlon events held at different locations across Oman. The championsh
+ ip includes two Sprint-distance races and three Olympic-distance races. At
+ hletes earn points based on their performance in each event throughout the
+  season. To…\n\nRelevance: High · Sports · confidence 65\nSources: exp
+ erience-oman
+URL:https://experienceoman.om/events?page=3
+LOCATION:Al Azaiba beach
+END:VEVENT
+BEGIN:VEVENT
+UID:afb559ad8b89@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;TZID=Asia/Muscat:20261220T160000
+DTEND;TZID=Asia/Muscat:20270131T160000
+SUMMARY:Winterland Muscat
+DESCRIPTION:Get ready for an exceptional winter experience at Winterland M
+ uscat\, featuring a wide range of entertainment and attractions\, includin
+ g a Chocolate House\, Heritage Village\, amusement and electronic games\, 
+ theatre performances\, international circus shows\, cinema and a haunted h
+ ouse\, offering fun…\n\nRelevance: Low · General · confidence 65\nSour
+ ces: experience-oman
+URL:https://experienceoman.om/events?page=3
+LOCATION:Al Amerat Public Park\, Muscat
+END:VEVENT
+BEGIN:VEVENT
+UID:90bbe5b3de19@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;TZID=Asia/Muscat:20261222T070000
+DTEND;TZID=Asia/Muscat:20270106T070000
+SUMMARY:The 4th International Al Khadra Sculpture Forum
+DESCRIPTION:312 artists from various countries around the world competing 
+ to participate in the First International Symposium on Artificial Intellig
+ ence and the Art of Sculpture\, with an expected attendance of 312 artists
+  from different countries of the world in a conference with full speakers 
+ and attendees…\n\nRelevance: High · Tech & AI · confidence 65\nSources
+ : experience-oman
+URL:https://experienceoman.om/events?page=3
+LOCATION:Khadra Bani Daffa - Almudaibi\, Al Mudhaibi
+END:VEVENT
+BEGIN:VEVENT
+UID:b0f341a70bcb@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;TZID=Asia/Muscat:20261231T200000
+DTEND;TZID=Asia/Muscat:20270101T030000
+SUMMARY:Dhol E Disco New Year's Eve in Muscat
+DESCRIPTION:\n\nRelevance: Low · General · confidence 65\nSources: plati
+ numlist-muscat
+URL:https://muscat.platinumlist.net/event-tickets/110379/dhol-e-disco-new-
+ years-eve-in-muscat
+LOCATION:Radisson Hotel Muscat Panorama\, Al Ghubrah St\, Muscat\, Oman\, 
+ Muscat
+END:VEVENT
+BEGIN:VEVENT
+UID:1799ea79aa9f@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;TZID=Asia/Muscat:20261231T183000
+DTEND;TZID=Asia/Muscat:20261231T220000
+SUMMARY:Ksenija Sidorova
+DESCRIPTION:Concerts\n\nRelevance: Low · General · confidence 100\nSourc
+ es: experience-oman\, venue:Royal Opera House Muscat
+URL:https://www.rohmuscat.org.om/en/performance/performance-detail?i=638
+LOCATION:Royal Opera House of Musical Arts\, Muscat
+END:VEVENT
+BEGIN:VEVENT
+UID:013504b9f40c@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:New Year's Eve at Al Bustan Palace\, a Ritz-Carlton Hotel
+DESCRIPTION:New Year's Eve programme on the hotel's festive page.\n\nRelev
+ ance: Low · General · confidence 70\nSources: hotels-new-years-eve
+URL:https://www.ritzcarlton.com/en/hotels/mctrz-al-bustan-palace-a-ritz-ca
+ rlton-hotel/experiences/holidays
+LOCATION:Al Bustan Palace\, a Ritz-Carlton Hotel\, Muscat
+END:VEVENT
+BEGIN:VEVENT
+UID:1a282cfeac7b@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:New Year's Eve at Jumeirah Muscat Bay
+DESCRIPTION:New Year's Eve programme on the hotel's festive page.\n\nRelev
+ ance: Low · General · confidence 70\nSources: hotels-new-years-eve
+URL:https://www.jumeirah.com/en/offers/category-offers/stay/jumeirah-musca
+ t-bay/exceptional-festive-escape
+LOCATION:Jumeirah Muscat Bay\, Muscat
+END:VEVENT
+BEGIN:VEVENT
+UID:ae090d5cfedd@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:New Year's Eve at Kempinski Hotel Muscat
+DESCRIPTION:New Year's Eve programme on the hotel's festive page.\n\nRelev
+ ance: Low · General · confidence 70\nSources: hotels-new-years-eve
+URL:https://www.kempinski.com/en/kempinski-hotel-muscat/festive-season/new
+ -years-specials
+LOCATION:Zale\, Kempinski Hotel Muscat\, Muscat
+END:VEVENT
+BEGIN:VEVENT
+UID:37ecd54f9a7d@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:New Year's Eve at Mandarin Oriental\, Muscat
+DESCRIPTION:New Year's Eve programme on the hotel's festive page.\n\nRelev
+ ance: Low · General · confidence 70\nSources: hotels-new-years-eve
+URL:https://mandarinoriental.com/en/muscat/shatti-al-qurum/festive-season
+LOCATION:Mandarin Oriental\, Muscat\, Muscat
+END:VEVENT
+BEGIN:VEVENT
+UID:b38c8df411e1@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;TZID=Asia/Muscat:20261231T160000
+DTEND;TZID=Asia/Muscat:20261231T210000
+SUMMARY:ULTRA 5K 4th edition
+DESCRIPTION:ULTRA 5K returns to Muscat for its fourth edition on 31 Decemb
+ er 2026\, offering an exciting endurance challenge for running enthusiasts
+ . The event features multiple 5K races\, with each race starting at the be
+ ginning of every hour. Participants can choose from individual challenges 
+ covering 25 km\,…\n\nRelevance: Low · Sports · confidence 65\nSources:
+  experience-oman
+URL:https://experienceoman.om/events?page=3
+LOCATION:Qurum Beach Walkway\, Madinat Al Sultan Qaboos\, Qurum
+END:VEVENT
+BEGIN:VEVENT
+UID:353939daa0bd@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;TZID=Asia/Muscat:20270101T190000
+DTEND;TZID=Asia/Muscat:20270102T160000
+SUMMARY:The Nutcracker on Ice
+DESCRIPTION:Show\n\nRelevance: Low · General · confidence 100\nSources: 
+ experience-oman\, venue:Royal Opera House Muscat
+URL:https://www.rohmuscat.org.om/en/performance/performance-detail?i=639
+LOCATION:Royal Opera House Muscat\, Muscat
+END:VEVENT
+BEGIN:VEVENT
+UID:b68f90e7d783@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270108
+SUMMARY:المهرجان السنوي للاتحاد
+DESCRIPTION:ويشتمل البرنامج كذلك على المهرجان
+  السنوي للاتحاد، المقرر إقامته خلال الفت
+ رة من 3 إلى 7 يناير 2027م، بما يشكل إحدى أبرز
+  محطات الموسم، ويجمع ملاك الهجن والمضمري
+ ن ومحبي هذه الرياضة من مختلف محافظات سلط
+ نة عُمان — الاتحاد العُماني لسباقات اله
+ جن يطلق البرنامج السنوي لسباقات الهجن ال
+ أهلية\n\nRelevance: Medium · General · confidence 65\nSources: came
+ l-racing-season-2026-27
+URL:https://www.omandaily.om/article/1209686
+END:VEVENT
+BEGIN:VEVENT
+UID:a9bdb5a67dd6@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Isra' and Mi'raj
+DESCRIPTION:Hijri date (27 Rajab 1448) by astronomical calculation\; confi
+ rm when announced.\n\nRelevance: High · National occasion · confidence 7
+ 0\nSources: occasions
+LOCATION:Oman
+END:VEVENT
+BEGIN:VEVENT
+UID:776649b60f81@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;TZID=Asia/Muscat:20270108T190000
+DTEND;TZID=Asia/Muscat:20270108T230000
+SUMMARY:Baba Sehgal Live in Muscat
+DESCRIPTION:\n\nRelevance: Medium · Lifestyle & Culture · confidence 65\
+ nSources: platinumlist-muscat
+URL:https://muscat.platinumlist.net/event-tickets/109844/baba-sehgal-live-
+ in-muscat
+LOCATION:Sheraton Oman Hotel\, Muscat
+END:VEVENT
+BEGIN:VEVENT
+UID:d48ff51ae719@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270114
+SUMMARY:Oman Desert Marathon 2027
+DESCRIPTION:Dates read from the event's own website (https://www.omandeser
+ tmarathon.com/).\n\nRelevance: Medium · Sports · confidence 60\nSources:
+  annual:Oman Desert Marathon
+URL:https://www.omandesertmarathon.com/
+LOCATION:Bidiyah
+END:VEVENT
+BEGIN:VEVENT
+UID:e2025679ba68@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270114
+SUMMARY:مسابقة العرضة بولاية بركاء (الفليج)
+DESCRIPTION:كما يتضمن البرنامج سباق ثمريت الت
+ نافسي خلال الفترة من 13 إلى 19 نوفمبر 2026م، 
+ إلى جانب عدد من الفعاليات التي تعنى بجما
+ ل الهجن ومواصفاتها، من بينها مسابقة العر
+ ضة بولاية بركاء (الفليج) خلال الفترة من 9 
+ إلى 13 يناير 2027م، ومسابقة المزاينة بولاية
+  بركاء (الفليج) خلال الفترة من 17 إلى 21 ينا
+ ير، إضافة إلى مسابقة المزاينة بولاية الم
+ صنعة (طوي الشاوي) خلال الفترة من 31 يناير إ
+ لى 4 فبراير 2027م — الاتحاد…\n\nRelevance: Low · Gene
+ ral · confidence 65\nSources: camel-racing-season-2026-27
+URL:https://www.omandaily.om/article/1209686
+LOCATION:Barka
+END:VEVENT
+BEGIN:VEVENT
 UID:f7421d0c8422@oman-events-radar
-DTSTAMP:20261201T204622Z
+DTSTAMP:20261202T073728Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Accession Day of His Majesty Sultan Haitham
@@ -145,8 +862,19 @@ DESCRIPTION:\n\nRelevance: High · National occasion · confidence 70\nSou
 LOCATION:Oman
 END:VEVENT
 BEGIN:VEVENT
+UID:a97cfd227a70@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;TZID=Asia/Muscat:20270112T190000
+DTEND;TZID=Asia/Muscat:20270112T200000
+SUMMARY:A Grand Opera Gala
+DESCRIPTION:Concerts\n\nRelevance: Low · General · confidence 80\nSource
+ s: venue:Royal Opera House Muscat
+URL:https://www.rohmuscat.org.om/en/performance/performance-detail?i=655
+LOCATION:Royal Opera House Muscat\, Muscat
+END:VEVENT
+BEGIN:VEVENT
 UID:8829a7e5efcc@oman-events-radar
-DTSTAMP:20261201T204622Z
+DTSTAMP:20261202T073728Z
 DTSTART;TZID=Asia/Muscat:20270112T110000
 DTEND;TZID=Asia/Muscat:20270114T200000
 SUMMARY:Interior Design Furnishing Expo 2027
@@ -155,15 +883,62 @@ DESCRIPTION:IDFOman is a design and decor exhibition happening alongside r
  ht Oman Show and Smart Living & Workspaces Expo\, covering the spectrum of
   products and services required for the design\, fit out and upgrade of re
  sidential\, hospitality\, office and retail spaces Registration Link Faceb
- ook | X | LinkedIn | Instagram\n\nRelevance: Low · Lifestyle & Culture ·
-  confidence 100\nSources: allevents-muscat\, venue:Oman Convention & Exhib
- ition Centre (OCEC)
+ ook | X | LinkedIn | Instagram\n\nRelevance: High · Lifestyle & Culture 
+ · confidence 100\nSources: allevents-muscat\, venue:Oman Convention & Exh
+ ibition Centre (OCEC)
 URL:https://idfoman.com/
 LOCATION:Oman Convention & Exhibition Centre\, Muscat
 END:VEVENT
 BEGIN:VEVENT
+UID:f1a46bca3a63@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;TZID=Asia/Muscat:20270115T190000
+DTEND;TZID=Asia/Muscat:20270115T200000
+SUMMARY:Folk Music Festival
+DESCRIPTION:Show\n\nRelevance: Medium · Lifestyle & Culture · confidence
+  80\nSources: venue:Royal Opera House Muscat
+URL:https://www.rohmuscat.org.om/en/performance/performance-detail?i=642
+LOCATION:Rohma Maidan\, Muscat
+END:VEVENT
+BEGIN:VEVENT
+UID:71d7bc1a588d@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270125
+SUMMARY:Muscat Theater Festival
+DESCRIPTION:First Edition of Muscat Theater Festival to Begin on 17 Januar
+ y 2027 Muscat\, 30 November 2026 (ONA) --- Oman Theater Society announced 
+ that the First Edition of Muscat Theater Festival will take place from 17 
+ to 24 January 2027. The Society also unveiled 10 theatrical productions th
+ at qualified…\n\nRelevance: High · Lifestyle & Culture · confidence 85
+ \nSources: news:alroya\, news:ona-en
+URL:https://www.omannews.gov.om/topics/en/83/show/132244/
+LOCATION:Muscat
+END:VEVENT
+BEGIN:VEVENT
+UID:4c558621f933@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270122
+SUMMARY:مسابقة المزاينة بولاية بركاء (الفلي
+ ج)
+DESCRIPTION:كما يتضمن البرنامج سباق ثمريت الت
+ نافسي خلال الفترة من 13 إلى 19 نوفمبر 2026م، 
+ إلى جانب عدد من الفعاليات التي تعنى بجما
+ ل الهجن ومواصفاتها، من بينها مسابقة العر
+ ضة بولاية بركاء (الفليج) خلال الفترة من 9 
+ إلى 13 يناير 2027م، ومسابقة المزاينة بولاية
+  بركاء (الفليج) خلال الفترة من 17 إلى 21 ينا
+ ير، إضافة إلى مسابقة المزاينة بولاية الم
+ صنعة (طوي الشاوي) خلال الفترة من 31 يناير إ
+ لى 4 فبراير 2027م — الاتحاد…\n\nRelevance: Low · Gene
+ ral · confidence 65\nSources: camel-racing-season-2026-27
+URL:https://www.omandaily.om/article/1209686
+LOCATION:Barka
+END:VEVENT
+BEGIN:VEVENT
 UID:eeb8c0cc9023@oman-events-radar
-DTSTAMP:20261201T204622Z
+DTSTAMP:20261202T073728Z
 DTSTART;TZID=Asia/Muscat:20270120T110000
 DTEND;TZID=Asia/Muscat:20270126T220000
 SUMMARY:Oman Perfume Show
@@ -172,14 +947,61 @@ DESCRIPTION:An experience that raises the standards. The Seventh Edition o
  oader space for discovery\, and gives visitors the opportunity to explore 
  distinctive fragrances and acquire scents that reflect their personal tast
  e within an event that renews its excellence year after year.\n\nRelevance
- : Low · Lifestyle & Culture · confidence 75\nSources: venue:Oman Convent
- ion & Exhibition Centre (OCEC)
+ : Medium · Lifestyle & Culture · confidence 100\nSources: experience-oma
+ n\, venue:Oman Convention & Exhibition Centre (OCEC)
 URL:https://ocec.om/event/oman-perfume-show/
 LOCATION:OCEC\, Muscat
 END:VEVENT
 BEGIN:VEVENT
+UID:b74f8681a7f6@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;TZID=Asia/Muscat:20270128T190000
+DTEND;TZID=Asia/Muscat:20270128T200000
+SUMMARY:The Opera!
+DESCRIPTION:Opera\n\nRelevance: Low · General · confidence 80\nSources: 
+ venue:Royal Opera House Muscat
+URL:https://www.rohmuscat.org.om/en/performance/performance-detail?i=643
+LOCATION:Royal Opera House Muscat\, Muscat
+END:VEVENT
+BEGIN:VEVENT
+UID:54803e7cdf01@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;TZID=Asia/Muscat:20270129T050000
+DTEND;TZID=Asia/Muscat:20270130T050000
+SUMMARY:Muscat Marathon
+DESCRIPTION:Experience Oman’s biggest running event. The 14th Edition of
+  Muscat Marathon brings together runners of different abilities in a celeb
+ ration of sport\, determination and community. Muscat Marathon invites eve
+ ry participant to challenge themselves\, share the excitement and create t
+ heir own story of…\n\nRelevance: Medium · Sports · confidence 65\nSour
+ ces: experience-oman
+URL:https://experienceoman.om/events
+LOCATION:Al Khuwair Square\, Muscat
+END:VEVENT
+BEGIN:VEVENT
+UID:3bde204da0b0@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270205
+SUMMARY:مسابقة المزاينة بولاية المصنعة (طوي 
+ الشاوي)
+DESCRIPTION:كما يتضمن البرنامج سباق ثمريت الت
+ نافسي خلال الفترة من 13 إلى 19 نوفمبر 2026م، 
+ إلى جانب عدد من الفعاليات التي تعنى بجما
+ ل الهجن ومواصفاتها، من بينها مسابقة العر
+ ضة بولاية بركاء (الفليج) خلال الفترة من 9 
+ إلى 13 يناير 2027م، ومسابقة المزاينة بولاية
+  بركاء (الفليج) خلال الفترة من 17 إلى 21 ينا
+ ير، إضافة إلى مسابقة المزاينة بولاية الم
+ صنعة (طوي الشاوي) خلال الفترة من 31 يناير إ
+ لى 4 فبراير 2027م — الاتحاد…\n\nRelevance: Low · Gene
+ ral · confidence 65\nSources: camel-racing-season-2026-27
+URL:https://www.omandaily.om/article/1209686
+LOCATION:Al Musanaah
+END:VEVENT
+BEGIN:VEVENT
 UID:769993e81dcd@oman-events-radar
-DTSTAMP:20261201T204622Z
+DTSTAMP:20261202T073728Z
 DTSTART;TZID=Asia/Muscat:20270201T100000
 DTEND;TZID=Asia/Muscat:20270204T190000
 SUMMARY:COMEX – Global Technology Show 2027
@@ -195,8 +1017,156 @@ URL:https://www.comex-global.com
 LOCATION:Oman Convention & Exhibition Centre (OCEC)\, Muscat
 END:VEVENT
 BEGIN:VEVENT
+UID:44a11c65115e@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;TZID=Asia/Muscat:20270204T190000
+DTEND;TZID=Asia/Muscat:20270204T200000
+SUMMARY:Milagro Acustico Ensemble
+DESCRIPTION:World Music\n\nRelevance: Low · General · confidence 80\nSou
+ rces: venue:Royal Opera House Muscat
+URL:https://www.rohmuscat.org.om/en/performance/performance-detail?i=644
+LOCATION:Royal Opera House of Musical Arts\, Muscat
+END:VEVENT
+BEGIN:VEVENT
+UID:f0936b81a466@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Start of Ramadan
+DESCRIPTION:Hijri date by the arithmetic calendar\; Oman confirms it by mo
+ on sighting (may differ by a day or two).\n\nRelevance: High · National o
+ ccasion · confidence 70\nSources: occasions
+LOCATION:Oman
+END:VEVENT
+BEGIN:VEVENT
+UID:2f54df56a623@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;TZID=Asia/Muscat:20270218T213000
+DTEND;TZID=Asia/Muscat:20270218T223000
+SUMMARY:Syrian Inshaad Evening
+DESCRIPTION:Arabic Music\n\nRelevance: Low · General · confidence 80\nSo
+ urces: venue:Royal Opera House Muscat
+URL:https://www.rohmuscat.org.om/en/performance/performance-detail?i=645
+LOCATION:Royal Opera House of Musical Arts\, Muscat
+END:VEVENT
+BEGIN:VEVENT
+UID:14eee8fe23eb@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;TZID=Asia/Muscat:20270225T213000
+DTEND;TZID=Asia/Muscat:20270225T223000
+SUMMARY:Omani Inshaad Evening
+DESCRIPTION:Arabic Music\n\nRelevance: Low · General · confidence 80\nSo
+ urces: venue:Royal Opera House Muscat
+URL:https://www.rohmuscat.org.om/en/performance/performance-detail?i=646
+LOCATION:Royal Opera House of Musical Arts\, Muscat
+END:VEVENT
+BEGIN:VEVENT
+UID:dc71f55ba791@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:Eid al-Fitr
+DESCRIPTION:Hijri date by the arithmetic calendar\; Oman confirms it by mo
+ on sighting (may differ by a day or two).\n\nRelevance: High · National o
+ ccasion · confidence 70\nSources: occasions
+LOCATION:Oman
+END:VEVENT
+BEGIN:VEVENT
+UID:9770865d75df@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;TZID=Asia/Muscat:20270318T193000
+DTEND;TZID=Asia/Muscat:20270318T203000
+SUMMARY:A Breeze From Lisbon
+DESCRIPTION:World Music\n\nRelevance: Low · General · confidence 80\nSou
+ rces: venue:Royal Opera House Muscat
+URL:https://www.rohmuscat.org.om/en/performance/performance-detail?i=647
+LOCATION:Royal Opera House of Musical Arts\, Muscat
+END:VEVENT
+BEGIN:VEVENT
+UID:47aaae44f0d5@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:منتدى إيكّا الجامعي
+DESCRIPTION:مسقط في الأول من ديسمبر 2026 /العُما
+ نية/ نظّمت وزارة التراث والسياحة، بالتعا
+ ون مع الجامعة الألمانية للتكنولوجيا في ع
+ ُمان والجمعية الدولية للمؤتمرات والاجتم
+ اعات (إيكّا)، اليوم، النسخة الثانية من من
+ تدى «إيكّا الجامعي» ...\n\nRelevance: Low · General · c
+ onfidence 85\nSources: news:omandaily\, news:ona-ar
+URL:https://www.omannews.gov.om/topics/ar/3/show/477575/
+LOCATION:Muscat
+END:VEVENT
+BEGIN:VEVENT
+UID:93ff624b9a0e@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;TZID=Asia/Muscat:20270322T193000
+DTEND;TZID=Asia/Muscat:20270322T203000
+SUMMARY:Pipe Organ Concert
+DESCRIPTION:Concerts\n\nRelevance: Medium · Lifestyle & Culture · confid
+ ence 80\nSources: venue:Royal Opera House Muscat
+URL:https://www.rohmuscat.org.om/en/performance/performance-detail?i=648
+LOCATION:Royal Opera House Muscat\, Muscat
+END:VEVENT
+BEGIN:VEVENT
+UID:f105017a53be@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;TZID=Asia/Muscat:20270325T193000
+DTEND;TZID=Asia/Muscat:20270325T203000
+SUMMARY:Cameron Carpenter
+DESCRIPTION:Concerts\n\nRelevance: Low · General · confidence 80\nSource
+ s: venue:Royal Opera House Muscat
+URL:https://www.rohmuscat.org.om/en/performance/performance-detail?i=657
+LOCATION:Royal Opera House Muscat\, Muscat
+END:VEVENT
+BEGIN:VEVENT
+UID:468477b8152b@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;TZID=Asia/Muscat:20270403T160000
+DTEND;TZID=Asia/Muscat:20270403T170000
+SUMMARY:The Magic Flute: Defeating the Monsters
+DESCRIPTION:Opera\n\nRelevance: Low · General · confidence 80\nSources: 
+ venue:Royal Opera House Muscat
+URL:https://www.rohmuscat.org.om/en/performance/performance-detail?i=649
+LOCATION:Royal Opera House of Musical Arts\, Muscat
+END:VEVENT
+BEGIN:VEVENT
+UID:107a93438b7f@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;TZID=Asia/Muscat:20270408T193000
+DTEND;TZID=Asia/Muscat:20270408T203000
+SUMMARY:Don Quixote
+DESCRIPTION:Ballets\n\nRelevance: Low · General · confidence 80\nSources
+ : venue:Royal Opera House Muscat
+URL:https://www.rohmuscat.org.om/en/performance/performance-detail?i=650
+LOCATION:Royal Opera House Muscat\, Muscat
+END:VEVENT
+BEGIN:VEVENT
+UID:83f3154e2a6d@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;TZID=Asia/Muscat:20270417T193000
+DTEND;TZID=Asia/Muscat:20270417T203000
+SUMMARY:A Tribute to the Nightingale with Medhat Saleh
+DESCRIPTION:Arabic Music\n\nRelevance: Low · General · confidence 80\nSo
+ urces: venue:Royal Opera House Muscat
+URL:https://www.rohmuscat.org.om/en/performance/performance-detail?i=651
+LOCATION:Royal Opera House of Musical Arts\, Muscat
+END:VEVENT
+BEGIN:VEVENT
+UID:068dd84eba27@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;TZID=Asia/Muscat:20270422T193000
+DTEND;TZID=Asia/Muscat:20270422T203000
+SUMMARY:A Tribute to the Nightingale with Mohammed Assaf
+DESCRIPTION:Arabic Music\n\nRelevance: Low · General · confidence 80\nSo
+ urces: venue:Royal Opera House Muscat
+URL:https://www.rohmuscat.org.om/en/performance/performance-detail?i=658
+LOCATION:Royal Opera House of Musical Arts\, Muscat
+END:VEVENT
+BEGIN:VEVENT
 UID:1107a2d64384@oman-events-radar
-DTSTAMP:20261201T204622Z
+DTSTAMP:20261202T073728Z
 DTSTART;TZID=Asia/Muscat:20270426T090000
 DTEND;TZID=Asia/Muscat:20270428T180000
 SUMMARY:Oman Petroleum & Energy Show
@@ -205,15 +1175,15 @@ DESCRIPTION:Oman Petroleum & Energy Show (OPES) is Oman’s leading platfo
  technologies and solutions driving the sector forward. Held under the patr
  onage of the Ministry of Energy and Minerals (MoEM)\, OPES connects energy
   companies\, government leaders\, decision-makers\, technology providers a
- nd industry professionals to build partnerships\,…\n\nRelevance: Medium 
- · Industry & Energy · confidence 100\nSources: allevents-muscat\, venue:
- Oman Convention & Exhibition Centre (OCEC)
+ nd industry professionals to build partnerships\,…\n\nRelevance: High ·
+  Industry & Energy · confidence 100\nSources: allevents-muscat\, venue:Om
+ an Convention & Exhibition Centre (OCEC)
 URL:https://www.omanpetroleumandenergyshow.com
 LOCATION:Oman Convention & Exhibition Centre\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:9a927e809981@oman-events-radar
-DTSTAMP:20261201T204622Z
+DTSTAMP:20261202T073728Z
 DTSTART;TZID=Asia/Muscat:20270426T090000
 DTEND;TZID=Asia/Muscat:20270428T180000
 SUMMARY:Oman Sustainability Week
@@ -222,15 +1192,81 @@ DESCRIPTION:Oman Sustainability Week highlights the Sultanate’s leadersh
   2040\, the UN Sustainable Development Goals\, and the Net Zero 2050 pledg
  e\, it serves as a catalyst for transformative change. Through a week-long
   series of strategic events\, exhibitions\, and thought leadership forums\
- , OSW brings together national and global…\n\nRelevance: Medium · Indus
- try & Energy · confidence 100\nSources: organiser:CONNECT (Sabco Group)#3
- \, venue:Oman Convention & Exhibition Centre (OCEC)
+ , OSW brings together national and global…\n\nRelevance: High · Industr
+ y & Energy · confidence 100\nSources: organiser:CONNECT (Sabco Group)#3\,
+  venue:Oman Convention & Exhibition Centre (OCEC)
 URL:https://www.omansustainabilityweek.com
 LOCATION:Muscat
 END:VEVENT
 BEGIN:VEVENT
+UID:0bb4684372fa@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;TZID=Asia/Muscat:20270430T193000
+DTEND;TZID=Asia/Muscat:20270430T203000
+SUMMARY:Harry Potter and the Chamber of Secrets™ in Concert
+DESCRIPTION:Concerts\n\nRelevance: Medium · Lifestyle & Culture · confid
+ ence 80\nSources: venue:Royal Opera House Muscat
+URL:https://www.rohmuscat.org.om/en/performance/performance-detail?i=652
+LOCATION:Royal Opera House Muscat\, Muscat
+END:VEVENT
+BEGIN:VEVENT
+UID:70bf11d57843@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;TZID=Asia/Muscat:20270503T193000
+DTEND;TZID=Asia/Muscat:20270503T203000
+SUMMARY:Homage to the Qanun
+DESCRIPTION:Concerts\n\nRelevance: Low · General · confidence 80\nSource
+ s: venue:Royal Opera House Muscat
+URL:https://www.rohmuscat.org.om/en/performance/performance-detail?i=653
+LOCATION:Royal Opera House of Musical Arts\, Muscat
+END:VEVENT
+BEGIN:VEVENT
+UID:4b5a1a632fb4@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:Eid al-Adha
+DESCRIPTION:Hijri date by the arithmetic calendar\; Oman confirms it by mo
+ on sighting (may differ by a day or two).\n\nRelevance: High · National o
+ ccasion · confidence 70\nSources: occasions
+LOCATION:Oman
+END:VEVENT
+BEGIN:VEVENT
+UID:b9c8f2662cc2@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;TZID=Asia/Muscat:20270527T193000
+DTEND;TZID=Asia/Muscat:20270527T203000
+SUMMARY:Aseel Abu Bakr
+DESCRIPTION:Arabic Music\n\nRelevance: Low · General · confidence 80\nSo
+ urces: venue:Royal Opera House Muscat
+URL:https://www.rohmuscat.org.om/en/performance/performance-detail?i=654
+LOCATION:Royal Opera House of Musical Arts\, Muscat
+END:VEVENT
+BEGIN:VEVENT
+UID:e13ee388b5a9@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:Islamic New Year
+DESCRIPTION:Hijri date by the arithmetic calendar\; Oman confirms it by mo
+ on sighting (may differ by a day or two).\n\nRelevance: High · National o
+ ccasion · confidence 70\nSources: occasions
+LOCATION:Oman
+END:VEVENT
+BEGIN:VEVENT
+UID:6c9c4679178b@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Prophet's Birthday (Mawlid)
+DESCRIPTION:Hijri date by the arithmetic calendar\; Oman confirms it by mo
+ on sighting (may differ by a day or two).\n\nRelevance: High · National o
+ ccasion · confidence 70\nSources: occasions
+LOCATION:Oman
+END:VEVENT
+BEGIN:VEVENT
 UID:f9cceb8b5d89@oman-events-radar
-DTSTAMP:20261201T204622Z
+DTSTAMP:20261202T073728Z
 DTSTART;VALUE=DATE:20271017
 DTEND;VALUE=DATE:20271018
 SUMMARY:Omani Women's Day
@@ -240,7 +1276,7 @@ LOCATION:Oman
 END:VEVENT
 BEGIN:VEVENT
 UID:95b3ebc3a584@oman-events-radar
-DTSTAMP:20261201T204622Z
+DTSTAMP:20261202T073728Z
 DTSTART;VALUE=DATE:20271026
 DTEND;VALUE=DATE:20271027
 SUMMARY:Omani Youth Day
@@ -249,14 +1285,58 @@ DESCRIPTION:\n\nRelevance: High · National occasion · confidence 70\nSou
 LOCATION:Oman
 END:VEVENT
 BEGIN:VEVENT
+UID:27d2d732394b@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;TZID=Asia/Muscat:20271108T110000
+DTEND;TZID=Asia/Muscat:20271110T190000
+SUMMARY:Project Oman
+DESCRIPTION:\n\nRelevance: High · Industry & Energy · confidence 65\nSou
+ rces: site:project-oman.com
+URL:https://project-oman.com/
+LOCATION:Oman Convention & Exhibition Center (OCEC)
+END:VEVENT
+BEGIN:VEVENT
 UID:cb27a78d838b@oman-events-radar
-DTSTAMP:20261201T204622Z
+DTSTAMP:20261202T073728Z
 DTSTART;VALUE=DATE:20271120
 DTEND;VALUE=DATE:20271121
 SUMMARY:Oman National Day
 DESCRIPTION:Islamic holidays follow the Hijri calendar and are added by ha
  nd each year.\n\nRelevance: High · National occasion · confidence 70\nSo
  urces: occasions
+LOCATION:Oman
+END:VEVENT
+BEGIN:VEVENT
+UID:a36fb7e12e65@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;VALUE=DATE:20280128
+DTEND;VALUE=DATE:20280129
+SUMMARY:Start of Ramadan
+DESCRIPTION:Hijri date by the arithmetic calendar\; Oman confirms it by mo
+ on sighting (may differ by a day or two).\n\nRelevance: High · National o
+ ccasion · confidence 70\nSources: occasions
+LOCATION:Oman
+END:VEVENT
+BEGIN:VEVENT
+UID:176f37f58717@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;VALUE=DATE:20280227
+DTEND;VALUE=DATE:20280228
+SUMMARY:Eid al-Fitr
+DESCRIPTION:Hijri date by the arithmetic calendar\; Oman confirms it by mo
+ on sighting (may differ by a day or two).\n\nRelevance: High · National o
+ ccasion · confidence 70\nSources: occasions
+LOCATION:Oman
+END:VEVENT
+BEGIN:VEVENT
+UID:e6fb70b480ee@oman-events-radar
+DTSTAMP:20261202T073728Z
+DTSTART;VALUE=DATE:20280505
+DTEND;VALUE=DATE:20280506
+SUMMARY:Eid al-Adha
+DESCRIPTION:Hijri date by the arithmetic calendar\; Oman confirms it by mo
+ on sighting (may differ by a day or two).\n\nRelevance: High · National o
+ ccasion · confidence 70\nSources: occasions
 LOCATION:Oman
 END:VEVENT
 END:VCALENDAR
