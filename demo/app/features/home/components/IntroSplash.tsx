@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { useI18n } from "../../../shared/i18n";
-import { LogoMark } from "./RadarMark";
+import { Button } from "../../../shared/ui/Button";
+import { LogoMark } from "../../../shared/ui/brand/RadarMark";
 
 export const INTRO_KEY = "oer-intro-seen";
 
@@ -71,13 +72,9 @@ export function IntroSplash() {
           {t.nav.brand}
         </p>
       </div>
-      <button
-        type="button"
-        onClick={finish}
-        className="absolute bottom-6 end-6 neu-raised min-h-11 rounded-full px-4 text-sm text-muted hover:text-ink"
-      >
+      <Button onClick={finish} className="absolute bottom-6 end-6">
         {t.nav.skipIntro}
-      </button>
+      </Button>
     </div>
   );
 }

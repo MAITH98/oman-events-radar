@@ -1,4 +1,7 @@
+import { data } from "react-router";
+import type { SourceKind } from "../sources/types";
 import { SOURCE_SITES } from "./sourceSites";
+import { PUBLIC_STATUSES } from "./statuses";
 import type {
   ChangesResponse,
   NewsArticle,
@@ -20,6 +23,17 @@ export class RadarApiError extends Error {
   ) {
     super(message);
   }
+}
+
+/**
+ * Every route loader turns a failure into the same route error with this: the API's own message and status for
+ * RadarApiError (the ErrorBoundary shows it in English), a generic 502 for anything else (never a raw stack or text).
+ * Use: `catch (err) { throw toRouteError(err); }`.
+ */
+export function toRouteError(err: unknown) {
+  return err instanceof RadarApiError
+    ? data(err.message, { status: err.status })
+    : data("Unexpected error.", { status: 502 });
 }
 
 // Server-side cache of the radar's files. The radar refreshes once a day, so 5 minutes is safe; pages themselves are
@@ -141,12 +155,6 @@ function toEvent(raw: unknown): RadarEvent | null {
   };
 }
 
-/**
- * The site is a public event guide: visitors see confirmed events only. Leads still to verify, items for review,
- * forecasts of next editions and removed listings stay in the radar's data files and API for the team.
- */
-export const PUBLIC_STATUSES = new Set(["Upcoming", "Ongoing", "Rescheduled", "Cancelled", "Occasion", "Past"]);
-
 export async function fetchEvents() {
   const data = (await getJson("events.json")) as Record<string, unknown> | null;
   if (!data || !Array.isArray(data.events)) {
@@ -233,7 +241,7 @@ export async function fetchNews(): Promise<{ generatedAt: string; articles: News
   }
 }
 
-export type SourceKind = "venue" | "organiser" | "site" | "news" | "aggregator" | "team";
+export type { SourceKind };
 export type SourceState = "online" | "degraded" | "offline";
 
 export interface SourceRow {

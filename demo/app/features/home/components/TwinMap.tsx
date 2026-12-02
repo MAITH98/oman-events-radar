@@ -1,20 +1,19 @@
-import { useEffect, useRef, useState } from "react";
-import { MUSCAT } from "../geo/basemap";
+import { useEffect, useRef } from "react";
+import { MUSCAT } from "../../../shared/geo/basemap";
 import { AREAS } from "../geo/areas";
-import { OMAN_SVG_REGIONS, SVG_BOUNDS, fromSvg, toSvg } from "../geo/omanSvg";
+import { OMAN_SVG_REGIONS, toSvg } from "../geo/omanSvg";
 import { MUSCAT_WILAYATS } from "../geo/regions";
 import { useI18n } from "../../../shared/i18n";
-import { usePrefersStill } from "../../../shared/ui/motion";
+import { Button } from "../../../shared/ui/Button";
+import { CONFIRMED_STATUSES } from "../../events/statuses";
 import type { RadarEvent } from "../../events/types";
 import { placeName, type PlaceGroup } from "../places";
-import { apply, invert, tiltMatrix, type Matrix } from "../projection";
+import { apply } from "../projection";
+import { MapControls } from "./MapControls";
+import { fitBox, HOME, M, MAX_Z, useMapView, type MapPin } from "./useMapView";
 
 export type Layer = "venues" | "events";
-export interface MapPin {
-  lat: number;
-  lon: number;
-  source: "pin" | "me";
-}
+export type { MapPin };
 
 interface Props {
   layer: Layer;
@@ -40,23 +39,8 @@ interface Props {
  * Grouping uses a ~24 px screen grid, so dots separate naturally as you zoom in.
  * Controls: + / − / fit Oman / locate me, and a "go to" governorate / city picker (the `area` prop); drag to pan; Ctrl/⌘ + wheel or pinch to zoom; double-click to
  * zoom in; keyboard (when the map has focus): + − arrows 0. A click on empty map drops a pin (the list then sorts
- * by distance from it). "Locate me" asks the browser for your position, which stays in this page — never sent.
+ * by distance from it). The camera and every way it moves live in useMapView; the round buttons in MapControls.
  */
-
-const M: Matrix = tiltMatrix(true, -10, 0.72);
-const INV = invert(M);
-const B = SVG_BOUNDS;
-/** The view that shows the whole tilted country (plus a margin). */
-const BASE = (() => {
-  const pts = [[B.minX, B.minY], [B.maxX, B.minY], [B.minX, B.maxY], [B.maxX, B.maxY]].map(([x, y]) => apply(M, x, y));
-  const pad = 14;
-  const minX = Math.min(...pts.map((p) => p[0])) - pad;
-  const minY = Math.min(...pts.map((p) => p[1])) - pad - 30;
-  return { minX, minY, w: Math.max(...pts.map((p) => p[0])) - minX + pad, h: Math.max(...pts.map((p) => p[1])) - minY + pad };
-})();
-const MAX_Z = 26;
-const lodFor = (z: number) => (z >= 7 ? 2 : z >= 2.5 ? 1 : 0);
-const CONFIRMED = new Set(["Upcoming", "Ongoing", "Rescheduled"]);
 
 // ---- static geometry, built once ----
 const ringPath = (rings: [number, number][][]) =>
@@ -69,70 +53,9 @@ const [mx0, my0] = toSvg(MB.lat1, MB.lon0);
 const [mx1, my1] = toSvg(MB.lat0, MB.lon1);
 const MUSCAT_ON_SVG = [(mx1 - mx0) / MUSCAT.width, 0, 0, (my1 - my0) / MUSCAT.height, mx0, my0].join(" ");
 
-interface View { cx: number; cy: number; z: number }
-const HOME: View = { cx: BASE.minX + BASE.w / 2, cy: BASE.minY + BASE.h / 2, z: 1 };
-
-function clampView(v: View): View {
-  const z = Math.min(MAX_Z, Math.max(1, v.z));
-  const w = BASE.w / z;
-  const h = BASE.h / z;
-  return {
-    z,
-    cx: Math.min(BASE.minX + BASE.w - w / 2, Math.max(BASE.minX + w / 2, v.cx)),
-    cy: Math.min(BASE.minY + BASE.h - h / 2, Math.max(BASE.minY + h / 2, v.cy)),
-  };
-}
-
 export function TwinMap({ layer, groups, selectedKey, selectedEventId, pin, area, onSelect, onSelectEvent, onPin }: Props) {
   const { t, lang } = useI18n();
-  const still = usePrefersStill();
-  const svg = useRef<SVGSVGElement>(null);
-  const [view, setViewRaw] = useState<View>(HOME);
-  const [note, setNote] = useState<string | null>(null);
-  const [locating, setLocating] = useState(false);
-  const anim = useRef<number | null>(null);
-  const [widthPx, setWidthPx] = useState(800);
-  const drag = useRef<{ x: number; y: number; cx: number; cy: number; moved: boolean } | null>(null);
-
-  const setView = (v: View) => setViewRaw(clampView(v));
-  /** Fly to a view (eased; instant under reduced motion). */
-  function fly(to: View) {
-    if (anim.current) cancelAnimationFrame(anim.current);
-    const target = clampView(to);
-    if (still) return setViewRaw(target);
-    const from = view;
-    const t0 = performance.now();
-    const step = (now: number) => {
-      const k = Math.min(1, (now - t0) / 450);
-      const e = 1 - (1 - k) ** 3;
-      setViewRaw(clampView({ cx: from.cx + (target.cx - from.cx) * e, cy: from.cy + (target.cy - from.cy) * e, z: from.z * (target.z / from.z) ** e }));
-      if (k < 1) anim.current = requestAnimationFrame(step);
-    };
-    anim.current = requestAnimationFrame(step);
-  }
-  const flyToPlane = (px: number, py: number, z: number) => {
-    const [x, y] = apply(M, px, py);
-    fly({ cx: x, cy: y, z });
-  };
-
-  // Track the map's on-screen width so marks and tags are sized in real pixels at every zoom (external: layout).
-  useEffect(() => {
-    const el = svg.current;
-    if (!el) return;
-    const ro = new ResizeObserver(([entry]) => setWidthPx(Math.max(200, entry.contentRect.width)));
-    ro.observe(el);
-    return () => ro.disconnect();
-  }, []);
-  useEffect(() => () => { if (anim.current) cancelAnimationFrame(anim.current); }, []);
-  useEffect(() => {
-    if (!note) return;
-    const timer = setTimeout(() => setNote(null), 4000);
-    return () => clearTimeout(timer);
-  }, [note]);
-
-  const lod = lodFor(view.z);
-  const vb = { w: BASE.w / view.z, h: BASE.h / view.z, minX: view.cx - BASE.w / view.z / 2, minY: view.cy - BASE.h / view.z / 2 };
-  const u = vb.w / widthPx; // one screen pixel in view units: marks and tags keep their size at every zoom
+  const { svg, view, vb, u, lod, note, locating, handlers, fly, flyToPlane, zoomAt, locate } = useMapView({ onPin });
   const cell = 24 * u; // grouping grid (plane units ≈ view units): ~24 px on screen at every zoom
 
   // ---- markers, snapped to the current grid ----
@@ -174,95 +97,12 @@ export function TwinMap({ layer, groups, selectedKey, selectedEventId, pin, area
     }
   }
 
-  // ---- interaction ----
-  const toView = (clientX: number, clientY: number) => {
-    const r = svg.current!.getBoundingClientRect();
-    return [vb.minX + ((clientX - r.left) / r.width) * vb.w, vb.minY + ((clientY - r.top) / r.height) * vb.h] as const;
-  };
-  function zoomAt(factor: number, sx?: number, sy?: number) {
-    const fx = sx ?? view.cx;
-    const fy = sy ?? view.cy;
-    const z = view.z * factor;
-    // keep the point under the cursor fixed
-    setView({ z, cx: fx - (fx - view.cx) / factor, cy: fy - (fy - view.cy) / factor });
-  }
-  function onWheel(e: React.WheelEvent) {
-    if (!e.ctrlKey && !e.metaKey) {
-      setNote(t.twin.ctl.wheelHint);
-      return; // plain scrolling keeps scrolling the page
-    }
-    e.preventDefault();
-    const [x, y] = toView(e.clientX, e.clientY);
-    zoomAt(Math.exp(-e.deltaY * 0.0025), x, y);
-  }
-  function onPointerDown(e: React.PointerEvent) {
-    if ((e.target as Element).closest("[data-mark]")) return;
-    drag.current = { x: e.clientX, y: e.clientY, cx: view.cx, cy: view.cy, moved: false };
-    (e.currentTarget as Element).setPointerCapture(e.pointerId);
-  }
-  function onPointerMove(e: React.PointerEvent) {
-    const d = drag.current;
-    if (!d) return;
-    const r = svg.current!.getBoundingClientRect();
-    const dx = ((e.clientX - d.x) / r.width) * vb.w;
-    const dy = ((e.clientY - d.y) / r.height) * vb.h;
-    if (Math.abs(e.clientX - d.x) + Math.abs(e.clientY - d.y) > 4) d.moved = true;
-    if (d.moved) setView({ z: view.z, cx: d.cx - dx, cy: d.cy - dy });
-  }
-  function onPointerUp(e: React.PointerEvent) {
-    const d = drag.current;
-    drag.current = null;
-    if (!d || d.moved) return;
-    // a click on the map (not a mark): drop / move the pin there
-    const [x, y] = toView(e.clientX, e.clientY);
-    const [px, py] = apply(INV, x, y);
-    if (px < B.minX || py < B.minY || px > B.maxX || py > B.maxY) return;
-    const [lat, lon] = fromSvg(px, py);
-    onPin({ lat, lon, source: "pin" });
-  }
-  function onKeyDown(e: React.KeyboardEvent) {
-    const step = vb.w * 0.12;
-    const moves: Record<string, () => void> = {
-      "+": () => zoomAt(1.6), "=": () => zoomAt(1.6), "-": () => zoomAt(1 / 1.6), "0": () => fly(HOME),
-      ArrowLeft: () => setView({ ...view, cx: view.cx - step }), ArrowRight: () => setView({ ...view, cx: view.cx + step }),
-      ArrowUp: () => setView({ ...view, cy: view.cy - step }), ArrowDown: () => setView({ ...view, cy: view.cy + step }),
-    };
-    if (e.target === e.currentTarget && moves[e.key]) {
-      e.preventDefault();
-      moves[e.key]();
-    }
-  }
-  function locate() {
-    if (!("geolocation" in navigator)) return setNote(t.twin.ctl.locateUnavailable);
-    setLocating(true);
-    navigator.geolocation.getCurrentPosition(
-      (pos) => {
-        setLocating(false);
-        const { latitude: lat, longitude: lon } = pos.coords;
-        const [px, py] = toSvg(lat, lon);
-        if (px < B.minX || px > B.maxX || py < B.minY || py > B.maxY) return setNote(t.twin.ctl.outside);
-        onPin({ lat, lon, source: "me" });
-        flyToPlane(px, py, 14);
-      },
-      (err) => {
-        setLocating(false);
-        setNote(err.code === err.PERMISSION_DENIED ? t.twin.ctl.denied : t.twin.ctl.locateUnavailable);
-      },
-      { enableHighAccuracy: false, timeout: 10_000, maximumAge: 300_000 },
-    );
-  }
-
   // "Go to": fit a governorate's outline to the view, or fly to a city at city level.
   useEffect(() => {
     if (!area) return;
     const gov = OMAN_SVG_REGIONS.find((r) => r.id === area.key);
     if (gov) {
-      const [x0, y0, x1, y1] = gov.bbox;
-      const pts = [[x0, y0], [x1, y0], [x0, y1], [x1, y1]].map(([x, y]) => apply(M, x, y));
-      const xs = pts.map((p) => p[0]);
-      const ys = pts.map((p) => p[1]);
-      const z = Math.min(BASE.w / ((Math.max(...xs) - Math.min(...xs)) * 1.25), BASE.h / ((Math.max(...ys) - Math.min(...ys)) * 1.25));
-      fly({ cx: (Math.min(...xs) + Math.max(...xs)) / 2, cy: (Math.min(...ys) + Math.max(...ys)) / 2, z });
+      fly(fitBox(gov.bbox));
       return;
     }
     const city = AREAS.flatMap((g) => g.cities).find((ct) => ct.key === area.key);
@@ -316,7 +156,6 @@ export function TwinMap({ layer, groups, selectedKey, selectedEventId, pin, area
     );
   };
   const short = (g: PlaceGroup) => (g.place.key === "ocec" ? "OCEC" : placeName(g.place, lang));
-  const btn = "neu-raised grid h-11 w-11 place-items-center rounded-full text-ink transition hover:text-brand active:shadow-[var(--neu-inset)]";
   const pinXY = pin ? apply(M, ...toSvg(pin.lat, pin.lon)) : null;
   const c = t.twin.ctl;
 
@@ -332,13 +171,7 @@ export function TwinMap({ layer, groups, selectedKey, selectedEventId, pin, area
         aria-roledescription={c.roleDescription}
         aria-label={t.twin.mapAria(t.twin.oman, layer === "venues" ? t.twin.layerVenues : t.twin.layerEvents, layer === "venues" ? groups.length : eventDots.length)}
         aria-describedby="map-keys"
-        onWheel={onWheel}
-        onPointerDown={onPointerDown}
-        onPointerMove={onPointerMove}
-        onPointerUp={onPointerUp}
-        onPointerCancel={() => (drag.current = null)}
-        onDoubleClick={(e) => { const [x, y] = toView(e.clientX, e.clientY); zoomAt(2, x, y); }}
-        onKeyDown={onKeyDown}
+        {...handlers}
         preserveAspectRatio="xMidYMid meet"
       >
         {/* ---- ground: land, governorate lines, and (city level) wilayats, coast + roads ---- */}
@@ -375,7 +208,7 @@ export function TwinMap({ layer, groups, selectedKey, selectedEventId, pin, area
             : eventDots.map((d) => {
                 const [x, y] = apply(M, ...center(d.gx, d.gy));
                 const sel = d.e.id === selectedEventId;
-                const review = !CONFIRMED.has(d.e.status);
+                const review = !CONFIRMED_STATUSES.has(d.e.status);
                 return (
                   <g key={`d${d.e.id}`}>
                     {sel && <circle cx={x} cy={y} r={12 * u} fill="var(--map-event)" fillOpacity="0.2" />}
@@ -390,7 +223,7 @@ export function TwinMap({ layer, groups, selectedKey, selectedEventId, pin, area
           ? [...venueCells.values()].map((vc) => {
               const [x, y] = apply(M, ...center(vc.gx, vc.gy));
               const one = vc.groups.length === 1 ? vc.groups[0] : null;
-              const label = one ? t.twin.markerAria(placeName(one.place, lang), one.confirmed, one.events.length - one.confirmed) : c.cluster(vc.groups.length, vc.events);
+              const label = one ? t.twin.markerAria(placeName(one.place, lang), one.events.length) : c.cluster(vc.groups.length, vc.events);
               const act = () => (one ? onSelect(one.place.key) : flyToPlane(...center(vc.gx, vc.gy), Math.min(MAX_Z, view.z * 3)));
               return (
                 <circle key={`h${vc.gx}:${vc.gy}`} data-mark="" cx={x} cy={y} r={22 * u} fill="transparent" role="button" tabIndex={0} aria-label={label}
@@ -439,30 +272,16 @@ export function TwinMap({ layer, groups, selectedKey, selectedEventId, pin, area
         )}
       </svg>
 
-      {/* ---- controls ---- */}
-      {/* a row on phones (the map is short there), a column from sm up */}
-      <div className="absolute end-2 top-2 flex gap-1.5 sm:end-3 sm:top-3 sm:flex-col sm:gap-2">
-        <button type="button" className={btn} onClick={() => zoomAt(1.6)} aria-label={c.zoomIn} title={c.zoomIn} disabled={view.z >= MAX_Z}>
-          <svg aria-hidden="true" viewBox="0 0 20 20" className="h-4 w-4"><path d="M10 4v12M4 10h12" stroke="currentColor" strokeWidth="2" strokeLinecap="round" /></svg>
-        </button>
-        <button type="button" className={btn} onClick={() => zoomAt(1 / 1.6)} aria-label={c.zoomOut} title={c.zoomOut} disabled={view.z <= 1}>
-          <svg aria-hidden="true" viewBox="0 0 20 20" className="h-4 w-4"><path d="M4 10h12" stroke="currentColor" strokeWidth="2" strokeLinecap="round" /></svg>
-        </button>
-        <button type="button" className={btn} onClick={() => fly(HOME)} aria-label={c.fit} title={c.fit}>
-          <svg aria-hidden="true" viewBox="0 0 20 20" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round"><path d="M3.5 7.5v-4h4M16.5 7.5v-4h-4M3.5 12.5v4h4M16.5 12.5v4h-4" /></svg>
-        </button>
-        <button type="button" className={btn} onClick={locate} aria-label={c.locate} title={c.locate} aria-busy={locating}>
-          <svg aria-hidden="true" viewBox="0 0 20 20" className={`h-4 w-4 ${locating ? "animate-pulse" : ""}`} fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round"><circle cx="10" cy="10" r="5" /><circle cx="10" cy="10" r="1.6" fill="currentColor" /><path d="M10 1.5v3M10 15.5v3M1.5 10h3M15.5 10h3" /></svg>
-        </button>
-      </div>
+      <MapControls onZoomIn={() => zoomAt(1.6)} onZoomOut={() => zoomAt(1 / 1.6)} onFit={() => fly(HOME)} onLocate={locate}
+        canZoomIn={view.z < MAX_Z} canZoomOut={view.z > 1} locating={locating} />
 
       {/* bottom row: pin action + level-of-detail / zoom readout (the list floats on the other edge) */}
       <div className="absolute bottom-2 end-2 flex flex-wrap items-center justify-end gap-2 sm:bottom-3 sm:end-3">
         {pin && (
-          <button type="button" onClick={() => onPin(null)} className="neu-raised inline-flex min-h-11 items-center gap-2 rounded-full px-4 text-sm text-ink hover:text-brand">
+          <Button onClick={() => onPin(null)}>
             <span aria-hidden="true" className="h-2.5 w-2.5 rounded-full bg-[var(--map-pin)] ring-1 ring-[var(--map-border)]" />
             {pin.source === "me" ? c.clearMe : c.clearPin}
-          </button>
+          </Button>
         )}
         <span className="neu-raised pointer-events-none rounded-full px-3 py-1 text-xs tabular-nums text-muted" aria-live="polite">{c.lod[lod]} · {view.z.toFixed(1)}×</span>
       </div>

@@ -1,22 +1,13 @@
+import { CONFIRMED_STATUSES } from "../events/statuses";
 import type { RadarEvent } from "../events/types";
 import type { Datum } from "./components/Charts";
 
-const LIVE = new Set(["Upcoming", "Ongoing", "Rescheduled"]);
-
-/** Confirmed, not-yet-finished events (occasions and review items excluded). */
+/**
+ * Confirmed, not-yet-finished events (occasions excluded): what the map, the charts and the gauges count.
+ * (Items waiting for review never reach the site — see PUBLIC_STATUSES — so this is everything still ahead.)
+ */
 export function liveEvents(events: RadarEvent[]) {
-  return events.filter((e) => e.kind === "event" && LIVE.has(e.status));
-}
-
-const MAPPABLE = new Set(["Upcoming", "Ongoing", "Rescheduled", "Needs review", "Lead – verify"]);
-
-/** Everything still ahead with a real date: confirmed events plus those waiting for review. */
-export function upcomingIncludingReview(events: RadarEvent[]) {
-  return events.filter((e) => e.kind === "event" && MAPPABLE.has(e.status));
-}
-
-export function daysUntil(iso: string, todayIso: string) {
-  return Math.round((Date.parse(`${iso}T00:00:00Z`) - Date.parse(`${todayIso}T00:00:00Z`)) / 86_400_000);
+  return events.filter((e) => e.kind === "event" && CONFIRMED_STATUSES.has(e.status));
 }
 
 export function monthCounts(events: RadarEvent[], todayIso: string, locale = "en-GB", months = 6): Datum[] {
@@ -40,8 +31,4 @@ export function categoryCounts(events: RadarEvent[], top = 6): Datum[] {
   const head = sorted.slice(0, top).map(([label, value]) => ({ label, value }));
   const rest = sorted.slice(top).reduce((s, [, v]) => s + v, 0);
   return rest ? [...head, { label: "Other", value: rest }] : head;
-}
-
-export function todayInMuscat() {
-  return new Date().toLocaleDateString("en-CA", { timeZone: "Asia/Muscat" });
 }

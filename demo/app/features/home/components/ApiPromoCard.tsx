@@ -1,9 +1,9 @@
 import { AnimatePresence, motion } from "motion/react";
 import { useEffect, useState } from "react";
-import { Link } from "react-router";
 import { useI18n } from "../../../shared/i18n";
+import { Button } from "../../../shared/ui/Button";
 import { usePrefersStill } from "../../../shared/ui/motion";
-import { RadarMark } from "./RadarMark";
+import { RadarMark } from "../../../shared/ui/brand/RadarMark";
 
 const KEY = "oer-api-promo-dismissed";
 
@@ -70,24 +70,19 @@ export function ApiPromoCard({ className = "", onGone }: { className?: string; o
             exit={still ? { opacity: 0 } : { opacity: 0, scale: 0.05, rotate: 220, skewX: 12, filter: "blur(6px)" }}
             transition={{ duration: still ? 0.2 : 0.75, ease: [0.6, 0, 0.3, 1] }}
           >
-            <button
-              type="button"
-              onClick={dismiss}
-              aria-label={p.dismiss}
-              className="neu-raised absolute end-3 top-3 z-10 grid h-11 w-11 place-items-center rounded-full text-muted transition hover:text-ink"
-            >
+            <Button shape="icon" onClick={dismiss} aria-label={p.dismiss} className="absolute end-3 top-3 z-10">
               <svg aria-hidden="true" viewBox="0 0 20 20" className="h-4 w-4"><path d="M5 5l10 10M15 5L5 15" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" /></svg>
-            </button>
+            </Button>
             {/* the picture only where the card has room; beside the gauges (lg) the card stays as short as they are */}
-            <div className="well mb-4 grid aspect-[16/9] place-items-center rounded-[var(--radius-control)] lg:hidden">
+            <div className="well mb-4 grid aspect-[16/9] place-items-center rounded-control lg:hidden">
               <RadarMark className="h-24 w-auto" sweep />
             </div>
             <h3 id="api-promo-title" className="text-h3 text-ink lg:pe-12">{p.title}</h3>
             <p className="mt-1 text-sm text-muted lg:pe-12">{p.body}</p>
             <div className="mt-auto pt-4">
-              <Link to="/docs" className="btn-primary inline-flex min-h-11 w-full items-center justify-center rounded-full px-5 text-sm font-semibold">
+              <Button variant="primary" to="/docs" className="w-full justify-center">
                 {p.cta}
-              </Link>
+              </Button>
             </div>
           </motion.aside>
         )}

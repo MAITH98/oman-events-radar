@@ -1,7 +1,7 @@
-import { MUSCAT, OMAN } from "../geo/basemap";
+import { MUSCAT, OMAN } from "../../../shared/geo/basemap";
 import { useI18n } from "../../../shared/i18n";
 import { formatCoords, placeDistrict, placeName, type Place } from "../places";
-import { toPlane } from "../projection";
+import { toPlane } from "../../../shared/geo/plane";
 
 /** Square "where is it" tile: real roads around the venue, a glowing pin, name and coordinates. */
 export function LocationTile({ place, count }: { place: Place; count: number }) {
@@ -12,7 +12,7 @@ export function LocationTile({ place, count }: { place: Place; count: number }) 
   const half = inMuscat ? 70 : 90;
 
   return (
-    <figure className="well overflow-hidden rounded-[var(--radius-control)]">
+    <figure className="well overflow-hidden rounded-control">
       <div className="relative aspect-[16/9] bg-[var(--tile-bg)]">
       <svg viewBox={`${x - half} ${y - half} ${half * 2} ${half * 2}`} className="absolute inset-0 h-full w-full" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
         {inMuscat ? (

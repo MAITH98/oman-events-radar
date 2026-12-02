@@ -1,15 +1,15 @@
 import { useMemo } from "react";
-import { data, isRouteErrorResponse, Link, redirect } from "react-router";
+import { Link, redirect } from "react-router";
 import type { Route } from "./+types/search";
-import { fetchEvents, fetchNews, RadarApiError } from "../features/events/api";
-import { ApiErrorState } from "../features/events/components/ApiErrorState";
+import { fetchEvents, fetchNews, toRouteError } from "../features/events/api";
+import { RouteErrorState } from "../features/events/components/ApiErrorState";
 import { ResultCard } from "../features/events/components/ResultCard";
 import { searchAll, type ResultKind } from "../features/events/searchResults";
 import { buildSuggestions } from "../features/events/suggestions";
-import { todayInMuscat } from "../features/twin/stats";
+import { todayInMuscat } from "../shared/dates";
 import { dict, langFromMatches, useI18n } from "../shared/i18n";
-import { HeroBackdrop } from "../shared/ui/HeroBackdrop";
-import { Eyebrow } from "../shared/ui/PageHeader";
+import { Eyebrow } from "../shared/ui/Eyebrow";
+import { HeroCard } from "../shared/ui/HeroCard";
 import { Panel } from "../shared/ui/Panel";
 import { SearchPill } from "../shared/ui/SearchPill";
 
@@ -28,8 +28,7 @@ export async function clientLoader({ request }: Route.ClientLoaderArgs) {
     const [{ events }, { articles }] = await Promise.all([fetchEvents(), fetchNews()]);
     return { q, events, news: articles, today: todayInMuscat() };
   } catch (err) {
-    const status = err instanceof RadarApiError ? err.status : 502;
-    throw data(err instanceof RadarApiError ? err.message : "Unexpected error.", { status });
+    throw toRouteError(err);
   }
 }
 
@@ -56,9 +55,8 @@ export default function Search({ loaderData }: Route.ComponentProps) {
     // Home's rhythm: cards 16 px apart
     <div className="space-y-4">
       {/* the home hero's card, compact: what was searched, how much was found, search again */}
-      <section aria-labelledby="search-title" className="relative isolate z-10 rounded-[2rem] border border-[var(--glass-edge)] px-5 py-10 sm:px-10 sm:py-12">
-        <HeroBackdrop />
-        <Eyebrow className="text-muted">{t.search.eyebrow}</Eyebrow>
+      <HeroCard aria-labelledby="search-title" className="z-10 px-5 py-10 sm:px-10 sm:py-12">
+        <Eyebrow>{t.search.eyebrow}</Eyebrow>
         <h1 id="search-title" className="mt-4 text-h1 text-ink [overflow-wrap:anywhere]">
           {t.search.title} <span className="text-accent"><bdi>{t.search.quote(q)}</bdi></span>
         </h1>
@@ -67,10 +65,10 @@ export default function Search({ loaderData }: Route.ComponentProps) {
           <SearchPill key={q} action="/search" label={t.hero.searchLabel} placeholder={t.hero.searchPlaceholder} button={t.hero.searchButton}
             defaultValue={q} suggestions={suggestions} suggestLabels={t.suggest} />
         </div>
-      </section>
+      </HeroCard>
 
       {total === 0 ? (
-        <div className="well rounded-[var(--radius-card)] p-8 text-center">
+        <div className="well rounded-card p-8 text-center">
           <p className="text-h3 text-ink">{t.search.none}</p>
           <p className="measure mx-auto mt-2 text-muted">{t.search.noneHint}</p>
           <Link to="/calendar" className="mt-4 inline-flex min-h-11 items-center text-sm font-medium text-accent underline-offset-4 hover:underline">{t.search.openCalendar}</Link>
@@ -98,7 +96,5 @@ export default function Search({ loaderData }: Route.ComponentProps) {
 }
 
 export function ErrorBoundary({ error }: Route.ErrorBoundaryProps) {
-  const { t, lang } = useI18n();
-  const message = isRouteErrorResponse(error) && lang === "en" ? String(error.data) : t.common.unexpected;
-  return <ApiErrorState message={message} />;
+  return <RouteErrorState error={error} />;
 }

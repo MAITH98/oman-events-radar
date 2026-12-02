@@ -27,7 +27,7 @@ function Preview({ result }: { result: SearchResult }) {
 
   return (
     // no picture: a slim strip on phones instead of a large empty frame
-    <div className={`well relative overflow-hidden rounded-[var(--radius-control)] ${state === "none" ? "aspect-[4/1] sm:aspect-[16/9]" : "aspect-[16/9]"}`}>
+    <div className={`well relative overflow-hidden rounded-control ${state === "none" ? "aspect-[4/1] sm:aspect-[16/9]" : "aspect-[16/9]"}`}>
       <span aria-hidden="true" className={`absolute inset-0 grid place-items-center text-muted transition-opacity ${state === "ready" ? "opacity-0" : "opacity-60"}`}>
         <svg viewBox="0 0 24 24" className="h-10 w-10" fill="none" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round">{ICONS[result.kind]}</svg>
       </span>
@@ -54,9 +54,9 @@ export function ResultCard({ result }: { result: SearchResult }) {
   const title = (
     <bdi lang={result.lang}>{result.title}</bdi>
   );
-  const linkClass = "after:absolute after:inset-0 after:rounded-[var(--radius-card)] after:content-[''] focus-visible:outline-none";
+  const linkClass = "after:absolute after:inset-0 after:rounded-card after:content-[''] focus-visible:outline-none";
   return (
-    <article className="rounded-2xl border border-[var(--glass-edge)] bg-[var(--color-surface)] shadow-[var(--neu-raised-sm)] group relative flex h-full flex-col gap-3 p-3 transition hover:-translate-y-0.5 focus-within:[outline:2px_solid_var(--color-accent)] focus-within:[outline-offset:2px]">
+    <article className="neu-raised rounded-2xl group relative flex h-full flex-col gap-3 p-3 transition hover:-translate-y-0.5 focus-within:[outline:2px_solid_var(--color-accent)] focus-within:[outline-offset:2px]">
       <Preview result={result} />
       <div className="flex min-h-0 flex-1 flex-col gap-1 px-1 pb-1">
         <span className="text-xs font-medium text-accent">{t.suggest.kinds[result.kind]}</span>

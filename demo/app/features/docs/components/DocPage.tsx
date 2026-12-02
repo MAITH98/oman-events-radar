@@ -1,6 +1,7 @@
-import { Link, useLocation } from "react-router";
+import { useLocation } from "react-router";
 import { useDocsI18n } from "../i18n";
 import { DOCS_PAGES } from "../reference";
+import { Button } from "../../../shared/ui/Button";
 import { PageHeader } from "../../../shared/ui/PageHeader";
 
 export function DocPage({ title, lead, children }: { title: string; lead: React.ReactNode; children: React.ReactNode }) {
@@ -17,17 +18,18 @@ export function DocPage({ title, lead, children }: { title: string; lead: React.
       <PageHeader eyebrow={d.eyebrow} title={title} lead={lead} />
       {children}
       <nav aria-label={d.prevNext} className="flex flex-col gap-2 pt-2 sm:flex-row sm:justify-between">
+        {/* one line each: "← Previous: Endpoints" — the arrow follows the reading direction */}
         {prev ? (
-          <Link to={prev.to} className="neu-raised min-h-11 rounded-[var(--radius-control)] px-4 py-2 text-sm hover:text-brand">
-            <span className="block text-xs text-muted">{d.previous}</span>
-            <span className="rtl:hidden">← </span>{prev.label[lang]}<span className="ltr:hidden"> →</span>
-          </Link>
+          <Button to={prev.to}>
+            <span aria-hidden="true" className="rtl:hidden">←</span><span aria-hidden="true" className="ltr:hidden">→</span>
+            <span className="text-muted">{d.previous}:</span> {prev.label[lang]}
+          </Button>
         ) : <span />}
         {next && (
-          <Link to={next.to} className="neu-raised min-h-11 rounded-[var(--radius-control)] px-4 py-2 text-end text-sm hover:text-brand">
-            <span className="block text-xs text-muted">{d.next}</span>
-            {next.label[lang]} <span className="rtl:hidden">→</span><span className="ltr:hidden">←</span>
-          </Link>
+          <Button to={next.to} className="justify-end">
+            <span className="text-muted">{d.next}:</span> {next.label[lang]}
+            <span aria-hidden="true" className="rtl:hidden">→</span><span aria-hidden="true" className="ltr:hidden">←</span>
+          </Button>
         )}
       </nav>
     </article>
@@ -43,5 +45,5 @@ export function H2({ id, children }: { id: string; children: React.ReactNode }) 
 }
 
 export function InlineCode({ children }: { children: React.ReactNode }) {
-  return <code className="rounded bg-code px-1.5 py-0.5 font-mono text-[13px] [overflow-wrap:anywhere]">{children}</code>;
+  return <code className="rounded bg-code px-1.5 py-0.5 font-mono text-code [overflow-wrap:anywhere]">{children}</code>;
 }

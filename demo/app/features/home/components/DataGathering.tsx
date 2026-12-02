@@ -1,9 +1,8 @@
 import { useState } from "react";
-import { Link } from "react-router";
 import { useI18n } from "../../../shared/i18n";
 import type { SourceHealth, SourceKind } from "../../events/api";
 import type { RadarEvent } from "../../events/types";
-import { liveEvents, upcomingIncludingReview } from "../stats";
+import { liveEvents } from "../stats";
 import { ApiPromoCard } from "./ApiPromoCard";
 import { AutomationFlow } from "./AutomationFlow";
 import { groupByPlace } from "../places";
@@ -75,14 +74,11 @@ export function DataGathering({
   // the API card can be dismissed; the gauges then widen into its slot so the row stays full
   const [promo, setPromo] = useState(true);
   const live = liveEvents(events);
-  const upcoming = upcomingIncludingReview(events);
-  const { places, unspecified, abroad } = groupByPlace(upcoming);
-  const located = upcoming.length ? ((upcoming.length - unspecified - abroad) / upcoming.length) * 100 : 0;
+  const { places, unspecified, abroad } = groupByPlace(live);
+  const located = live.length ? ((live.length - unspecified - abroad) / live.length) * 100 : 0;
   const crossChecked = live.length ? (live.filter((e) => e.sources.length >= 2).length / live.length) * 100 : 0;
   const avgConfidence = live.length ? live.reduce((s, e) => s + e.confidence, 0) / live.length : 0;
   const uptime = health && health.total ? (health.ok / health.total) * 100 : 0;
-  const planned = live.filter((e) => Object.keys(e.workflow).length > 0).length;
-
 
   const inputs = KIND_ORDER.map((kind) => {
     const sources = health?.sources.filter((s) => s.kind === kind) ?? [];

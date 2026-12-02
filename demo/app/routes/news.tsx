@@ -1,8 +1,9 @@
 import { Form, useSearchParams, useSubmit } from "react-router";
 import type { Route } from "./+types/news";
-import { fetchNews } from "../features/events/api";
+import { fetchNews, toRouteError } from "../features/events/api";
+import { RouteErrorState } from "../features/events/components/ApiErrorState";
 import { NewsFront } from "../features/events/components/NewsFront";
-import { todayInMuscat } from "../features/twin/stats";
+import { todayInMuscat } from "../shared/dates";
 import { dict, langFromMatches, useI18n } from "../shared/i18n";
 import { PageHeader } from "../shared/ui/PageHeader";
 
@@ -11,11 +12,15 @@ export function meta({ matches }: Route.MetaArgs) {
 }
 
 export async function loader({}: Route.LoaderArgs) {
-  // today (Muscat) comes from the server, so the masthead date is the same in server and browser renders
-  return { ...(await fetchNews()), today: todayInMuscat() };
+  try {
+    // today (Muscat) comes from the server, so the masthead date is the same in server and browser renders
+    return { ...(await fetchNews()), today: todayInMuscat() };
+  } catch (err) {
+    throw toRouteError(err);
+  }
 }
 
-const control = "neu-inset min-h-11 w-full rounded-[var(--radius-control)] px-3 text-base text-ink sm:text-sm";
+const control = "neu-inset min-h-11 w-full rounded-control px-3 text-base text-ink sm:text-sm";
 
 export default function News({ loaderData }: Route.ComponentProps) {
   const { t } = useI18n();
@@ -51,10 +56,14 @@ export default function News({ loaderData }: Route.ComponentProps) {
       {loaderData.articles.length === 0 ? (
         <p className="hud-panel p-8 text-center text-muted">{t.news.unavailable}</p>
       ) : shown.length === 0 ? (
-        <p className="well rounded-[var(--radius-card)] p-8 text-center text-muted">{t.news.empty}</p>
+        <p className="well rounded-card p-8 text-center text-muted">{t.news.empty}</p>
       ) : (
         <NewsFront articles={shown} today={loaderData.today} />
       )}
     </div>
   );
+}
+
+export function ErrorBoundary({ error }: Route.ErrorBoundaryProps) {
+  return <RouteErrorState error={error} />;
 }

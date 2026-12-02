@@ -1,6 +1,9 @@
 import type { Config } from "@react-router/dev/config";
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
+import { API_BASE } from "./app/features/events/api";
+import { SOURCE_SITES } from "./app/features/events/sourceSites";
+import { PUBLIC_STATUSES } from "./app/features/events/statuses";
 
 /*
  * Static site for GitHub Pages (https://maith98.github.io/oman-events-radar/). Every page is pre-rendered with the
@@ -8,13 +11,12 @@ import { join } from "node:path";
  * radar's docs/ folder, so it uses the files just written). Search runs in the browser (routes/search.tsx).
  * Pictures are pre-rendered too: one file per event, news story and source logo (routes/media.$file.ts).
  */
-const API = "https://maith98.github.io/oman-events-radar";
 const BASE = process.env.PAGES_BASE ?? "/oman-events-radar/";
 
 async function radarJson(file: string): Promise<Record<string, unknown>> {
   const dir = process.env.RADAR_DATA_DIR;
   if (dir) return JSON.parse(await readFile(join(dir, file), "utf-8"));
-  const res = await fetch(`${API}/${file}`);
+  const res = await fetch(`${API_BASE}/${file}`);
   if (!res.ok) throw new Error(`${file}: HTTP ${res.status}`);
   return res.json();
 }
@@ -32,13 +34,11 @@ export default {
     concurrency: 2,
     paths: async () => {
       const [events, news] = await Promise.all([radarJson("events.json"), radarJson("news.json")]);
-      const { SOURCE_SITES } = await import("./app/features/events/sourceSites");
-      // only the events visitors can open (the same statuses the site shows; see PUBLIC_STATUSES in events/api.ts)
-      const PUBLIC = new Set(["Upcoming", "Ongoing", "Rescheduled", "Cancelled", "Occasion", "Past"]);
+      // only the events visitors can open (the statuses the site shows)
       const eventIds = ids((Array.isArray(events.events) ? events.events : [])
-        .filter((e: { status?: string }) => PUBLIC.has(String(e.status))));
+        .filter((e: { status?: string }) => PUBLIC_STATUSES.has(String(e.status))));
       const newsIds = ids(news.articles);
-      const sites = [...new Set(Object.values(SOURCE_SITES as Record<string, string>))];
+      const sites = [...new Set(Object.values(SOURCE_SITES))];
       return [
         "/", "/calendar", "/changes", "/news", "/credits", "/search",
         "/docs", "/docs/endpoints", "/docs/data-model", "/docs/examples", "/docs/webhooks", "/docs/guides",

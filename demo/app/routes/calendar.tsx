@@ -1,16 +1,18 @@
 import { useMemo } from "react";
-import { data, isRouteErrorResponse, useNavigation, useSearchParams } from "react-router";
+import { useNavigation, useSearchParams } from "react-router";
 import type { Route } from "./+types/calendar";
-import { fetchEvents, RadarApiError } from "../features/events/api";
+import { fetchEvents, toRouteError } from "../features/events/api";
 import { readMonth, shiftMonth } from "../features/events/calendar";
-import { ApiErrorState } from "../features/events/components/ApiErrorState";
+import { RouteErrorState } from "../features/events/components/ApiErrorState";
 import { EventCard } from "../features/events/components/EventCard";
 import { EventFiltersBar } from "../features/events/components/EventFiltersBar";
 import { MonthGrid } from "../features/events/components/MonthGrid";
 import { categoriesOf, filterEvents, groupByMonth, readFilters } from "../features/events/filters";
 import { buildSuggestions } from "../features/events/suggestions";
-import { todayInMuscat } from "../features/twin/stats";
+import { formatWeekdayLong, isoDate, todayInMuscat } from "../shared/dates";
 import { dict, langFromMatches, useI18n } from "../shared/i18n";
+import { Button } from "../shared/ui/Button";
+import { Eyebrow } from "../shared/ui/Eyebrow";
 import { PageHeader } from "../shared/ui/PageHeader";
 import { Panel } from "../shared/ui/Panel";
 
@@ -23,8 +25,7 @@ export async function loader({}: Route.LoaderArgs) {
   try {
     return { ...(await fetchEvents()), today: todayInMuscat() };
   } catch (err) {
-    const status = err instanceof RadarApiError ? err.status : 502;
-    throw data(err instanceof RadarApiError ? err.message : "Unexpected error.", { status });
+    throw toRouteError(err);
   }
 }
 
@@ -32,16 +33,12 @@ export async function loader({}: Route.LoaderArgs) {
  * the going-out nights in Oman. */
 function readRange(params: URLSearchParams, today: string) {
   const iso = (d: Date) => d.toISOString().slice(0, 10);
-  const at = (s: string) => new Date(`${s}T00:00:00Z`);
-  const fmt = (from: string, to: string) => (locale: string) => {
-    const opts: Intl.DateTimeFormatOptions = { weekday: "long", day: "numeric", month: "long", timeZone: "UTC" };
-    const a = at(from).toLocaleDateString(locale, opts);
-    return from === to ? a : `${a} – ${at(to).toLocaleDateString(locale, opts)}`;
-  };
+  const fmt = (from: string, to: string) => (locale: string) =>
+    from === to ? formatWeekdayLong(from, locale) : `${formatWeekdayLong(from, locale)} – ${formatWeekdayLong(to, locale)}`;
   const day = params.get("day");
   if (day && /^\d{4}-\d{2}-\d{2}$/.test(day)) return { from: day, to: day, label: fmt(day, day) };
   const when = params.get("when");
-  const t0 = at(today);
+  const t0 = isoDate(today);
   if (when === "today") return { from: today, to: today, label: fmt(today, today) };
   if (when === "weekend") {
     const back = (t0.getUTCDay() - 4 + 7) % 7;                     // Thursday of this week (Sunday = 0)
@@ -108,8 +105,7 @@ export default function Calendar({ loaderData }: Route.ComponentProps) {
   return (
     // Home's rhythm: cards 16 px apart
     <div className="space-y-4">
-      <PageHeader eyebrow={t.calendar.eyebrow} title={t.calendar.title} lead={t.home.intro(loaderData.events.length)}>
-      </PageHeader>
+      <PageHeader eyebrow={t.calendar.eyebrow} title={t.calendar.title} lead={t.home.intro(loaderData.events.length)} />
 
       {/* key resets the uncontrolled fields when the URL changes (back/forward buttons) */}
       <EventFiltersBar key={params.toString()} filters={filters} categories={categoriesOf(loaderData.events)}
@@ -123,10 +119,10 @@ export default function Calendar({ loaderData }: Route.ComponentProps) {
         {whenLinks.map(([w, label]) => {
           const current = (activeWhen ?? null) === w;
           return (
-            <a key={label} href={`${linkWith({ when: w, day: null })}#agenda`} aria-current={current ? "page" : undefined}
-              className={`inline-flex min-h-11 items-center rounded-full px-4 text-sm ${current ? "bg-accent text-surface" : "neu-raised text-ink hover:text-brand"}`}>
+            <Button key={label} variant={current ? "primary" : "secondary"} href={`${linkWith({ when: w, day: null })}#agenda`}
+              aria-current={current ? "page" : undefined}>
               {label}
-            </a>
+            </Button>
           );
         })}
       </nav>
@@ -137,12 +133,12 @@ export default function Calendar({ loaderData }: Route.ComponentProps) {
           <a href={pastHref} className="text-accent underline-offset-4 hover:underline">{showPast ? t.calendar.hidePast : t.calendar.showPast}</a>
         </span>}>
         {groups.length === 0 ? (
-          <p className="well rounded-[var(--radius-card)] p-8 text-center text-muted">{t.home.noMatch}</p>
+          <p className="well rounded-card p-8 text-center text-muted">{t.home.noMatch}</p>
         ) : (
           <div className="space-y-6">
             {groups.map((g, i) => (
               <section key={g.month} aria-labelledby={`month-${i}`}>
-                <h3 id={`month-${i}`} className="mb-3 text-xs font-medium uppercase tracking-[0.16em] text-muted rtl:tracking-normal">{g.month}</h3>
+                <Eyebrow as="h3" id={`month-${i}`} className="mb-3">{g.month}</Eyebrow>
                 <ul className="grid auto-rows-fr gap-3 lg:grid-cols-2">
                   {g.events.map((e) => (
                     <li key={e.id} className="min-w-0">
@@ -160,7 +156,5 @@ export default function Calendar({ loaderData }: Route.ComponentProps) {
 }
 
 export function ErrorBoundary({ error }: Route.ErrorBoundaryProps) {
-  const { t, lang } = useI18n();
-  const message = isRouteErrorResponse(error) && lang === "en" ? String(error.data) : t.common.unexpected;
-  return <ApiErrorState message={message} />;
+  return <RouteErrorState error={error} />;
 }

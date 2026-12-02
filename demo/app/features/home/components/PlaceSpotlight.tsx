@@ -1,12 +1,11 @@
 import { AnimatePresence, motion } from "motion/react";
 import { useState } from "react";
-import { Link } from "react-router";
 import { useI18n } from "../../../shared/i18n";
+import { Button } from "../../../shared/ui/Button";
 import { usePrefersStill } from "../../../shared/ui/motion";
-import { formatRange } from "../../events/filters";
+import { daysUntil, formatRange } from "../../../shared/dates";
 import type { RadarEvent } from "../../events/types";
 import { formatCoords, placeDistrict, placeName, type PlaceGroup } from "../places";
-import { daysUntil } from "../stats";
 import { LocationTile } from "./LocationTile";
 import { isPlaceholder, previewUrl } from "../../media/urls";
 
@@ -62,7 +61,7 @@ export function PlaceSpotlight({
 
   return (
     <div className="flex h-full flex-col gap-4">
-      <div className="well relative aspect-[4/3] overflow-hidden rounded-[var(--radius-control)]">
+      <div className="well relative aspect-[4/3] overflow-hidden rounded-control">
         <AnimatePresence initial={false} mode="popLayout">
           <motion.div
             key={key}
@@ -92,9 +91,9 @@ export function PlaceSpotlight({
           <p className="text-sm text-muted">
             {t.category[event.category] ?? event.category} · {t.twin.inDays(daysUntil(event.start, today))}
           </p>
-          <Link to={`/events/${event.id}`} className="btn-primary inline-flex min-h-11 items-center rounded-full px-5 text-sm font-semibold">
+          <Button variant="primary" to={`/events/${event.id}`}>
             {t.twin.openEvent}
-          </Link>
+          </Button>
         </div>
       ) : (
         <ul className="divide-y divide-line">

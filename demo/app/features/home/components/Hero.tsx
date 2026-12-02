@@ -1,12 +1,12 @@
 import { Link } from "react-router";
 import { useI18n } from "../../../shared/i18n";
-import { HeroBackdrop } from "../../../shared/ui/HeroBackdrop";
 import { InfoPopup } from "../../../shared/ui/InfoPopup";
 import { RotatingWord } from "../../../shared/ui/RotatingWord";
 import { SearchPill } from "../../../shared/ui/SearchPill";
 import type { Suggestion } from "../../../shared/ui/SuggestInput";
-import { RadarMark } from "./RadarMark";
-import { Eyebrow } from "../../../shared/ui/PageHeader";
+import { RadarMark } from "../../../shared/ui/brand/RadarMark";
+import { Eyebrow } from "../../../shared/ui/Eyebrow";
+import { HeroCard } from "../../../shared/ui/HeroCard";
 
 const Arrow = () => (
   <svg aria-hidden="true" viewBox="0 0 20 20" className="h-4 w-4 rtl:rotate-180"><path d="M4 10h11m-4-4 4 4-4 4" fill="none" stroke="currentColor" strokeWidth="1.8" /></svg>
@@ -21,14 +21,13 @@ export function Hero({ query, suggestions }: { query: string; suggestions: Sugge
   const { t } = useI18n();
   const [lead, last] = t.hero.headlineParts;
   return (
-    <section aria-labelledby="hero-title" className="relative isolate z-10 rounded-[2rem] border border-[var(--glass-edge)] px-5 py-10 sm:px-10 sm:py-14 lg:py-16">
-      <HeroBackdrop />
+    <HeroCard aria-labelledby="hero-title" className="z-10 px-5 py-10 sm:px-10 sm:py-14 lg:py-16">
       <div className="grid gap-8 lg:grid-cols-[1.35fr_1fr]">
         {/* Three zones: header (eyebrow) pinned to the top, footer (Use the API) pinned to the bottom,
             body (title → 24 → subline → 48 → search) centred between them, at least 48 px from each. */}
         <div className="flex min-w-0 flex-col gap-8 sm:gap-12">
           <header className="flex items-center gap-3">
-            <Eyebrow className="text-muted">{t.hero.eyebrow}</Eyebrow>
+            <Eyebrow>{t.hero.eyebrow}</Eyebrow>
             <InfoPopup label={t.hero.infoLabel} title={t.hero.infoTitle} body={t.hero.sub} close={t.hero.infoClose} />
           </header>
 
@@ -60,6 +59,6 @@ export function Hero({ query, suggestions }: { query: string; suggestions: Sugge
           <RadarMark className="hero-radar h-auto w-full" sweep engraved />
         </div>
       </div>
-    </section>
+    </HeroCard>
   );
 }

@@ -1,4 +1,4 @@
-import type { SourceKind } from "../../events/api";
+import type { SourceKind } from "./types";
 
 /** Line icons per source type (24 px box, drawn with currentColor) — shared by the automation and the credits page. */
 export const KIND_ICONS: Record<SourceKind, React.ReactNode> = {

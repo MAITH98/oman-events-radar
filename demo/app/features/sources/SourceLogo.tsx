@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { logoUrl } from "../../media/urls";
+import { logoUrl } from "../media/urls";
 
 /** True when an image shows (next to) nothing on a white tile: almost every pixel near-white or transparent (e.g. a white-only icon). */
 function looksBlank(img: HTMLImageElement): boolean {
@@ -30,7 +30,7 @@ export function SourceLogo({ name, site, className = "h-9 w-9" }: { name: string
   const [failed, setFailed] = useState(!site);
   const initials = name.replace(/[^\p{L}\p{N} ]/gu, "").split(/\s+/).filter(Boolean).slice(0, 2).map((w) => w[0]).join("").toUpperCase();
   return (
-    <span aria-hidden="true" className={`flex shrink-0 items-center justify-center overflow-hidden text-xs font-semibold rounded-xl border border-[var(--glass-edge)] bg-white text-[#0b2a2c] shadow-[var(--neu-raised-sm)] ${className}`}>
+    <span aria-hidden="true" className={`flex shrink-0 items-center justify-center overflow-hidden text-xs font-semibold rounded-xl border border-[var(--glass-edge)] bg-logo-tile text-logo-ink shadow-[var(--neu-raised-sm)] ${className}`}>
       {failed ? initials || "•" : (
         <img src={logoUrl(site!)} alt="" loading="lazy" referrerPolicy="no-referrer"
           onLoad={(e) => looksBlank(e.currentTarget) && setFailed(true)}

@@ -9,13 +9,17 @@ A React Router (framework mode) website that calls the public **Oman Events Rada
 | `/` | `events.json`, `watchlist.json`, `news.json`, `changes.json` | Home: hero with search, source-logo loop, venue map (Go to…, layers, list, locate me) with its picture card, news showcase, charts, the automation (sources → radar → results, each with a (!) details popup), health gauges and the API card |
 | `/search?q=` | `events.json`, `news.json` | Search results (opened only by searching; no query → home): events, news, venues and organisers as card grids, each event / news card with its picture; runs in the browser |
 | `/media/<kind>-<id>.jpg`, `/media/logo-<site>.png` | the item's own web page / the source's site | Pictures, written once per daily build (see below) |
-| `/calendar` | `events.json` | Post reminders popup (once per session), month grid + agenda of equal-height cards; search, view, relevance and category filters kept in the URL |
-| `/events/:id` | `events.json` + `changes.json` (in parallel) | Hero card with the event's live picture, details (sources by name and logo, start/end time when published), content plan, hashtags, change history |
+| `/calendar` | `events.json` | Month grid + agenda of equal-height cards; quick ranges (today, this weekend, this month); search, view and category filters kept in the URL |
+| `/events/:id` | `events.json` | Hero card with the event's live picture, add-to-calendar / share / directions, and its details (sources by name and logo, start/end time when published) |
 | `/changes` | `changes.json` | The change feed an ERP consumes (created / updated / rescheduled / cancelled / removed) |
 | `/news` | `news.json` | Event stories from Omani newspapers (EN + AR) as a newspaper front page with each story's picture; duplicates folded ("Also in …") |
 
 Navigation: **Home · Calendar · Changes · API**. A short ØER intro animation plays once per browser session
 (skippable, never under reduced motion).
+
+The site is a **public, visitors-only event guide**: it shows confirmed events (`PUBLIC_STATUSES` in
+`app/features/events/statuses.ts`) and nothing of the team's workflow — no relevance badges, review statuses, post
+reminders, content plans, hashtags or change history per event. Those stay in the radar's data and API.
 
 ## Design system
 
@@ -53,7 +57,8 @@ All tokens and utilities live in `app/app.css`.
 | `text-lead` | Intro under a title | 17 px | 1.65 | 400 |
 | body | Running text | 16 px | 1.65 | 400 |
 | `text-sm` / `text-xs` | Meta, labels, captions | 14 / 12 px | — | 400–500 |
-| `Eyebrow` | Small label above titles | 12 px, uppercase, 0.3em tracking (none in Arabic) | — | 500 |
+| `Eyebrow` | The one small-caps label (above titles, over groups, on card tops) | 12 px, uppercase, 0.2em tracking (none in Arabic) | — | 500 |
+| `text-code` | Code, field names (docs) | 13 px | — | 400–500 |
 
 - **Readability rules:** running text is held to a `measure` of 58ch (≈ 60–70 Latin characters per line; 44ch in Arabic, whose letters are narrower). Paragraphs stay within 4–6 lines. Measured on every page in English and Arabic: max 74 characters per line, max 5 lines per paragraph.
 - **Alignment:** text is start-aligned (left in English, right in Arabic); only the intro and empty states are centred. Table headers align with their columns. Letter spacing is never applied to Arabic.
@@ -97,11 +102,40 @@ Every text pair meets WCAG 2.2 AA (≥ 4.5:1); control borders and chart marks �
 
 ### Radii & elevation
 
-Cards 20 px · controls 14 px · pills and round buttons fully rounded. Elevation is the raised shadow pair (`--neu-raised`, `--neu-raised-sm`) and the pressed pair (`--neu-inset`); the only other shadow is under the info dialog, which floats over a dimmed page.
+Cards 20 px (`rounded-card`) · fields and wells 14 px (`rounded-control`) · hero cards and the info dialog 32 px
+(`rounded-hero`) · pills and round buttons fully rounded. Elevation is the raised shadow pair (`--neu-raised`, `--neu-raised-sm`) and the pressed pair (`--neu-inset`); the only other shadow is under the info dialog, which floats over a dimmed page.
 
 ### Motion & accessibility
 
 Motion explains something (nav highlight sliding, radar sweep, the once-per-session logo intro) and stops completely under `prefers-reduced-motion`. EN + AR with full RTL; the logo never mirrors. Keyboard focus is always visible (2 px amber ring).
+
+### Tokens and shared components — use these; do not hand-roll class strings
+
+Tokens (all in `app/app.css`, light values in `@theme`, dark values under `:root[data-theme="dark"]`):
+
+| Kind | Tokens / utilities |
+|---|---|
+| Colour | `canvas` `surface` `raised` `ink` `muted` `line` `control` `brand` `brand-ink` `accent` `ember` `ok` `chart`, badge pairs `high` / `medium` / `low` / `alert` (+ `-bg`), `code`, logo tile `logo-tile` / `logo-ink` / `logo-muted` |
+| Radius | `rounded-card` · `rounded-control` · `rounded-hero` · `rounded-full` |
+| Type | `text-display` `text-h1` `text-h2` `text-h3` `text-title` `text-lead` `text-body` `text-code` (+ Tailwind `text-sm` / `text-xs`) |
+| Surfaces | `hud-panel` (card) · `neu-raised` (raised control / item card) · `neu-inset` (field, track) · `well` (recessed) · `btn-primary` (the filled action) · `measure` (reading width) |
+| Theme-only CSS variables | `--glass-edge`, `--neu-*` shadows, `--map-*` / `--tile-*` (map), `--logo-*` / `--radar-*` (logo art), `--hero-backdrop` |
+
+Shared components (`app/shared/ui/`):
+
+| Component | Use it for |
+|---|---|
+| `Button` | Every button and button-like link: `variant` primary / secondary, `shape` pill / icon; renders `<button>`, a router `<Link>` (`to`) or an `<a>` (`href`, `external`) |
+| `HeroCard` | The hero frame (radius, glass edge, `HeroBackdrop`) — Home hero, `PageHeader`, search, credits, event header |
+| `PageHeader` | Every page's header (eyebrow → H1 → lead) |
+| `Panel` | A titled card on any page |
+| `Eyebrow` | Every small-caps label |
+| `Badge` (`features/events/components/Badges.tsx`) | Chips: category, region, status, change type |
+| `MenuButton` | The phone dropdown that replaces a row of options (nav, docs pages) |
+| `brand/Wordmark`, `brand/RadarMark` | The logo and the home link (header, footer, intro) |
+
+Rule: compose these. A new screen should need no new button, card frame, label or dropdown class string; if a look
+is missing, add a variant to the shared component (and to the registry) instead of copying classes.
 
 Components and their states are listed in [`docs/component-registry.md`](docs/component-registry.md).
 
@@ -166,7 +200,10 @@ The fetch is a server-side read of third-party content, so it is locked down (`a
 - `app/features/events/api.ts` — the only place that reads the API. At build time it reads the radar's files from
   `RADAR_DATA_DIR` (or `https://maith98.github.io/oman-events-radar` when unset); in the browser (search) it reads them
   from the same site. Every response is validated and normalised before rendering, and only `http(s)` links are rendered.
-- Route modules (`app/routes/*`) stay thin: loader → component → `ErrorBoundary`.
+- Route modules (`app/routes/*`) stay thin: loader → component → `ErrorBoundary`. Every loader turns a failure into
+  the same route error with `toRouteError(err)` (api.ts), and every `ErrorBoundary` renders `RouteErrorState`.
+- One source of truth each: statuses in `features/events/statuses.ts`, the base URL `API_BASE` in `events/api.ts`
+  (also used by `react-router.config.ts` and the docs), dates in `app/shared/dates.ts`.
 
 ## Run
 

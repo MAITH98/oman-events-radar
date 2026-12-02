@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { API_BASE } from "../reference";
+import { Button } from "../../../shared/ui/Button";
 import { useDocsI18n } from "../i18n";
 import { CodeBlock } from "./CodeBlock";
 
@@ -58,7 +59,7 @@ export function ApiExplorer() {
               setChoice(Number(e.target.value));
               setResult({ kind: "idle" });
             }}
-            className="neu-inset min-h-11 w-full rounded-[var(--radius-control)] px-3 font-mono text-base text-ink sm:text-sm"
+            className="neu-inset min-h-11 w-full rounded-control px-3 font-mono text-base text-ink sm:text-sm"
           >
             {OPTIONS.map((o, i) => (
               <option key={o.path} value={i}>
@@ -67,14 +68,9 @@ export function ApiExplorer() {
             ))}
           </select>
         </label>
-        <button
-          type="button"
-          onClick={send}
-          disabled={result.kind === "loading"}
-          className="btn-primary min-h-11 self-end rounded-[var(--radius-control)] px-5 text-sm font-medium disabled:opacity-60 max-sm:w-full"
-        >
+        <Button variant="primary" onClick={send} disabled={result.kind === "loading"} className="self-end justify-center max-sm:w-full">
           {result.kind === "loading" ? d.sending : d.send}
-        </button>
+        </Button>
       </div>
       <p className="font-mono text-xs text-muted [overflow-wrap:anywhere]" dir="ltr">GET {url}</p>
 

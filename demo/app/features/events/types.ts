@@ -44,11 +44,6 @@ export interface RadarEvent {
   hashtags: string[];
 }
 
-export interface EventsResponse {
-  generatedAt: string;
-  events: RadarEvent[];
-}
-
 export interface NewsEvent {
   name: string;
   start: string;

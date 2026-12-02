@@ -1,10 +1,12 @@
 import { useState } from "react";
+import { isoDate } from "../../../shared/dates";
 import { useI18n } from "../../../shared/i18n";
+import { Button } from "../../../shared/ui/Button";
 import type { RadarEvent } from "../types";
 
 const compact = (iso: string) => iso.replaceAll("-", "");
 const nextDay = (iso: string) => {
-  const d = new Date(`${iso}T00:00:00Z`);
+  const d = isoDate(iso);
   d.setUTCDate(d.getUTCDate() + 1);
   return d.toISOString().slice(0, 10);
 };
@@ -45,7 +47,6 @@ export function EventActions({ event, pageUrl }: { event: RadarEvent; pageUrl: s
   // directions: the venue itself (with the country), the city only when there is no venue
   const where = [event.venue || event.city, "Oman"].filter(Boolean).join(", ");
   const maps = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(where)}`;
-  const btn = "neu-raised inline-flex min-h-11 items-center gap-2 rounded-full px-4 text-sm font-medium text-ink transition hover:text-brand";
 
   const share = async () => {
     try {
@@ -63,14 +64,12 @@ export function EventActions({ event, pageUrl }: { event: RadarEvent; pageUrl: s
 
   return (
     <div className="mt-5 flex flex-wrap gap-2">
-      <a className={btn} href={google.toString()} target="_blank" rel="noopener noreferrer">{t.event.googleCalendar}</a>
-      <a className={btn} href={`data:text/calendar;charset=utf-8,${encodeURIComponent(ics)}`} download={`${event.id}.ics`}>{t.event.icsFile}</a>
-      <button type="button" className={btn} onClick={share}>
+      <Button href={google.toString()} external>{t.event.googleCalendar}</Button>
+      <Button href={`data:text/calendar;charset=utf-8,${encodeURIComponent(ics)}`} download={`${event.id}.ics`}>{t.event.icsFile}</Button>
+      <Button onClick={share}>
         <span aria-live="polite">{copied ? t.event.copied : t.event.share}</span>
-      </button>
-      {(event.venue || event.city) && (
-        <a className={btn} href={maps} target="_blank" rel="noopener noreferrer">{t.event.directions}</a>
-      )}
+      </Button>
+      {(event.venue || event.city) && <Button href={maps} external>{t.event.directions}</Button>}
     </div>
   );
 }

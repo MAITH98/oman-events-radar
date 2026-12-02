@@ -30,7 +30,7 @@ export function Segmented<T extends string>({
             role="radio"
             aria-checked={on}
             onClick={() => onChange(o.value)}
-            className={`relative min-h-9 rounded-full px-4 text-sm font-medium ${on ? "text-brand-ink" : "text-muted hover:text-ink"}`}
+            className={`relative min-h-11 rounded-full px-4 text-sm font-medium ${on ? "text-brand-ink" : "text-muted hover:text-ink"}`}
           >
             {on && (
               <motion.span

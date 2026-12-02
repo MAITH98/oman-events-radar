@@ -1,7 +1,8 @@
 import { Link } from "react-router";
-import { LogoMark } from "../features/twin/components/RadarMark";
 import { useI18n } from "../shared/i18n";
 import { OWNER_LINKS } from "../shared/site";
+import { Button } from "../shared/ui/Button";
+import { Wordmark } from "../shared/ui/brand/Wordmark";
 
 // App-shell composition (like the header in root.tsx): may use features and shared code.
 
@@ -36,10 +37,7 @@ export function SiteFooter() {
   return (
     <footer className="border-t border-[var(--glass-edge)] bg-canvas/70 backdrop-blur-md">
       <div className="mx-auto grid max-w-7xl grid-cols-1 items-center justify-items-center gap-6 px-4 py-8 sm:grid-cols-[1fr_auto_1fr] sm:justify-items-stretch">
-        <Link to="/" className="flex min-h-11 flex-col items-center justify-center gap-0.5 sm:justify-self-start" aria-label={t.nav.homeLink}>
-          <LogoMark glow={false} className="h-10 w-auto" />
-          <span className="whitespace-nowrap text-xs font-medium uppercase leading-none tracking-[0.18em] text-muted ltr:-me-[0.18em] rtl:tracking-normal">{t.nav.brand}</span>
-        </Link>
+        <Wordmark logoClassName="h-10 w-auto" className="sm:justify-self-start" />
 
         <nav aria-label={f.pages}>
           <ul className="flex flex-wrap items-center justify-center gap-x-2 gap-y-1 text-sm">
@@ -56,26 +54,19 @@ export function SiteFooter() {
         </nav>
 
         <div className="flex items-center gap-2 sm:justify-self-end">
-          <Link to="/credits" className="neu-raised inline-flex min-h-11 items-center gap-2 rounded-full px-4 text-sm font-medium text-ink transition hover:text-brand active:shadow-[var(--neu-inset)]">
+          <Button to="/credits">
             <svg aria-hidden="true" viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
               <rect x="3" y="5" width="18" height="14" rx="2.5" /><path d="M7 9h10M8.5 12h7M10 15h4" />
             </svg>
             {f.credits}
-          </Link>
+          </Button>
           {profiles.length > 0 && (
             <ul className="flex items-center gap-2" aria-label={f.profiles}>
               {profiles.map((k) => (
                 <li key={k}>
-                  <a
-                    href={OWNER_LINKS[k]}
-                    target="_blank"
-                    rel="me noopener noreferrer"
-                    aria-label={f.links[k]}
-                    title={f.links[k]}
-                    className="neu-raised grid h-11 w-11 place-items-center rounded-full text-ink transition hover:text-brand active:shadow-[var(--neu-inset)]"
-                  >
+                  <Button shape="icon" href={OWNER_LINKS[k]} external rel="me noopener noreferrer" aria-label={f.links[k]} title={f.links[k]}>
                     <svg aria-hidden="true" viewBox="0 0 24 24" className="h-[18px] w-[18px]">{ICONS[k]}</svg>
-                  </a>
+                  </Button>
                 </li>
               ))}
             </ul>

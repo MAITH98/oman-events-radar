@@ -1,5 +1,5 @@
 import type { Suggestion } from "../../shared/ui/SuggestInput";
-import { formatRange } from "./filters";
+import { formatRange } from "../../shared/dates";
 import type { RadarEvent } from "./types";
 
 const HIDDEN = new Set(["Removed"]);

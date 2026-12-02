@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { RadarMark } from "../../twin/components/RadarMark";
+import { RadarMark } from "../../../shared/ui/brand/RadarMark";
 import { isPlaceholder, previewUrl } from "../../media/urls";
 
 /**

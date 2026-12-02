@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Link } from "react-router";
 import { useI18n } from "../../../shared/i18n";
-import { formatDay, formatRange } from "../filters";
+import { formatDay, formatRange, formatWeekdayLong } from "../../../shared/dates";
 import type { NewsArticle } from "../types";
 import { StoryImage } from "./StoryImage";
 
@@ -63,7 +63,7 @@ function EventBox({ article }: { article: NewsArticle }) {
   const ev = article.event;
   if (!ev) return null;
   return (
-    <div className="well mt-3 rounded-[var(--radius-control)] p-3 text-sm">
+    <div className="well mt-3 rounded-control p-3 text-sm">
       <p className="text-xs text-accent">{t.news.found}</p>
       <p className="mt-0.5 font-medium [overflow-wrap:anywhere]" lang={article.lang}><bdi>{ev.name}</bdi></p>
       <dl className="mt-1 grid grid-cols-[max-content_1fr] gap-x-3 gap-y-0.5 text-xs">
@@ -102,7 +102,7 @@ export function NewsFront({ articles, today }: { articles: NewsArticle[]; today:
   if (!lead) return null;
   const side = others.slice(0, SIDE);
   const rest = others.slice(SIDE);
-  const dateline = new Date(`${today}T00:00:00Z`).toLocaleDateString(locale, { weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+  const dateline = formatWeekdayLong(today, locale, true);
 
   return (
     <section aria-labelledby="front-title" className="hud-panel p-5 sm:p-8">

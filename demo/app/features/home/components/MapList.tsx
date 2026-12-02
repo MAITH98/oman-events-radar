@@ -1,14 +1,15 @@
 import { useState } from "react";
 import { Link } from "react-router";
+import { isoDate } from "../../../shared/dates";
 import { useI18n } from "../../../shared/i18n";
 import { matchRank } from "../../../shared/search";
+import { CONFIRMED_STATUSES } from "../../events/statuses";
 import type { RadarEvent } from "../../events/types";
 import { placeDistrict, placeName, type PlaceGroup } from "../places";
 import { distanceKm } from "../projection";
 import type { Layer, MapPin } from "./TwinMap";
 
-type Filter = "all" | "confirmed" | "review" | "high";
-const CONFIRMED = new Set(["Upcoming", "Ongoing", "Rescheduled"]);
+type Filter = "all" | "confirmed";
 
 /**
  * The list inside the venue map card (venues or upcoming events, following the map's layer), with its own mini
@@ -55,20 +56,17 @@ export function MapList({
 
   const venuesAll = places.filter((p) => {
     if (filter === "confirmed" && p.confirmed === 0) return false;
-    if (filter === "review" && p.confirmed === p.events.length) return false;
     return has(`${p.place.name} ${p.place.nameAr}`, `${p.place.district} ${p.place.districtAr}`);
   });
   const venues = pin ? [...venuesAll].sort((a, b) => kmOfPlace(a) - kmOfPlace(b)) : venuesAll;
   const eventsAll = events.filter((e) => {
-    if (filter === "confirmed" && !CONFIRMED.has(e.status)) return false;
-    if (filter === "review" && CONFIRMED.has(e.status)) return false;
-    if (filter === "high" && e.relevance !== "High") return false;
+    if (filter === "confirmed" && !CONFIRMED_STATUSES.has(e.status)) return false;
     return has(e.title, [e.venue, e.city, e.organizer, e.category, t.category[e.category] ?? ""].join(" "));
   });
   const shownEvents = pin ? [...eventsAll].sort((a, b) => kmOfEvent(a) - kmOfEvent(b) || a.start.localeCompare(b.start)) : eventsAll;
   const count = layer === "venues" ? venues.length : shownEvents.length;
   const total = layer === "venues" ? places.length : events.length;
-  const field = "neu-inset min-h-11 rounded-[var(--radius-control)] px-3 text-sm text-ink";
+  const field = "neu-inset min-h-11 rounded-control px-3 text-sm text-ink";
 
   return (
     <div id={id} className="hud-panel mt-3 flex max-h-[26rem] flex-col p-2 sm:absolute sm:inset-y-2 sm:start-2 sm:mt-0 sm:max-h-none sm:w-80">
@@ -81,12 +79,11 @@ export function MapList({
         <select id={`${id}-f`} value={filter} onChange={(e) => setFilter(e.target.value as Filter)} className={`${field} min-[380px]:max-w-[9.5rem]`}>
           <option value="all">{l.all}</option>
           <option value="confirmed">{l.confirmed}</option>
-          {layer === "events" && <option value="high">{l.high}</option>}
         </select>
       </div>
       <p className="px-2 pb-1 pt-1 text-xs text-muted" aria-live="polite">{l.count(count, total)}{pin ? ` · ${pin.source === "me" ? l.byDistanceMe : l.byDistance}` : ""}</p>
       {pin && (
-        <button type="button" onClick={onClearPin} className="mx-1 mb-1 inline-flex min-h-9 items-center gap-1.5 self-start rounded-full px-2 text-xs text-accent hover:underline">
+        <button type="button" onClick={onClearPin} className="mx-1 mb-1 inline-flex min-h-11 items-center gap-1.5 self-start rounded-full px-2 text-xs text-accent hover:underline">
           <span aria-hidden="true">×</span> {l.clearSort}
         </button>
       )}
@@ -111,7 +108,6 @@ export function MapList({
                     <span className="shrink-0 text-end">
                       {pin && <span className="block text-xs tabular-nums text-accent" dir="ltr">{fmtKm(kmOfPlace(p))}</span>}
                       <span className="block font-semibold leading-none tabular-nums text-ink">{p.events.length}</span>
-                      {p.confirmed < p.events.length && <span className="block text-xs text-accent">{t.twin.inReview(p.events.length - p.confirmed)}</span>}
                     </span>
                   </button>
                 </li>
@@ -121,7 +117,7 @@ export function MapList({
         ) : (
           <ol aria-label={t.twin.nextUp} className="space-y-1">
             {shownEvents.map((e) => {
-              const d = new Date(`${e.start}T00:00:00Z`);
+              const d = isoDate(e.start);
               const isSel = e.id === selectedEventId;
               return (
                 <li key={e.id}>

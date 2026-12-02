@@ -1,3 +1,4 @@
+import { CONFIRMED_STATUSES } from "../events/statuses";
 import type { RadarEvent } from "../events/types";
 
 /**
@@ -38,9 +39,6 @@ const CITIES: (Place & { match: RegExp })[] = [
   { key: "sur", name: "Sur", district: "South Ash Sharqiyah", nameAr: "صور", districtAr: "جنوب الشرقية", lat: 22.5693, lon: 59.5296, scope: "oman", match: /\bsur\b|صور/i },
 ];
 
-/** Muscat's position on the country view (governorate centre), used to group all Muscat venues there. */
-export const MUSCAT_HUB: Place = { key: "muscat", name: "Muscat", district: "Muscat Governorate", nameAr: "مسقط", districtAr: "محافظة مسقط", lat: 23.588, lon: 58.3829, scope: "oman" };
-
 export type Located =
   | { kind: "venue"; place: Place }
   | { kind: "city-only" } // in Muscat or Oman, venue not specified
@@ -61,8 +59,6 @@ export interface PlaceGroup {
   confirmed: number;
 }
 
-const CONFIRMED = new Set(["Upcoming", "Ongoing", "Rescheduled"]);
-
 /** Group events by mapped place, busiest first. */
 export function groupByPlace(events: RadarEvent[]) {
   const groups = new Map<string, PlaceGroup>();
@@ -73,7 +69,7 @@ export function groupByPlace(events: RadarEvent[]) {
     if (loc.kind === "venue") {
       const g = groups.get(loc.place.key) ?? { place: loc.place, events: [], confirmed: 0 };
       g.events.push(e);
-      if (CONFIRMED.has(e.status)) g.confirmed++;
+      if (CONFIRMED_STATUSES.has(e.status)) g.confirmed++;
       groups.set(loc.place.key, g);
     } else if (loc.kind === "abroad") abroad++;
     else unspecified++;

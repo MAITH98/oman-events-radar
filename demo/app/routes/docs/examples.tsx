@@ -13,6 +13,7 @@ import {
   WEBCAL_POSTS,
 } from "../../features/docs/examples";
 import { useDocsI18n } from "../../features/docs/i18n";
+import { API_BASE } from "../../features/docs/reference";
 import { langFromMatches } from "../../shared/i18n";
 
 const COPY = {
@@ -44,7 +45,7 @@ const COPY = {
     ),
     calendarUrls: "Calendar subscription URLs",
     excel: "Excel",
-    excelIntro: <>Data → From Web → paste <InlineCode>https://maith98.github.io/oman-events-radar/events.csv</InlineCode>.</>,
+    excelIntro: <>Data → From Web → paste <InlineCode>{`${API_BASE}/events.csv`}</InlineCode>.</>,
     pushTitle: "Need push instead of pull?",
     push: <>See <Link to="/docs/webhooks" className="underline">Webhooks</Link> for signed real-time delivery of the same change entries.</>,
   },
@@ -76,7 +77,7 @@ const COPY = {
     ),
     calendarUrls: "روابط الاشتراك في التقويم",
     excel: "Excel",
-    excelIntro: <>البيانات ← من الويب ← الصق <InlineCode>https://maith98.github.io/oman-events-radar/events.csv</InlineCode>.</>,
+    excelIntro: <>البيانات ← من الويب ← الصق <InlineCode>{`${API_BASE}/events.csv`}</InlineCode>.</>,
     pushTitle: "تحتاج الدفع بدل السحب؟",
     push: <>راجع <Link to="/docs/webhooks" className="underline">الإشعارات الفورية</Link> لاستقبال مُدخلات التغيير نفسها فوريًا وموقّعة.</>,
   },

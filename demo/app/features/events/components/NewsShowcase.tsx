@@ -3,7 +3,7 @@ import { useEffect, useId, useState } from "react";
 import { Link } from "react-router";
 import { useI18n } from "../../../shared/i18n";
 import { usePrefersStill } from "../../../shared/ui/motion";
-import { formatDay, formatRange } from "../filters";
+import { formatDay, formatRange } from "../../../shared/dates";
 import type { NewsArticle } from "../types";
 import { StoryImage } from "./StoryImage";
 
@@ -59,7 +59,7 @@ export function NewsShowcase({ articles }: { articles: NewsArticle[] }) {
         {items.map((a, i) => {
           const on = i === active;
           return (
-            <div key={a.id} className={`rounded-[var(--radius-card)] transition-colors ${on ? "neu-raised" : "border border-transparent"}`}>
+            <div key={a.id} className={`rounded-card transition-colors ${on ? "neu-raised" : "border border-transparent"}`}>
               <button
                 id={`${id}-tab-${i}`}
                 role="tab"
@@ -103,7 +103,7 @@ export function NewsShowcase({ articles }: { articles: NewsArticle[] }) {
       </div>
 
       {/* ---- the story card ---- */}
-      <div id={`${id}-panel`} role="tabpanel" aria-labelledby={`${id}-tab-${active}`} className="well relative min-h-80 overflow-hidden rounded-[var(--radius-card)] lg:min-h-0">
+      <div id={`${id}-panel`} role="tabpanel" aria-labelledby={`${id}-tab-${active}`} className="well relative min-h-80 overflow-hidden rounded-card lg:min-h-0">
         <AnimatePresence initial={false} mode="popLayout">
           <motion.article
             key={current.id}

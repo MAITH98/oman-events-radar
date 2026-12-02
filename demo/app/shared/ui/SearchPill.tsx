@@ -1,4 +1,5 @@
 import { Form } from "react-router";
+import { Button } from "./Button";
 import { SuggestInput, type Suggestion, type SuggestLabels } from "./SuggestInput";
 
 /** Large rounded search field with an inline action and live suggestions. Submits ?q= to `action`. */
@@ -36,9 +37,9 @@ export function SearchPill({
           labels={suggestLabels}
           className="min-h-11 min-w-0 flex-1 bg-transparent ps-3 text-base text-ink outline-none placeholder:text-muted sm:ps-0"
         />
-        <button type="submit" className="btn-primary min-h-11 shrink-0 rounded-full px-4 text-sm font-semibold sm:px-5">
+        <Button variant="primary" type="submit" className="shrink-0">
           {button}
-        </button>
+        </Button>
       </div>
     </Form>
   );

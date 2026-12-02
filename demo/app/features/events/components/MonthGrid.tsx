@@ -1,6 +1,7 @@
 import { Link } from "react-router";
 import { useI18n } from "../../../shared/i18n";
-import { formatMonth } from "../filters";
+import { Button } from "../../../shared/ui/Button";
+import { formatMonth, formatWeekdayLong } from "../../../shared/dates";
 import { monthGrid, weekdayNames } from "../calendar";
 import type { RadarEvent } from "../types";
 
@@ -12,6 +13,8 @@ function dotClass(e: RadarEvent) {
 /**
  * Month view. Seven fixed columns that always fit (≥ 38 px at 320 px wide): phones see day numbers and
  * dots, wider screens see linked event chips. The agenda below the grid lists the same events for phones.
+ * Targets: on touch screens every link is ≥ 44 px tall (on phones the whole day is the link); with a mouse
+ * (pointer: fine) the chips stay compact at 24 px, the WCAG 2.5.8 minimum, so a month still fits on screen.
  */
 export function MonthGrid({
   month,
@@ -34,18 +37,17 @@ export function MonthGrid({
   const { t, locale } = useI18n();
   const cells = monthGrid(month, events);
   const title = formatMonth(`${month}-01`, locale);
-  const navBtn = "neu-raised grid h-11 w-11 place-items-center rounded-full text-ink transition hover:text-brand active:shadow-[var(--neu-inset)]";
 
   return (
     <section className="hud-panel p-3 sm:p-5" aria-labelledby="month-title">
       <header className="mb-4 flex items-center justify-between gap-3">
-        <Link to={prevHref} className={navBtn} aria-label={t.calendar.prev} preventScrollReset>
+        <Button shape="icon" to={prevHref} aria-label={t.calendar.prev} preventScrollReset>
           <svg aria-hidden="true" viewBox="0 0 20 20" className="h-4 w-4 rtl:rotate-180"><path d="M12 5l-5 5 5 5" fill="none" stroke="currentColor" strokeWidth="2" /></svg>
-        </Link>
+        </Button>
         <h2 id="month-title" className="text-h3" aria-live="polite">{title}</h2>
-        <Link to={nextHref} className={navBtn} aria-label={t.calendar.next} preventScrollReset>
+        <Button shape="icon" to={nextHref} aria-label={t.calendar.next} preventScrollReset>
           <svg aria-hidden="true" viewBox="0 0 20 20" className="h-4 w-4 rtl:rotate-180"><path d="M8 5l5 5-5 5" fill="none" stroke="currentColor" strokeWidth="2" /></svg>
-        </Link>
+        </Button>
       </header>
 
       <div aria-hidden="true" className="grid grid-cols-7 gap-1 pb-1 text-center text-xs font-medium uppercase tracking-wide text-muted sm:gap-1.5">
@@ -63,10 +65,10 @@ export function MonthGrid({
               }`}
             >
               <Link to={dayHref(c.iso)} preventScrollReset aria-current={c.iso === selected ? "date" : undefined}
-                className={`-m-1 flex min-h-11 flex-col rounded-lg p-1 text-xs tabular-nums sm:m-0 sm:min-h-0 sm:p-0 sm:text-sm ${c.iso === today ? "font-semibold text-brand" : "text-muted"} hover:text-brand`}>
+                className={`-m-1 flex min-h-11 flex-col rounded-lg p-1 text-xs tabular-nums sm:m-0 sm:p-0 sm:text-sm pointer-fine:sm:min-h-0 ${c.iso === today ? "font-semibold text-brand" : "text-muted"} hover:text-brand`}>
                 <span aria-hidden="true">{c.day}</span>
                 <span className="sr-only">
-                  {new Date(`${c.iso}T00:00:00Z`).toLocaleDateString(locale, { weekday: "long", day: "numeric", month: "long", timeZone: "UTC" })}
+                  {formatWeekdayLong(c.iso, locale)}
                   {c.iso === today ? `, ${t.calendar.today}` : ""}, {t.twin.eventsCount(c.events.length)}
                 </span>
                 {/* phones: dots only; the whole day is the link to its list */}
@@ -79,14 +81,14 @@ export function MonthGrid({
               <ul className="mt-1 hidden min-w-0 space-y-1 sm:block">
                 {c.events.slice(0, 2).map((e) => (
                   <li key={e.id}>
-                    <Link to={`/events/${e.id}`} className="flex min-h-6 min-w-0 items-center gap-1 rounded-md bg-surface px-1.5 py-1 text-xs leading-tight text-ink hover:ring-1 hover:ring-brand" dir="auto">
+                    <Link to={`/events/${e.id}`} className="flex min-h-11 min-w-0 items-center pointer-fine:min-h-6 gap-1 rounded-md bg-surface px-1.5 py-1 text-xs leading-tight text-ink hover:ring-1 hover:ring-brand" dir="auto">
                       <span aria-hidden="true" className={`h-1.5 w-1.5 shrink-0 rounded-full ${dotClass(e)}`} />
                       <span className="truncate">{e.title}</span>
                     </Link>
                   </li>
                 ))}
                 {c.events.length > 2 && (
-                  <li><Link to={dayHref(c.iso)} preventScrollReset className="px-1.5 text-xs text-muted underline-offset-2 hover:text-brand hover:underline">{t.calendar.more(c.events.length - 2)}</Link></li>
+                  <li><Link to={dayHref(c.iso)} preventScrollReset className="inline-flex min-h-11 items-center px-1.5 text-xs text-muted underline-offset-2 hover:text-brand hover:underline pointer-fine:min-h-6">{t.calendar.more(c.events.length - 2)}</Link></li>
                 )}
               </ul>
             </li>

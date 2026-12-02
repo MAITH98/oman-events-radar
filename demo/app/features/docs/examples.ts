@@ -8,6 +8,7 @@ import consumeChangesPy from "./examples/consume_changes.py?raw";
 import verifyWebhookPy from "./examples/verify_webhook.py?raw";
 import verifyWebhookJs from "./examples/verify-webhook.mjs?raw";
 import expressReceiverJs from "./examples/express-receiver.mjs?raw";
+import { API_BASE } from "../events/api";
 
 export interface Snippet {
   label: string;
@@ -51,7 +52,7 @@ export const REACT_ROUTER_LOADER: Snippet = {
   filename: "app/routes/home.tsx",
   code: `import type { Route } from "./+types/home";
 
-const API = "https://maith98.github.io/oman-events-radar";
+const API = "${API_BASE}";
 
 // Runs on the server: no CORS, no API calls from visitors' browsers.
 export async function loader({}: Route.LoaderArgs) {
@@ -72,6 +73,8 @@ export default function Home({ loaderData }: Route.ComponentProps) {
 }`,
 };
 
-export const SHEETS_FORMULA = `=IMPORTDATA("https://maith98.github.io/oman-events-radar/events.csv")`;
-export const WEBCAL_EVENTS = "webcal://maith98.github.io/oman-events-radar/events.ics";
-export const WEBCAL_POSTS = "webcal://maith98.github.io/oman-events-radar/posts.ics";
+// built from the one base URL (calendar apps subscribe with webcal:// to the same https address)
+const WEBCAL_BASE = API_BASE.replace(/^https:/, "webcal:");
+export const SHEETS_FORMULA = `=IMPORTDATA("${API_BASE}/events.csv")`;
+export const WEBCAL_EVENTS = `${WEBCAL_BASE}/events.ics`;
+export const WEBCAL_POSTS = `${WEBCAL_BASE}/posts.ics`;

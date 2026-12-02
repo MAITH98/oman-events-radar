@@ -1,12 +1,12 @@
 import { useId, useState } from "react";
 import { useI18n } from "../../../shared/i18n";
-import { formatRange } from "../../events/filters";
+import { Button } from "../../../shared/ui/Button";
 import { NewsShowcase } from "../../events/components/NewsShowcase";
 import type { SourceHealth } from "../../events/api";
 import type { NewsArticle, RadarEvent } from "../../events/types";
 import { AREAS } from "../geo/areas";
 import { groupByPlace } from "../places";
-import { categoryCounts, daysUntil, liveEvents, monthCounts, upcomingIncludingReview } from "../stats";
+import { categoryCounts, liveEvents, monthCounts } from "../stats";
 import { BarList, ColumnChart } from "./Charts";
 import { Segmented } from "../../../shared/ui/Segmented";
 import { Panel } from "../../../shared/ui/Panel";
@@ -17,7 +17,6 @@ import { TwinMap, type Layer, type MapPin } from "./TwinMap";
 
 interface Props {
   events: RadarEvent[];
-  generatedAt: string;
   today: string;
   health: SourceHealth | null;
   news: NewsArticle[];
@@ -28,10 +27,10 @@ interface Props {
  * events list | picture of the chosen venue or event) · news | trends. The hero above holds the h1.
  * Selection (venue / event), map layer, list and pin are local UI state of this dashboard; zoom lives in the map.
  */
-export function TwinDashboard({ events, generatedAt, today, health, news }: Props) {
+export function TwinDashboard({ events, today, health, news }: Props) {
   const { t, lang, locale } = useI18n();
   const live = liveEvents(events);
-  const { places, unspecified, abroad } = groupByPlace(upcomingIncludingReview(events));
+  const { places, unspecified, abroad } = groupByPlace(live);
   // a dropped pin or "locate me" position: kept in this page only, used to sort the list by distance
   const [pin, setPin] = useState<MapPin | null>(null);
   const [area, setArea] = useState<{ key: string; n: number } | null>(null);
@@ -54,8 +53,6 @@ export function TwinDashboard({ events, generatedAt, today, health, news }: Prop
     setLayer("events");
   }
   const upcomingMapped = [...mapped].sort((a, b) => a.e.start.localeCompare(b.e.start));
-
-  const next = live.filter((e) => e.start >= today).sort((a, b) => a.start.localeCompare(b.start));
 
   const listId = useId();
   /*
@@ -90,11 +87,10 @@ export function TwinDashboard({ events, generatedAt, today, health, news }: Prop
                       </optgroup>
                     ))}
                   </select>
-                  <button type="button" aria-expanded={listOpen} aria-controls={listId} onClick={() => setListOpen((o) => !o)}
-                    className={`inline-flex min-h-11 items-center gap-2 rounded-full px-4 text-sm font-medium transition ${listOpen ? "btn-primary" : "neu-raised text-ink hover:text-brand"}`}>
+                  <Button variant={listOpen ? "primary" : "secondary"} aria-expanded={listOpen} aria-controls={listId} onClick={() => setListOpen((o) => !o)}>
                     <svg aria-hidden="true" viewBox="0 0 20 20" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round"><path d="M7 5h10M7 10h10M7 15h10M3.5 5h.01M3.5 10h.01M3.5 15h.01" /></svg>
                     {t.twin.list}
-                  </button>
+                  </Button>
                 </div>
               </div>
 
@@ -117,7 +113,6 @@ export function TwinDashboard({ events, generatedAt, today, health, news }: Prop
               <div className="mt-3 flex flex-wrap items-center justify-between gap-2 border-t border-line pt-3 text-xs text-muted">
                 <span className="flex flex-wrap items-center gap-x-3 gap-y-1">
                   <span className="flex items-center gap-1.5 whitespace-nowrap"><span aria-hidden="true" className="h-2.5 w-2.5 bg-[var(--map-event)]" /> {layer === "venues" ? t.twin.legendVenueCount : t.twin.legendEvent}</span>
-                  <span className="flex items-center gap-1.5 whitespace-nowrap"><span aria-hidden="true" className="h-2.5 w-2.5 border-2 border-[var(--map-event)]" /> {t.twin.legendReview}</span>
                   <span className="flex items-center gap-1.5 whitespace-nowrap"><span aria-hidden="true" className="h-2.5 w-2.5 bg-[var(--map-event)] outline outline-2 outline-[var(--map-tag-ink)]" /> {t.twin.legendSelected}</span>
                   <span className="flex items-center gap-1.5 whitespace-nowrap"><span aria-hidden="true" className="h-2.5 w-2.5 rounded-full bg-[var(--map-pin)] ring-1 ring-[var(--map-border)]" /> {t.twin.legendPin}</span>
                 </span>

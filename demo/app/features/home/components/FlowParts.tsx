@@ -1,8 +1,9 @@
 import { useI18n } from "../../../shared/i18n";
+import { Eyebrow } from "../../../shared/ui/Eyebrow";
 import { InfoPopup } from "../../../shared/ui/InfoPopup";
 import { logoSize, useTrimmedLogos } from "../logos";
-import { RadarMark } from "./RadarMark";
-import { KIND_ICONS } from "./kindIcons";
+import { RadarMark } from "../../../shared/ui/brand/RadarMark";
+import { KIND_ICONS } from "../../sources/kindIcons";
 import type { FlowInput, FlowOutput } from "./AutomationFlow";
 
 /*
@@ -27,18 +28,17 @@ function InputLogos({ input }: { input: FlowInput }) {
     return <span aria-hidden="true" className="grid h-7 w-7 shrink-0 place-items-center rounded-lg bg-raised text-accent"><Icon>{KIND_ICONS[input.kind]}</Icon></span>;
   }
   return (
-    <span aria-hidden="true" className="flex min-w-0 items-center gap-2.5 rounded-lg bg-white px-2 py-0.5">
+    <span aria-hidden="true" className="flex min-w-0 items-center gap-2.5 rounded-lg bg-logo-tile px-2 py-0.5">
       {ready.map((s) => (
         <img key={s} src={logos[s]!.src} alt="" style={logoSize(logos[s]!.aspect, 480, 24, 54)} className="block shrink-0" />
       ))}
-      {rest > 0 && <span dir="ltr" className="shrink-0 text-xs font-semibold tabular-nums text-[#3e5d5e]">+{rest}</span>}
+      {rest > 0 && <span dir="ltr" className="shrink-0 text-xs font-semibold tabular-nums text-logo-muted">+{rest}</span>}
     </span>
   );
 }
 
-const headCls = "flex items-center justify-between gap-2 px-1 text-xs font-medium uppercase tracking-[0.16em] text-muted rtl:tracking-normal";
 // each item is its own small card (static: only the (!) buttons are interactive)
-const itemCls = "flex h-full min-h-10 min-w-0 items-center gap-2 rounded-xl border border-[var(--glass-edge)] bg-[var(--color-surface)] px-2 shadow-[var(--neu-raised-sm)]";
+const itemCls = "flex h-full min-h-10 min-w-0 items-center gap-2 neu-raised rounded-xl px-2";
 const rows = (n: number) => ({ display: "grid", gridTemplateRows: `${CARD_ROWS.head}fr repeat(${n}, ${CARD_ROWS.row}fr)` });
 
 /** What it reads: a small card of logos per source type; its (!) popup names every source of each type. */
@@ -47,7 +47,7 @@ export function InputsCard({ inputs, className = "", style }: { inputs: FlowInpu
   const f = t.gather.flow;
   return (
     <section aria-label={f.reads} className={`min-w-0 ${className}`} style={{ ...rows(inputs.length), ...style }}>
-      <div className={headCls}>
+      <Eyebrow as="div" className="flex items-center justify-between gap-2 px-1">
         <span>{f.reads}</span>
         <InfoPopup label={f.readsMore} title={f.reads} body={f.readsHint} close={t.hero.infoClose}>
           <ul className="divide-y divide-line">
@@ -66,7 +66,7 @@ export function InputsCard({ inputs, className = "", style }: { inputs: FlowInpu
             ))}
           </ul>
         </InfoPopup>
-      </div>
+      </Eyebrow>
       {/* the list is decorative (logos only); the (!) popup is its accessible version */}
       {inputs.map((i) => (
         <div key={i.kind} aria-hidden="true" className="min-h-0 py-1" title={`${i.label} (${i.count})`}>
@@ -86,7 +86,7 @@ export function OutputsCard({ outputs, className = "", style }: { outputs: FlowO
   const f = t.gather.flow;
   return (
     <section aria-label={f.gets} className={`min-w-0 ${className}`} style={{ ...rows(outputs.length), ...style }}>
-      <div className={headCls}>
+      <Eyebrow as="div" className="flex items-center justify-between gap-2 px-1">
         <span>{f.gets}</span>
         <InfoPopup label={f.getsMore} title={f.gets} close={t.hero.infoClose}>
           <ul className="divide-y divide-line">
@@ -101,7 +101,7 @@ export function OutputsCard({ outputs, className = "", style }: { outputs: FlowO
             ))}
           </ul>
         </InfoPopup>
-      </div>
+      </Eyebrow>
       {outputs.map((o) => (
         <div key={o.key} className="min-h-0 py-1">
           <div className={`${itemCls} text-sm text-ink`}>
@@ -120,11 +120,11 @@ export function ProcessLogo({ steps, className = "" }: { steps: { title: string;
   const f = t.gather.flow;
   return (
     <div className="flex w-full flex-col items-center gap-2">
-      <div aria-hidden="true" className={`relative grid place-items-center rounded-full border border-[var(--glass-edge)] bg-[var(--color-surface)] shadow-[var(--neu-raised-sm)] ${className}`}>
+      <div aria-hidden="true" className={`relative grid place-items-center neu-raised rounded-full ${className}`}>
         <span className="absolute inset-[8%] rounded-full bg-[radial-gradient(closest-side,rgb(242_165_74/0.22),transparent)]" />
         <RadarMark className="relative h-[78%] w-[78%]" sweep />
       </div>
-      <div className="flex items-center gap-2 text-xs font-medium uppercase tracking-[0.16em] text-muted rtl:tracking-normal">
+      <Eyebrow as="div" className="flex items-center gap-2">
         <span>{f.works}</span>
         <InfoPopup label={f.worksMore} title={f.works} body={f.worksHint} close={t.hero.infoClose}>
           <ol className="space-y-2">
@@ -139,7 +139,7 @@ export function ProcessLogo({ steps, className = "" }: { steps: { title: string;
             ))}
           </ol>
         </InfoPopup>
-      </div>
+      </Eyebrow>
     </div>
   );
 }

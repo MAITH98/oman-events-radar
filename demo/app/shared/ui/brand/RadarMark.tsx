@@ -1,6 +1,6 @@
 import { useId } from "react";
-import { OMAN } from "../geo/basemap";
-import { toPlane } from "../projection";
+import { OMAN } from "../../geo/basemap";
+import { toPlane } from "../../geo/plane";
 
 /*
  * The ØER logo, redrawn as SVG in the reference artwork's own pixel space (1254 × 1254 master):
