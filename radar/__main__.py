@@ -4,7 +4,7 @@ FETCH SOURCES → NEWS → NORMALISE / FILTER → DISCOVER → ANNUAL EVENTS →
 → SCORE / VERSION → CARRY / TOMBSTONE → PUBLISH → WATCHLIST → NEWS PAGE → NOTIFY → SAVE STATE → ALERTS
 
 Every step is a fixed rule and has its own function below, called in that order by run(). Outputs land in docs/
-(GitHub Pages) and data/.
+(GitHub Pages) and data/state/.
 """
 
 import argparse
