@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T07:37:28+00:00",
+ "generated_at": "2026-12-03T01:56:40+00:00",
  "entities": [
   {
    "entity": "team-seed-2026",
@@ -30,7 +30,7 @@
    "page_changed": "",
    "alert": true,
    "failing_since": "2026-11-22",
-   "failures": 11
+   "failures": 12
   },
   {
    "entity": "platinumlist-muscat",
@@ -42,7 +42,7 @@
   {
    "entity": "experience-oman",
    "type": "source",
-   "events": 37,
+   "events": 41,
    "status": "ok",
    "page_changed": ""
   },
@@ -86,7 +86,7 @@
    "type": "source",
    "events": 0,
    "status": "ok",
-   "page_changed": ""
+   "page_changed": "2026-12-03"
   },
   {
    "entity": "organiser:CONNECT (Sabco Group)",
@@ -96,17 +96,17 @@
    "page_changed": "2026-10-29",
    "alert": true,
    "failing_since": "2026-10-26",
-   "failures": 51
+   "failures": 52
   },
   {
    "entity": "organiser:CONNECT (Sabco Group)#2",
    "type": "source",
    "events": 0,
    "status": "returned 0 events (usually ≥3) – kept previous results",
-   "page_changed": "2026-12-01",
+   "page_changed": "2026-12-03",
    "alert": true,
    "failing_since": "2026-10-28",
-   "failures": 39
+   "failures": 40
   },
   {
    "entity": "organiser:CONNECT (Sabco Group)#3",
@@ -158,7 +158,14 @@
    "page_changed": "2026-11-12",
    "alert": true,
    "failing_since": "2026-11-15",
-   "failures": 18
+   "failures": 19
+  },
+  {
+   "entity": "site:oman.utmb.world",
+   "type": "source",
+   "events": 1,
+   "status": "ok",
+   "page_changed": ""
   },
   {
    "entity": "site:omanlegalsummit.com",
@@ -177,7 +184,7 @@
   {
    "entity": "news:timesofoman",
    "type": "source",
-   "events": 3,
+   "events": 4,
    "status": "ok",
    "page_changed": ""
   },
@@ -205,28 +212,28 @@
   {
    "entity": "news:observer-sports",
    "type": "source",
-   "events": 5,
+   "events": 8,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:alroya",
    "type": "source",
-   "events": 40,
+   "events": 35,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:omandaily",
    "type": "source",
-   "events": 12,
+   "events": 6,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:ona-en",
    "type": "source",
-   "events": 15,
+   "events": 20,
    "status": "ok",
    "page_changed": ""
   },
@@ -240,14 +247,14 @@
   {
    "entity": "news:ona-muscat",
    "type": "source",
-   "events": 29,
-   "status": "ok",
+   "events": 0,
+   "status": "URLError: <urlopen error [Errno 111] Connection refused>",
    "page_changed": ""
   },
   {
    "entity": "news:ona-dhofar",
    "type": "source",
-   "events": 22,
+   "events": 21,
    "status": "ok",
    "page_changed": ""
   },
@@ -282,14 +289,14 @@
   {
    "entity": "news:ona-south-batinah",
    "type": "source",
-   "events": 20,
+   "events": 22,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:ona-north-sharqiyah",
    "type": "source",
-   "events": 20,
+   "events": 19,
    "status": "ok",
    "page_changed": ""
   },
@@ -303,7 +310,7 @@
   {
    "entity": "news:ona-dhahirah",
    "type": "source",
-   "events": 3,
+   "events": 4,
    "status": "ok",
    "page_changed": ""
   },
@@ -317,14 +324,14 @@
   {
    "entity": "news:ona-sport",
    "type": "source",
-   "events": 19,
+   "events": 18,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:omandaily-today",
    "type": "source",
-   "events": 16,
+   "events": 13,
    "status": "ok",
    "page_changed": ""
   },
@@ -461,11 +468,11 @@
    "alert": true
   },
   {
-   "entity": "Conference of audiovisuals from December 7 to 9",
+   "entity": "معرض طبي مصاحب يمتد على مساحة 3500",
    "type": "vanished lead",
    "alert": true,
-   "status": "upcoming (2026-12-07) but not in today's run",
-   "url": "https://www.omanobserver.om/article/1200413/oman/conference-of-audiovisuals-from-december-7-to-9"
+   "status": "upcoming (2026-12-13) but not in today's run",
+   "url": "https://www.omandaily.om/article/1215991"
   },
   {
    "entity": "aienterpriseexpo.com",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T07:37:28+00:00",
+ "generated_at": "2026-12-03T01:56:40+00:00",
  "leads": [
   {
    "title": "Oman exporters to explore trade opportunities in Kazakhstan",
@@ -108,11 +108,11 @@
    "status": "Expected – confirm"
   },
   {
-   "title": "Symposium to explore Al Awabi’s historical legacy",
-   "url": "https://www.omanobserver.om/article/1200474/oman/symposium-to-explore-al-awabis-historical-legacy",
-   "source": "news:observer-local",
-   "found": "2026-12-02",
-   "start": "2026-12-01",
+   "title": "Seventh Annual Festival",
+   "url": "https://www.omanobserver.om/article/1200578/sports/other-sports/muscat-win-wheelchair-basketball-as-festival-nears-finale",
+   "source": "news:observer-sports",
+   "found": "2026-12-03",
+   "start": "2026-12-03",
    "status": "Lead – verify"
   },
   {
@@ -126,9 +126,25 @@
   {
    "title": "جائزة اليونسكو - السلطان هيثم وآلياتها التنفيذية",
    "url": "https://www.omandaily.om/article/1216084",
-   "source": "news:omandaily",
+   "source": "news:omandaily-culture",
    "found": "2026-12-01",
    "start": "2026-12-05",
+   "status": "Lead – verify"
+  },
+  {
+   "title": "جائزة الرؤية الاقتصادية",
+   "url": "https://alroya.om/post/399318/%D8%AA%D8%AA%D9%88%D9%8A%D8%AC-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%B2%D9%8A%D9%86-%D8%A8%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9-%D8%A7%D9%84%D8%B1%D8%A4%D9%8A%D8%A9-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D8%AD%D8%AF",
+   "source": "news:alroya",
+   "found": "2026-12-03",
+   "start": "2026-12-06",
+   "status": "Lead – verify"
+  },
+  {
+   "title": "ملتقى إعلام الظاهرة",
+   "url": "https://alroya.om/post/399298/9-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-%D8%A7%D9%86%D8%B7%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%D8%A9-%D9%85%D9%86-%D9%85%D9%84%D8%AA%D9%82%D9%89-%D8%A5%D8%B9%D9%84%D8%A7%D9%85-%D8%A7%D9%84%D8%B8%D8%A7%D9%87%D8%B1%D8%A9",
+   "source": "news:alroya",
+   "found": "2026-12-03",
+   "start": "2026-12-09",
    "status": "Lead – verify"
   },
   {
@@ -156,12 +172,12 @@
    "status": "Lead – verify"
   },
   {
-   "title": "معرض طبي مصاحب يمتد على مساحة 3500",
-   "url": "https://www.omandaily.om/article/1215991",
-   "source": "news:omandaily-today",
-   "found": "2026-12-02",
-   "start": "2026-12-13",
-   "status": "Lead – verify"
+   "title": "Cut SME Software Costs: Build Your Own App in 20 Minutes (No Coding Needed)",
+   "url": "https://allevents.in/muscat/cut-sme-software-costs-build-your-own-app-in-20-minutes-no-coding-needed/100002005386791878",
+   "source": "allevents-muscat",
+   "found": "2026-12-03",
+   "start": "2026-12-15",
+   "status": "Needs review"
   },
   {
    "title": "Only Oman Tour – 07 Days and 06 Nights | December 2026",
@@ -194,6 +210,14 @@
    "found": "2026-12-02",
    "start": "2027-01-07",
    "status": "Expected – confirm"
+  },
+  {
+   "title": "\"رالي عُمان رايدرز\" ينطلق في يناير 2027 عابرا 5 محافظات",
+   "url": "https://alroya.om/post/399310/%D8%B1%D8%A7%D9%84%D9%8A-%D8%B9-%D9%85%D8%A7%D9%86-%D8%B1%D8%A7%D9%8A%D8%AF%D8%B1%D8%B2-%D9%8A%D9%86%D8%B7%D9%84%D9%82-%D9%81%D9%8A-%D9%8A%D9%86%D8%A7%D9%8A%D8%B1-2027-%D8%B9%D8%A7%D8%A8%D8%B1%D8%A7-5-%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A7%D8%AA",
+   "source": "news:alroya",
+   "found": "2026-12-03",
+   "start": "2027-01-08",
+   "status": "Lead – verify"
   },
   {
    "title": "Kitchen & Bathroom Show",
@@ -340,11 +364,11 @@
    "status": "Needs review"
   },
   {
-   "title": "سباق ثمريت التنافسي",
+   "title": "سباقات الهجن الأهلية – السباق الخامس",
    "url": "https://www.omandaily.om/article/1209686",
    "source": "recurrence",
-   "found": "2026-12-02",
-   "start": "2027-11-12",
+   "found": "2026-12-03",
+   "start": "2027-12-01",
    "status": "Expected – confirm"
   },
   {
@@ -364,10 +388,10 @@
    "status": "Expected – confirm"
   },
   {
-   "title": "OFSEC",
-   "url": "https://www.ofsecevent.com/",
+   "title": "OFSEC – Oman Fire, Safety and Security Event",
+   "url": "https://www.ofsecevent.com",
    "source": "recurrence",
-   "found": "2026-12-02",
+   "found": "2026-12-03",
    "start": "2027-10-18",
    "status": "Expected – confirm"
   },
@@ -404,6 +428,14 @@
    "status": "Expected – confirm"
   },
   {
+   "title": "Bidiyah Sands Carnival 2027",
+   "url": "https://timesofoman.com/article/176528-bidiyah-sands-carnival-2026-brings-together-motorsport-tourism-and-entertainment-in-the-heart-of-north-al-sharqiyah",
+   "source": "recurrence",
+   "found": "2026-12-03",
+   "start": "2027-11-18",
+   "status": "Expected – confirm"
+  },
+  {
    "title": "the 7th International HealthCare, Medical Tourism Exhibition & Conference ‘IMTEC Oman – 2027",
    "url": "https://cas5-0-urlprotect.trendmicro.com/wis/clicktime/v1/query?url=https%3a%2f%2fwww.imtecoman.com&amp;umid=1a174108-3328-11f1-90f2-7ced8d271a19&amp;rct=1775638277&amp;auth=629b05c5828da12ce13140a099552834625f663b-c0631b8e67a10a7359479dbad2eb058f100eaafd",
    "source": "recurrence",
@@ -436,6 +468,14 @@
    "status": "Expected – confirm"
   },
   {
+   "title": "Enterprise AI Expo 2027",
+   "url": "https://aienterpriseexpo.com/",
+   "source": "recurrence",
+   "found": "2026-12-03",
+   "start": "2027-12-01",
+   "status": "Expected – confirm"
+  },
+  {
    "title": "IORA Aquaculture & Fisheries Business Forum & Exhibition",
    "url": "https://ioraoman.com/",
    "source": "recurrence",
@@ -444,10 +484,34 @@
    "status": "Expected – confirm"
   },
   {
+   "title": "Jusoor 2 (art exhibition)",
+   "url": "https://www.wa-gulf.com/1188390",
+   "source": "recurrence",
+   "found": "2026-12-03",
+   "start": "2027-12-01",
+   "status": "Expected – confirm"
+  },
+  {
    "title": "Oman Agrofood",
    "url": "https://omanagrofood.com/",
    "source": "recurrence",
    "found": "2026-12-02",
+   "start": "2027-12-01",
+   "status": "Expected – confirm"
+  },
+  {
+   "title": "Wonders of the World (exhibition)",
+   "url": "https://phoebusfoundation.org/en/?p=17849",
+   "source": "recurrence",
+   "found": "2026-12-03",
+   "start": "2027-12-01",
+   "status": "Expected – confirm"
+  },
+  {
+   "title": "المؤتمر الأول للرابطة العُمانية للأوعية الدموية والمؤتمر",
+   "url": "https://www.omannews.gov.om/topics/ar/3/show/477582/",
+   "source": "recurrence",
+   "found": "2026-12-03",
    "start": "2027-12-01",
    "status": "Expected – confirm"
   }
