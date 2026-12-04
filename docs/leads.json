@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T01:56:40+00:00",
+ "generated_at": "2026-12-04T04:04:25+00:00",
  "leads": [
   {
    "title": "Oman exporters to explore trade opportunities in Kazakhstan",
@@ -92,14 +92,6 @@
    "found": "2026-10-25"
   },
   {
-   "title": "Social Protection Fund launches Braille edition of children’s story",
-   "url": "https://www.omanobserver.om/article/1200513/oman/social-protection-fund-launches-braille-edition-of-childrens-story",
-   "source": "news:observer-local",
-   "found": "2026-12-02",
-   "start": "2026-11-30",
-   "status": "Lead – verify"
-  },
-  {
    "title": "Musandam Winter 2026",
    "url": "https://www.omannews.gov.om/topics/en/129/page/1",
    "source": "annual:Musandam Winter",
@@ -108,19 +100,19 @@
    "status": "Expected – confirm"
   },
   {
-   "title": "Seventh Annual Festival",
-   "url": "https://www.omanobserver.om/article/1200578/sports/other-sports/muscat-win-wheelchair-basketball-as-festival-nears-finale",
-   "source": "news:observer-sports",
-   "found": "2026-12-03",
-   "start": "2026-12-03",
+   "title": "الأسبوع التاسع لدوري جندال",
+   "url": "https://www.omandaily.om/article/1216226",
+   "source": "news:omandaily",
+   "found": "2026-12-04",
+   "start": "2026-12-04",
    "status": "Lead – verify"
   },
   {
-   "title": "المهرجان السنوي لذوي الإعاقة",
-   "url": "https://alroya.om/post/399183/%D8%A7%D9%84%D8%AA%D8%B9%D8%B1%D9%8A%D9%81-%D8%A8%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D9%88%D9%85%D9%86%D8%A7%D9%81%D8%B9-%D8%B5%D9%86%D8%AF%D9%88%D9%82-%D8%A7%D9%84%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A%D8%A9-%D8%A8%D9%80-%D8%A7%D9%84%D9%85%D9%87%D8%B1%D8%AC%D8%A7%D9%86-%D8%A7%D9%84%D8%B3%D9%86%D9%88%D9%8A-%D9%84%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9",
-   "source": "news:alroya",
-   "found": "2026-11-30",
-   "start": "2026-12-03",
+   "title": "Ironman road closures in Muscat and Barka from 7 am on Saturday",
+   "url": "https://www.omanobserver.om/article/1200597/oman/ironman-road-closures-in-muscat-and-barka-from-7-am-on-saturday",
+   "source": "news:observer-local",
+   "found": "2026-12-04",
+   "start": "2026-12-05",
    "status": "Lead – verify"
   },
   {
@@ -508,11 +500,59 @@
    "status": "Expected – confirm"
   },
   {
-   "title": "المؤتمر الأول للرابطة العُمانية للأوعية الدموية والمؤتمر",
-   "url": "https://www.omannews.gov.om/topics/ar/3/show/477582/",
+   "title": "المنتدى الدولي حول البحث العلمي والابتكار",
+   "url": "https://www.omannews.gov.om/topics/ar/3/show/477596/",
    "source": "recurrence",
-   "found": "2026-12-03",
+   "found": "2026-12-04",
    "start": "2027-12-01",
+   "status": "Expected – confirm"
+  },
+  {
+   "title": "ندوة علمية توصي بتوثيق المعالم والموروث الحضاري",
+   "url": "https://www.omannews.gov.om/topics/ar/121/show/477616/",
+   "source": "recurrence",
+   "found": "2026-12-04",
+   "start": "2027-12-01",
+   "status": "Expected – confirm"
+  },
+  {
+   "title": "Muscat Eat at Sultan Qaboos Sports Complex in Muscat",
+   "url": "https://muscat.platinumlist.net/event-tickets/109695/muscat-eat-at-sultan-qaboos-sports-complex-in-muscat",
+   "source": "recurrence",
+   "found": "2026-12-04",
+   "start": "2027-12-02",
+   "status": "Expected – confirm"
+  },
+  {
+   "title": "Nabeel Shuail",
+   "url": "https://www.rohmuscat.org.om/en/performance/performance-detail?i=636",
+   "source": "recurrence",
+   "found": "2026-12-04",
+   "start": "2027-12-02",
+   "status": "Expected – confirm"
+  },
+  {
+   "title": "Seventh Annual Festival",
+   "url": "https://www.omanobserver.om/article/1200578/sports/other-sports/muscat-win-wheelchair-basketball-as-festival-nears-finale",
+   "source": "recurrence",
+   "found": "2026-12-04",
+   "start": "2027-12-02",
+   "status": "Expected – confirm"
+  },
+  {
+   "title": "The 15th Muscat International Jewelry Exhibition – MIJEX",
+   "url": "https://ocec.om/event/9870/",
+   "source": "recurrence",
+   "found": "2026-12-04",
+   "start": "2027-12-02",
+   "status": "Expected – confirm"
+  },
+  {
+   "title": "Zahia Rally – Oman's First Women's Rally",
+   "url": "https://experienceoman.om/events",
+   "source": "recurrence",
+   "found": "2026-12-04",
+   "start": "2027-12-02",
    "status": "Expected – confirm"
   }
  ]

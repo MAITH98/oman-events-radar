@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "latest_sequence": 560,
+ "latest_sequence": 592,
  "changes": [
   {
    "schema_version": "1.0",
@@ -29770,6 +29770,1713 @@
      "#فعاليات_عمان"
     ],
     "_fp": "7172dc264b0803c898f1e4e7512fd83b06ae3aee"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 561,
+   "type": "event.created",
+   "occurred_at": "2026-12-04T04:04:25+00:00",
+   "event_id": "ed3fa94df0f1",
+   "event_version": 1,
+   "idempotency_key": "ed3fa94df0f1:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "ed3fa94df0f1",
+    "version": 1,
+    "kind": "event",
+    "title": "OFSEC",
+    "start": "2026-10-19",
+    "end": "2026-10-20",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "Oman Convention and Exhibition Centre",
+    "city": "",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://www.ofsecevent.com/",
+    "description": "Oman Fire, Safety & Security Event. Official Supporters: هيئة الدفاع المدني و الاسعاف",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "General",
+    "relevance": "Low",
+    "score": 1,
+    "confidence": 65,
+    "status": "Past",
+    "sources": [
+     "team-seed-2026"
+    ],
+    "tiers": [
+     "B"
+    ],
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان",
+     "#OFSEC"
+    ],
+    "_fp": "35d062494392bb64d7dc919ed7211e1d8cd8cb12"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 562,
+   "type": "event.created",
+   "occurred_at": "2026-12-04T04:04:25+00:00",
+   "event_id": "c8dda903fcfa",
+   "event_version": 1,
+   "idempotency_key": "c8dda903fcfa:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "c8dda903fcfa",
+    "version": 1,
+    "kind": "event",
+    "title": "مهرجان صحار",
+    "start": "2026-11-15",
+    "end": "2027-01-31",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "Sohar",
+    "city": "Sohar",
+    "region": "Oman",
+    "organizer": "أنشطة وفعاليات مهرجان صحار الخامس",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://www.omannews.gov.om/topics/ar/120/show/476760/",
+    "description": "صحار في 15 نوفمبر 2026 /العُمانية/ كشفت اللجنة المنظمة لمهرجان صحار، اليوم، عن تفاصيل النسخة الخامسة من المهرجان، التي ستنطلق في 19 نوفمبر الجاري، وتستمر حتى 31 يناير 2027م، متضمنة حزمة متنوعة من الفعاليات السياحية ...",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "General",
+    "relevance": "Medium",
+    "score": 3,
+    "confidence": 70,
+    "status": "Ongoing",
+    "sources": [
+     "news:ona-north-batinah"
+    ],
+    "tiers": [
+     "B"
+    ],
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "workflow": {
+     "brief": "2026-11-05",
+     "announce": "2026-11-08",
+     "reminder": "2026-11-13"
+    },
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان"
+    ],
+    "_fp": "2ef5d97c4db7c72c2b58635cded4e73cd6442ec6"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 563,
+   "type": "event.created",
+   "occurred_at": "2026-12-04T04:04:25+00:00",
+   "event_id": "333439edefbb",
+   "event_version": 1,
+   "idempotency_key": "333439edefbb:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "333439edefbb",
+    "version": 1,
+    "kind": "event",
+    "title": "مهرجان صحار في نسخته الخامسة بمزيج من",
+    "start": "2026-11-19",
+    "end": "2027-01-31",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "Sohar",
+    "city": "Sohar",
+    "region": "Oman",
+    "organizer": "وإدارة وتشغيل مختلف الفعاليات والخدمات المصاحبة للمهرجان",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://www.omannews.gov.om/topics/ar/120/show/477011/",
+    "description": "صحار في 19 نوفمبر 2026 /العُمانية/ افتُتحت مساء اليوم بولاية صحار بمحافظة شمال الباطنة فعاليات مهرجان صحار في نسخته الخامسة تحت رعاية سعادة محمد بن سليمان الكندي، محافظ شمال الباطنة، وسط تنوع في الفعاليات والبرامج ...",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "General",
+    "relevance": "Medium",
+    "score": 3,
+    "confidence": 70,
+    "status": "Ongoing",
+    "sources": [
+     "news:ona-north-batinah"
+    ],
+    "tiers": [
+     "B"
+    ],
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "workflow": {
+     "brief": "2026-11-09",
+     "announce": "2026-11-12",
+     "reminder": "2026-11-17"
+    },
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان"
+    ],
+    "_fp": "99f3530caefb4110f2d13fd78285a1471506f0a7"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 564,
+   "type": "event.created",
+   "occurred_at": "2026-12-04T04:04:25+00:00",
+   "event_id": "091b261e823a",
+   "event_version": 1,
+   "idempotency_key": "091b261e823a:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "091b261e823a",
+    "version": 1,
+    "kind": "event",
+    "title": "وزارةُ التّعليم تنظّم حلقة عمل لتطوير الرياضة المدرسية",
+    "start": "2026-11-30",
+    "end": "2026-12-06",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "",
+    "city": "Seeb",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://www.omannews.gov.om/topics/ar/115/show/477447/",
+    "description": "السيب في 30 نوفمبر 2026 /العُمانية/ نظمت وزارة التعليم، ممثلة بالمديرية العامة لتطوير الأداء المدرسي، بالتعاون مع وحدة متابعة رؤية",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "General",
+    "relevance": "Low",
+    "score": 1,
+    "confidence": 60,
+    "status": "Ongoing",
+    "sources": [
+     "news:ona-muscat"
+    ],
+    "tiers": [
+     "B"
+    ],
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان"
+    ],
+    "_fp": "26971903de2d43ab8f15eb76896efe19194688bd"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 565,
+   "type": "event.updated",
+   "occurred_at": "2026-12-04T04:04:25+00:00",
+   "event_id": "beee3f82e59d",
+   "event_version": 5,
+   "idempotency_key": "beee3f82e59d:5:event.updated",
+   "event": {
+    "schema_version": "1.0",
+    "id": "beee3f82e59d",
+    "version": 5,
+    "kind": "event",
+    "title": "IORA Aquaculture & Fisheries Business Forum & Exhibition",
+    "start": "2026-12-01",
+    "end": "2026-12-03",
+    "start_time": "11:00",
+    "end_time": "19:00",
+    "previous_start": "",
+    "venue": "OCEC",
+    "city": "Muscat",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://ioraoman.com/",
+    "description": "The IORA Fisheries and Aquaculture Exhibition aims to foster sustainable growth, promote innovation, and build international collaboration within the industry. It serves as a dynamic platform for discussing key issues, showcasing cutting-edge technologies, and connecting stakeholders including government officials, buyers, traders, and technology providers. Facebook | Instagram | Twitter |…",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "Industry & Energy",
+    "relevance": "High",
+    "score": 6,
+    "confidence": 75,
+    "status": "Past",
+    "sources": [
+     "venue:Oman Convention & Exhibition Centre (OCEC)"
+    ],
+    "tiers": [
+     "A"
+    ],
+    "first_seen": "2026-10-25",
+    "last_seen": "2026-12-04",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان",
+     "#OmanEnergy",
+     "#OmanSustainability"
+    ],
+    "_fp": "776935cdc984af90664e81c98ae8ef6a4d8300dd"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 566,
+   "type": "event.updated",
+   "occurred_at": "2026-12-04T04:04:25+00:00",
+   "event_id": "004b9276829a",
+   "event_version": 5,
+   "idempotency_key": "004b9276829a:5:event.updated",
+   "event": {
+    "schema_version": "1.0",
+    "id": "004b9276829a",
+    "version": 5,
+    "kind": "event",
+    "title": "Oman Agrofood",
+    "start": "2026-12-01",
+    "end": "2026-12-03",
+    "start_time": "11:00",
+    "end_time": "19:00",
+    "previous_start": "",
+    "venue": "OCEC",
+    "city": "Muscat",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://omanagrofood.com/",
+    "description": "Oman AgroFood, the 8th International Trade Exhibition for Agriculture, Food and Fisheries, taking place 1–3 December 2026 at the Oman Convention & Exhibition Centre, Muscat. The event will bring together government decision-makers, international stakeholders, regional buyers, traders, and technology providers, creating a strategic platform for collaboration, knowledge exchange, and investment.…",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "Industry & Energy",
+    "relevance": "Medium",
+    "score": 5,
+    "confidence": 100,
+    "status": "Past",
+    "sources": [
+     "team-seed-2026",
+     "venue:Oman Convention & Exhibition Centre (OCEC)"
+    ],
+    "tiers": [
+     "A",
+     "B"
+    ],
+    "first_seen": "2026-10-25",
+    "last_seen": "2026-12-04",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان",
+     "#OmanEnergy",
+     "#OmanSustainability",
+     "#OmanAgrofood"
+    ],
+    "_fp": "c39ec2b4e067759e90015aa84de28122f9a866dc"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 567,
+   "type": "event.updated",
+   "occurred_at": "2026-12-04T04:04:25+00:00",
+   "event_id": "adf78959b8b7",
+   "event_version": 2,
+   "idempotency_key": "adf78959b8b7:2:event.updated",
+   "event": {
+    "schema_version": "1.0",
+    "id": "adf78959b8b7",
+    "version": 2,
+    "kind": "event",
+    "title": "سباقات الهجن الأهلية – السباق الخامس",
+    "start": "2026-12-01",
+    "end": "2026-12-03",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "",
+    "city": "Barka",
+    "region": "Oman",
+    "organizer": "Oman Camel Racing Federation",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://www.omandaily.om/article/1209686",
+    "description": "ويتضمن البرنامج السنوي خمسة سباقات متتالية في ولايتي بركاء وأدم، حيث يقام السباق الأول خلال الفترة من 29 سبتمبر إلى 1 أكتوبر 2026م، والسباق الثاني من 13 إلى 15 أكتوبر، والسباق الثالث من 27 إلى 29 أكتوبر، فيما يقام السباق الرابع خلال الفترة من 10 إلى 12 نوفمبر، والسباق الخامس من 1 إلى 3 ديسمبر 2026م — الاتحاد العُماني لسباقات الهجن يطلق البرنامج السنوي لسباقات الهجن الأهلية",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "General",
+    "relevance": "Low",
+    "score": 1,
+    "confidence": 65,
+    "status": "Past",
+    "sources": [
+     "camel-racing-season-2026-27"
+    ],
+    "tiers": [
+     "B"
+    ],
+    "first_seen": "2026-12-02",
+    "last_seen": "2026-12-04",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان"
+    ],
+    "_fp": "71e710ec95df26d9adf2b6cb5dae77dc5277b85a"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 568,
+   "type": "event.created",
+   "occurred_at": "2026-12-04T04:04:25+00:00",
+   "event_id": "b1d5cf13685f",
+   "event_version": 1,
+   "idempotency_key": "b1d5cf13685f:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "b1d5cf13685f",
+    "version": 1,
+    "kind": "event",
+    "title": "Muscat International Joint Ophthalmology Conference Kicks",
+    "start": "2026-12-03",
+    "end": "2026-12-05",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "",
+    "city": "Muscat",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://www.omannews.gov.om/topics/en/79/show/132319/",
+    "description": "Muscat International Joint Ophthalmology Conference Kicks off Muscat, 3 Dec 2026 (ONA) — The proceedings of the Muscat International Joint Ophthalmology Conference commenced today in Muscat. Organized by the Medical City for Military and Security Services, the event runs from 3 to 5 December. The…",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "Health",
+    "relevance": "Medium",
+    "score": 4,
+    "confidence": 60,
+    "status": "Ongoing",
+    "sources": [
+     "news:ona-en"
+    ],
+    "tiers": [
+     "B"
+    ],
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "workflow": {
+     "brief": "2026-11-23",
+     "announce": "2026-11-26",
+     "reminder": "2026-12-01"
+    },
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان",
+     "#OmanHealth"
+    ],
+    "_fp": "b7de10f4f34aff590b7e4d858c26d12a7dc54ba1"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 569,
+   "type": "event.updated",
+   "occurred_at": "2026-12-04T04:04:25+00:00",
+   "event_id": "d9b236c2e7c6",
+   "event_version": 3,
+   "idempotency_key": "d9b236c2e7c6:3:event.updated",
+   "event": {
+    "schema_version": "1.0",
+    "id": "d9b236c2e7c6",
+    "version": 3,
+    "kind": "event",
+    "title": "Nabeel Shuail",
+    "start": "2026-12-03",
+    "end": "2026-12-04",
+    "start_time": "19:00",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "Royal Opera House of Musical Arts",
+    "city": "Muscat",
+    "region": "Oman",
+    "organizer": "Royal Opera House Muscat",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://www.rohmuscat.org.om/en/performance/performance-detail?i=636",
+    "description": "Arabic Music",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "General",
+    "relevance": "Low",
+    "score": 1,
+    "confidence": 80,
+    "status": "Ongoing",
+    "sources": [
+     "venue:Royal Opera House Muscat"
+    ],
+    "tiers": [
+     "A"
+    ],
+    "first_seen": "2026-12-02",
+    "last_seen": "2026-12-04",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان",
+     "#NabeelShuail"
+    ],
+    "_fp": "39208f4a555258ac241071b527e44fdefbf15b78"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 570,
+   "type": "event.updated",
+   "occurred_at": "2026-12-04T04:04:25+00:00",
+   "event_id": "0b04b5f013eb",
+   "event_version": 5,
+   "idempotency_key": "0b04b5f013eb:5:event.updated",
+   "event": {
+    "schema_version": "1.0",
+    "id": "0b04b5f013eb",
+    "version": 5,
+    "kind": "event",
+    "title": "The 15th Muscat International Jewelry Exhibition – MIJEX",
+    "start": "2026-12-03",
+    "end": "2026-12-07",
+    "start_time": "14:00",
+    "end_time": "22:00",
+    "previous_start": "",
+    "venue": "",
+    "city": "Muscat",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://ocec.om/event/9870/",
+    "description": "Friday: 4:00 PM – 10:00 PM Other Days: 2:00 PM – 10:00 PM Embark on a one-of-a-kind journey into the world of jewelry at the 15th edition of the Muscat International Jewelry Exhibition. From 3–7 December 2026 , experience a prestigious event that celebrates luxury and showcases the perfect blend of exquisite craftsmanship and innovation. At the heart of the Sultanate of Oman, a dazzling…",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "Lifestyle & Culture",
+    "relevance": "Medium",
+    "score": 5,
+    "confidence": 70,
+    "status": "Ongoing",
+    "sources": [
+     "venue:Oman Convention & Exhibition Centre (OCEC)"
+    ],
+    "tiers": [
+     "A"
+    ],
+    "first_seen": "2026-10-25",
+    "last_seen": "2026-12-04",
+    "workflow": {
+     "brief": "2026-11-23",
+     "announce": "2026-11-26",
+     "reminder": "2026-12-01"
+    },
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان",
+     "#VisitOman",
+     "#Muscat"
+    ],
+    "_fp": "71c9bbb4645bc0a304b2bbbe945f5631f79b4f9c"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 571,
+   "type": "event.updated",
+   "occurred_at": "2026-12-04T04:04:25+00:00",
+   "event_id": "8f9eaec84407",
+   "event_version": 2,
+   "idempotency_key": "8f9eaec84407:2:event.updated",
+   "event": {
+    "schema_version": "1.0",
+    "id": "8f9eaec84407",
+    "version": 2,
+    "kind": "event",
+    "title": "Al-Fiq Village Adventure",
+    "start": "2026-12-04",
+    "end": "2026-12-04",
+    "start_time": "06:00",
+    "end_time": "10:00",
+    "previous_start": "",
+    "venue": "Wadi Bani Kharas, Nakhl",
+    "city": "Nakhal",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://experienceoman.om/events",
+    "description": "Embark on an exciting adventure to Al-Fiq Village in Wadi Bani Kharas, Nakhl, and explore Oman's beautiful natural landscapes, surrounded by lush farms and stunning mountain scenery. The experience includes a 6-kilometre circular hiking route, with breakfast and coffee provided after completing…",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "General",
+    "relevance": "Low",
+    "score": 0,
+    "confidence": 65,
+    "status": "Ongoing",
+    "sources": [
+     "experience-oman"
+    ],
+    "tiers": [
+     "B"
+    ],
+    "first_seen": "2026-12-02",
+    "last_seen": "2026-12-04",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان",
+     "#AlFiqVillageAdventure"
+    ],
+    "_fp": "730956e720988cc3984d76737d8e6ecd7b9b6044"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 572,
+   "type": "event.updated",
+   "occurred_at": "2026-12-04T04:04:25+00:00",
+   "event_id": "0b66f9b272d1",
+   "event_version": 3,
+   "idempotency_key": "0b66f9b272d1:3:event.updated",
+   "event": {
+    "schema_version": "1.0",
+    "id": "0b66f9b272d1",
+    "version": 3,
+    "kind": "event",
+    "title": "British Festive Christmas Brunch in Radisson Panorama Muscat",
+    "start": "2026-12-04",
+    "end": "2026-12-04",
+    "start_time": "13:00",
+    "end_time": "17:00",
+    "previous_start": "",
+    "venue": "Radisson Hotel Muscat Panorama, Al Ghubrah St, Muscat, Oman",
+    "city": "Muscat",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://muscat.platinumlist.net/event-tickets/british-festive-christmas-brunch",
+    "description": "",
+    "ticket_deadline": "",
+    "ticket_price": "48.52 USD",
+    "category": "General",
+    "relevance": "Low",
+    "score": 1,
+    "confidence": 65,
+    "status": "Ongoing",
+    "sources": [
+     "platinumlist-muscat"
+    ],
+    "tiers": [
+     "B"
+    ],
+    "first_seen": "2026-12-02",
+    "last_seen": "2026-12-04",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان"
+    ],
+    "_fp": "785a4d829b509c1ff6489d545f31d9b128bc9dd0"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 573,
+   "type": "event.updated",
+   "occurred_at": "2026-12-04T04:04:25+00:00",
+   "event_id": "0a5336bc9aca",
+   "event_version": 2,
+   "idempotency_key": "0a5336bc9aca:2:event.updated",
+   "event": {
+    "schema_version": "1.0",
+    "id": "0a5336bc9aca",
+    "version": 2,
+    "kind": "event",
+    "title": "Champions Challenge",
+    "start": "2026-12-04",
+    "end": "2026-12-04",
+    "start_time": "16:00",
+    "end_time": "22:00",
+    "previous_start": "",
+    "venue": "Bidiya Dunes, Bidiya",
+    "city": "Bidiyah",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://experienceoman.om/events",
+    "description": "The golden sands of Bidiya host Oman's first and largest official cycling championship, organised by the Oman Automobile Association, 4x4 Champions Club, and 4x4 Champions Rescue Team. The event promises an exciting sporting experience, bringing together cycling enthusiasts and competitors in a…",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "General",
+    "relevance": "Low",
+    "score": 0,
+    "confidence": 65,
+    "status": "Ongoing",
+    "sources": [
+     "experience-oman"
+    ],
+    "tiers": [
+     "B"
+    ],
+    "first_seen": "2026-12-02",
+    "last_seen": "2026-12-04",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان",
+     "#ChampionsChallenge"
+    ],
+    "_fp": "474a7a78acd866c876f8615951c3c8e76921b602"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 574,
+   "type": "event.updated",
+   "occurred_at": "2026-12-04T04:04:25+00:00",
+   "event_id": "cfc6e9c69213",
+   "event_version": 3,
+   "idempotency_key": "cfc6e9c69213:3:event.updated",
+   "event": {
+    "schema_version": "1.0",
+    "id": "cfc6e9c69213",
+    "version": 3,
+    "kind": "event",
+    "title": "Hall of Soul Vibe at Golden Tulip Muscat",
+    "start": "2026-12-04",
+    "end": "2026-12-04",
+    "start_time": "14:00",
+    "end_time": "21:00",
+    "previous_start": "",
+    "venue": "Golden Tulip Muscat Muscat, Oman",
+    "city": "Muscat",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://muscat.platinumlist.net/event-tickets/hall-of-soul-vibe-at-golden-tulip-muscat",
+    "description": "",
+    "ticket_deadline": "",
+    "ticket_price": "13.55 USD",
+    "category": "General",
+    "relevance": "Low",
+    "score": 1,
+    "confidence": 65,
+    "status": "Ongoing",
+    "sources": [
+     "platinumlist-muscat"
+    ],
+    "tiers": [
+     "B"
+    ],
+    "first_seen": "2026-12-02",
+    "last_seen": "2026-12-04",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان"
+    ],
+    "_fp": "d10984805af7ffe36ea7c35c8727144385a0e0fb"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 575,
+   "type": "event.updated",
+   "occurred_at": "2026-12-04T04:04:25+00:00",
+   "event_id": "b562c811356f",
+   "event_version": 2,
+   "idempotency_key": "b562c811356f:2:event.updated",
+   "event": {
+    "schema_version": "1.0",
+    "id": "b562c811356f",
+    "version": 2,
+    "kind": "event",
+    "title": "Inception 2 at Tonika, JW Marriott Muscat",
+    "start": "2026-12-04",
+    "end": "2026-12-05",
+    "start_time": "21:00",
+    "end_time": "02:30",
+    "previous_start": "",
+    "venue": "Madinat Al Irfan, Airport Heights, 113, Oman",
+    "city": "Muscat",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://muscat.platinumlist.net/event-tickets/inception-at-tonika-jw-marriott-muscat",
+    "description": "",
+    "ticket_deadline": "",
+    "ticket_price": "13.55 USD",
+    "category": "General",
+    "relevance": "Low",
+    "score": 1,
+    "confidence": 65,
+    "status": "Ongoing",
+    "sources": [
+     "platinumlist-muscat"
+    ],
+    "tiers": [
+     "B"
+    ],
+    "first_seen": "2026-12-02",
+    "last_seen": "2026-12-04",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان"
+    ],
+    "_fp": "bcccc5b295875f5ff8713a4395b8363be2c254a9"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 576,
+   "type": "event.updated",
+   "occurred_at": "2026-12-04T04:04:25+00:00",
+   "event_id": "62e40d612e3e",
+   "event_version": 2,
+   "idempotency_key": "62e40d612e3e:2:event.updated",
+   "event": {
+    "schema_version": "1.0",
+    "id": "62e40d612e3e",
+    "version": 2,
+    "kind": "event",
+    "title": "IRONKIDS – Oman",
+    "start": "2026-12-04",
+    "end": "2026-12-04",
+    "start_time": "15:00",
+    "end_time": "20:00",
+    "previous_start": "",
+    "venue": "Qurum Beach, Muscat",
+    "city": "Qurum",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://experienceoman.om/events",
+    "description": "Give your children the opportunity to experience IRONKIDS in Oman through an exciting sporting event filled with fun, enthusiasm, and challenges. The event encourages children to enjoy physical activities, test their abilities, and take part in an energetic and entertaining experience.…",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "General",
+    "relevance": "Low",
+    "score": 0,
+    "confidence": 65,
+    "status": "Ongoing",
+    "sources": [
+     "experience-oman"
+    ],
+    "tiers": [
+     "B"
+    ],
+    "first_seen": "2026-12-02",
+    "last_seen": "2026-12-04",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان",
+     "#IRONKIDSOman"
+    ],
+    "_fp": "16eca0f895bfc082bc7246e0a16792c134fc2872"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 577,
+   "type": "event.updated",
+   "occurred_at": "2026-12-04T04:04:25+00:00",
+   "event_id": "62c29ccb6a16",
+   "event_version": 2,
+   "idempotency_key": "62c29ccb6a16:2:event.updated",
+   "event": {
+    "schema_version": "1.0",
+    "id": "62c29ccb6a16",
+    "version": 2,
+    "kind": "event",
+    "title": "Playa Tropicana at The Yacht Beach Club in Muscat",
+    "start": "2026-12-04",
+    "end": "2026-12-05",
+    "start_time": "15:00",
+    "end_time": "02:00",
+    "previous_start": "",
+    "venue": "The Bank Beach Club at Jebal Sifa Resort",
+    "city": "Muscat",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://muscat.platinumlist.net/event-tickets/110242/playa-tropicana-at-the-yacht-beach-club-in-muscat",
+    "description": "",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "General",
+    "relevance": "Low",
+    "score": 0,
+    "confidence": 65,
+    "status": "Ongoing",
+    "sources": [
+     "platinumlist-muscat"
+    ],
+    "tiers": [
+     "B"
+    ],
+    "first_seen": "2026-12-02",
+    "last_seen": "2026-12-04",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان"
+    ],
+    "_fp": "68cbc7b60415abf6fd7db6cca9b4ac9930e66af9"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 578,
+   "type": "event.updated",
+   "occurred_at": "2026-12-04T04:04:25+00:00",
+   "event_id": "35bc9907a3af",
+   "event_version": 2,
+   "idempotency_key": "35bc9907a3af:2:event.updated",
+   "event": {
+    "schema_version": "1.0",
+    "id": "35bc9907a3af",
+    "version": 2,
+    "kind": "event",
+    "title": "RC Model Aircraft Air Show",
+    "start": "2026-12-04",
+    "end": "2026-12-04",
+    "start_time": "15:00",
+    "end_time": "17:00",
+    "previous_start": "",
+    "venue": "Al Jafnain, Muscat",
+    "city": "Muscat",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://experienceoman.om/events",
+    "description": "Enjoy exciting and entertaining aerial displays presented by the Oman Air Sports Committee at the RC Model Aircraft Event. Watch impressive model aircraft performances and witness the pilots' skills in a festive atmosphere celebrating Oman's National Day.",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "General",
+    "relevance": "Low",
+    "score": 0,
+    "confidence": 65,
+    "status": "Ongoing",
+    "sources": [
+     "experience-oman"
+    ],
+    "tiers": [
+     "B"
+    ],
+    "first_seen": "2026-12-02",
+    "last_seen": "2026-12-04",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان"
+    ],
+    "_fp": "da64a5db8349d52ea1429b18141b69192bacbb88"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 579,
+   "type": "event.updated",
+   "occurred_at": "2026-12-04T04:04:25+00:00",
+   "event_id": "56fb57cd5786",
+   "event_version": 5,
+   "idempotency_key": "56fb57cd5786:5:event.updated",
+   "event": {
+    "schema_version": "1.0",
+    "id": "56fb57cd5786",
+    "version": 5,
+    "kind": "event",
+    "title": "The Golden Voice of Spacetoon – Rasha Rizk Live in Musca",
+    "start": "2026-12-04",
+    "end": "2026-12-04",
+    "start_time": "09:00",
+    "end_time": "23:00",
+    "previous_start": "",
+    "venue": "OCEC Oman Convention & Exhibition Centre",
+    "city": "Muscat",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://ocec.om/event/the-golden-voice-of-spacetoon-rasha-rizk-live-in-musca/",
+    "description": "Muscat, get ready to travel back to the golden era of your childhood! Join us for an extraordinary night of nostalgia and magic featuring the legendary Golden Voice of Spacetoon—Rasha Rizk! Prepare to sing your heart out to the timeless anthems that define a generation and shape our fondest childhood memories. From epic heroic themes to heartwarming melodies, this isn’t just a concert—it’s a…",
+    "ticket_deadline": "",
+    "ticket_price": "54.21 USD",
+    "category": "Lifestyle & Culture",
+    "relevance": "High",
+    "score": 9,
+    "confidence": 100,
+    "status": "Ongoing",
+    "sources": [
+     "experience-oman",
+     "platinumlist-muscat",
+     "venue:Oman Convention & Exhibition Centre (OCEC)"
+    ],
+    "tiers": [
+     "A",
+     "B"
+    ],
+    "first_seen": "2026-10-25",
+    "last_seen": "2026-12-04",
+    "workflow": {
+     "brief": "2026-11-13",
+     "announce": "2026-11-20",
+     "design_lock": "2026-11-27",
+     "reminder": "2026-12-01",
+     "live": "2026-12-04",
+     "recap": "2026-12-05"
+    },
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان",
+     "#VisitOman",
+     "#Muscat"
+    ],
+    "_fp": "0f150d1055ca382bbed7af7002ff78828d4d8c7f"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 580,
+   "type": "event.created",
+   "occurred_at": "2026-12-04T04:04:25+00:00",
+   "event_id": "df2d579ce886",
+   "event_version": 1,
+   "idempotency_key": "df2d579ce886:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "df2d579ce886",
+    "version": 1,
+    "kind": "event",
+    "title": "الأسبوع التاسع لدوري جندال",
+    "start": "2026-12-04",
+    "end": "2026-12-04",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "Salalah",
+    "city": "Salalah",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://www.omandaily.om/article/1216226",
+    "description": "تتواصل منافسات دوري جندال لكرة القدم بإقامة ثلاث مواجهات مهمة غدا، ضمن الجولة التاسعة تفتتحها مواجهة القاع بين سمائل وصور على أرضية مجمع نزوى الرياضي عند الساعة الرابعة وأربعين دقيقة عصرا،...",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "General",
+    "relevance": "Low",
+    "score": 0,
+    "confidence": 30,
+    "status": "Lead – verify",
+    "sources": [
+     "news:omandaily"
+    ],
+    "tiers": [
+     "D"
+    ],
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان"
+    ],
+    "_fp": "82e3292e3096ed9c6efe1d2443c379ddcfaa5467"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 581,
+   "type": "event.created",
+   "occurred_at": "2026-12-04T04:04:25+00:00",
+   "event_id": "6f11d95e1934",
+   "event_version": 1,
+   "idempotency_key": "6f11d95e1934:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "6f11d95e1934",
+    "version": 1,
+    "kind": "event",
+    "title": "Ironman road closures in Muscat and Barka from 7 am on Saturday",
+    "start": "2026-12-05",
+    "end": "2026-12-05",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "Royal Opera House Muscat",
+    "city": "Barka",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://www.omanobserver.om/article/1200597/oman/ironman-road-closures-in-muscat-and-barka-from-7-am-on-saturday",
+    "description": "MUSCAT: Roads along the Ironman Oman triathlon route in Muscat and South Al Batinah will close in stages on Saturday, December 5. The first closure...",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "Sports",
+    "relevance": "Medium",
+    "score": 4,
+    "confidence": 30,
+    "status": "Lead – verify",
+    "sources": [
+     "news:observer-local"
+    ],
+    "tiers": [
+     "D"
+    ],
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان",
+     "#OmanSports",
+     "#رياضة_عمان"
+    ],
+    "_fp": "f96ff1aa96e30f6aaec17ca5273bb67828e74346"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 582,
+   "type": "event.updated",
+   "occurred_at": "2026-12-04T04:04:25+00:00",
+   "event_id": "f4798a814c27",
+   "event_version": 2,
+   "idempotency_key": "f4798a814c27:2:event.updated",
+   "event": {
+    "schema_version": "1.0",
+    "id": "f4798a814c27",
+    "version": 2,
+    "kind": "event",
+    "title": "Qantab Adventure SwimRun 2026",
+    "start": "2026-12-11",
+    "end": "2026-12-11",
+    "start_time": "08:00",
+    "end_time": "22:00",
+    "previous_start": "",
+    "venue": "Qantab Beach & Surrounding Ridges, Muscat",
+    "city": "Muscat",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://experienceoman.om/events",
+    "description": "Nestled in a traditional fishing village just outside Muscat, this course offers a rugged blend of turquoise waters and steep limestone ridges. Aim of the Event The Qantab Adventure SwimRun is designed to celebrate the \"Spirit of Exploration.\" Unlike a traditional triathlon, there are no…",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "Sports",
+    "relevance": "Low",
+    "score": 1,
+    "confidence": 65,
+    "status": "Upcoming",
+    "sources": [
+     "experience-oman"
+    ],
+    "tiers": [
+     "B"
+    ],
+    "first_seen": "2026-12-02",
+    "last_seen": "2026-12-04",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان",
+     "#OmanSports",
+     "#رياضة_عمان",
+     "#QantabAdventureSwimrun"
+    ],
+    "_fp": "38039b7ac1ed842b805acfaf0c4138f2509c115c"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 583,
+   "type": "event.updated",
+   "occurred_at": "2026-12-04T04:04:25+00:00",
+   "event_id": "c75dc5bdd8cd",
+   "event_version": 2,
+   "idempotency_key": "c75dc5bdd8cd:2:event.updated",
+   "event": {
+    "schema_version": "1.0",
+    "id": "c75dc5bdd8cd",
+    "version": 2,
+    "kind": "event",
+    "title": "Hamra Al Duroo Camel and Folk Heritage Festival",
+    "start": "2026-12-12",
+    "end": "2026-12-19",
+    "start_time": "16:00",
+    "end_time": "16:00",
+    "previous_start": "",
+    "venue": "Hamra Al Duroo",
+    "city": "",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://experienceoman.om/events?page=2",
+    "description": "A traditional heritage festival dedicated to camels and Omani folk traditions. The festival features camel racing in the morning, alongside a variety of accompanying activities and cultural events in the evening, celebrating Oman's rich heritage and traditions.",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "Lifestyle & Culture",
+    "relevance": "Medium",
+    "score": 5,
+    "confidence": 65,
+    "status": "Upcoming",
+    "sources": [
+     "experience-oman"
+    ],
+    "tiers": [
+     "B"
+    ],
+    "first_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
+    "workflow": {
+     "brief": "2026-12-02",
+     "announce": "2026-12-05",
+     "reminder": "2026-12-10"
+    },
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان",
+     "#VisitOman",
+     "#Muscat"
+    ],
+    "_fp": "25d83951ac3464d3994215bed6bb03546dfc7489"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 584,
+   "type": "event.updated",
+   "occurred_at": "2026-12-04T04:04:25+00:00",
+   "event_id": "6913d46a6262",
+   "event_version": 2,
+   "idempotency_key": "6913d46a6262:2:event.updated",
+   "event": {
+    "schema_version": "1.0",
+    "id": "6913d46a6262",
+    "version": 2,
+    "kind": "event",
+    "title": "Al Dhahirah Tourism Festival 2027",
+    "start": "2026-12-31",
+    "end": "2027-01-21",
+    "start_time": "17:00",
+    "end_time": "17:00",
+    "previous_start": "",
+    "venue": "Events Square – Ibri, Al Dhahirah Governorate",
+    "city": "Ibri",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://experienceoman.om/events?page=3",
+    "description": "An entertainment and tourism festival featuring a variety of recreational activities and tourist experiences, offering enjoyable experiences for visitors and families while promoting tourism.",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "Lifestyle & Culture",
+    "relevance": "Medium",
+    "score": 5,
+    "confidence": 65,
+    "status": "Upcoming",
+    "sources": [
+     "experience-oman"
+    ],
+    "tiers": [
+     "B"
+    ],
+    "first_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
+    "workflow": {
+     "brief": "2026-12-21",
+     "announce": "2026-12-24",
+     "reminder": "2026-12-29"
+    },
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان",
+     "#VisitOman",
+     "#Muscat",
+     "#AlDhahirahTourismFestival"
+    ],
+    "_fp": "8803d8d042040dd60934471533c718b265df8ae7"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 585,
+   "type": "event.created",
+   "occurred_at": "2026-12-04T04:04:25+00:00",
+   "event_id": "96c42f0db844",
+   "event_version": 1,
+   "idempotency_key": "96c42f0db844:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "96c42f0db844",
+    "version": 1,
+    "kind": "event",
+    "title": "Mohamed Chaker - Live in Muscat",
+    "start": "2027-01-22",
+    "end": "2027-01-22",
+    "start_time": "18:00",
+    "end_time": "23:00",
+    "previous_start": "",
+    "venue": "Oman Automobile Association",
+    "city": "Muscat",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://muscat.platinumlist.net/event-tickets/110392/mohamed-chaker-live-in-muscat",
+    "description": "",
+    "ticket_deadline": "",
+    "ticket_price": "67.76 USD",
+    "category": "Lifestyle & Culture",
+    "relevance": "Medium",
+    "score": 3,
+    "confidence": 65,
+    "status": "Upcoming",
+    "sources": [
+     "platinumlist-muscat"
+    ],
+    "tiers": [
+     "B"
+    ],
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "workflow": {
+     "brief": "2027-01-12",
+     "announce": "2027-01-15",
+     "reminder": "2027-01-20"
+    },
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان",
+     "#VisitOman",
+     "#Muscat"
+    ],
+    "_fp": "2d315de0d6ccceb688d63e95e2dd738d92176b11"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 586,
+   "type": "event.created",
+   "occurred_at": "2026-12-04T04:04:25+00:00",
+   "event_id": "72e6270034ce",
+   "event_version": 1,
+   "idempotency_key": "72e6270034ce:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "72e6270034ce",
+    "version": 1,
+    "kind": "expected",
+    "title": "المنتدى الدولي حول البحث العلمي والابتكار",
+    "start": "2027-12-01",
+    "end": "2027-12-02",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "Innovation Park Muscat",
+    "city": "Muscat",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://www.omannews.gov.om/topics/ar/3/show/477596/",
+    "description": "Predicted from the 2026 edition (2026-12-02). Confirm dates.",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "General",
+    "relevance": "Low",
+    "score": 2,
+    "confidence": 30,
+    "status": "Expected – confirm",
+    "sources": [
+     "recurrence"
+    ],
+    "tiers": [
+     "D"
+    ],
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان"
+    ],
+    "_fp": "03f71f06d4b0c5fd0693e91bb55865f6041ce2ee"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 587,
+   "type": "event.created",
+   "occurred_at": "2026-12-04T04:04:25+00:00",
+   "event_id": "63b2f7ffd337",
+   "event_version": 1,
+   "idempotency_key": "63b2f7ffd337:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "63b2f7ffd337",
+    "version": 1,
+    "kind": "expected",
+    "title": "ندوة علمية توصي بتوثيق المعالم والموروث الحضاري",
+    "start": "2027-12-01",
+    "end": "2027-12-02",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "",
+    "city": "",
+    "region": "Unknown",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://www.omannews.gov.om/topics/ar/121/show/477616/",
+    "description": "Predicted from the 2026 edition (2026-12-02). Confirm dates.",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "General",
+    "relevance": "Low",
+    "score": 0,
+    "confidence": 25,
+    "status": "Expected – confirm",
+    "sources": [
+     "recurrence"
+    ],
+    "tiers": [
+     "D"
+    ],
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان"
+    ],
+    "_fp": "59ccf4fa548c0afbe3396c87ae2a09818b52d48f"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 588,
+   "type": "event.created",
+   "occurred_at": "2026-12-04T04:04:25+00:00",
+   "event_id": "b14e70136585",
+   "event_version": 1,
+   "idempotency_key": "b14e70136585:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "b14e70136585",
+    "version": 1,
+    "kind": "expected",
+    "title": "Muscat Eat at Sultan Qaboos Sports Complex in Muscat",
+    "start": "2027-12-02",
+    "end": "2027-12-11",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "Sultan Qaboos Sports Complex",
+    "city": "Muscat",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://muscat.platinumlist.net/event-tickets/109695/muscat-eat-at-sultan-qaboos-sports-complex-in-muscat",
+    "description": "Predicted from the 2026 edition (2026-12-03). Confirm dates.",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "General",
+    "relevance": "Low",
+    "score": 2,
+    "confidence": 30,
+    "status": "Expected – confirm",
+    "sources": [
+     "recurrence"
+    ],
+    "tiers": [
+     "D"
+    ],
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان"
+    ],
+    "_fp": "f75d0ab32db6fe2942daa15e92c530830284a7b7"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 589,
+   "type": "event.created",
+   "occurred_at": "2026-12-04T04:04:25+00:00",
+   "event_id": "65fdf8048895",
+   "event_version": 1,
+   "idempotency_key": "65fdf8048895:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "65fdf8048895",
+    "version": 1,
+    "kind": "expected",
+    "title": "Nabeel Shuail",
+    "start": "2027-12-02",
+    "end": "2027-12-03",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "Royal Opera House of Musical Arts",
+    "city": "",
+    "region": "Other",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://www.rohmuscat.org.om/en/performance/performance-detail?i=636",
+    "description": "Predicted from the 2026 edition (2026-12-03). Confirm dates.",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "General",
+    "relevance": "Low",
+    "score": 1,
+    "confidence": 30,
+    "status": "Expected – confirm",
+    "sources": [
+     "recurrence"
+    ],
+    "tiers": [
+     "D"
+    ],
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان",
+     "#NabeelShuail"
+    ],
+    "_fp": "f3b410565c1581660d21ecbad960518eb80440e1"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 590,
+   "type": "event.created",
+   "occurred_at": "2026-12-04T04:04:25+00:00",
+   "event_id": "7890fe390adb",
+   "event_version": 1,
+   "idempotency_key": "7890fe390adb:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "7890fe390adb",
+    "version": 1,
+    "kind": "expected",
+    "title": "Seventh Annual Festival",
+    "start": "2027-12-02",
+    "end": "2027-12-02",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "Salalah",
+    "city": "Salalah",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://www.omanobserver.om/article/1200578/sports/other-sports/muscat-win-wheelchair-basketball-as-festival-nears-finale",
+    "description": "Predicted from the 2026 edition (2026-12-03). Confirm dates.",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "Lifestyle & Culture",
+    "relevance": "Medium",
+    "score": 4,
+    "confidence": 30,
+    "status": "Expected – confirm",
+    "sources": [
+     "recurrence"
+    ],
+    "tiers": [
+     "D"
+    ],
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان",
+     "#VisitOman",
+     "#Muscat",
+     "#SeventhAnnualFestival"
+    ],
+    "_fp": "880764e1d219eccd63a11ad4bd20fc26b2ca12f7"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 591,
+   "type": "event.created",
+   "occurred_at": "2026-12-04T04:04:25+00:00",
+   "event_id": "32a0e540e004",
+   "event_version": 1,
+   "idempotency_key": "32a0e540e004:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "32a0e540e004",
+    "version": 1,
+    "kind": "expected",
+    "title": "The 15th Muscat International Jewelry Exhibition – MIJEX",
+    "start": "2027-12-02",
+    "end": "2027-12-06",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "Oman Convention & Exhibition Centre (OCEC)",
+    "city": "Muscat",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://ocec.om/event/9870/",
+    "description": "Predicted from the 2026 edition (2026-12-03). Confirm dates.",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "Lifestyle & Culture",
+    "relevance": "High",
+    "score": 6,
+    "confidence": 30,
+    "status": "Expected – confirm",
+    "sources": [
+     "recurrence"
+    ],
+    "tiers": [
+     "D"
+    ],
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان",
+     "#VisitOman",
+     "#Muscat"
+    ],
+    "_fp": "3c54faa549f66a7278a608ff12fe620deddc0c59"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 592,
+   "type": "event.created",
+   "occurred_at": "2026-12-04T04:04:25+00:00",
+   "event_id": "1eddb385ed0f",
+   "event_version": 1,
+   "idempotency_key": "1eddb385ed0f:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "1eddb385ed0f",
+    "version": 1,
+    "kind": "expected",
+    "title": "Zahia Rally – Oman's First Women's Rally",
+    "start": "2027-12-02",
+    "end": "2027-12-03",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "Bidiya, as part of Bidiya Carnival Festival",
+    "city": "Bidiyah",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://experienceoman.om/events",
+    "description": "Predicted from the 2026 edition (2026-12-03). Confirm dates.",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "Lifestyle & Culture",
+    "relevance": "Medium",
+    "score": 4,
+    "confidence": 30,
+    "status": "Expected – confirm",
+    "sources": [
+     "recurrence"
+    ],
+    "tiers": [
+     "D"
+    ],
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان",
+     "#VisitOman",
+     "#Muscat"
+    ],
+    "_fp": "5b273d23c83857ecee95d6a5666fa7ef66a83fc2"
    }
   }
  ]

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T01:56:40+00:00",
+ "generated_at": "2026-12-04T04:04:25+00:00",
  "entities": [
   {
    "entity": "team-seed-2026",
@@ -30,19 +30,19 @@
    "page_changed": "",
    "alert": true,
    "failing_since": "2026-11-22",
-   "failures": 12
+   "failures": 13
   },
   {
    "entity": "platinumlist-muscat",
    "type": "source",
-   "events": 17,
+   "events": 18,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "experience-oman",
    "type": "source",
-   "events": 41,
+   "events": 37,
    "status": "ok",
    "page_changed": ""
   },
@@ -70,7 +70,7 @@
   {
    "entity": "venue:Oman Convention & Exhibition Centre (OCEC)",
    "type": "source",
-   "events": 19,
+   "events": 18,
    "status": "ok",
    "page_changed": ""
   },
@@ -86,7 +86,7 @@
    "type": "source",
    "events": 0,
    "status": "ok",
-   "page_changed": "2026-12-03"
+   "page_changed": "2026-12-04"
   },
   {
    "entity": "organiser:CONNECT (Sabco Group)",
@@ -96,7 +96,7 @@
    "page_changed": "2026-10-29",
    "alert": true,
    "failing_since": "2026-10-26",
-   "failures": 52
+   "failures": 53
   },
   {
    "entity": "organiser:CONNECT (Sabco Group)#2",
@@ -106,7 +106,7 @@
    "page_changed": "2026-12-03",
    "alert": true,
    "failing_since": "2026-10-28",
-   "failures": 40
+   "failures": 41
   },
   {
    "entity": "organiser:CONNECT (Sabco Group)#3",
@@ -158,7 +158,7 @@
    "page_changed": "2026-11-12",
    "alert": true,
    "failing_since": "2026-11-15",
-   "failures": 19
+   "failures": 20
   },
   {
    "entity": "site:oman.utmb.world",
@@ -212,49 +212,49 @@
   {
    "entity": "news:observer-sports",
    "type": "source",
-   "events": 8,
+   "events": 7,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:alroya",
    "type": "source",
-   "events": 35,
+   "events": 25,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:omandaily",
    "type": "source",
-   "events": 6,
+   "events": 8,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:ona-en",
    "type": "source",
-   "events": 20,
+   "events": 21,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:ona-ar",
    "type": "source",
-   "events": 20,
+   "events": 21,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:ona-muscat",
    "type": "source",
-   "events": 0,
-   "status": "URLError: <urlopen error [Errno 111] Connection refused>",
+   "events": 28,
+   "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:ona-dhofar",
    "type": "source",
-   "events": 21,
+   "events": 20,
    "status": "ok",
    "page_changed": ""
   },
@@ -275,7 +275,7 @@
   {
    "entity": "news:ona-dakhiliyah",
    "type": "source",
-   "events": 22,
+   "events": 21,
    "status": "ok",
    "page_changed": ""
   },
@@ -331,21 +331,21 @@
   {
    "entity": "news:omandaily-today",
    "type": "source",
-   "events": 13,
+   "events": 11,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:omandaily-sport",
    "type": "source",
-   "events": 10,
+   "events": 11,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:omandaily-culture",
    "type": "source",
-   "events": 14,
+   "events": 12,
    "status": "ok",
    "page_changed": ""
   },
@@ -446,10 +446,10 @@
   {
    "entity": "Enterprise AI Expo",
    "type": "annual event",
-   "expected": "2026-12-02 – 2026-12-03",
+   "expected": "2027-12-02 – 2027-12-03",
    "url": "https://aienterpriseexpo.com/",
-   "status": "found on its website",
-   "dates": "2026-12-02 – 2026-12-03"
+   "status": "not due yet",
+   "alert": false
   },
   {
    "entity": "Musandam Winter",
@@ -466,13 +466,6 @@
    "url": "",
    "status": "due – no dates found",
    "alert": true
-  },
-  {
-   "entity": "معرض طبي مصاحب يمتد على مساحة 3500",
-   "type": "vanished lead",
-   "alert": true,
-   "status": "upcoming (2026-12-13) but not in today's run",
-   "url": "https://www.omandaily.om/article/1215991"
   },
   {
    "entity": "aienterpriseexpo.com",
