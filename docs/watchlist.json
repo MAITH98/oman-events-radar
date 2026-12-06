@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T11:43:05+00:00",
+ "generated_at": "2026-12-06T11:39:45+00:00",
  "entities": [
   {
    "entity": "team-seed-2026",
@@ -18,7 +18,7 @@
   {
    "entity": "allevents-muscat",
    "type": "source",
-   "events": 25,
+   "events": 24,
    "status": "ok",
    "page_changed": ""
   },
@@ -30,7 +30,7 @@
    "page_changed": "",
    "alert": true,
    "failing_since": "2026-11-22",
-   "failures": 14
+   "failures": 15
   },
   {
    "entity": "platinumlist-muscat",
@@ -42,7 +42,7 @@
   {
    "entity": "experience-oman",
    "type": "source",
-   "events": 36,
+   "events": 35,
    "status": "ok",
    "page_changed": ""
   },
@@ -77,7 +77,7 @@
   {
    "entity": "venue:Royal Opera House Muscat",
    "type": "source",
-   "events": 20,
+   "events": 19,
    "status": "ok",
    "page_changed": ""
   },
@@ -86,7 +86,7 @@
    "type": "source",
    "events": 0,
    "status": "ok",
-   "page_changed": "2026-12-05"
+   "page_changed": "2026-12-06"
   },
   {
    "entity": "organiser:CONNECT (Sabco Group)",
@@ -96,7 +96,7 @@
    "page_changed": "2026-10-29",
    "alert": true,
    "failing_since": "2026-10-26",
-   "failures": 54
+   "failures": 55
   },
   {
    "entity": "organiser:CONNECT (Sabco Group)#2",
@@ -106,14 +106,14 @@
    "page_changed": "2026-12-03",
    "alert": true,
    "failing_since": "2026-10-28",
-   "failures": 42
+   "failures": 43
   },
   {
    "entity": "organiser:CONNECT (Sabco Group)#3",
    "type": "source",
    "events": 1,
    "status": "ok",
-   "page_changed": "2026-12-02"
+   "page_changed": "2026-12-06"
   },
   {
    "entity": "organiser:Arabian Research Bureau / OITE",
@@ -158,7 +158,7 @@
    "page_changed": "2026-11-12",
    "alert": true,
    "failing_since": "2026-11-15",
-   "failures": 21
+   "failures": 22
   },
   {
    "entity": "site:oman.utmb.world",
@@ -184,7 +184,7 @@
   {
    "entity": "news:timesofoman",
    "type": "source",
-   "events": 1,
+   "events": 2,
    "status": "ok",
    "page_changed": ""
   },
@@ -219,42 +219,42 @@
   {
    "entity": "news:alroya",
    "type": "source",
-   "events": 3,
+   "events": 11,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:omandaily",
    "type": "source",
-   "events": 11,
+   "events": 10,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:ona-en",
    "type": "source",
-   "events": 20,
+   "events": 19,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:ona-ar",
    "type": "source",
-   "events": 18,
+   "events": 17,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:ona-muscat",
    "type": "source",
-   "events": 28,
+   "events": 26,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:ona-dhofar",
    "type": "source",
-   "events": 20,
+   "events": 17,
    "status": "ok",
    "page_changed": ""
   },
@@ -268,21 +268,21 @@
   {
    "entity": "news:ona-buraimi",
    "type": "source",
-   "events": 13,
+   "events": 14,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:ona-dakhiliyah",
    "type": "source",
-   "events": 22,
+   "events": 21,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:ona-north-batinah",
    "type": "source",
-   "events": 10,
+   "events": 11,
    "status": "ok",
    "page_changed": ""
   },
@@ -324,28 +324,28 @@
   {
    "entity": "news:ona-sport",
    "type": "source",
-   "events": 16,
+   "events": 14,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:omandaily-today",
    "type": "source",
-   "events": 13,
+   "events": 12,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:omandaily-sport",
    "type": "source",
-   "events": 12,
+   "events": 13,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:omandaily-culture",
    "type": "source",
-   "events": 12,
+   "events": 13,
    "status": "ok",
    "page_changed": ""
   },
@@ -392,8 +392,8 @@
    "type": "annual event",
    "expected": "2026-12-05 – 2026-12-06",
    "url": "",
-   "status": "confirmed",
-   "by": "Experience Oman IRONMAN Oman"
+   "status": "due – no dates found",
+   "alert": true
   },
   {
    "entity": "Oman by UTMB",
@@ -468,12 +468,19 @@
    "alert": true
   },
   {
+   "entity": "مهرجان صحار",
+   "type": "vanished lead",
+   "alert": true,
+   "status": "upcoming (2026-11-15) but not in today's run",
+   "url": "https://www.omannews.gov.om/topics/ar/120/show/476760/"
+  },
+  {
    "entity": "aienterpriseexpo.com",
    "type": "discovered site",
    "events": 0,
    "status": "no-feed",
    "discovered_from": "Enterprise AI Expo 2026",
-   "checked": "2026-11-29"
+   "checked": "2026-12-06"
   },
   {
    "entity": "asia.collectionsummit.com",
@@ -481,7 +488,7 @@
    "events": 0,
    "status": "no-feed",
    "discovered_from": "Strategic Collections in Asia's Evolving Credit Landscape",
-   "checked": "2026-11-29"
+   "checked": "2026-12-06"
   },
   {
    "entity": "bahrain.collectionsummit.com",
@@ -489,7 +496,7 @@
    "events": 0,
    "status": "no-feed",
    "discovered_from": "Elevating Credit Strategy in a Transforming Market",
-   "checked": "2026-11-29"
+   "checked": "2026-12-06"
   },
   {
    "entity": "bee-om.com",
@@ -497,7 +504,7 @@
    "events": 0,
    "status": "no-feed",
    "discovered_from": "Beauty Elements Exhibition (BEE)",
-   "checked": "2026-11-29"
+   "checked": "2026-12-06"
   },
   {
    "entity": "edutracoman.com",
@@ -505,7 +512,7 @@
    "events": 0,
    "status": "no-feed",
    "discovered_from": "EduTraC Oman 2026",
-   "checked": "2026-11-29"
+   "checked": "2026-12-06"
   },
   {
    "entity": "eventbrite.co.uk",
@@ -521,7 +528,7 @@
    "events": 0,
    "status": "no-feed",
    "discovered_from": "18th Gulf Heart Association Conference",
-   "checked": "2026-11-29"
+   "checked": "2026-12-06"
   },
   {
    "entity": "horecaoman.com",
@@ -553,7 +560,7 @@
    "events": 0,
    "status": "no-feed",
    "discovered_from": "Digital-first Strategy In a Fast-changing Landscape",
-   "checked": "2026-11-29"
+   "checked": "2026-12-06"
   },
   {
    "entity": "ioraoman.com",
@@ -614,10 +621,10 @@
   {
    "entity": "omanagrofood.com",
    "type": "discovered site",
-   "events": 0,
-   "status": "no-feed",
+   "events": 2,
+   "status": "ok",
    "discovered_from": "Oman AgroFood 2026",
-   "checked": "2026-11-29"
+   "checked": "2026-12-06"
   },
   {
    "entity": "omandaily.om",
@@ -625,7 +632,7 @@
    "events": 0,
    "status": "no-feed",
    "discovered_from": "أسبوع الماضي ببورصة مسقط",
-   "checked": "2026-11-29"
+   "checked": "2026-12-06"
   },
   {
    "entity": "omanhealthexpo.com",
@@ -633,7 +640,7 @@
    "events": 0,
    "status": "no-feed",
    "discovered_from": "Oman Health Exhibition & Conference 2026",
-   "checked": "2026-11-29"
+   "checked": "2026-12-06"
   },
   {
    "entity": "omanlegalsummit.com",
@@ -641,7 +648,7 @@
    "events": 1,
    "status": "ok",
    "discovered_from": "Oman LegalTech Summit 2026",
-   "checked": "2026-11-29"
+   "checked": "2026-12-06"
   },
   {
    "entity": "omannews.gov.om",
@@ -665,7 +672,7 @@
    "events": 0,
    "status": "no-feed",
    "discovered_from": "OMNEX",
-   "checked": "2026-11-29"
+   "checked": "2026-12-06"
   },
   {
    "entity": "phoebusfoundation.org",
@@ -678,10 +685,10 @@
   {
    "entity": "project-oman.com",
    "type": "discovered site",
-   "events": 1,
+   "events": 3,
    "status": "ok",
    "discovered_from": "Project oman",
-   "checked": "2026-11-29"
+   "checked": "2026-12-06"
   },
   {
    "entity": "ritzcarlton.com",
