@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "latest_sequence": 663,
+ "latest_sequence": 690,
  "changes": [
   {
    "schema_version": "1.0",
@@ -35256,6 +35256,1462 @@
      "#فعاليات_عمان"
     ],
     "_fp": "e84f4df2ade6831c7f01053cda1682fcbf87e4bc"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 664,
+   "type": "event.updated",
+   "occurred_at": "2026-12-07T13:00:13+00:00",
+   "event_id": "004b9276829a",
+   "event_version": 6,
+   "idempotency_key": "004b9276829a:6:event.updated",
+   "event": {
+    "schema_version": "1.0",
+    "id": "004b9276829a",
+    "version": 6,
+    "kind": "event",
+    "title": "Oman Agrofood",
+    "start": "2026-12-01",
+    "end": "2026-12-03",
+    "start_time": "11:00",
+    "end_time": "19:00",
+    "previous_start": "",
+    "venue": "OCEC",
+    "city": "Muscat",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://omanagrofood.com/",
+    "description": "Oman AgroFood, the 8th International Trade Exhibition for Agriculture, Food and Fisheries, taking place 1–3 December 2026 at the Oman Convention & Exhibition Centre, Muscat. The event will bring together government decision-makers, international stakeholders, regional buyers, traders, and technology providers, creating a strategic platform for collaboration, knowledge exchange, and investment.…",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "Industry & Energy",
+    "relevance": "High",
+    "score": 7,
+    "confidence": 100,
+    "status": "Past",
+    "sources": [
+     "site:omanagrofood.com",
+     "team-seed-2026",
+     "venue:Oman Convention & Exhibition Centre (OCEC)"
+    ],
+    "tiers": [
+     "A",
+     "B"
+    ],
+    "first_seen": "2026-10-25",
+    "last_seen": "2026-12-07",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان",
+     "#OmanEnergy",
+     "#OmanSustainability",
+     "#OmanAgrofood"
+    ],
+    "_fp": "70f5b7a067228e0d439b84c084a291a46760deeb"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 665,
+   "type": "event.updated",
+   "occurred_at": "2026-12-07T13:00:13+00:00",
+   "event_id": "f881ff3826ac",
+   "event_version": 4,
+   "idempotency_key": "f881ff3826ac:4:event.updated",
+   "event": {
+    "schema_version": "1.0",
+    "id": "f881ff3826ac",
+    "version": 4,
+    "kind": "event",
+    "title": "Duqm Sports Forum",
+    "start": "2026-12-05",
+    "end": "2026-12-11",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "Duqm",
+    "city": "Duqm",
+    "region": "Oman",
+    "organizer": "Special Economic Zone",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://www.omannews.gov.om/topics/en/82/show/132276/",
+    "description": "Second Edition of the Duqm Sports Forum Begins on 5 December Duqm, 1 December 2026 (ONA) --- The second edition of the Duqm Sports Forum, organized by the Special Economic Zone at Duqm (SEZAD), will begin on Saturday 5 December 2026. The week-long event, which will run until 11 December 2026, will…",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "General",
+    "relevance": "Low",
+    "score": 1,
+    "confidence": 70,
+    "status": "Ongoing",
+    "sources": [
+     "news:ona-en"
+    ],
+    "tiers": [
+     "B"
+    ],
+    "first_seen": "2026-12-02",
+    "last_seen": "2026-12-07",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان",
+     "#DuqmSportsForum"
+    ],
+    "_fp": "9a00d875770fa6052065ce36b9df03fd53d1b365"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 666,
+   "type": "event.created",
+   "occurred_at": "2026-12-07T13:00:13+00:00",
+   "event_id": "0567f91e3849",
+   "event_version": 1,
+   "idempotency_key": "0567f91e3849:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "0567f91e3849",
+    "version": 1,
+    "kind": "event",
+    "title": "Golden Globe to set stage for awards season",
+    "start": "2026-12-07",
+    "end": "2026-12-07",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "",
+    "city": "",
+    "region": "Unknown",
+    "organizer": "Cara Delevingne and Mike Colter. The Globes",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://www.omanobserver.om/article/1200729/features/filmstv/golden-globe-to-set-stage-for-awards-season",
+    "description": "Christopher Nolan's epic \"The Odyssey\" and Martin McDonagh's dark comedy \"Wild Horse Nine\" have emerged as favorites in the race for nods at...",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "General",
+    "relevance": "Low",
+    "score": 0,
+    "confidence": 30,
+    "status": "Lead – verify",
+    "sources": [
+     "news:observer-lifestyle"
+    ],
+    "tiers": [
+     "D"
+    ],
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان"
+    ],
+    "_fp": "be1a8a8129af5c94b083eee96b537d49eae91b03"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 667,
+   "type": "event.updated",
+   "occurred_at": "2026-12-07T13:00:13+00:00",
+   "event_id": "d86acac9d784",
+   "event_version": 2,
+   "idempotency_key": "d86acac9d784:2:event.updated",
+   "event": {
+    "schema_version": "1.0",
+    "id": "d86acac9d784",
+    "version": 2,
+    "kind": "event",
+    "title": "International Conference of Audiovisuals from 7 to 9 December",
+    "start": "2026-12-07",
+    "end": "2026-12-09",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "",
+    "city": "Muscat",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://www.omannews.gov.om/topics/en/79/show/132217/",
+    "description": "Oman to Host International Conference of Audiovisuals from 7 to 9 December Muscat, 29 November 2026 (ONA) --- The National Records and Archives Authority will organize an international conference of audiovisual, titled “Audiovisual Archives: A National Memory”. The event, which will take place…",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "General",
+    "relevance": "Medium",
+    "score": 4,
+    "confidence": 85,
+    "status": "Ongoing",
+    "sources": [
+     "news:observer-local",
+     "news:ona-en"
+    ],
+    "tiers": [
+     "B",
+     "D"
+    ],
+    "first_seen": "2026-12-02",
+    "last_seen": "2026-12-07",
+    "workflow": {
+     "brief": "2026-11-27",
+     "announce": "2026-11-30",
+     "reminder": "2026-12-05"
+    },
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان"
+    ],
+    "_fp": "91a9b1bb91badc7ea093f4fa9262d9c03e891f5d"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 668,
+   "type": "event.updated",
+   "occurred_at": "2026-12-07T13:00:13+00:00",
+   "event_id": "951e416dfce7",
+   "event_version": 4,
+   "idempotency_key": "951e416dfce7:4:event.updated",
+   "event": {
+    "schema_version": "1.0",
+    "id": "951e416dfce7",
+    "version": 4,
+    "kind": "event",
+    "title": "Smart & Sustainable: Building Intelligent Ecosystems for Tomorrow’s Cities",
+    "start": "2026-12-07",
+    "end": "2026-12-07",
+    "start_time": "19:00",
+    "end_time": "21:00",
+    "previous_start": "",
+    "venue": "Crowne Plaza Muscat by IHG",
+    "city": "Muscat",
+    "region": "Oman",
+    "organizer": "CIOB Middle East & North Africa (MENA)",
+    "organizer_url": "https://allevents.in/org/ciob-middle-east-and-north-africa-mena/19176603",
+    "audience": "",
+    "url": "https://allevents.in/muscat/smart-and-sustainable-building-intelligent-ecosystems-for-tomorrows-cities/100002004572173332",
+    "description": "An in-person session on AI-driven decision-making and predictive tools fosters resilient, regenerative projects through collaboration.",
+    "ticket_deadline": "",
+    "ticket_price": "Free",
+    "category": "Industry & Energy",
+    "relevance": "High",
+    "score": 7,
+    "confidence": 75,
+    "status": "Ongoing",
+    "sources": [
+     "allevents-muscat",
+     "eventbrite-muscat"
+    ],
+    "tiers": [
+     "C"
+    ],
+    "first_seen": "2026-11-10",
+    "last_seen": "2026-12-07",
+    "workflow": {
+     "brief": "2026-11-16",
+     "announce": "2026-11-23",
+     "design_lock": "2026-11-30",
+     "reminder": "2026-12-04",
+     "live": "2026-12-07",
+     "recap": "2026-12-08"
+    },
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان",
+     "#OmanEnergy",
+     "#OmanSustainability"
+    ],
+    "_fp": "4a64e37bb0fadfbf989ef3173b9559bffd434f94"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 669,
+   "type": "event.created",
+   "occurred_at": "2026-12-07T13:00:13+00:00",
+   "event_id": "2218ef3f4bb3",
+   "event_version": 1,
+   "idempotency_key": "2218ef3f4bb3:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "2218ef3f4bb3",
+    "version": 1,
+    "kind": "event",
+    "title": "المؤتمر أكثر من مجرد مناسبة لتبادل الأفكار",
+    "start": "2026-12-07",
+    "end": "2026-12-09",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "Oman Convention & Exhibition Centre",
+    "city": "Muscat",
+    "region": "Oman",
+    "organizer": "مركز عُمان للتحكيم التجاري في مركز عُمان للمؤتمرات والمعارض",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://www.omannews.gov.om/topics/ar/3/show/477824/",
+    "description": "مسقط في 7 ديسمبر 2026 /العُمانية/ بدأت اليوم النسخة الثانية من أيام مسقط للتحكيم والوساطة 2026، وينظمها مركز عُمان للتحكيم التجاري في مركز عُمان للمؤتمرات والمعارض، برعاية معالي السيد محمد بن سلطان البوسعيدي نائب رئيس ...",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "General",
+    "relevance": "Medium",
+    "score": 5,
+    "confidence": 95,
+    "status": "Ongoing",
+    "sources": [
+     "news:alroya",
+     "news:omandaily-culture",
+     "news:ona-ar"
+    ],
+    "tiers": [
+     "B",
+     "D"
+    ],
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "workflow": {
+     "brief": "2026-11-27",
+     "announce": "2026-11-30",
+     "reminder": "2026-12-05"
+    },
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان"
+    ],
+    "_fp": "b718f582cabb21f3ceef2878a807e619e18e6e53"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 670,
+   "type": "event.created",
+   "occurred_at": "2026-12-07T13:00:13+00:00",
+   "event_id": "8553b147f7b3",
+   "event_version": 1,
+   "idempotency_key": "8553b147f7b3:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "8553b147f7b3",
+    "version": 1,
+    "kind": "event",
+    "title": "المعرض المقام على غاليري (L’Art di Rana)",
+    "start": "2026-12-07",
+    "end": "2026-12-07",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "",
+    "city": "",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://www.omannews.gov.om/topics/ar/6/show/477815/",
+    "description": "عمّان في 7 ديسمبر 2026/ العُمانية/ يقدم الفنان التشكيلي الأردني إحسان بندك في معرضه",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "Lifestyle & Culture",
+    "relevance": "Low",
+    "score": 2,
+    "confidence": 60,
+    "status": "Ongoing",
+    "sources": [
+     "news:ona-ar"
+    ],
+    "tiers": [
+     "B"
+    ],
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان",
+     "#VisitOman",
+     "#Muscat",
+     "#LArtDiRana"
+    ],
+    "_fp": "0f7c626fae5213bde43f70cc28881098a16c497a"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 671,
+   "type": "event.created",
+   "occurred_at": "2026-12-07T13:00:13+00:00",
+   "event_id": "8b17960ead73",
+   "event_version": 1,
+   "idempotency_key": "8b17960ead73:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "8b17960ead73",
+    "version": 1,
+    "kind": "event",
+    "title": "المهنّد البلوشي يحرز برونزية بطولة أفريقيا المفتوحة للتضامن للتايكواندو",
+    "start": "2026-12-07",
+    "end": "2026-12-07",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "",
+    "city": "",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://www.omannews.gov.om/topics/ar/8/show/477808/",
+    "description": "برازافيل في 7 ديسمبر 2026 /العُمانية/ أحرز لاعب المنتخب الوطني العُماني للتايكواندو المهند بن توفيق البلوشي الميدالية البرونزية في بطولة أفريقيا المفتوحة للتضامن للتايكواندو ، المصنفة دوليًّا بعيار النجمتين (G2)، التي ...",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "Sports",
+    "relevance": "Medium",
+    "score": 4,
+    "confidence": 60,
+    "status": "Ongoing",
+    "sources": [
+     "news:ona-ar"
+    ],
+    "tiers": [
+     "B"
+    ],
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "workflow": {
+     "brief": "2026-11-27",
+     "announce": "2026-11-30",
+     "reminder": "2026-12-05"
+    },
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان",
+     "#OmanSports",
+     "#رياضة_عمان"
+    ],
+    "_fp": "37dcac0509f250289f6ce5600ba82f0d0418e72d"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 672,
+   "type": "event.created",
+   "occurred_at": "2026-12-07T13:00:13+00:00",
+   "event_id": "edd787bd34db",
+   "event_version": 1,
+   "idempotency_key": "edd787bd34db:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "edd787bd34db",
+    "version": 1,
+    "kind": "event",
+    "title": "حلقةُ عمل دوليّة بمسقط لتعزيز دور النّظم الصحيّة في بناء السّلام",
+    "start": "2026-12-07",
+    "end": "2026-12-09",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "",
+    "city": "Muscat",
+    "region": "Oman",
+    "organizer": "وزارة الصحة ممثلة بدائرة التعاون الدولي",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://www.omannews.gov.om/topics/ar/3/show/477829/",
+    "description": "مسقط في 7 ديسمبر 2026 /العُمانية/ بدأت بمسقط اليوم أعمال حلقة عمل دولية حول",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "General",
+    "relevance": "Medium",
+    "score": 3,
+    "confidence": 65,
+    "status": "Ongoing",
+    "sources": [
+     "news:ona-ar"
+    ],
+    "tiers": [
+     "B"
+    ],
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "workflow": {
+     "brief": "2026-11-27",
+     "announce": "2026-11-30",
+     "reminder": "2026-12-05"
+    },
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان"
+    ],
+    "_fp": "b77399d9b17e85bac830bb2848503fd0d1f1244e"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 673,
+   "type": "event.created",
+   "occurred_at": "2026-12-07T13:00:13+00:00",
+   "event_id": "ce58a5d54b64",
+   "event_version": 1,
+   "idempotency_key": "ce58a5d54b64:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "ce58a5d54b64",
+    "version": 1,
+    "kind": "event",
+    "title": "معرض العسل والتمور في محضة",
+    "start": "2026-12-07",
+    "end": "2026-12-07",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "",
+    "city": "",
+    "region": "Unknown",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://alroya.om/post/399487/%D8%BA%D8%AF%D8%A7-%D8%A8%D8%AF%D8%A1-%D9%81%D8%B9%D8%A7%D9%84%D9%8A%D8%A7%D8%AA-%D9%85%D8%B9%D8%B1%D8%B6-%D8%A7%D9%84%D8%B9%D8%B3%D9%84-%D9%88%D8%A7%D9%84%D8%AA%D9%85%D9%88%D8%B1-%D9%81%D9%8A-%D9%85%D8%AD%D8%B6%D8%A9",
+    "description": "محضة- الرؤية يبدأ، غدا الإثنين في الصالة الرياضية بنادي النهضة الرياضي فرع محضة بمحافظة البريمي، فعاليات الدورة الرابعة لمعرض محضة للعسل والتمور والذي سوف يقام خلال الفترة بين يوم 7 وإلى",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "General",
+    "relevance": "Low",
+    "score": 0,
+    "confidence": 25,
+    "status": "Lead – verify",
+    "sources": [
+     "news:alroya"
+    ],
+    "tiers": [
+     "D"
+    ],
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان"
+    ],
+    "_fp": "65722ebacb7f6eb51adaa5c329d942114818d5f6"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 674,
+   "type": "event.created",
+   "occurred_at": "2026-12-07T13:00:13+00:00",
+   "event_id": "1abeb73dfee5",
+   "event_version": 1,
+   "idempotency_key": "1abeb73dfee5:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "1abeb73dfee5",
+    "version": 1,
+    "kind": "event",
+    "title": "معرض محضة للعسل والتمور",
+    "start": "2026-12-07",
+    "end": "2026-12-12",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "",
+    "city": "",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://www.omannews.gov.om/topics/ar/118/show/477844/",
+    "description": "محضة في 7 ديسمبر 2026 / العُمانية / بدأت اليوم في الصالة الرياضية بنادي النهضة – فرع محضة، فعاليات النسخة الرابعة من معرض محضة للعسل والتمور، بمشاركة نحو ( 100 ) عارض من المزارعين والنحّالين وأصحاب المؤسسات الصغيرة ...",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "General",
+    "relevance": "Low",
+    "score": 1,
+    "confidence": 60,
+    "status": "Ongoing",
+    "sources": [
+     "news:ona-ar"
+    ],
+    "tiers": [
+     "B"
+    ],
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان"
+    ],
+    "_fp": "e05261e50504465df4c4ed7ace7755dd9a2a7fe2"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 675,
+   "type": "event.created",
+   "occurred_at": "2026-12-07T13:00:13+00:00",
+   "event_id": "81270c209c43",
+   "event_version": 1,
+   "idempotency_key": "81270c209c43:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "81270c209c43",
+    "version": 1,
+    "kind": "event",
+    "title": "ملتقى مسقط للابتكار والتنمية",
+    "start": "2026-12-07",
+    "end": "2026-12-10",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "",
+    "city": "Muscat",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://www.omannews.gov.om/topics/ar/3/show/477841/",
+    "description": "مسقط في 7 ديسمبر 2026 /العُمانية/ زار صاحب السمو السيد بلعرب بن هيثم آل سعيد، وزير الدولة ومحافظ مسقط اليوم أعمال مختبرات ملتقى مسقط للابتكار والتنمية 2026، للاطلاع على سير العمل ومستوى التقدم في تطوير المبادرات ...",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "General",
+    "relevance": "Low",
+    "score": 1,
+    "confidence": 60,
+    "status": "Ongoing",
+    "sources": [
+     "news:ona-ar"
+    ],
+    "tiers": [
+     "B"
+    ],
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان"
+    ],
+    "_fp": "5301766b717836c4b9e59531d1433f67849c5ce4"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 676,
+   "type": "event.created",
+   "occurred_at": "2026-12-07T13:00:13+00:00",
+   "event_id": "01d1b3243ad5",
+   "event_version": 1,
+   "idempotency_key": "01d1b3243ad5:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "01d1b3243ad5",
+    "version": 1,
+    "kind": "event",
+    "title": "نماء لخدمات المياه تفتتح 3 مشروعات بتكلفة تتجاوز 90 مليون ريال",
+    "start": "2026-12-07",
+    "end": "2026-12-07",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "",
+    "city": "",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://www.omannews.gov.om/topics/ar/119/show/477833/",
+    "description": "منح في 7 ديسمبر 2026 /العُمانية/ احتفلت نماء لخدمات المياه اليوم بافتتاح ثلاثة مشروعات لشبكات توزيع المياه بمحافظتي الداخلية والظاهرة، بتكلفة إجمالية بلغت نحو /90.3/ مليون ريال عُماني. رعى الحفل الذي أُقيم بمتحف عُمان عبر ...",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "General",
+    "relevance": "Low",
+    "score": 0,
+    "confidence": 60,
+    "status": "Ongoing",
+    "sources": [
+     "news:ona-ar"
+    ],
+    "tiers": [
+     "B"
+    ],
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان",
+     "#390"
+    ],
+    "_fp": "dc1666ad5824a369a7650833d60eb768bea6cef5"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 677,
+   "type": "event.created",
+   "occurred_at": "2026-12-07T13:00:13+00:00",
+   "event_id": "ca16cf9779c6",
+   "event_version": 1,
+   "idempotency_key": "ca16cf9779c6:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "ca16cf9779c6",
+    "version": 1,
+    "kind": "event",
+    "title": "Khalliha Naqsha - Pattern Design Workshop - From Concept to Execution, on the Omani Kumma & Shayla in Muscat",
+    "start": "2026-12-11",
+    "end": "2026-12-12",
+    "start_time": "14:30",
+    "end_time": "19:00",
+    "previous_start": "",
+    "venue": "Al Mirani Fort",
+    "city": "Muscat",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://muscat.platinumlist.net/event-tickets/110576/khalliha-naqsha-pattern-design-workshop-from-concept-to-execution-on-the-omani-kumma-shayla",
+    "description": "",
+    "ticket_deadline": "",
+    "ticket_price": "81.32 USD",
+    "category": "Education & Careers",
+    "relevance": "Medium",
+    "score": 3,
+    "confidence": 65,
+    "status": "Upcoming",
+    "sources": [
+     "platinumlist-muscat"
+    ],
+    "tiers": [
+     "B"
+    ],
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "workflow": {
+     "brief": "2026-12-01",
+     "announce": "2026-12-04",
+     "reminder": "2026-12-09"
+    },
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان",
+     "#OmanEducation",
+     "#Careers"
+    ],
+    "_fp": "06a3a5f37d6f3e8beda59b15f9cbd861cbfa4c53"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 678,
+   "type": "event.updated",
+   "occurred_at": "2026-12-07T13:00:13+00:00",
+   "event_id": "3a6605cae5df",
+   "event_version": 3,
+   "idempotency_key": "3a6605cae5df:3:event.updated",
+   "event": {
+    "schema_version": "1.0",
+    "id": "3a6605cae5df",
+    "version": 3,
+    "kind": "event",
+    "title": "Muscat Eat - Saint Levant Concert Live in Muscat",
+    "start": "2026-12-12",
+    "end": "2026-12-12",
+    "start_time": "19:30",
+    "end_time": "23:00",
+    "previous_start": "",
+    "venue": "Oman Automobile Association",
+    "city": "Muscat",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://muscat.platinumlist.net/event-tickets/107113/muscat-eat-saint-levant-live-in-concert",
+    "description": "A major international live concert featuring Saint Levant at the Oman Automobile Association in Muscat. Designed for a young, music-driven audience, with immersive brand activations and entertainment experiences.",
+    "ticket_deadline": "",
+    "ticket_price": "94.87 USD",
+    "category": "Lifestyle & Culture",
+    "relevance": "High",
+    "score": 6,
+    "confidence": 90,
+    "status": "Upcoming",
+    "sources": [
+     "experience-oman",
+     "platinumlist-muscat"
+    ],
+    "tiers": [
+     "B"
+    ],
+    "first_seen": "2026-12-02",
+    "last_seen": "2026-12-07",
+    "workflow": {
+     "brief": "2026-11-21",
+     "announce": "2026-11-28",
+     "design_lock": "2026-12-05",
+     "reminder": "2026-12-09",
+     "live": "2026-12-12",
+     "recap": "2026-12-13"
+    },
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان",
+     "#VisitOman",
+     "#Muscat"
+    ],
+    "_fp": "f346d00161f8b1e31104689794dc6d5b7e712d5c"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 679,
+   "type": "event.updated",
+   "occurred_at": "2026-12-07T13:00:13+00:00",
+   "event_id": "9bb35f16e3d0",
+   "event_version": 2,
+   "idempotency_key": "9bb35f16e3d0:2:event.updated",
+   "event": {
+    "schema_version": "1.0",
+    "id": "9bb35f16e3d0",
+    "version": 2,
+    "kind": "event",
+    "title": "Mentalist Anandhu's The Secret Letter Show at Grand Sphere Al Falaj Hotel, Ruwi",
+    "start": "2026-12-18",
+    "end": "2026-12-18",
+    "start_time": "18:00",
+    "end_time": "23:00",
+    "previous_start": "",
+    "venue": "The Grand Sphere, Al Falaj Hotel",
+    "city": "Muscat",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://muscat.platinumlist.net/event-tickets/109756/the-secret-letter-at-the-grand-sphere",
+    "description": "Enjoy a unique entertainment experience with mind-reading expert Ananthu in The Secret Letter, a spectacular show combining astonishing predictions, optical illusions, psychology, and intuition. Get ready for an evening filled with mystery, suspense, and mind-bending surprises.",
+    "ticket_deadline": "",
+    "ticket_price": "34.56 USD",
+    "category": "General",
+    "relevance": "Low",
+    "score": 2,
+    "confidence": 90,
+    "status": "Upcoming",
+    "sources": [
+     "experience-oman",
+     "platinumlist-muscat"
+    ],
+    "tiers": [
+     "B"
+    ],
+    "first_seen": "2026-12-02",
+    "last_seen": "2026-12-07",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان"
+    ],
+    "_fp": "088a166a4cd3a43f20309a1d05570f3218868883"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 680,
+   "type": "event.updated",
+   "occurred_at": "2026-12-07T13:00:13+00:00",
+   "event_id": "90bbe5b3de19",
+   "event_version": 3,
+   "idempotency_key": "90bbe5b3de19:3:event.updated",
+   "event": {
+    "schema_version": "1.0",
+    "id": "90bbe5b3de19",
+    "version": 3,
+    "kind": "event",
+    "title": "The 4th International Al Khadra Sculpture Forum",
+    "start": "2026-12-22",
+    "end": "2027-01-06",
+    "start_time": "07:00",
+    "end_time": "07:00",
+    "previous_start": "",
+    "venue": "Khadra Bani Daffa - Almudaibi",
+    "city": "Al Mudhaibi",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://experienceoman.om/events?page=3",
+    "description": "312 artists from various countries around the world competing to participate in the First International Symposium on Artificial Intelligence and the Art of Sculpture, with an expected attendance of 312 artists from different countries of the world in a conference with full speakers and attendees…",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "Tech & AI",
+    "relevance": "High",
+    "score": 6,
+    "confidence": 65,
+    "status": "Upcoming",
+    "sources": [
+     "experience-oman"
+    ],
+    "tiers": [
+     "B"
+    ],
+    "first_seen": "2026-12-02",
+    "last_seen": "2026-12-07",
+    "workflow": {
+     "brief": "2026-12-01",
+     "announce": "2026-12-08",
+     "design_lock": "2026-12-15",
+     "reminder": "2026-12-19",
+     "live": "2026-12-22",
+     "recap": "2027-01-07"
+    },
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان",
+     "#OmanTech",
+     "#DigitalOman",
+     "#التحول_الرقمي"
+    ],
+    "_fp": "034b66b3f0d2979a4ebb0affbd82f394a66497cc"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 681,
+   "type": "event.created",
+   "occurred_at": "2026-12-07T13:00:13+00:00",
+   "event_id": "8749abdfbcc9",
+   "event_version": 1,
+   "idempotency_key": "8749abdfbcc9:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "8749abdfbcc9",
+    "version": 1,
+    "kind": "event",
+    "title": "Layalicom NYE 2027 in Muscat",
+    "start": "2026-12-31",
+    "end": "2027-01-01",
+    "start_time": "21:00",
+    "end_time": "03:00",
+    "previous_start": "",
+    "venue": "H9P4+6X Muscat, Oman",
+    "city": "Muscat",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://muscat.platinumlist.net/event-tickets/110581/layalicom-nye-2027",
+    "description": "",
+    "ticket_deadline": "",
+    "ticket_price": "27.11 USD",
+    "category": "General",
+    "relevance": "Low",
+    "score": 1,
+    "confidence": 65,
+    "status": "Upcoming",
+    "sources": [
+     "platinumlist-muscat"
+    ],
+    "tiers": [
+     "B"
+    ],
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان",
+     "#LayalicomNYEInMuscat"
+    ],
+    "_fp": "a0fde49d7f314e1adf5d15befc5395e190ea2862"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 682,
+   "type": "event.created",
+   "occurred_at": "2026-12-07T13:00:13+00:00",
+   "event_id": "051cfe05f277",
+   "event_version": 1,
+   "idempotency_key": "051cfe05f277:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "051cfe05f277",
+    "version": 1,
+    "kind": "event",
+    "title": "Hala Muscat 2027 to kick off on 1 January with extended winter programme",
+    "start": "2027-01-01",
+    "end": "2027-03-13",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "",
+    "city": "Muscat",
+    "region": "Oman",
+    "organizer": "Muscat Municipality",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://timesofoman.com//article/180047-hala-muscat-2027-to-kick-off-on-1-january-with-extended-winter-programme",
+    "description": "Muscat: The \"Hala Muscat 2027\" festival, organised by Muscat Municipality, will kick off on January 1st and run until March 13th. It will feature a program...",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "General",
+    "relevance": "Low",
+    "score": 1,
+    "confidence": 30,
+    "status": "Lead – verify",
+    "sources": [
+     "news:timesofoman"
+    ],
+    "tiers": [
+     "D"
+    ],
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان"
+    ],
+    "_fp": "f02d6be136771c8a1a3610d255e4942c9473d62c"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 683,
+   "type": "event.created",
+   "occurred_at": "2026-12-07T13:00:13+00:00",
+   "event_id": "be6399559410",
+   "event_version": 1,
+   "idempotency_key": "be6399559410:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "be6399559410",
+    "version": 1,
+    "kind": "event",
+    "title": "مهرجان صحار",
+    "start": "2027-01-13",
+    "end": "2027-01-17",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "Sohar",
+    "city": "Sohar",
+    "region": "Oman",
+    "organizer": "واستضافة البطولات وفق المعايير المعتمدة",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://www.omandaily.om/article/1216464",
+    "description": "يكثف نادي مجيس استعداداته لاستضافة ثلاث بطولات إقليمية للكرة الطائرة خلال شهر يناير المقبل، حيث تستضيف محافظة شمال الباطنة منافسات بطولة غرب آسيا للكرة الطائرة الشاطئية للرجال والسيدات،...",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "General",
+    "relevance": "Medium",
+    "score": 3,
+    "confidence": 35,
+    "status": "Lead – verify",
+    "sources": [
+     "news:omandaily"
+    ],
+    "tiers": [
+     "D"
+    ],
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان"
+    ],
+    "_fp": "adeb4c90b5b794d5014eb346b88771b44d47134a"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 684,
+   "type": "event.created",
+   "occurred_at": "2026-12-07T13:00:13+00:00",
+   "event_id": "a4c305094a66",
+   "event_version": 1,
+   "idempotency_key": "a4c305094a66:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "a4c305094a66",
+    "version": 1,
+    "kind": "expected",
+    "title": "Sohar Festival",
+    "start": "2027-11-18",
+    "end": "2028-01-30",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "Sohar",
+    "city": "Sohar",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://www.omanobserver.om/article/1199802/oman/sohar-festival-set-to-open-on-nov-19-with-expanded-attractions",
+    "description": "Predicted from the 2026 edition (2026-11-19). Confirm dates.",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "Lifestyle & Culture",
+    "relevance": "Medium",
+    "score": 5,
+    "confidence": 30,
+    "status": "Expected – confirm",
+    "sources": [
+     "recurrence"
+    ],
+    "tiers": [
+     "D"
+    ],
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان",
+     "#VisitOman",
+     "#Muscat",
+     "#SoharFestival"
+    ],
+    "_fp": "3a9f91dc542c210b491bccd451103e695f6419df"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 685,
+   "type": "event.created",
+   "occurred_at": "2026-12-07T13:00:13+00:00",
+   "event_id": "e6a99a592d32",
+   "event_version": 1,
+   "idempotency_key": "e6a99a592d32:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "e6a99a592d32",
+    "version": 1,
+    "kind": "expected",
+    "title": "Duqm Sports Forum",
+    "start": "2027-12-04",
+    "end": "2027-12-10",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "Duqm",
+    "city": "Duqm",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://www.omannews.gov.om/topics/en/82/show/132276/",
+    "description": "Predicted from the 2026 edition (2026-12-05). Confirm dates.",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "General",
+    "relevance": "Low",
+    "score": 1,
+    "confidence": 30,
+    "status": "Expected – confirm",
+    "sources": [
+     "recurrence"
+    ],
+    "tiers": [
+     "D"
+    ],
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان",
+     "#DuqmSportsForum"
+    ],
+    "_fp": "4dcff940e8e9615a2d79795b58ce1e8cb093adff"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 686,
+   "type": "event.created",
+   "occurred_at": "2026-12-07T13:00:13+00:00",
+   "event_id": "4c8f8b59e4fe",
+   "event_version": 1,
+   "idempotency_key": "4c8f8b59e4fe:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "4c8f8b59e4fe",
+    "version": 1,
+    "kind": "expected",
+    "title": "مركز إعداد الرياضيين للبولينج يشارك في بطولة بينانغ",
+    "start": "2027-12-04",
+    "end": "2027-12-16",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "",
+    "city": "",
+    "region": "Unknown",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://www.omandaily.om/article/1216397",
+    "description": "Predicted from the 2026 edition (2026-12-05). Confirm dates.",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "Sports",
+    "relevance": "Medium",
+    "score": 5,
+    "confidence": 25,
+    "status": "Expected – confirm",
+    "sources": [
+     "recurrence"
+    ],
+    "tiers": [
+     "D"
+    ],
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان",
+     "#OmanSports",
+     "#رياضة_عمان"
+    ],
+    "_fp": "9bcac1e634c364307d190b4144843603bb4451e3"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 687,
+   "type": "event.created",
+   "occurred_at": "2026-12-07T13:00:13+00:00",
+   "event_id": "a7d1bc465b9a",
+   "event_version": 1,
+   "idempotency_key": "a7d1bc465b9a:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "a7d1bc465b9a",
+    "version": 1,
+    "kind": "expected",
+    "title": "ملتقى الابتكار والذكاء الاصطناعي لتعزيز الإنتاجية الذي",
+    "start": "2027-12-05",
+    "end": "2027-12-09",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "",
+    "city": "",
+    "region": "Unknown",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://www.omannews.gov.om/topics/ar/118/show/477766/",
+    "description": "Predicted from the 2026 edition (2026-12-06). Confirm dates.",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "General",
+    "relevance": "Low",
+    "score": 1,
+    "confidence": 25,
+    "status": "Expected – confirm",
+    "sources": [
+     "recurrence"
+    ],
+    "tiers": [
+     "D"
+    ],
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان"
+    ],
+    "_fp": "fa596e6202df20e8bb8e9f8ac5ace04f6a6bece5"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 688,
+   "type": "event.created",
+   "occurred_at": "2026-12-07T13:00:13+00:00",
+   "event_id": "c4359fd156b6",
+   "event_version": 1,
+   "idempotency_key": "c4359fd156b6:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "c4359fd156b6",
+    "version": 1,
+    "kind": "expected",
+    "title": "ملتقى شمال الباطنة التقني بصحار",
+    "start": "2027-12-05",
+    "end": "2027-12-07",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "Sohar",
+    "city": "Sohar",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://www.omannews.gov.om/topics/ar/120/show/477767/",
+    "description": "Predicted from the 2026 edition (2026-12-06). Confirm dates.",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "General",
+    "relevance": "Low",
+    "score": 1,
+    "confidence": 30,
+    "status": "Expected – confirm",
+    "sources": [
+     "recurrence"
+    ],
+    "tiers": [
+     "D"
+    ],
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان"
+    ],
+    "_fp": "145b510e2e6baba681c7e5713bf79866412aecfc"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 689,
+   "type": "event.created",
+   "occurred_at": "2026-12-07T13:00:13+00:00",
+   "event_id": "5938967aff2e",
+   "event_version": 1,
+   "idempotency_key": "5938967aff2e:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "5938967aff2e",
+    "version": 1,
+    "kind": "expected",
+    "title": "منتدى الأعمال العُماني الإيطالي يستعرض آفاق التعاون",
+    "start": "2027-12-05",
+    "end": "2027-12-05",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "",
+    "city": "",
+    "region": "Unknown",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://www.omannews.gov.om/topics/ar/7/show/477773/",
+    "description": "Predicted from the 2026 edition (2026-12-06). Confirm dates.",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "General",
+    "relevance": "Low",
+    "score": 0,
+    "confidence": 25,
+    "status": "Expected – confirm",
+    "sources": [
+     "recurrence"
+    ],
+    "tiers": [
+     "D"
+    ],
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان"
+    ],
+    "_fp": "3dfdd09de27daccf0b138d987f19778cf51f1257"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 690,
+   "type": "event.removed",
+   "occurred_at": "2026-12-07T13:00:13+00:00",
+   "event_id": "ff6ea80c4030",
+   "event_version": 2,
+   "idempotency_key": "ff6ea80c4030:2:event.removed",
+   "event": {
+    "schema_version": "1.0",
+    "id": "ff6ea80c4030",
+    "version": 2,
+    "kind": "event",
+    "title": "Muscat Arbitration & Mediation Days 2026",
+    "start": "2026-12-07",
+    "end": "2026-12-09",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "Oman Convention & Exhibition Centre",
+    "city": "Muscat",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://mamd.om/",
+    "description": "Dates read from the event's own website (https://mamd.om/).",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "General",
+    "relevance": "Low",
+    "score": 2,
+    "confidence": 65,
+    "status": "Removed",
+    "sources": [
+     "annual:Muscat Arbitration & Mediation Days"
+    ],
+    "tiers": [
+     "B"
+    ],
+    "first_seen": "2026-12-02",
+    "last_seen": "2026-12-06",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان",
+     "#MuscatArbitrationMediationDays"
+    ],
+    "removed_on": "2026-12-07"
    }
   }
  ]

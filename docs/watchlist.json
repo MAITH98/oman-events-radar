@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T11:39:45+00:00",
+ "generated_at": "2026-12-07T13:00:13+00:00",
  "entities": [
   {
    "entity": "team-seed-2026",
@@ -30,19 +30,19 @@
    "page_changed": "",
    "alert": true,
    "failing_since": "2026-11-22",
-   "failures": 15
+   "failures": 16
   },
   {
    "entity": "platinumlist-muscat",
    "type": "source",
-   "events": 16,
+   "events": 17,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "experience-oman",
    "type": "source",
-   "events": 35,
+   "events": 37,
    "status": "ok",
    "page_changed": ""
   },
@@ -86,7 +86,7 @@
    "type": "source",
    "events": 0,
    "status": "ok",
-   "page_changed": "2026-12-06"
+   "page_changed": "2026-12-07"
   },
   {
    "entity": "organiser:CONNECT (Sabco Group)",
@@ -96,24 +96,24 @@
    "page_changed": "2026-10-29",
    "alert": true,
    "failing_since": "2026-10-26",
-   "failures": 55
+   "failures": 56
   },
   {
    "entity": "organiser:CONNECT (Sabco Group)#2",
    "type": "source",
    "events": 0,
    "status": "returned 0 events (usually ≥3) – kept previous results",
-   "page_changed": "2026-12-03",
+   "page_changed": "2026-12-07",
    "alert": true,
    "failing_since": "2026-10-28",
-   "failures": 43
+   "failures": 44
   },
   {
    "entity": "organiser:CONNECT (Sabco Group)#3",
    "type": "source",
    "events": 1,
    "status": "ok",
-   "page_changed": "2026-12-06"
+   "page_changed": "2026-12-07"
   },
   {
    "entity": "organiser:Arabian Research Bureau / OITE",
@@ -158,12 +158,19 @@
    "page_changed": "2026-11-12",
    "alert": true,
    "failing_since": "2026-11-15",
-   "failures": 22
+   "failures": 23
   },
   {
    "entity": "site:oman.utmb.world",
    "type": "source",
    "events": 1,
+   "status": "ok",
+   "page_changed": ""
+  },
+  {
+   "entity": "site:omanagrofood.com",
+   "type": "source",
+   "events": 2,
    "status": "ok",
    "page_changed": ""
   },
@@ -184,14 +191,14 @@
   {
    "entity": "news:timesofoman",
    "type": "source",
-   "events": 2,
+   "events": 3,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:observer-local",
    "type": "source",
-   "events": 4,
+   "events": 6,
    "status": "ok",
    "page_changed": ""
   },
@@ -219,35 +226,35 @@
   {
    "entity": "news:alroya",
    "type": "source",
-   "events": 11,
+   "events": 25,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:omandaily",
    "type": "source",
-   "events": 10,
+   "events": 7,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:ona-en",
    "type": "source",
-   "events": 19,
+   "events": 18,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:ona-ar",
    "type": "source",
-   "events": 17,
+   "events": 16,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:ona-muscat",
    "type": "source",
-   "events": 26,
+   "events": 24,
    "status": "ok",
    "page_changed": ""
   },
@@ -268,14 +275,14 @@
   {
    "entity": "news:ona-buraimi",
    "type": "source",
-   "events": 14,
+   "events": 15,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:ona-dakhiliyah",
    "type": "source",
-   "events": 21,
+   "events": 22,
    "status": "ok",
    "page_changed": ""
   },
@@ -296,7 +303,7 @@
   {
    "entity": "news:ona-north-sharqiyah",
    "type": "source",
-   "events": 21,
+   "events": 20,
    "status": "ok",
    "page_changed": ""
   },
@@ -324,21 +331,21 @@
   {
    "entity": "news:ona-sport",
    "type": "source",
-   "events": 14,
+   "events": 15,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:omandaily-today",
    "type": "source",
-   "events": 12,
+   "events": 9,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:omandaily-sport",
    "type": "source",
-   "events": 13,
+   "events": 15,
    "status": "ok",
    "page_changed": ""
   },
@@ -390,10 +397,10 @@
   {
    "entity": "Experience Oman IRONMAN Oman",
    "type": "annual event",
-   "expected": "2026-12-05 – 2026-12-06",
+   "expected": "2027-12-05 – 2027-12-06",
    "url": "",
-   "status": "due – no dates found",
-   "alert": true
+   "status": "not due yet",
+   "alert": false
   },
   {
    "entity": "Oman by UTMB",
@@ -440,8 +447,8 @@
    "type": "annual event",
    "expected": "2026-12-07 – 2026-12-09",
    "url": "https://mamd.om/",
-   "status": "found on its website",
-   "dates": "2026-12-07 – 2026-12-09"
+   "status": "confirmed",
+   "by": "المؤتمر أكثر من مجرد مناسبة لتبادل الأفكار"
   },
   {
    "entity": "Enterprise AI Expo",
@@ -466,13 +473,6 @@
    "url": "",
    "status": "due – no dates found",
    "alert": true
-  },
-  {
-   "entity": "مهرجان صحار",
-   "type": "vanished lead",
-   "alert": true,
-   "status": "upcoming (2026-11-15) but not in today's run",
-   "url": "https://www.omannews.gov.om/topics/ar/120/show/476760/"
   },
   {
    "entity": "aienterpriseexpo.com",
@@ -544,7 +544,7 @@
    "events": 0,
    "status": "no-feed",
    "discovered_from": "Interior Design Furnishing Expo 2027",
-   "checked": "2026-11-30"
+   "checked": "2026-12-07"
   },
   {
    "entity": "ifpexpo.com",
@@ -552,7 +552,7 @@
    "events": 0,
    "status": "no-feed",
    "discovered_from": "Project Oman 2026",
-   "checked": "2026-11-30"
+   "checked": "2026-12-07"
   },
   {
    "entity": "india.collectionsummit.com",
@@ -568,7 +568,7 @@
    "events": 0,
    "status": "no-feed",
    "discovered_from": "IORA Aquaculture & Fisheries Business Forum & Exhibition",
-   "checked": "2026-11-30"
+   "checked": "2026-12-07"
   },
   {
    "entity": "jumeirah.com",
@@ -704,7 +704,7 @@
    "events": 0,
    "status": "no-feed",
    "discovered_from": "Oman Legal Tech Summit 2026",
-   "checked": "2026-11-30"
+   "checked": "2026-12-07"
   },
   {
    "entity": "wa-gulf.com",
