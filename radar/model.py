@@ -498,9 +498,9 @@ _SESSION = re.compile(r"\b(workshops?|bootcamps?|masterclass(es)?|training (cour
                       r"|ورشة|\bورش\b|(ال)?دورة (ال)?تدريبية|معسكر", re.I)
 _SHOW = re.compile(r"\b(exhibitions?|expos?|forums?|conferences?|congress|summits?|festivals?|shows?|weeks?|fairs?)\b"
                    r"|معرض|مؤتمر|ملتقى|منتدى|مهرجان|أسبوع", re.I)
-# an ordinal followed by a month is a date ("13th December"), not an edition
-_EDITION = re.compile(r"\b(20\d{2}|edition)\b|\b\d+(st|nd|rd|th)\b(?!\s+(of\s+)?(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec))"
-                      r"|النسخة|الدورة (\d|ال(?!تدريبية))", re.I)
+# a year, "edition" or "annual" marks a series; an ordinal does not ("13th December" is a date, "4th Industrial
+# Revolution" a name), and a numbered show ("3rd ... Week") is already caught by _SHOW
+_EDITION = re.compile(r"\b(20\d{2}|editions?|annual|yearly)\b|النسخة|سنوي|الدورة (\d|ال(?!تدريبية))", re.I)
 
 
 def one_off_session(title):
