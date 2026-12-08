@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T09:57:09+00:00",
+ "generated_at": "2026-12-08T14:09:44+00:00",
  "leads": [
   {
    "title": "Oman exporters to explore trade opportunities in Kazakhstan",
@@ -110,23 +110,23 @@
   {
    "title": "Gulf Golf Championship",
    "url": "https://www.omanobserver.om/article/1200814/sports/golf/gulf-golf-championship-gets-under-way-in-muscat",
-   "source": "news:observer-sports",
-   "found": "2026-12-08",
-   "start": "2026-12-07",
-   "status": "Lead – verify"
-  },
-  {
-   "title": "بعد غد.. افتتاح البطولة الخليجية للجولف للرجال والشباب",
-   "url": "https://www.omandaily.om/article/1216318",
    "source": "recurrence",
    "found": "2026-12-08",
    "start": "2027-12-06",
    "status": "Expected – confirm"
   },
   {
+   "title": "طموحات تنافسية كبيرة في اليوم الأول للبطولة الخليجية للجولف",
+   "url": "https://www.omandaily.om/article/1216543",
+   "source": "news:omandaily, news:omandaily-sport",
+   "found": "2026-12-08",
+   "start": "2026-12-07",
+   "status": "Needs review"
+  },
+  {
    "title": "غدًا.. انطلاق منافسات البطولة الخليجية للجولف للرجال والشباب",
    "url": "https://www.omandaily.om/article/1216497",
-   "source": "news:omandaily",
+   "source": "news:omandaily-sport",
    "found": "2026-12-08",
    "start": "2026-12-08",
    "status": "Lead – verify"
@@ -180,6 +180,14 @@
    "status": "Lead – verify"
   },
   {
+   "title": "13و 16 ديسمبر .. جامعة السلطان قابوس تحتفل بتخريج الدفعة الـ 37",
+   "url": "https://www.omandaily.om/article/1216571",
+   "source": "news:omandaily",
+   "found": "2026-12-08",
+   "start": "2026-12-13",
+   "status": "Lead – verify"
+  },
+  {
    "title": "Christmas Carols 2026",
    "url": "https://allevents.in/muscat/christmas-carols-2026/100002005587841222",
    "source": "allevents-muscat",
@@ -202,6 +210,14 @@
    "found": "2026-12-02",
    "start": "2026-12-15",
    "status": "Needs review"
+  },
+  {
+   "title": "150 متسابقا ومهتما يمثلون 20 دولة في «رالي عُمان باها الدولي»",
+   "url": "https://www.omandaily.om/article/1216548",
+   "source": "news:omandaily",
+   "found": "2026-12-08",
+   "start": "2026-12-17",
+   "status": "Lead – verify"
   },
   {
    "title": "مهرجان وهران للفيلم العربي يحتفي بالسينما العُمانية",
@@ -644,8 +660,8 @@
    "status": "Expected – confirm"
   },
   {
-   "title": "International Conference of Audiovisuals from 7 to 9 December",
-   "url": "https://www.omannews.gov.om/topics/en/79/show/132217/",
+   "title": "International Audiovisual Archives Conference",
+   "url": "https://www.omannews.gov.om/topics/en/79/show/132390/",
    "source": "recurrence",
    "found": "2026-12-08",
    "start": "2027-12-06",
@@ -676,16 +692,8 @@
    "status": "Expected – confirm"
   },
   {
-   "title": "المعرض المقام على غاليري (L’Art di Rana)",
-   "url": "https://www.omannews.gov.om/topics/ar/6/show/477815/",
-   "source": "recurrence",
-   "found": "2026-12-08",
-   "start": "2027-12-06",
-   "status": "Expected – confirm"
-  },
-  {
-   "title": "المهنّد البلوشي يحرز برونزية بطولة أفريقيا المفتوحة للتضامن للتايكواندو",
-   "url": "https://www.omannews.gov.om/topics/ar/8/show/477808/",
+   "title": "بعد غد.. افتتاح البطولة الخليجية للجولف للرجال والشباب",
+   "url": "https://www.omandaily.om/article/1216318",
    "source": "recurrence",
    "found": "2026-12-08",
    "start": "2027-12-06",
@@ -710,14 +718,6 @@
   {
    "title": "ملتقى مسقط للابتكار والتنمية",
    "url": "https://www.omannews.gov.om/topics/ar/3/show/477841/",
-   "source": "recurrence",
-   "found": "2026-12-08",
-   "start": "2027-12-06",
-   "status": "Expected – confirm"
-  },
-  {
-   "title": "نماء لخدمات المياه تفتتح 3 مشروعات بتكلفة تتجاوز 90 مليون ريال",
-   "url": "https://www.omannews.gov.om/topics/ar/119/show/477833/",
    "source": "recurrence",
    "found": "2026-12-08",
    "start": "2027-12-06",

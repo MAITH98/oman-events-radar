@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T09:57:09+00:00",
+ "generated_at": "2026-12-08T14:09:44+00:00",
  "entities": [
   {
    "entity": "team-seed-2026",
@@ -30,13 +30,13 @@
    "page_changed": "",
    "alert": true,
    "failing_since": "2026-11-22",
-   "failures": 17
+   "failures": 18
   },
   {
    "entity": "platinumlist-muscat",
    "type": "source",
-   "events": 0,
-   "status": "returned 0 events (usually ≥3) – kept previous results",
+   "events": 19,
+   "status": "ok",
    "page_changed": ""
   },
   {
@@ -96,7 +96,7 @@
    "page_changed": "2026-12-08",
    "alert": true,
    "failing_since": "2026-10-26",
-   "failures": 57
+   "failures": 58
   },
   {
    "entity": "organiser:CONNECT (Sabco Group)#2",
@@ -106,7 +106,7 @@
    "page_changed": "2026-12-08",
    "alert": true,
    "failing_since": "2026-10-28",
-   "failures": 45
+   "failures": 46
   },
   {
    "entity": "organiser:CONNECT (Sabco Group)#3",
@@ -158,14 +158,14 @@
    "page_changed": "2026-11-12",
    "alert": true,
    "failing_since": "2026-11-15",
-   "failures": 24
+   "failures": 25
   },
   {
    "entity": "organiser:Rihal",
    "type": "source",
    "events": 1,
    "status": "ok",
-   "page_changed": ""
+   "page_changed": "2026-12-08"
   },
   {
    "entity": "organiser:AMPP Oman Chapter",
@@ -205,14 +205,14 @@
   {
    "entity": "news:timesofoman",
    "type": "source",
-   "events": 5,
+   "events": 1,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:observer-local",
    "type": "source",
-   "events": 7,
+   "events": 5,
    "status": "ok",
    "page_changed": ""
   },
@@ -240,21 +240,21 @@
   {
    "entity": "news:alroya",
    "type": "source",
-   "events": 27,
+   "events": 31,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:omandaily",
    "type": "source",
-   "events": 9,
+   "events": 11,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:ona-en",
    "type": "source",
-   "events": 15,
+   "events": 11,
    "status": "ok",
    "page_changed": ""
   },
@@ -268,7 +268,7 @@
   {
    "entity": "news:ona-muscat",
    "type": "source",
-   "events": 25,
+   "events": 26,
    "status": "ok",
    "page_changed": ""
   },
@@ -289,7 +289,7 @@
   {
    "entity": "news:ona-buraimi",
    "type": "source",
-   "events": 14,
+   "events": 15,
    "status": "ok",
    "page_changed": ""
   },
@@ -352,21 +352,21 @@
   {
    "entity": "news:omandaily-today",
    "type": "source",
-   "events": 7,
+   "events": 8,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:omandaily-sport",
    "type": "source",
-   "events": 16,
+   "events": 18,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:omandaily-culture",
    "type": "source",
-   "events": 13,
+   "events": 14,
    "status": "ok",
    "page_changed": ""
   },
@@ -398,7 +398,7 @@
    "expected": "2026-12-03 – 2026-12-12",
    "url": "",
    "status": "confirmed",
-   "by": "Muscat Eat at Sultan Qaboos Sports Complex in Muscat"
+   "by": "Muscat Eat - Saint Levant Concert Live in Muscat"
   },
   {
    "entity": "Bidiyah Sands Carnival",
