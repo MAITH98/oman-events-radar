@@ -491,6 +491,22 @@ def status(event, today, publish_at, review_at):
 
 # ---------- recurrence ("COMEX existed in 2026 → watch for COMEX 2027") ----------
 
+# A workshop, bootcamp or training course is a one-off session: no next edition is forecast unless its title gives a
+# year or an edition, or it is part of a recurring show ("Oman Education & Training Exhibition", "Training Week").
+# Arabic "دورة" alone is not a course: it is also an edition ("الدورة 29") and games ("دورة الألعاب الخليجية").
+_SESSION = re.compile(r"\b(workshops?|bootcamps?|masterclass(es)?|training (courses?|sessions?|programmes?|programs?))\b"
+                      r"|ورشة|\bورش\b|(ال)?دورة (ال)?تدريبية|معسكر", re.I)
+_SHOW = re.compile(r"\b(exhibitions?|expos?|forums?|conferences?|congress|summits?|festivals?|shows?|weeks?|fairs?)\b"
+                   r"|معرض|مؤتمر|ملتقى|منتدى|مهرجان|أسبوع", re.I)
+# a year, "edition" or "annual" marks a series; an ordinal does not ("13th December" is a date, "4th Industrial
+# Revolution" a name), and a numbered show ("3rd ... Week") is already caught by _SHOW
+_EDITION = re.compile(r"\b(20\d{2}|editions?|annual|yearly)\b|النسخة|سنوي|الدورة (\d|ال(?!تدريبية))", re.I)
+
+
+def one_off_session(title):
+    return bool(_SESSION.search(title)) and not _SHOW.search(title) and not _EDITION.search(title)
+
+
 def expected_editions(history, current, today, horizon_days=400):
     """history: past records {series,title,start,end,venue,url,relevance}."""
     have = {series_key(e.title) for e in current if e.start >= today and e.kind == "event"}
@@ -500,6 +516,8 @@ def expected_editions(history, current, today, horizon_days=400):
         # every official event series recurs (Muscat Nights too); low-relevance aggregator listings do not count
         official = set(rec.get("tiers") or []) & {"A", "B"}
         if (rec.get("relevance") == "Low" and not official) or rec["series"] in have:
+            continue
+        if one_off_session(rec["title"]):
             continue
         nxt = start + dt.timedelta(days=364)           # same weekday, one year later …
         if nxt.month != start.month:                   # … unless that leaves the month (1 Jan → 31 Dec): same date

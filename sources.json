@@ -226,6 +226,41 @@
             "url": "https://www.mtcit.gov.om/"
           }
         ]
+      },
+      {
+        "name": "Rihal",
+        "note": "Workshop registration page (Enterprise AI Workshop, 13–17 Dec 2026). Rihal's own page for its workshops, so its dates are trusted (tier B). The Arabic default page reads less well; the English one is watched. Rihal also announces workshops on LinkedIn, which the radar cannot read.",
+        "sources": [
+          {
+            "type": "page_watch",
+            "url": "https://registration.rihal.om/join?lang=en",
+            "city": "Muscat",
+            "tier": "B"
+          }
+        ]
+      },
+      {
+        "name": "AMPP Oman Chapter",
+        "note": "Corrosion and materials workshops (the yearly technical series). Some one-day workshops appear only on LinkedIn.",
+        "sources": [
+          {
+            "type": "page_watch",
+            "url": "https://amppoman.com/events",
+            "city": "Muscat"
+          }
+        ]
+      },
+      {
+        "name": "Omantel Innovation Labs",
+        "note": "Workshops, bootcamps and hackathons at omantel.om/en/innovation-labs/events. Its robots.txt allows only named crawlers and disallows everyone else, so the radar does not read it; add its events by hand (data/input/curated_2026-27.csv).",
+        "sources": [
+          {
+            "type": "page_watch",
+            "url": "https://www.omantel.om/en/innovation-labs/events",
+            "city": "Muscat",
+            "enabled": false
+          }
+        ]
       }
     ]
   },

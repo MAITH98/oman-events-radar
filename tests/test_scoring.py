@@ -168,6 +168,24 @@ class Recurrence(unittest.TestCase):
         out = model.expected_editions(hist, [], D(2026, 12, 1))
         self.assertEqual([e.title for e in out], ["Muscat Nights"])
 
+    def test_one_off_workshops_do_not_recur(self):
+        one_off = ["Huawei Certification Workshop (AI)", "ورشة الذكاء الاصطناعي المؤسسي", "Omantel AI Bootcamp",
+                   "دورة تدريبية في الأمن السيبراني", "الدورة التدريبية في الأمن السيبراني", "AI Workshop on 13th December",
+                   "Workshop on December 13th", "AI Workshop 13th-17th December", "4th Industrial Revolution Workshop",
+                   "Cybersecurity Training Course"]
+        recurring = ["Oman HR Workshop 2026", "3rd Corrosion Training Week", "الدورة 29 لمعرض مسقط الدولي للكتاب",
+                     "دورة الألعاب الخليجية للشباب", "Oman Education & Training Exhibition", "Golf Course Owners Forum",
+                     "Royal Hospital International Congress workshops",
+                     "Annual Arbitration Workshop", "ورشة العمل السنوية للمحكمين"]
+        for t in one_off:
+            self.assertTrue(model.one_off_session(t), t)
+        for t in recurring:
+            self.assertFalse(model.one_off_session(t), t)
+        hist = [{"series": model.series_key(t), "title": t, "start": "2026-12-01", "end": "2026-12-01",
+                 "relevance": "High", "tiers": ["B"]} for t in one_off + recurring]
+        out = model.expected_editions(hist, [], D(2026, 12, 8))
+        self.assertEqual(len(out), len(recurring))
+
     def test_recurrence_stays_in_its_month(self):
         hist = [{"series": model.series_key("Muscat Nights"), "title": "Muscat Nights", "start": "2026-01-01",
                  "end": "2026-01-31", "relevance": "Low", "tiers": ["B"]}]

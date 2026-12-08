@@ -28,7 +28,7 @@ import urllib.parse
 from . import sites
 from .dates import find_dates, parse_date, parse_time
 from .model import Event, names_an_event
-from .pages import page_text_lines
+from .pages import elements, page_text_lines
 from .text import clean
 
 log = logging.getLogger(__name__)
@@ -113,21 +113,20 @@ def wp_tribe(fetcher, src, ctx):
 
 # ---------- schema.org JSON-LD ----------
 
-_LD = re.compile(r"<script[^>]*application/ld\+json[^>]*>(.*?)</script>", re.S | re.I)
-
-
 def _walk(node):
-    if isinstance(node, list):
-        for n in node:
-            yield from _walk(n)
-    elif isinstance(node, dict):
-        t = node.get("@type", "")
-        types = t if isinstance(t, list) else [t]
-        if any(str(x).endswith("Event") for x in types):
-            yield node
-        for k in ("@graph", "itemListElement", "item", "mainEntity", "subEvent"):
-            if k in node:
-                yield from _walk(node[k])
+    """Event nodes, in document order. A stack, not recursion: a hostile page can nest a block thousands deep."""
+    stack = [node]
+    while stack:
+        node = stack.pop()
+        if isinstance(node, list):
+            stack.extend(reversed(node))
+        elif isinstance(node, dict):
+            t = node.get("@type", "")
+            types = t if isinstance(t, list) else [t]
+            if any(str(x).endswith("Event") for x in types):
+                yield node
+            stack.extend(node[k] for k in reversed(("@graph", "itemListElement", "item", "mainEntity", "subEvent"))
+                         if k in node)
 
 
 def _text(v):
@@ -140,10 +139,11 @@ def _text(v):
 
 def parse_jsonld(page, source, base_url=""):
     events = []
-    for block in _LD.findall(page):
+    for _, cs, ce, _ in elements(page, ("script",), attrs_with="application/ld+json"):
+        block = page[cs:ce]
         try:
             data = json.loads(block.strip())
-        except ValueError:
+        except (ValueError, RecursionError):           # RecursionError: hostile nesting ([[[[…]]]])
             continue
         for node in _walk(data):
             start = parse_date(node.get("startDate"))
