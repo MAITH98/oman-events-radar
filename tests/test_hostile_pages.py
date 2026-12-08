@@ -70,6 +70,10 @@ class Elements(unittest.TestCase):
         # a "<!--" inside a comment does not end it early or reveal what follows
         self.assertEqual(pages.page_text_lines("<p>Live 1 Jan</p><!-- <p>Old event 5 Jan 2025</p> <!-- note --> -->"
                                                "<p>x</p>"), ["Live 1 Jan", "-->", "x"])
+        # a "<!--" inside a script is code, not a comment
+        self.assertEqual(pages.page_text_lines('<script>var m = "<!--"; x();</script><p>Oman Expo 10 December 2026</p>'
+                                               "<div>more</div><!-- footer --><p>end</p>"),
+                         ["Oman Expo 10 December 2026", "more", "end"])
 
 
 if __name__ == "__main__":

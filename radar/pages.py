@@ -105,7 +105,8 @@ _BLOCK = re.compile(r"</?(p|div|li|h[1-6]|tr|td|section|article|br|span)\b[^<>]*
 
 def page_text_lines(page):
     """The visible text of a page, one line per block element ("<li>10 - 12 December 2026</li>" is one line)."""
-    page = replace_elements(drop_comments(page), ("script", "style", "noscript"), lambda _: " ")
+    # scripts first: a "<!--" inside a script is code, not a comment
+    page = drop_comments(replace_elements(page, ("script", "style", "noscript"), lambda _: " "))
     # a heading stays one line even when it styles a word ("<h1>Enterprise <span>AI</span> Workshop</h1>")
     page = replace_elements(page, ("h[1-6]",), lambda h: re.sub(r"</?span\b[^>]*>", "", h, flags=re.I))
     lines = [clean(x) for x in _BLOCK.sub("\n", page).split("\n")]
