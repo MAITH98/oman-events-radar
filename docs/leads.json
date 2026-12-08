@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T13:00:13+00:00",
+ "generated_at": "2026-12-08T09:57:09+00:00",
  "leads": [
   {
    "title": "Oman exporters to explore trade opportunities in Kazakhstan",
@@ -108,27 +108,27 @@
    "status": "Expected – confirm"
   },
   {
-   "title": "Golden Globe to set stage for awards season",
-   "url": "https://www.omanobserver.om/article/1200729/features/filmstv/golden-globe-to-set-stage-for-awards-season",
-   "source": "news:observer-lifestyle",
-   "found": "2026-12-07",
+   "title": "Gulf Golf Championship",
+   "url": "https://www.omanobserver.om/article/1200814/sports/golf/gulf-golf-championship-gets-under-way-in-muscat",
+   "source": "news:observer-sports",
+   "found": "2026-12-08",
    "start": "2026-12-07",
    "status": "Lead – verify"
   },
   {
    "title": "بعد غد.. افتتاح البطولة الخليجية للجولف للرجال والشباب",
    "url": "https://www.omandaily.om/article/1216318",
-   "source": "news:omandaily-sport",
-   "found": "2026-12-05",
-   "start": "2026-12-07",
-   "status": "Lead – verify"
+   "source": "recurrence",
+   "found": "2026-12-08",
+   "start": "2027-12-06",
+   "status": "Expected – confirm"
   },
   {
-   "title": "معرض العسل والتمور في محضة",
-   "url": "https://alroya.om/post/399487/%D8%BA%D8%AF%D8%A7-%D8%A8%D8%AF%D8%A1-%D9%81%D8%B9%D8%A7%D9%84%D9%8A%D8%A7%D8%AA-%D9%85%D8%B9%D8%B1%D8%B6-%D8%A7%D9%84%D8%B9%D8%B3%D9%84-%D9%88%D8%A7%D9%84%D8%AA%D9%85%D9%88%D8%B1-%D9%81%D9%8A-%D9%85%D8%AD%D8%B6%D8%A9",
-   "source": "news:alroya",
-   "found": "2026-12-07",
-   "start": "2026-12-07",
+   "title": "غدًا.. انطلاق منافسات البطولة الخليجية للجولف للرجال والشباب",
+   "url": "https://www.omandaily.om/article/1216497",
+   "source": "news:omandaily",
+   "found": "2026-12-08",
+   "start": "2026-12-08",
    "status": "Lead – verify"
   },
   {
@@ -180,6 +180,14 @@
    "status": "Lead – verify"
   },
   {
+   "title": "Christmas Carols 2026",
+   "url": "https://allevents.in/muscat/christmas-carols-2026/100002005587841222",
+   "source": "allevents-muscat",
+   "found": "2026-12-08",
+   "start": "2026-12-14",
+   "status": "Needs review"
+  },
+  {
    "title": "Cut SME Software Costs: Build Your Own App in 20 Minutes (No Coding Needed)",
    "url": "https://allevents.in/muscat/cut-sme-software-costs-build-your-own-app-in-20-minutes-no-coding-needed/100002005386791878",
    "source": "allevents-muscat",
@@ -196,20 +204,20 @@
    "status": "Needs review"
   },
   {
+   "title": "مهرجان وهران للفيلم العربي يحتفي بالسينما العُمانية",
+   "url": "https://www.omandaily.om/article/1216514",
+   "source": "news:omandaily",
+   "found": "2026-12-08",
+   "start": "2026-12-18",
+   "status": "Lead – verify"
+  },
+  {
    "title": "WMC Christmas and New Year celebration",
    "url": "https://allevents.in/muscat/wmc-christmas-and-new-year-celebration/200030352383939",
    "source": "allevents-muscat",
    "found": "2026-10-25",
    "start": "2026-12-25",
    "status": "Needs review"
-  },
-  {
-   "title": "Hala Muscat 2027 to kick off on 1 January with extended winter programme",
-   "url": "https://timesofoman.com//article/180047-hala-muscat-2027-to-kick-off-on-1-january-with-extended-winter-programme",
-   "source": "news:timesofoman",
-   "found": "2026-12-07",
-   "start": "2027-01-01",
-   "status": "Lead – verify"
   },
   {
    "title": "Muscat Nights 2027",
@@ -254,7 +262,7 @@
   {
    "title": "مهرجان صحار",
    "url": "https://www.omandaily.om/article/1216464",
-   "source": "news:omandaily",
+   "source": "news:omandaily-sport",
    "found": "2026-12-07",
    "start": "2027-01-13",
    "status": "Lead – verify"
@@ -266,6 +274,14 @@
    "found": "2026-12-05",
    "start": "2027-01-24",
    "status": "Needs review"
+  },
+  {
+   "title": "Bousher to host Shotokan Karate Center Open",
+   "url": "https://www.omanobserver.om/article/1200812/sports/other-sports/bousher-to-host-shotokan-karate-center-open",
+   "source": "news:observer-sports",
+   "found": "2026-12-08",
+   "start": "2027-01-29",
+   "status": "Lead – verify"
   },
   {
    "title": "OMNEX",
@@ -524,18 +540,18 @@
    "status": "Expected – confirm"
   },
   {
+   "title": "Muscat AI Startup Hackathon 2027",
+   "url": "https://www.omantel.om/en/innovation-labs/events",
+   "source": "recurrence",
+   "found": "2026-12-08",
+   "start": "2027-11-28",
+   "status": "Expected – confirm"
+  },
+  {
    "title": "Oman’s Data Protection Reforms: From Legal Change to Practical Compliance",
    "url": "https://allevents.in/muscat/omans-data-protection-reforms-from-legal-change-to-practical-compliance/100002004943707601",
    "source": "recurrence",
    "found": "2026-12-01",
-   "start": "2027-11-29",
-   "status": "Expected – confirm"
-  },
-  {
-   "title": "وزارةُ التّعليم تنظّم حلقة عمل لتطوير الرياضة المدرسية",
-   "url": "https://www.omannews.gov.om/topics/ar/115/show/477447/",
-   "source": "recurrence",
-   "found": "2026-12-05",
    "start": "2027-11-29",
    "status": "Expected – confirm"
   },
@@ -580,19 +596,19 @@
    "status": "Expected – confirm"
   },
   {
+   "title": "Muscat International Ophthalmology Conference (MIOC 2027)",
+   "url": "https://timesofoman.com/article/179902-muscat-international-joint-ophthalmology-conference-kicks-off",
+   "source": "recurrence",
+   "found": "2026-12-08",
+   "start": "2027-12-02",
+   "status": "Expected – confirm"
+  },
+  {
    "title": "The 15th Muscat International Jewelry Exhibition – MIJEX",
    "url": "https://ocec.om/event/9870/",
    "source": "recurrence",
    "found": "2026-12-04",
    "start": "2027-12-02",
-   "status": "Expected – confirm"
-  },
-  {
-   "title": "British Festive Christmas Brunch in Radisson Panorama Muscat",
-   "url": "https://muscat.platinumlist.net/event-tickets/british-festive-christmas-brunch",
-   "source": "recurrence",
-   "found": "2026-12-05",
-   "start": "2027-12-03",
    "status": "Expected – confirm"
   },
   {
@@ -604,26 +620,10 @@
    "status": "Expected – confirm"
   },
   {
-   "title": "مؤتمر الأوعية الدموية يوصي بتوظيف الذكاء الاصطناعي",
-   "url": "https://www.omannews.gov.om/topics/ar/115/show/477685/",
-   "source": "recurrence",
-   "found": "2026-12-06",
-   "start": "2027-12-03",
-   "status": "Expected – confirm"
-  },
-  {
    "title": "Duqm Sports Forum",
    "url": "https://www.omannews.gov.om/topics/en/82/show/132276/",
    "source": "recurrence",
    "found": "2026-12-07",
-   "start": "2027-12-04",
-   "status": "Expected – confirm"
-  },
-  {
-   "title": "ملتقى الأتمتة الصناعي لتعزيز التحول نحو التصنيع",
-   "url": "https://www.omannews.gov.om/topics/ar/7/show/477716/",
-   "source": "recurrence",
-   "found": "2026-12-06",
    "start": "2027-12-04",
    "status": "Expected – confirm"
   },
@@ -644,11 +644,83 @@
    "status": "Expected – confirm"
   },
   {
-   "title": "منتدى الأعمال العُماني الإيطالي يستعرض آفاق التعاون",
-   "url": "https://www.omannews.gov.om/topics/ar/7/show/477773/",
+   "title": "International Conference of Audiovisuals from 7 to 9 December",
+   "url": "https://www.omannews.gov.om/topics/en/79/show/132217/",
    "source": "recurrence",
-   "found": "2026-12-07",
-   "start": "2027-12-05",
+   "found": "2026-12-08",
+   "start": "2027-12-06",
+   "status": "Expected – confirm"
+  },
+  {
+   "title": "Muscat Arbitration & Mediation Days 2027",
+   "url": "https://mamd.om/",
+   "source": "recurrence",
+   "found": "2026-12-08",
+   "start": "2027-12-06",
+   "status": "Expected – confirm"
+  },
+  {
+   "title": "Smart & Sustainable: Building Intelligent Ecosystems for Tomorrow’s Cities",
+   "url": "https://allevents.in/muscat/smart-and-sustainable-building-intelligent-ecosystems-for-tomorrows-cities/100002004572173332",
+   "source": "recurrence",
+   "found": "2026-12-08",
+   "start": "2027-12-06",
+   "status": "Expected – confirm"
+  },
+  {
+   "title": "المؤتمر أكثر من مجرد مناسبة لتبادل الأفكار",
+   "url": "https://www.omannews.gov.om/topics/ar/3/show/477824/",
+   "source": "recurrence",
+   "found": "2026-12-08",
+   "start": "2027-12-06",
+   "status": "Expected – confirm"
+  },
+  {
+   "title": "المعرض المقام على غاليري (L’Art di Rana)",
+   "url": "https://www.omannews.gov.om/topics/ar/6/show/477815/",
+   "source": "recurrence",
+   "found": "2026-12-08",
+   "start": "2027-12-06",
+   "status": "Expected – confirm"
+  },
+  {
+   "title": "المهنّد البلوشي يحرز برونزية بطولة أفريقيا المفتوحة للتضامن للتايكواندو",
+   "url": "https://www.omannews.gov.om/topics/ar/8/show/477808/",
+   "source": "recurrence",
+   "found": "2026-12-08",
+   "start": "2027-12-06",
+   "status": "Expected – confirm"
+  },
+  {
+   "title": "حلقةُ عمل دوليّة بمسقط لتعزيز دور النّظم الصحيّة في بناء السّلام",
+   "url": "https://www.omannews.gov.om/topics/ar/3/show/477829/",
+   "source": "recurrence",
+   "found": "2026-12-08",
+   "start": "2027-12-06",
+   "status": "Expected – confirm"
+  },
+  {
+   "title": "معرض محضة للعسل والتمور",
+   "url": "https://www.omannews.gov.om/topics/ar/118/show/477844/",
+   "source": "recurrence",
+   "found": "2026-12-08",
+   "start": "2027-12-06",
+   "status": "Expected – confirm"
+  },
+  {
+   "title": "ملتقى مسقط للابتكار والتنمية",
+   "url": "https://www.omannews.gov.om/topics/ar/3/show/477841/",
+   "source": "recurrence",
+   "found": "2026-12-08",
+   "start": "2027-12-06",
+   "status": "Expected – confirm"
+  },
+  {
+   "title": "نماء لخدمات المياه تفتتح 3 مشروعات بتكلفة تتجاوز 90 مليون ريال",
+   "url": "https://www.omannews.gov.om/topics/ar/119/show/477833/",
+   "source": "recurrence",
+   "found": "2026-12-08",
+   "start": "2027-12-06",
    "status": "Expected – confirm"
   }
  ]
