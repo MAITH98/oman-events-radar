@@ -491,11 +491,21 @@ def status(event, today, publish_at, review_at):
 
 # ---------- recurrence ("COMEX existed in 2026 → watch for COMEX 2027") ----------
 
-# a workshop, course or bootcamp is a one-off session; it recurs only when its title gives a year or an edition.
-# Arabic "دورة" alone is not one: it is also an edition ("الدورة 29") and games ("دورة الألعاب الخليجية")
-_ONE_OFF = re.compile(r"\b(workshops?|bootcamps?|courses?|masterclass(es)?|training)\b|ورشة|\bورش\b|دورة تدريبية|معسكر",
-                      re.I)
-_EDITION = re.compile(r"\b(20\d{2}|\d+(st|nd|rd|th)|edition)\b|النسخة|الدورة (ال|\d)", re.I)
+# A workshop, bootcamp or training course is a one-off session: no next edition is forecast unless its title gives a
+# year or an edition, or it is part of a recurring show ("Oman Education & Training Exhibition", "Training Week").
+# Arabic "دورة" alone is not a course: it is also an edition ("الدورة 29") and games ("دورة الألعاب الخليجية").
+_SESSION = re.compile(r"\b(workshops?|bootcamps?|masterclass(es)?|training (courses?|sessions?|programmes?|programs?))\b"
+                      r"|ورشة|\bورش\b|(ال)?دورة (ال)?تدريبية|معسكر", re.I)
+_SHOW = re.compile(r"\b(exhibitions?|expos?|forums?|conferences?|congress|summits?|festivals?|shows?|weeks?|fairs?)\b"
+                   r"|معرض|مؤتمر|ملتقى|منتدى|مهرجان|أسبوع", re.I)
+# an ordinal followed by a month is a date ("13th December"), not an edition
+_EDITION = re.compile(r"\b(20\d{2}|edition)\b|\b\d+(st|nd|rd|th)\b(?!\s+(of\s+)?(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec))"
+                      r"|النسخة|الدورة (\d|ال(?!تدريبية))", re.I)
+
+
+def one_off_session(title):
+    return bool(_SESSION.search(title)) and not _SHOW.search(title) and not _EDITION.search(title)
+
 
 def expected_editions(history, current, today, horizon_days=400):
     """history: past records {series,title,start,end,venue,url,relevance}."""
@@ -507,7 +517,7 @@ def expected_editions(history, current, today, horizon_days=400):
         official = set(rec.get("tiers") or []) & {"A", "B"}
         if (rec.get("relevance") == "Low" and not official) or rec["series"] in have:
             continue
-        if _ONE_OFF.search(rec["title"]) and not _EDITION.search(rec["title"]):
+        if one_off_session(rec["title"]):
             continue
         nxt = start + dt.timedelta(days=364)           # same weekday, one year later …
         if nxt.month != start.month:                   # … unless that leaves the month (1 Jan → 31 Dec): same date

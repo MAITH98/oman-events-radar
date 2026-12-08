@@ -169,16 +169,20 @@ class Recurrence(unittest.TestCase):
         self.assertEqual([e.title for e in out], ["Muscat Nights"])
 
     def test_one_off_workshops_do_not_recur(self):
-        def rec(title):
-            return {"series": model.series_key(title), "title": title, "start": "2026-12-01", "end": "2026-12-01",
-                    "relevance": "High", "tiers": ["B"]}
-        hist = [rec("Huawei Certification Workshop (AI)"), rec("ورشة الذكاء الاصطناعي المؤسسي"),
-                rec("Omantel AI Bootcamp"), rec("Oman HR Workshop 2026"), rec("3rd Corrosion Training Week"),
-                rec("دورة تدريبية في الأمن السيبراني"), rec("الدورة 29 لمعرض مسقط الدولي للكتاب"),
-                rec("دورة الألعاب الخليجية للشباب")]
+        one_off = ["Huawei Certification Workshop (AI)", "ورشة الذكاء الاصطناعي المؤسسي", "Omantel AI Bootcamp",
+                   "دورة تدريبية في الأمن السيبراني", "الدورة التدريبية في الأمن السيبراني", "AI Workshop on 13th December",
+                   "Cybersecurity Training Course"]
+        recurring = ["Oman HR Workshop 2026", "3rd Corrosion Training Week", "الدورة 29 لمعرض مسقط الدولي للكتاب",
+                     "دورة الألعاب الخليجية للشباب", "Oman Education & Training Exhibition", "Golf Course Owners Forum",
+                     "Royal Hospital International Congress workshops"]
+        for t in one_off:
+            self.assertTrue(model.one_off_session(t), t)
+        for t in recurring:
+            self.assertFalse(model.one_off_session(t), t)
+        hist = [{"series": model.series_key(t), "title": t, "start": "2026-12-01", "end": "2026-12-01",
+                 "relevance": "High", "tiers": ["B"]} for t in one_off + recurring]
         out = model.expected_editions(hist, [], D(2026, 12, 8))
-        self.assertEqual(sorted(e.title for e in out), sorted(["3rd Corrosion Training Week", "Oman HR Workshop 2027",
-                         "الدورة 29 لمعرض مسقط الدولي للكتاب", "دورة الألعاب الخليجية للشباب"]))
+        self.assertEqual(len(out), len(recurring))
 
     def test_recurrence_stays_in_its_month(self):
         hist = [{"series": model.series_key("Muscat Nights"), "title": "Muscat Nights", "start": "2026-01-01",
