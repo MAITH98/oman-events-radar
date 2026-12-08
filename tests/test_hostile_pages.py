@@ -67,6 +67,9 @@ class Elements(unittest.TestCase):
         # a stray "<" no longer swallows the text up to the next tag's ">"
         self.assertEqual(clean("a < b <i>c</i>"), "a < b c")
         self.assertEqual(pages.page_text_lines("<div>x</div><!--<div>old</div>--><div>y</div>"), ["x", "y"])
+        # a "<!--" inside a comment does not end it early or reveal what follows
+        self.assertEqual(pages.page_text_lines("<p>Live 1 Jan</p><!-- <p>Old event 5 Jan 2025</p> <!-- note --> -->"
+                                               "<p>x</p>"), ["Live 1 Jan", "-->", "x"])
 
 
 if __name__ == "__main__":

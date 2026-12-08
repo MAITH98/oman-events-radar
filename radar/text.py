@@ -16,15 +16,16 @@ _BIDI = re.compile("[‎‏‪-‮⁦-⁩]")
 
 
 def drop_comments(text):
-    """Text without HTML comments, in one pass (re.sub(r"<!--.*?-->") rescans the rest for every unclosed one)."""
-    if "<!--" not in text:
-        return text
-    first, *rest = text.split("<!--")
-    out = [first]
-    for part in rest:
-        end = part.find("-->")
-        out.append(" " + (part[end + 3:] if end >= 0 else part))
-    return "".join(out)
+    """Text without HTML comments, in one pass (re.sub(r"<!--.*?-->") rescans the rest for every unclosed one).
+    A comment runs from "<!--" to the first "-->" after it, a "<!--" inside it included; an unclosed one is kept."""
+    out, pos = [], 0
+    while (start := text.find("<!--", pos)) >= 0:
+        end = text.find("-->", start + 4)
+        if end < 0:
+            break
+        out += [text[pos:start], " "]
+        pos = end + 3
+    return "".join(out) + text[pos:]
 
 
 def clean(text, limit=None):
