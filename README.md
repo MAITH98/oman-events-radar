@@ -25,7 +25,7 @@ FETCH → DISCOVER → NORMALISE → FILTER → DE-DUPLICATE → SCORE → VERIF
 
 | Step | Rule (always deterministic) |
 |---|---|
-| Fetch | Venue calendars (OCEC), organiser sites (CONNECT, Arabian Research Bureau/OITE, Al Nimr, Oman Expo, MTCIT), official event sites, aggregators (allevents, Eventbrite), Omani news RSS (EN + AR), the team seed list and community submissions |
+| Fetch | Venue calendars (OCEC), organiser sites (CONNECT, Arabian Research Bureau/OITE, Al Nimr, Oman Expo, MTCIT, Rihal, AMPP Oman), official event sites, aggregators (allevents, Eventbrite), Omani news RSS (EN + AR), the team seed list and community submissions |
 | Discover | Every official website seen on an event or organiser is probed once a week for schema.org `Event` data and becomes a source automatically — one hop only, never a crawl of the whole web |
 | Filter | Spam keyword blocklist; always-on aggregator listings longer than 45 days are dropped |
 | De-duplicate | Same core title + start within 3 days, or within 14 days *and* same venue/organiser; different years in the titles never merge |

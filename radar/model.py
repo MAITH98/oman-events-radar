@@ -491,6 +491,10 @@ def status(event, today, publish_at, review_at):
 
 # ---------- recurrence ("COMEX existed in 2026 → watch for COMEX 2027") ----------
 
+# a workshop, course or bootcamp is a one-off session; it recurs only when its title gives a year or an edition
+_ONE_OFF = re.compile(r"\b(workshops?|bootcamps?|courses?|masterclass(es)?|training)\b|ورشة|ورش|دورة|معسكر", re.I)
+_EDITION = re.compile(r"\b(20\d{2}|\d+(st|nd|rd|th)|edition)\b|النسخة|الدورة ال", re.I)
+
 def expected_editions(history, current, today, horizon_days=400):
     """history: past records {series,title,start,end,venue,url,relevance}."""
     have = {series_key(e.title) for e in current if e.start >= today and e.kind == "event"}
@@ -500,6 +504,8 @@ def expected_editions(history, current, today, horizon_days=400):
         # every official event series recurs (Muscat Nights too); low-relevance aggregator listings do not count
         official = set(rec.get("tiers") or []) & {"A", "B"}
         if (rec.get("relevance") == "Low" and not official) or rec["series"] in have:
+            continue
+        if _ONE_OFF.search(rec["title"]) and not _EDITION.search(rec["title"]):
             continue
         nxt = start + dt.timedelta(days=364)           # same weekday, one year later …
         if nxt.month != start.month:                   # … unless that leaves the month (1 Jan → 31 Dec): same date
