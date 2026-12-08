@@ -39,19 +39,21 @@ def elements(page, tags, closers=None, attrs_with=""):
     unclosed tags (0.5 MB of "<script>") stalls the run for minutes. Here a closing tag missing once is missing
     for good, and each opening tag is read once. `closers` lets another tag close the element (a breadcrumb <ol>
     closed by </div>); `attrs_with` keeps only opening tags whose attributes contain that text."""
-    low = page.lower()
+    # every search runs on the page itself: page.lower() can be longer ("İ" → "i̇"), which would shift the offsets
     opener = re.compile(r"<(%s)\b" % "|".join(tags), re.I)
+    closing = {}
     absent, pos = set(), 0
     while m := opener.search(page, pos):
         gt = page.find(">", m.end())
         if gt < 0:
             return
         best, size = -1, 0
-        if not attrs_with or attrs_with in low[m.end():gt]:
+        if not attrs_with or attrs_with in page[m.end():gt].lower():
             for tag in closers or (m.group(1).lower(),):
                 if tag in absent:
                     continue
-                i = low.find(f"</{tag}>", gt + 1)
+                found = closing.setdefault(tag, re.compile(f"</{tag}>", re.I)).search(page, gt + 1)
+                i = found.start() if found else -1
                 if i < 0:
                     absent.add(tag)
                 elif best < 0 or i < best:

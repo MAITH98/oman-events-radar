@@ -173,9 +173,12 @@ class Recurrence(unittest.TestCase):
             return {"series": model.series_key(title), "title": title, "start": "2026-12-01", "end": "2026-12-01",
                     "relevance": "High", "tiers": ["B"]}
         hist = [rec("Huawei Certification Workshop (AI)"), rec("ورشة الذكاء الاصطناعي المؤسسي"),
-                rec("Omantel AI Bootcamp"), rec("Oman HR Workshop 2026"), rec("3rd Corrosion Training Week")]
+                rec("Omantel AI Bootcamp"), rec("Oman HR Workshop 2026"), rec("3rd Corrosion Training Week"),
+                rec("دورة تدريبية في الأمن السيبراني"), rec("الدورة 29 لمعرض مسقط الدولي للكتاب"),
+                rec("دورة الألعاب الخليجية للشباب")]
         out = model.expected_editions(hist, [], D(2026, 12, 8))
-        self.assertEqual(sorted(e.title for e in out), ["3rd Corrosion Training Week", "Oman HR Workshop 2027"])
+        self.assertEqual(sorted(e.title for e in out), sorted(["3rd Corrosion Training Week", "Oman HR Workshop 2027",
+                         "الدورة 29 لمعرض مسقط الدولي للكتاب", "دورة الألعاب الخليجية للشباب"]))
 
     def test_recurrence_stays_in_its_month(self):
         hist = [{"series": model.series_key("Muscat Nights"), "title": "Muscat Nights", "start": "2026-01-01",

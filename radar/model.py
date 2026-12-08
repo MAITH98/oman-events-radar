@@ -491,9 +491,11 @@ def status(event, today, publish_at, review_at):
 
 # ---------- recurrence ("COMEX existed in 2026 → watch for COMEX 2027") ----------
 
-# a workshop, course or bootcamp is a one-off session; it recurs only when its title gives a year or an edition
-_ONE_OFF = re.compile(r"\b(workshops?|bootcamps?|courses?|masterclass(es)?|training)\b|ورشة|ورش|دورة|معسكر", re.I)
-_EDITION = re.compile(r"\b(20\d{2}|\d+(st|nd|rd|th)|edition)\b|النسخة|الدورة ال", re.I)
+# a workshop, course or bootcamp is a one-off session; it recurs only when its title gives a year or an edition.
+# Arabic "دورة" alone is not one: it is also an edition ("الدورة 29") and games ("دورة الألعاب الخليجية")
+_ONE_OFF = re.compile(r"\b(workshops?|bootcamps?|courses?|masterclass(es)?|training)\b|ورشة|\bورش\b|دورة تدريبية|معسكر",
+                      re.I)
+_EDITION = re.compile(r"\b(20\d{2}|\d+(st|nd|rd|th)|edition)\b|النسخة|الدورة (ال|\d)", re.I)
 
 def expected_editions(history, current, today, horizon_days=400):
     """history: past records {series,title,start,end,venue,url,relevance}."""

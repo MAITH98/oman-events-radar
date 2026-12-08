@@ -57,6 +57,11 @@ class Elements(unittest.TestCase):
         self.assertEqual([page[s:e] for _, s, e, _ in pages.elements(page, ("p",))], ["one", "two"])
         self.assertEqual(pages.replace_elements(page, ("script",), lambda _: " ").count("script"), 1)
 
+    def test_offsets_survive_letters_that_grow_when_lowercased(self):
+        page = "<title>İİİ İstanbul</title><p>Muscat Nights festival opens on 10 December 2026 here</p>"
+        self.assertEqual([page[s:e] for _, s, e, _ in pages.elements(page, ("p",))],
+                         ["Muscat Nights festival opens on 10 December 2026 here"])
+
     def test_comments(self):
         self.assertEqual(clean("Muscat <!-- <p>hidden</p> --> Nights"), "Muscat Nights")
         # a stray "<" no longer swallows the text up to the next tag's ">"
