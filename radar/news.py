@@ -20,7 +20,7 @@ import urllib.parse
 from . import export
 from .dates import pick_dates
 from .model import REMOVED, Event, normalize_title
-from .pages import feed_items, read_article
+from .pages import elements, feed_items, read_article
 from .places import canonical_venue
 from .text import EN_MONTH, clean, has_word, mentions_place
 
@@ -70,16 +70,15 @@ def screen(title, summary, lang, ncfg):
     return ""
 
 
-_BREADCRUMB = re.compile(r"<(?:nav|ol|ul|div)\b[^>]*(?:breadcrumb)[^>]*>(.*?)</(?:nav|ol|ul|div)>", re.S | re.I)
-
-
 def sections(page, url=""):
     """Section names of an article: breadcrumb links (e.g. Alroya "المقالات") and URL path parts
     (e.g. Oman Observer /article/123/business/markets/…)."""
     names = []
-    m = _BREADCRUMB.search(page or "")
-    if m:
-        names += [clean(x) for x in re.findall(r"<a\b[^>]*>(.*?)</a>", m.group(1), re.S | re.I)]
+    for _, cs, ce, _ in elements(page or "", ("nav", "ol", "ul", "div"), closers=("nav", "ol", "ul", "div"),
+                                 attrs_with="breadcrumb"):
+        crumbs = page[cs:ce]
+        names += [clean(crumbs[s:e]) for _, s, e, _ in elements(crumbs, ("a",))]
+        break
     names += [p for p in re.findall(r"/article/\d+/([a-z-]+(?:/[a-z-]+)?)/", url)]
     return [n for n in names if n]
 

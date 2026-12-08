@@ -15,11 +15,24 @@ import urllib.parse
 _BIDI = re.compile("[‎‏‪-‮⁦-⁩]")
 
 
+def drop_comments(text):
+    """Text without HTML comments, in one pass (re.sub(r"<!--.*?-->") rescans the rest for every unclosed one)."""
+    if "<!--" not in text:
+        return text
+    first, *rest = text.split("<!--")
+    out = [first]
+    for part in rest:
+        end = part.find("-->")
+        out.append(" " + (part[end + 3:] if end >= 0 else part))
+    return "".join(out)
+
+
 def clean(text, limit=None):
     """Plain text from HTML or feed text: tags removed, entities decoded, direction marks dropped, white space
     collapsed, and cut at a word boundary with "…" when longer than `limit`.
     clean("<p>Muscat Eat &amp; Drink</p>") → "Muscat Eat & Drink"."""
-    text = html.unescape(re.sub(r"<[^>]+>", " ", str(text or "")))
+    # "[^<>]": a stray "<" in text is not a tag (and "[^>]" would rescan the rest for every one of them)
+    text = html.unescape(re.sub(r"<[^<>]+>", " ", drop_comments(str(text or ""))))
     text = _BIDI.sub("", text)
     text = re.sub(r"\s+", " ", text).strip()
     if limit and len(text) > limit:

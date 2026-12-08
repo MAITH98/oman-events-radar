@@ -101,6 +101,17 @@ class PageWatch(unittest.TestCase):
                           ("Oman Petroleum & Energy Show", D(2027, 4, 26), D(2027, 4, 28))])
         self.assertTrue(src["_hash"])
 
+    def test_page_watch_heading_with_styled_word(self):
+        # registration.rihal.om/join: the heading styles one word, the date is a chip on its own line
+        class F:
+            def get(self, url):
+                return ('<h1 class="display">Enterprise <span class="accent">AI</span> Workshop</h1>'
+                        '<div class="chips"><span class="chip">13–17 December 2026</span>'
+                        '<span class="chip">InterCity Hotel, Muscat</span></div>')
+        out = adapters.page_watch(F(), {"name": "rihal", "url": "https://registration.example/join"}, CTX)
+        self.assertEqual([(e.title, e.start, e.end) for e in out],
+                         [("Enterprise AI Workshop", D(2026, 12, 13), D(2026, 12, 17))])
+
     def test_page_watch_needs_an_event_word(self):
         # real lines from connectthroughus.com (news cards and profiles with their publication dates)
         for t in ["OSW Feature by Swathi Suresh", "The global energy transition is entering a new phase",
