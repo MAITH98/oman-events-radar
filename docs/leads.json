@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T14:09:44+00:00",
+ "generated_at": "2026-12-09T16:18:33+00:00",
  "leads": [
   {
    "title": "Oman exporters to explore trade opportunities in Kazakhstan",
@@ -116,28 +116,20 @@
    "status": "Expected – confirm"
   },
   {
+   "title": "Oman chase leaders as UAE dominate GCC Golf opening round",
+   "url": "https://www.omanobserver.om/article/1200880/sports/golf/oman-chase-leaders-as-uae-dominate-gcc-golf-opening-round",
+   "source": "news:observer-sports",
+   "found": "2026-12-09",
+   "start": "2026-12-07",
+   "status": "Lead – verify"
+  },
+  {
    "title": "طموحات تنافسية كبيرة في اليوم الأول للبطولة الخليجية للجولف",
    "url": "https://www.omandaily.om/article/1216543",
-   "source": "news:omandaily, news:omandaily-sport",
-   "found": "2026-12-08",
-   "start": "2026-12-07",
-   "status": "Needs review"
-  },
-  {
-   "title": "غدًا.. انطلاق منافسات البطولة الخليجية للجولف للرجال والشباب",
-   "url": "https://www.omandaily.om/article/1216497",
-   "source": "news:omandaily-sport",
-   "found": "2026-12-08",
-   "start": "2026-12-08",
-   "status": "Lead – verify"
-  },
-  {
-   "title": "مؤتمر لوجستكس 2026",
-   "url": "https://alroya.om/post/399443/%D9%84%D8%A3%D9%88%D9%84-%D9%85%D8%B1%D8%A9-%D8%A7%D9%86%D8%B7%D9%84%D8%A7%D9%82-%D9%85%D8%B9%D8%B1%D8%B6-%D9%88%D9%85%D8%A4%D8%AA%D9%85%D8%B1-%D9%84%D9%88%D8%AC%D8%B3%D8%AA%D9%83%D8%B3-2026-%D9%84%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D9%86%D9%85%D9%88-%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D8%B9-%D8%A7%D9%84%D9%84%D9%88%D8%AC%D8%B3%D8%AA%D9%8A",
-   "source": "news:alroya",
-   "found": "2026-12-05",
-   "start": "2026-12-08",
-   "status": "Lead – verify"
+   "source": "recurrence",
+   "found": "2026-12-09",
+   "start": "2027-12-06",
+   "status": "Expected – confirm"
   },
   {
    "title": "ملتقى إعلام الظاهرة",
@@ -148,12 +140,28 @@
    "status": "Lead – verify"
   },
   {
-   "title": "ملتقى الأتمتة الصناعية",
-   "url": "https://alroya.om/post/399446/%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9-%D9%88%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D8%A9-%D8%AA%D9%86%D8%B8%D9%85-%D9%85%D9%84%D8%AA%D9%82%D9%89-%D8%A7%D9%84%D8%A3%D8%AA%D9%85%D8%AA%D8%A9-%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D8%A7%D8%A1",
-   "source": "news:alroya",
-   "found": "2026-12-06",
-   "start": "2026-12-09",
+   "title": "حلقة عمل بمسقط تستعرض الضمانات القانونية وآليات دعم منظومة الحماية الوطنية للمرأة",
+   "url": "https://www.omandaily.om/article/1216653",
+   "source": "news:omandaily",
+   "found": "2026-12-09",
+   "start": "2026-12-10",
    "status": "Lead – verify"
+  },
+  {
+   "title": "11 ديسمبر.. انطلاق بطولة عُمان المفتوحة الأولى لكرة الشبكة \"النتبول\" للسيدات",
+   "url": "https://alroya.om/post/399714/11-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-%D8%A7%D9%86%D8%B7%D9%84%D8%A7%D9%82-%D8%A8%D8%B7%D9%88%D9%84%D8%A9-%D8%B9-%D9%85%D8%A7%D9%86-%D8%A7%D9%84%D9%85%D9%81%D8%AA%D9%88%D8%AD%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89-%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A9-%D8%A7%D9%84%D9%86%D8%AA%D8%A8%D9%88%D9%84-%D9%84%D9%84%D8%B3%D9%8A%D8%AF%D8%A7%D8%AA",
+   "source": "news:alroya",
+   "found": "2026-12-09",
+   "start": "2026-12-11",
+   "status": "Lead – verify"
+  },
+  {
+   "title": "MPL tournament",
+   "url": "https://allevents.in/muscat/mpl-tournament/200031248329143",
+   "source": "allevents-muscat",
+   "found": "2026-12-09",
+   "start": "2026-12-11",
+   "status": "Needs review"
   },
   {
    "title": "حسين طه وشهاب البطاشي يمثلان سلطنة عُمان في مونديال السباحة القصيرة",
@@ -162,14 +170,6 @@
    "found": "2026-12-05",
    "start": "2026-12-11",
    "status": "Lead – verify"
-  },
-  {
-   "title": "9th OmanDerm International Conference & Exhibition",
-   "url": "https://allevents.in/muscat/9th-omanderm-international-conference-and-exhibition/100001986150966005",
-   "source": "allevents-muscat",
-   "found": "2026-10-25",
-   "start": "2026-12-12",
-   "status": "Needs review"
   },
   {
    "title": "مهرجان حمراء الدروع للإبل والموروث الشعبي في",
@@ -182,7 +182,7 @@
   {
    "title": "13و 16 ديسمبر .. جامعة السلطان قابوس تحتفل بتخريج الدفعة الـ 37",
    "url": "https://www.omandaily.om/article/1216571",
-   "source": "news:omandaily",
+   "source": "news:omandaily-today",
    "found": "2026-12-08",
    "start": "2026-12-13",
    "status": "Lead – verify"
@@ -196,14 +196,6 @@
    "status": "Needs review"
   },
   {
-   "title": "Cut SME Software Costs: Build Your Own App in 20 Minutes (No Coding Needed)",
-   "url": "https://allevents.in/muscat/cut-sme-software-costs-build-your-own-app-in-20-minutes-no-coding-needed/100002005386791878",
-   "source": "allevents-muscat",
-   "found": "2026-12-03",
-   "start": "2026-12-15",
-   "status": "Needs review"
-  },
-  {
    "title": "Only Oman Tour – 07 Days and 06 Nights | December 2026",
    "url": "https://allevents.in/muscat/only-oman-tour-07-days-and-06-nights-december-2026/200031185223451",
    "source": "allevents-muscat",
@@ -214,7 +206,7 @@
   {
    "title": "150 متسابقا ومهتما يمثلون 20 دولة في «رالي عُمان باها الدولي»",
    "url": "https://www.omandaily.om/article/1216548",
-   "source": "news:omandaily",
+   "source": "news:omandaily-sport",
    "found": "2026-12-08",
    "start": "2026-12-17",
    "status": "Lead – verify"
@@ -226,6 +218,14 @@
    "found": "2026-12-08",
    "start": "2026-12-18",
    "status": "Lead – verify"
+  },
+  {
+   "title": "British Council Talks – The Creative Industries in Oman",
+   "url": "https://www.eventbrite.com/e/british-council-talks-the-creative-industries-in-oman-tickets-2005844216046",
+   "source": "eventbrite-muscat",
+   "found": "2026-12-09",
+   "start": "2026-12-20",
+   "status": "Needs review"
   },
   {
    "title": "WMC Christmas and New Year celebration",
@@ -692,14 +692,6 @@
    "status": "Expected – confirm"
   },
   {
-   "title": "بعد غد.. افتتاح البطولة الخليجية للجولف للرجال والشباب",
-   "url": "https://www.omandaily.om/article/1216318",
-   "source": "recurrence",
-   "found": "2026-12-08",
-   "start": "2027-12-06",
-   "status": "Expected – confirm"
-  },
-  {
    "title": "حلقةُ عمل دوليّة بمسقط لتعزيز دور النّظم الصحيّة في بناء السّلام",
    "url": "https://www.omannews.gov.om/topics/ar/3/show/477829/",
    "source": "recurrence",
@@ -721,6 +713,62 @@
    "source": "recurrence",
    "found": "2026-12-08",
    "start": "2027-12-06",
+   "status": "Expected – confirm"
+  },
+  {
+   "title": "10th OMAN PLAST 2027",
+   "url": "https://www.omanplast.net",
+   "source": "recurrence",
+   "found": "2026-12-09",
+   "start": "2027-12-07",
+   "status": "Expected – confirm"
+  },
+  {
+   "title": "LOGISTEX",
+   "url": "https://logistex.global/",
+   "source": "recurrence",
+   "found": "2026-12-09",
+   "start": "2027-12-07",
+   "status": "Expected – confirm"
+  },
+  {
+   "title": "المؤتمر الدولي للسمعيات والبصريات",
+   "url": "https://www.omannews.gov.om/topics/ar/115/show/477922/",
+   "source": "recurrence",
+   "found": "2026-12-09",
+   "start": "2027-12-07",
+   "status": "Expected – confirm"
+  },
+  {
+   "title": "الملتقى الإثرائي الخامس حول الهوية الوطنية بمسقط",
+   "url": "https://www.omannews.gov.om/topics/ar/115/show/477896/",
+   "source": "recurrence",
+   "found": "2026-12-09",
+   "start": "2027-12-07",
+   "status": "Expected – confirm"
+  },
+  {
+   "title": "حلقة عمل دولية لتعزيز الجهود الوطنية لحماية أسماك القرش واستدامتها",
+   "url": "https://www.omannews.gov.om/topics/ar/3/show/477920/",
+   "source": "recurrence",
+   "found": "2026-12-09",
+   "start": "2027-12-07",
+   "status": "Expected – confirm"
+  },
+  {
+   "title": "معرض مصاحب تضمن مجموعة من المشروعات والابتكارات",
+   "url": "https://www.omannews.gov.om/topics/ar/3/show/477918/",
+   "source": "recurrence",
+   "found": "2026-12-09",
+   "start": "2027-12-07",
+   "status": "Expected – confirm"
+  },
+  {
+   "title": "ملتقى التكامل المجتمعي للرعاية المنزلية لكبار السن",
+   "url": "https://www.omannews.gov.om/topics/ar/118/show/477925/",
+   "source": "recurrence",
+   "found": "2026-12-09",
+   "start": "2027-12-07",
    "status": "Expected – confirm"
   }
  ]
