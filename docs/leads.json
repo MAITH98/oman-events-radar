@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T17:55:47+00:00",
+ "generated_at": "2026-12-11T19:16:17+00:00",
  "leads": [
   {
    "title": "Musandam Winter 2026",
@@ -26,18 +26,18 @@
    "status": "Lead – verify"
   },
   {
-   "title": "طموحات تنافسية كبيرة في اليوم الأول للبطولة الخليجية للجولف",
-   "url": "https://www.omandaily.om/article/1216543",
-   "source": "recurrence",
-   "found": "2026-12-09",
-   "start": "2027-12-06",
-   "status": "Expected – confirm"
+   "title": "برونزيتان تُزيّنان حصاد الجولف العُماني في ختام البطولة الخليجية",
+   "url": "https://www.omandaily.om/article/1216779",
+   "source": "news:omandaily, news:omandaily-sport",
+   "found": "2026-12-11",
+   "start": "2026-12-07",
+   "status": "Needs review"
   },
   {
-   "title": "حلقة عمل بمسقط تستعرض الضمانات القانونية وآليات دعم منظومة الحماية الوطنية للمرأة",
-   "url": "https://www.omandaily.om/article/1216653",
-   "source": "news:omandaily-today",
-   "found": "2026-12-09",
+   "title": "فوز مجيس وصحار والسويق في بطولة شمال الباطنة للطائرة",
+   "url": "https://www.omandaily.om/article/1216766",
+   "source": "news:omandaily",
+   "found": "2026-12-11",
    "start": "2026-12-10",
    "status": "Lead – verify"
   },
@@ -50,17 +50,9 @@
    "status": "Lead – verify"
   },
   {
-   "title": "MPL tournament",
-   "url": "https://allevents.in/muscat/mpl-tournament/200031248329143",
-   "source": "allevents-muscat",
-   "found": "2026-12-09",
-   "start": "2026-12-11",
-   "status": "Needs review"
-  },
-  {
    "title": "المؤتمر العُماني للسكتة الدماغية بمسقط",
    "url": "https://www.omandaily.om/article/1216724",
-   "source": "news:omandaily",
+   "source": "news:omandaily-today",
    "found": "2026-12-10",
    "start": "2026-12-11",
    "status": "Lead – verify"
@@ -76,10 +68,18 @@
   {
    "title": "غدًا.. افتتاح منافسات بطولة الريشة الطائرة",
    "url": "https://www.omandaily.om/article/1216715",
-   "source": "news:omandaily",
+   "source": "news:omandaily-sport",
    "found": "2026-12-10",
    "start": "2026-12-11",
    "status": "Lead – verify"
+  },
+  {
+   "title": "The Silent Book Club - Meetup 3",
+   "url": "https://allevents.in/muscat/the-silent-book-club-meetup-3/200031266577535",
+   "source": "allevents-muscat",
+   "found": "2026-12-11",
+   "start": "2026-12-12",
+   "status": "Needs review"
   },
   {
    "title": "مهرجان حمراء الدروع للإبل والموروث الشعبي في",
@@ -116,7 +116,7 @@
   {
    "title": "أسبوع بقيادة مدرب المنتخب محمد العويسي",
    "url": "https://www.omandaily.om/article/1216707",
-   "source": "news:omandaily",
+   "source": "news:omandaily-sport",
    "found": "2026-12-10",
    "start": "2026-12-14",
    "status": "Lead – verify"
@@ -204,7 +204,7 @@
   {
    "title": "مهرجان صحار",
    "url": "https://www.omandaily.om/article/1216464",
-   "source": "news:omandaily-sport",
+   "source": "news:omandaily",
    "found": "2026-12-07",
    "start": "2027-01-13",
    "status": "Lead – verify"
@@ -554,27 +554,11 @@
    "status": "Expected – confirm"
   },
   {
-   "title": "مركز إعداد الرياضيين للبولينج يشارك في بطولة بينانغ",
-   "url": "https://www.omandaily.om/article/1216397",
-   "source": "recurrence",
-   "found": "2026-12-07",
-   "start": "2027-12-04",
-   "status": "Expected – confirm"
-  },
-  {
    "title": "ملتقى الابتكار والذكاء الاصطناعي لتعزيز الإنتاجية الذي",
    "url": "https://www.omannews.gov.om/topics/ar/118/show/477766/",
    "source": "recurrence",
    "found": "2026-12-07",
    "start": "2027-12-05",
-   "status": "Expected – confirm"
-  },
-  {
-   "title": "International Audiovisual Archives Conference",
-   "url": "https://www.omannews.gov.om/topics/en/79/show/132390/",
-   "source": "recurrence",
-   "found": "2026-12-08",
-   "start": "2027-12-06",
    "status": "Expected – confirm"
   },
   {
@@ -586,18 +570,10 @@
    "status": "Expected – confirm"
   },
   {
-   "title": "المؤتمر أكثر من مجرد مناسبة لتبادل الأفكار",
-   "url": "https://www.omannews.gov.om/topics/ar/3/show/477824/",
+   "title": "طموحات تنافسية كبيرة في اليوم الأول للبطولة الخليجية للجولف",
+   "url": "https://www.omandaily.om/article/1216543",
    "source": "recurrence",
-   "found": "2026-12-08",
-   "start": "2027-12-06",
-   "status": "Expected – confirm"
-  },
-  {
-   "title": "حلقةُ عمل دوليّة بمسقط لتعزيز دور النّظم الصحيّة في بناء السّلام",
-   "url": "https://www.omannews.gov.om/topics/ar/3/show/477829/",
-   "source": "recurrence",
-   "found": "2026-12-08",
+   "found": "2026-12-09",
    "start": "2027-12-06",
    "status": "Expected – confirm"
   },
@@ -606,6 +582,14 @@
    "url": "https://www.omannews.gov.om/topics/ar/118/show/477844/",
    "source": "recurrence",
    "found": "2026-12-08",
+   "start": "2027-12-06",
+   "status": "Expected – confirm"
+  },
+  {
+   "title": "ملتقى مسقط للابتكار والتنمية",
+   "url": "https://www.omannews.gov.om/topics/ar/3/show/477841/",
+   "source": "recurrence",
+   "found": "2026-12-11",
    "start": "2027-12-06",
    "status": "Expected – confirm"
   },
@@ -634,64 +618,8 @@
    "status": "Expected – confirm"
   },
   {
-   "title": "The Best Within Us",
-   "url": "https://experienceoman.om/events",
-   "source": "recurrence",
-   "found": "2026-12-10",
-   "start": "2027-12-08",
-   "status": "Expected – confirm"
-  },
-  {
-   "title": "المؤتمر الدولي للسمعيات والبصريات يوصي بتدشين برنامج",
-   "url": "https://www.omannews.gov.om/topics/ar/115/show/477987/",
-   "source": "recurrence",
-   "found": "2026-12-10",
-   "start": "2027-12-08",
-   "status": "Expected – confirm"
-  },
-  {
-   "title": "المؤتمر الوطني الثاني للبحوث الطلابية بجامعة التقنية",
-   "url": "https://www.omannews.gov.om/topics/ar/119/show/477982/",
-   "source": "recurrence",
-   "found": "2026-12-10",
-   "start": "2027-12-08",
-   "status": "Expected – confirm"
-  },
-  {
-   "title": "بتكليفٍ سامٍ.. سموّ السّيد بلعرب يرعى غدًا تدشين مشروع عمراني واقتصادي جديد بمسقط",
-   "url": "https://www.omannews.gov.om/topics/ar/3/show/477917/",
-   "source": "recurrence",
-   "found": "2026-12-10",
-   "start": "2027-12-08",
-   "status": "Expected – confirm"
-  },
-  {
-   "title": "سلافيا براج يحقق فوزًا تاريخيًّا على بايرن ميونيخ في دوري أبطال أوروبا",
-   "url": "https://www.omannews.gov.om/topics/ar/8/show/477949/",
-   "source": "recurrence",
-   "found": "2026-12-10",
-   "start": "2027-12-08",
-   "status": "Expected – confirm"
-  },
-  {
    "title": "مؤتمر أيام مسقط للتحكيم والوساطة 2027 يوصي",
    "url": "https://www.omannews.gov.om/topics/ar/115/show/477983/",
-   "source": "recurrence",
-   "found": "2026-12-10",
-   "start": "2027-12-08",
-   "status": "Expected – confirm"
-  },
-  {
-   "title": "معرض تكافؤ الفرص الوطنية",
-   "url": "https://www.omannews.gov.om/topics/ar/120/show/477964/",
-   "source": "recurrence",
-   "found": "2026-12-10",
-   "start": "2027-12-08",
-   "status": "Expected – confirm"
-  },
-  {
-   "title": "معرض توعوي شمل أقسامًا متنوعة للتعريف بمخاطر",
-   "url": "https://www.omannews.gov.om/topics/ar/3/show/477965/",
    "source": "recurrence",
    "found": "2026-12-10",
    "start": "2027-12-08",
@@ -706,14 +634,6 @@
    "status": "Expected – confirm"
   },
   {
-   "title": "ملتقى الصداقة والتعاون العُماني الصيني يستعرض تعزيز",
-   "url": "https://www.omannews.gov.om/topics/ar/7/show/477958/",
-   "source": "recurrence",
-   "found": "2026-12-10",
-   "start": "2027-12-08",
-   "status": "Expected – confirm"
-  },
-  {
    "title": "ندوة علمية بإبراء تستعرض جهود علماء عُمان",
    "url": "https://www.omannews.gov.om/topics/ar/126/show/477970/",
    "source": "recurrence",
@@ -722,19 +642,83 @@
    "status": "Expected – confirm"
   },
   {
-   "title": "هاكاثون تحدي ناسا لتطبيقات الفضاء",
-   "url": "https://www.omannews.gov.om/topics/ar/126/show/477966/",
+   "title": "Bollywood Blockbuster at LiquidSky",
+   "url": "https://muscat.platinumlist.net/event-tickets/110459/bollywood-blockbuster-at-liquidsky",
    "source": "recurrence",
-   "found": "2026-12-10",
-   "start": "2027-12-08",
+   "found": "2026-12-11",
+   "start": "2027-12-09",
    "status": "Expected – confirm"
   },
   {
-   "title": "وزارة الصحة تفتتح مركز الكشف المبكر لصحة المرأة",
-   "url": "https://www.omannews.gov.om/topics/ar/3/show/477950/",
+   "title": "Oman by UTMB",
+   "url": "https://oman.utmb.world/runners/event-schedule",
    "source": "recurrence",
-   "found": "2026-12-10",
-   "start": "2027-12-08",
+   "found": "2026-12-11",
+   "start": "2027-12-09",
+   "status": "Expected – confirm"
+  },
+  {
+   "title": "Omani-Zanzibari Cultural Festival",
+   "url": "https://experienceoman.om/events",
+   "source": "recurrence",
+   "found": "2026-12-11",
+   "start": "2027-12-09",
+   "status": "Expected – confirm"
+  },
+  {
+   "title": "المؤتمر حول إنشاء المرصد التربوي للبحوث والتحولات",
+   "url": "https://www.omannews.gov.om/topics/ar/115/show/478021/",
+   "source": "recurrence",
+   "found": "2026-12-11",
+   "start": "2027-12-09",
+   "status": "Expected – confirm"
+  },
+  {
+   "title": "المهرجان السنوي السابع للأشخاص ذوي الإعاقة بمحافظة",
+   "url": "https://www.omannews.gov.om/topics/ar/119/show/478023/",
+   "source": "recurrence",
+   "found": "2026-12-11",
+   "start": "2027-12-09",
+   "status": "Expected – confirm"
+  },
+  {
+   "title": "تسعة أشواط في منافسات سباق الهجن بولاية هيما",
+   "url": "https://www.omannews.gov.om/topics/ar/125/show/478024/",
+   "source": "recurrence",
+   "found": "2026-12-11",
+   "start": "2027-12-09",
+   "status": "Expected – confirm"
+  },
+  {
+   "title": "جائزة الإجادة الرقمية في القطاع الحكومي 2027",
+   "url": "https://www.omannews.gov.om/topics/ar/7/show/478016/",
+   "source": "recurrence",
+   "found": "2026-12-11",
+   "start": "2027-12-09",
+   "status": "Expected – confirm"
+  },
+  {
+   "title": "جامعةُ ظفار تحتفي بتخريج دفعة من طلبة كليات التجارة والهندسة والحقوق",
+   "url": "https://www.omannews.gov.om/topics/ar/116/show/478041/",
+   "source": "recurrence",
+   "found": "2026-12-11",
+   "start": "2027-12-09",
+   "status": "Expected – confirm"
+  },
+  {
+   "title": "مؤتمر وطني بإبراء يستعرض مستجدات الرضاعة الطبيعية",
+   "url": "https://www.omannews.gov.om/topics/ar/126/show/478018/",
+   "source": "recurrence",
+   "found": "2026-12-11",
+   "start": "2027-12-09",
+   "status": "Expected – confirm"
+  },
+  {
+   "title": "ملتقى (من القيم إلى الأثر) تحت رعاية",
+   "url": "https://www.omannews.gov.om/topics/ar/3/show/478038/",
+   "source": "recurrence",
+   "found": "2026-12-11",
+   "start": "2027-12-09",
    "status": "Expected – confirm"
   }
  ]

@@ -12,18 +12,6 @@
   "published": "2026-10-24",
   "event": null
  },
- "https://www.omanobserver.om/article/1198479/oman/izdehari-forum-in-muscat-discusses-womens-mental-health": {
-  "rules": 3,
-  "checked": "2026-10-26",
-  "sections": [
-   "HOME /",
-   "Oman",
-   "oman"
-  ],
-  "summary": "MUSCAT: The fourth Izdehari Mental Health Forum concluded in Muscat, bringing together specialists, experts and participants to discuss women’s...",
-  "published": "2026-10-24",
-  "event": null
- },
  "https://www.omanobserver.om/article/1198193/business/workshop-explores-building-omans-tech-foresight-system": {
   "rules": 4,
   "checked": "2026-10-27",
@@ -90,24 +78,6 @@
    "organizer": "Embassy of the People"
   }
  },
- "https://alroya.om/post/396794/%D8%A7%D9%86%D8%B7%D9%84%D8%A7%D9%82-%D9%85%D9%86%D8%AA%D8%AF%D9%89-%D9%85%D8%B3%D9%82%D8%B7-%D9%84%D9%84%D9%85%D8%B1%D9%88%D9%86%D8%A9-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D8%A9-%D9%84%D8%A7%D8%B3%D8%AA%D9%83%D8%B4%D8%A7%D9%81-%D8%AD%D9%84%D9%88%D9%84-%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%AD%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%D8%A7%D8%A1": {
-  "rules": 3,
-  "checked": "2026-10-26",
-  "sections": [
-   "الرئيسية",
-   "أخبار",
-   "الرؤية اليوم"
-  ],
-  "summary": "مسقط- العُمانية تبدأ أعمال منتدى مسقط للمرونةِ البحرية 2026 يوم الثلاثاء المقبل وتنظمها مجموعة أسياد بالشراكةِ بين وزارة الخارجية ووزارة النقل والاتصالات وتقنية المعلومات وجهاز الاستثمار العُماني،",
-  "published": "2026-10-25",
-  "event": {
-   "name": "منتدى مسقط للمرونة البحرية",
-   "start": "2026-10-27",
-   "end": "2026-10-27",
-   "venue": "",
-   "organizer": "مجموعة أسياد بالشراكةِ بين وزارة الخارجية ووزارة النقل والات"
-  }
- },
  "https://www.omanobserver.om/article/1198550/oman/forum-explores-horizons-of-parliamentary-work": {
   "rules": 4,
   "checked": "2026-10-27",
@@ -132,33 +102,6 @@
   "image": "https://www.omanobserver.om/omanobserver/uploads/images/2026/10/25/thumbs/600x600/3556927.jpg",
   "summary": "MUSCAT: The fourth conference on Geriatrics and Gerontology has called for a unified national programme to provide comprehensive healthcare for older...",
   "published": "2026-10-25",
-  "event": null
- },
- "https://www.omanobserver.om/article/1198576/business/markets/dollar-eases-on-lower-oil-prices": {
-  "rules": 2,
-  "checked": "2026-10-26",
-  "summary": "Major currencies traded in tight ranges on Monday at the start of a busy week of central bank decisions and corporate earnings, while a pullback in...",
-  "published": "2026-10-26",
-  "event": null
- },
- "https://www.omanobserver.om/article/1198529/business/energy/pdo-awards-slb-five-year-well-stimulation-contract": {
-  "rules": 2,
-  "checked": "2026-10-26",
-  "summary": "MUSCAT, OCT 25 Petroleum Development Oman (PDO) has awarded global energy technology company SLB a five-year contract for integrated well stimulation...",
-  "published": "2026-10-25",
-  "event": {
-   "name": "PDO awards SLB five-year well stimulation contract",
-   "start": "2026-10-25",
-   "end": "2026-10-25",
-   "venue": "Nizwa",
-   "organizer": ""
-  }
- },
- "https://alroya.om/post/396891/%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%82%D8%B1%D8%A8-%D8%A3%D8%AF%D9%86%D9%89-%D9%85%D8%B3%D8%AA%D9%88%D9%89-%D9%81%D9%8A-3-%D8%A3%D8%B4%D9%87%D8%B1-%D8%AA%D8%B1%D9%82%D8%A8-%D8%A7-%D9%84%D9%82%D8%B1%D8%A7%D8%B1-%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D8%B1%D8%A7%D9%84%D9%8A-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A": {
-  "rules": 2,
-  "checked": "2026-10-26",
-  "summary": "واشنطن- رويترز حومت أسعار الذهب قرب أدنى مستوى لها في ثلاثة أشهر في الوقت الذي ينتظر فيه المستثمرون اجتماع السياسة النقدية لمجلس الاحتياطي الاتحادي (البنك المركزي الأمريكي) المقرر عقده هذا الأسبوع",
-  "published": "2026-10-26",
   "event": null
  },
  "https://alroya.om/post/396886/%D8%AC%D9%87%D8%A7%D8%B2-%D8%A7%D9%84%D8%B1%D9%82%D8%A7%D8%A8%D8%A9-%D9%8A%D8%B4%D8%A7%D8%B1%D9%83-%D9%81%D9%8A-%D8%A7%D9%84%D8%A3%D8%B3%D8%A8%D9%88%D8%B9-%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC%D9%8A-%D9%84%D9%84%D8%B1%D9%82%D8%A7%D8%A8%D8%A9-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D9%8A%D8%A9": {
@@ -255,75 +198,6 @@
   ],
   "image": "https://alroya.om/thumb/830x506/uploads/images/2026/10/qAqRu.jpeg",
   "summary": "مسقط- الرؤية شارك ميثاق للصيرفة الإسلامية من بنك مسقط راعياً رئيسياً في أعمال مؤتمر ومعرض الحج والعمرة في نسخته الثالثة، الذي نظمته وزارة الأوقاف والشؤون الدينية خلال الفترة من 22 إلى 24",
-  "published": "2026-10-25",
-  "event": null
- },
- "https://www.omandaily.om/article/1213467": {
-  "rules": 2,
-  "checked": "2026-10-26",
-  "summary": "العُمانية/ افتُتحت اليوم بجامعة السلطان قابوس أعمال المؤتمر العلمي الدولي السادس لقسم اللغة العربية وآدابها بعنوان \"اللغة والأدب في ضوء الدراسات البينية\"، الذي تنظمه كلية الآداب والعلوم...",
-  "published": "2026-10-26",
-  "event": null
- },
- "https://www.omandaily.om/article/1213445": {
-  "rules": 2,
-  "checked": "2026-10-26",
-  "summary": "(عمان): تبدأ غداً الاثنين بولاية الرستاق أعمال الندوة العلمية \"محافظة جنوب الباطنة في ذاكرة التاريخ العُماني\" التي تنظمها هيئة الوثائق والمحفوظات الوطنية تحت رعاية معالي خالد بن هلال المعولي رئيس...",
-  "published": "2026-10-25",
-  "event": {
-   "name": "ندوة جنوب الباطنة في ذاكرة التاريخ العماني",
-   "start": "2026-10-28",
-   "end": "2026-10-28",
-   "venue": "",
-   "organizer": "هيئة الوثائق والمحفوظات الوطنية تحت رعاية معالي خالد بن هلال"
-  }
- },
- "https://www.omandaily.om/article/1213441": {
-  "rules": 2,
-  "checked": "2026-10-26",
-  "summary": "العمانية: اختُتمت اليوم أعمال ملتقى العلوم الرياضية الثالث الذي نظمته وزارة الثقافة والرياضة والشباب بمشاركة أكثر من 85 مشاركًا و12 محاضرًا من المختصين والمهتمين بمجالات الطب وعلوم الرياضة. وجاء...",
-  "published": "2026-10-25",
-  "event": null
- },
- "https://www.omandaily.om/article/1213440": {
-  "rules": 2,
-  "checked": "2026-10-26",
-  "summary": "لندن «أ.ف.ب»: تتجه الأنظار غدا الاثنين إلى لندن، حيث يُقام حفل توزيع جائزة الكرة الذهبية، في ظل منافسة مفتوحة بين عدد من أبرز نجوم كرة القدم، يتقدمهم الفرنسي كيليان مبابي، والإسباني لامين جمال...",
-  "published": "2026-10-25",
-  "event": null
- },
- "https://www.omandaily.om/article/1213439": {
-  "rules": 2,
-  "checked": "2026-10-26",
-  "summary": "العُمانية: يشارك جهاز الرقابة المالية والإدارية للدولة في فعاليات الأسبوع الخليجي الأول للرقابة المالية والإدارية، الذي يعقد خلال الفترة من (25-29) أكتوبر2026م، حيث تركز النسخة على الأدلة الرقابية...",
-  "published": "2026-10-25",
-  "event": null
- },
- "https://www.omandaily.om/article/1213438": {
-  "rules": 2,
-  "checked": "2026-10-26",
-  "summary": "اختتمت يوم أمس الأول بقاعة بوابة بهلا فعالية المعرض الإبداعي النسائي (أيقونة بهلا) والذي استمرت فعالياته ثلاثة أيام وشكلت منصة لعرض إبداعات المرأة العمانية والتعريف بالمشاريع المحلية والأسر...",
-  "published": "2026-10-25",
-  "event": null
- },
- "https://www.omandaily.om/article/1213433": {
-  "rules": 2,
-  "checked": "2026-10-26",
-  "summary": "انطلقت اليوم بمركز البريمي للعلوم والابتكار فعاليات المهرجان العلمي لتقييم الابتكارات الطلابية ومسابقات الذكاء الاصطناعي، تحت رعاية سعادة الشيخ سالم بن ربيع السنيدي والي البريمي، وبحضور علي بن...",
-  "published": "2026-10-25",
-  "event": null
- },
- "https://www.omandaily.om/article/1213432": {
-  "rules": 2,
-  "checked": "2026-10-26",
-  "summary": "السويق – سعيد العلوي أوصت ندوة «الوقف استثمار وأثر»، التي أقامها مكتب الأوقاف والشؤون الدينية بولاية السويق اليوم برعاية سعادة عيسى بن أحمد المعشني والي السويق، بتعزيز المساهمة المجتمعية في...",
-  "published": "2026-10-25",
-  "event": null
- },
- "https://www.omandaily.om/article/1213429": {
-  "rules": 2,
-  "checked": "2026-10-26",
-  "summary": "صحار – مكتب عُمان شارك 73 طالبًا وطالبة من طلبة الصف الحادي عشر الدارسين لمادة الفنون التشكيلية بمختلف مدارس محافظة شمال الباطنة في حلقة «هاكاثون الفنون البصرية» للعام الدراسي 2026 /2027م التي أقامتها...",
   "published": "2026-10-25",
   "event": null
  },
@@ -460,18 +334,6 @@
   "published": "2026-10-26",
   "event": null
  },
- "https://alroya.om/post/396943/%D8%B5%D8%AD%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A-%D9%8A%D8%AA%D9%88-%D8%AC-%D8%A8%D8%AC%D8%A7%D8%A6%D8%B2%D8%AA%D9%8A%D9%86-%D9%85%D8%B1%D9%85%D9%88%D9%82%D8%AA%D9%8A%D9%86-%D9%84%D8%AC%D9%87%D9%88%D8%AF%D9%87-%D9%81%D9%8A-%D8%AA%D9%85%D9%83%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D8%B1%D8%A3%D8%A9": {
-  "rules": 3,
-  "checked": "2026-10-26",
-  "sections": [
-   "الرئيسية",
-   "اقتصاد",
-   "شركات"
-  ],
-  "summary": "مسقط- الرؤية حصد صحار الدولي جائزتين مرموقتين ضمن أعمال منتدى \"القيادة والتحوّل\" وحفل توزع الجوائز المنظم على هامش منتدى \"النساء الأكثر تأثيراً في سلطنة عُمان 2026\"، الذي نظمته مجلة \"المر",
-  "published": "2026-10-26",
-  "event": null
- },
  "https://alroya.om/post/396941/%D9%85%D8%B3%D9%82%D8%B7-%D8%AA%D8%B3%D8%AA%D8%B6%D9%8A%D9%81-%D9%85%D8%A4%D8%AA%D9%85%D8%B1-%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7-%D9%84%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%D9%8A%D8%AC%D9%8A%D8%A9-%D9%85%D9%8A%D8%B3%D8%AA%D9%83-2026": {
   "rules": 4,
   "checked": "2026-10-27",
@@ -524,18 +386,6 @@
   "published": "2026-10-26",
   "event": null
  },
- "https://alroya.om/post/396922/%D8%B3%D9%84%D9%85%D9%89-%D8%A7%D9%84%D9%87%D8%A7%D8%B4%D9%85%D9%8A%D8%A9-%D8%AA%D9%81%D9%88%D8%B2-%D8%A8%D9%80-%D8%B2%D9%85%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D9%82%D9%8A%D8%A7%D8%AF%D8%A9-%D9%84%D8%A3%D9%88%D9%84-%D9%85%D8%B1%D8%A9-%D8%B9%D9%84%D9%89-%D9%85%D8%B3%D8%AA%D9%88%D9%89-%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC": {
-  "rules": 3,
-  "checked": "2026-10-26",
-  "sections": [
-   "الرئيسية",
-   "اقتصاد",
-   "شركات"
-  ],
-  "summary": "مسقط- الرؤية أعلن برنامج زمالة القيادة (2026-2027) التابع للمنتدى العالمي للمرأة، اختيار سلمى بنت علي الهاشمية، نائبة الرئيس للتسويق في \"الموج مسقط\"، كأول قياديّة من سلطنة عُمان",
-  "published": "2026-10-26",
-  "event": null
- },
  "https://alroya.om/post/396911/%D8%A5%D8%B1%D8%AB-%D9%8A%D9%85%D8%AA%D8%AF-%D9%84%D9%82%D8%B1%D9%88%D9%86-%D9%86%D8%AF%D9%88%D8%A9-%D8%AC%D9%86%D9%88%D8%A8-%D8%A7%D9%84%D8%A8%D8%A7%D8%B7%D9%86%D8%A9-%D9%81%D9%8A-%D8%B0%D8%A7%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-%D8%A7%D9%84%D8%B9-%D9%85%D8%A7%D9%86%D9%8A-%D8%AA%D9%88%D8%AB%D9%82-%D8%A7%D9%84%D9%85%D9%83%D8%A7%D9%86%D8%A9-%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%AF%D9%88%D8%B1-%D8%A7%D9%84%D8%AD%D8%B6%D8%A7%D8%B1%D9%8A-%D9%84%D9%84%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9": {
   "rules": 4,
   "checked": "2026-10-27",
@@ -546,48 +396,6 @@
   ],
   "image": "https://alroya.om/thumb/830x506/uploads/images/2026/10/lWulg.jpeg",
   "summary": "◄ المعولي: محافظة جنوب الباطنة تتمتع بإرث تاريخي عريق ◄ الهاشمي: الندوة تسهم في إبراز الدور التاريخي للمحافظة ◄ الضوياني: نحرص على استغلال الوثائق لحفظ تاريخ الدولة والمجتمعات وضم",
-  "published": "2026-10-26",
-  "event": null
- },
- "https://alroya.om/post/396903/%D9%85%D9%86-%D8%A3%D9%85-%D9%83%D9%84%D8%AB%D9%88%D9%85-%D8%A5%D9%84%D9%89-%D8%B0%D8%A7%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D9%8A%D9%86%D9%85%D8%A7-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D8%AD%D9%83%D8%A7%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%81%D9%86-%D9%88%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-%D9%81%D9%8A-%D8%A3%D8%B3%D8%A8%D9%88%D8%B9-%D8%A7%D9%84%D8%AC%D9%88%D9%86%D8%A9-%D9%84%D9%84%D8%B5%D9%88%D8%B1%D8%A9": {
-  "rules": 3,
-  "checked": "2026-10-26",
-  "sections": [
-   "الرئيسية",
-   "أخبار",
-   "ثقافة"
-  ],
-  "summary": "القاهرة - الرؤية تستعيد الدورة الثانية من «أسبوع الجونة للصورة» حكايات من تاريخ الموسيقى والسينما المصرية، عبر معرضين فوتوغرافيين يوثقان حفلات كوكب الشرق أم كلثوم في باريس، والإرث البصري الذي",
-  "published": "2026-10-26",
-  "event": null
- },
- "https://alroya.om/post/396897/%D9%85%D9%87%D8%B1%D8%AC%D8%A7%D9%86-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D8%B3%D8%B1%D8%AD%D9%8A-%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3-%D9%8A%D9%83%D8%B4%D9%81-%D8%B9%D9%86-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D9%81%D8%B9%D8%A7%D9%84%D9%8A%D8%A7%D8%AA%D9%87-%D8%A8%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9-%D8%AE%D9%85%D8%B3%D8%A9-%D9%85%D8%B3%D8%A7%D8%B1%D8%AD-%D8%A3%D9%87%D9%84%D9%8A%D8%A9": {
-  "rules": 3,
-  "checked": "2026-10-26",
-  "sections": [
-   "الرئيسية",
-   "أخبار",
-   "ثقافة"
-  ],
-  "summary": "المنامة - الرؤية كشف مهرجان البحرين المسرحي الخامس، برئاسة الفنان عادل شمس وإدارة الفنان علي مرهون، عن تفاصيل برنامجه الفني والثقافي، خلال المؤتمر الصحفي الذي عُقد يوم الأحد 25 أكتوبر 202",
-  "published": "2026-10-26",
-  "event": {
-   "name": "مهرجان البحرين المسرحي الخامس يكشف عن برنامج",
-   "start": "2026-10-25",
-   "end": "2026-10-25",
-   "venue": "",
-   "organizer": ""
-  }
- },
- "https://alroya.om/post/396896/%D9%85%D9%87%D8%B1%D8%AC%D8%A7%D9%86-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D9%8A%D9%86%D9%85%D8%A7%D8%A6%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A-%D9%8A%D9%81%D8%AA%D8%AD-%D8%A8%D8%A7%D8%A8-%D8%A7%D8%B9%D8%AA%D9%85%D8%A7%D8%AF-%D8%A7%D9%84%D8%B7%D9%84%D8%A7%D8%A8-%D9%84%D8%AF%D9%88%D8%B1%D8%AA%D9%87-%D8%A7%D9%84%D9%8047": {
-  "rules": 3,
-  "checked": "2026-10-26",
-  "sections": [
-   "الرئيسية",
-   "أخبار",
-   "ثقافة"
-  ],
-  "summary": "القاهرة - الرؤية يعلن مهرجان القاهرة السينمائي الدولي، برئاسة الفنان الكبير حسين فهمي، عن فتح باب التقدم بطلبات الاعتماد للطلاب من مختلف الجامعات والمعاهد المصرية، لحضور فعاليات دورته الس",
   "published": "2026-10-26",
   "event": null
  },
@@ -654,17 +462,6 @@
   ],
   "image": "https://www.omandaily.om/omandaily/uploads/images/2026/10/26/thumbs/400x400/3557667.jpg",
   "summary": "صلالة – عادل البراكة ناقش ملتقى القيادات الكشفية والإرشادية بمحافظة ظفار سبل تطوير العمل الكشفي والإرشادي، ورفع كفاءة أداء الوحدات، وتعزيز تبادل الخبرات بين القيادات، وذلك ضمن أعمال الملتقى الذي...",
-  "published": "2026-10-26",
-  "event": null
- },
- "https://www.omandaily.om/article/1213509": {
-  "rules": 3,
-  "checked": "2026-10-26",
-  "sections": [
-   "اﻟﺼﻔﺤﺔ اﻟﺮﺋﻴﺴﻴﺔ",
-   "الاقتصادية"
-  ],
-  "summary": "العُمانية: بلغ إجمالي قيمة أذون الخزانة الحكومية المخصصة لهذا الأسبوع 4ر39 مليون ريال عُماني، حيث بلغت قيمة الأذون المخصصة لمدة استحقاق 28 يوماً 22 مليون ريال عُماني، وذلك بمتوسط سعر مقبول بلغ 700ر99...",
   "published": "2026-10-26",
   "event": null
  },
@@ -18448,5 +18245,291 @@
   "summary": "العُمانية: انطلقت اليوم من ولاية الحمراء بمحافظة الداخلية أولى منافسات سباق عُمان للجري الجبلي (Oman by UTMB)، بمشاركة 338 عداء وعداءة في سباق الجبل العريق لمسافة 100 كيلومتر. رعى الانطلاق سعادة الشيخ هلال...",
   "published": "2026-12-10",
   "event": null
+ },
+ "https://www.omanobserver.om/article/1200955/business/economy/hutchison-ports-sohar-inks-pacts-to-modernise-and-expand-terminal": {
+  "rules": 9,
+  "checked": "2026-12-11",
+  "title": "Hutchison Ports Sohar inks pacts to modernise and expand terminal",
+  "feed": "observer-business",
+  "sections": [
+   "HOME /",
+   "Business",
+   "business/economy"
+  ],
+  "image": "https://www.omanobserver.om/omanobserver/uploads/images/2026/12/10/thumbs/600x600/3606910.jpg",
+  "summary": "Hutchison Ports Sohar marked a new milestone in the transformation of its container terminal by signing six contracts at LOGISTEX 2026 at the...",
+  "published": "2026-12-10",
+  "event": null
+ },
+ "https://www.omanobserver.om/article/1200976/sports/other-sports/four-teams-set-for-oman-womens-ice-hockey-tournament": {
+  "rules": 9,
+  "checked": "2026-12-11",
+  "title": "Four teams set for Oman Women’s Ice Hockey Tournament",
+  "feed": "observer-sports",
+  "sections": [
+   "HOME /",
+   "Sports",
+   "sports/other-sports"
+  ],
+  "image": "https://www.omanobserver.om/omanobserver/uploads/images/2026/12/10/thumbs/600x600/3608057.jpg",
+  "summary": "MUSCAT, DEC 10 Muscat, Al Maha, Seeb and Majan will compete in the Oman Women’s Ice Hockey Tournament this weekend at the FunZone ice rink in Al...",
+  "published": "2026-12-10",
+  "event": {
+   "name": "Four teams set for Oman Women’s Ice Hockey Tournament",
+   "start": "2026-12-10",
+   "end": "2026-12-10",
+   "venue": "",
+   "organizer": "Oman Skating Sports Committee"
+  }
+ },
+ "https://alroya.om/post/399845/%D8%AC%D9%84%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D9%86-%D9%8A%D9%82%D9%8A%D9%85-%D8%AD%D9%81%D9%84-%D8%B9%D8%B4%D8%A7%D8%A1-%D8%A8%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%A9-%D9%8A%D9%88%D9%85-%D9%82%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D9%86-%D8%A7%D9%84%D9%85%D8%B3%D9%84%D8%AD%D8%A9": {
+  "rules": 9,
+  "checked": "2026-12-11",
+  "title": "جلالة السلطان يقيم حفل عشاء بمناسبة يوم قوات السلطان المسلحة",
+  "feed": "alroya",
+  "sections": [
+   "الرئيسية",
+   "أخبار",
+   "الرؤية اليوم"
+  ],
+  "image": "https://alroya.om/thumb/830x506/uploads/images/2025/12/7PFA4.jpeg",
+  "summary": "صحار - العُمانية تفضل حضرة صاحب الجلالة السُّلطان هيثم بن طارق المعظم القائد الأعلى - حفظه الله ورعاه- مساء اليوم فأقام حفل عشاء بمناسبة يوم قوات السُّلطان المسلحة ببيت بهجة الأنظار العامر بو",
+  "published": "2026-12-11",
+  "event": null
+ },
+ "https://www.omandaily.om/article/1216794": {
+  "rules": 9,
+  "checked": "2026-12-11",
+  "title": "جلالة السلطان يقيم حفل عشاء بمناسبة يوم قوات السلطان المسلحة",
+  "feed": "omandaily",
+  "sections": [
+   "اﻟﺼﻔﺤﺔ اﻟﺮﺋﻴﺴﻴﺔ",
+   "عمان اليوم"
+  ],
+  "image": "",
+  "summary": "العُمانية: تفضل حضرة صاحب الجلالة السُّلطان هيثم بن طارق المعظم القائد الأعلى /حفظه الله ورعاه/ مساء اليوم فأقام حفل عشاء بمناسبة يوم قوات السُّلطان المسلحة ببيت بهجة الأنظار العامر بولاية صحار. ...",
+  "published": "2026-12-11",
+  "event": null
+ },
+ "https://www.omandaily.om/article/1216779": {
+  "rules": 9,
+  "checked": "2026-12-11",
+  "title": "برونزيتان تُزيّنان حصاد الجولف العُماني في ختام البطولة الخليجية",
+  "feed": "omandaily",
+  "sections": [
+   "اﻟﺼﻔﺤﺔ اﻟﺮﺋﻴﺴﻴﺔ",
+   "الرياضية"
+  ],
+  "image": "https://www.omandaily.om/omandaily/uploads/images/2026/12/11/thumbs/400x400/3608379.jpg",
+  "summary": "\"تصوير: فيصل البلوشي\" كتب أبطال منتخبنا الوطني للجولف للشباب فصلًا جديدًا من التألق في المحافل الخليجية، وذلك بأداء مشرّف وطموح لا يعرف الحدود، بعدما نجح منتخبنا في انتزاع ميداليتين برونزيتين في...",
+  "published": "2026-12-11",
+  "event": {
+   "name": "برونزيتان تُزيّنان حصاد الجولف العُماني في ختام البطولة الخليجية",
+   "start": "2026-12-07",
+   "end": "2026-12-11",
+   "venue": "",
+   "organizer": ""
+  }
+ },
+ "https://www.omandaily.om/article/1216775": {
+  "rules": 9,
+  "checked": "2026-12-11",
+  "title": "«نبض المدينة».. أمسية فنية تجمع بين الموسيقى والرؤية العمرانية في دار الأوبرا بمسقط",
+  "feed": "omandaily",
+  "sections": [
+   "اﻟﺼﻔﺤﺔ اﻟﺮﺋﻴﺴﻴﺔ",
+   "عمان اليوم"
+  ],
+  "image": "https://www.omandaily.om/omandaily/uploads/images/2026/12/11/thumbs/400x400/3608319.jpg",
+  "summary": "\"تصوير: فيصل البلوشي\" احتضنت دار الأوبرا السلطانية مسقط مساء أمس أمسية فنية بعنوان «نبض المدينة»، جمعت بين الموسيقى الأوركسترالية والشعر والفنون السينمائية، في إطار حفل تدشين مشروع «وسط مسقط»...",
+  "published": "2026-12-11",
+  "event": null
+ },
+ "https://www.omandaily.om/article/1216768": {
+  "rules": 9,
+  "checked": "2026-12-11",
+  "title": "مؤشر بورصة مسقط الأسبوعي ينخفض 5 نقاط .. وقيمة التداول تتجاوز 237 مليون ريال",
+  "feed": "omandaily",
+  "sections": [
+   "اﻟﺼﻔﺤﺔ اﻟﺮﺋﻴﺴﻴﺔ",
+   "الاقتصادية"
+  ],
+  "image": "https://www.omandaily.om/omandaily/uploads/images/2026/12/11/thumbs/400x400/3608252.jpg",
+  "summary": "سجل مؤشر بورصة مسقط خلال الأسبوع انخفاضًا بمقدار 5.141 نقطة وبنسبة 0.07% مقارنة مع الأسبوع السابق، وأغلق عند مستوى 7287.09 نقطة، وبلغت قيمة التداول 237.104 مليون ريال عُماني منخفضة بنسبة 13.04% عن الأسبوع السابق...",
+  "published": "2026-12-11",
+  "event": null
+ },
+ "https://www.omandaily.om/article/1216766": {
+  "rules": 9,
+  "checked": "2026-12-11",
+  "title": "فوز مجيس وصحار والسويق في بطولة شمال الباطنة للطائرة",
+  "feed": "omandaily",
+  "sections": [
+   "اﻟﺼﻔﺤﺔ اﻟﺮﺋﻴﺴﻴﺔ",
+   "الرياضية"
+  ],
+  "image": "https://www.omandaily.om/omandaily/uploads/images/2026/12/11/thumbs/400x400/3608241.jpg",
+  "summary": "استهلت أندية مجيس وصحار والسويق مشوارها في منافسات بطولة أندية محافظة شمال الباطنة للكرة الطائرة النسائية لعام 2026 بتحقيق انتصارات مهمة، في البطولة التي تستضيفها صالة المجمع الرياضي بصحار خلال...",
+  "published": "2026-12-11",
+  "event": {
+   "name": "فوز مجيس وصحار والسويق في بطولة شمال الباطنة للطائرة",
+   "start": "2026-12-10",
+   "end": "2026-12-12",
+   "venue": "Sohar",
+   "organizer": "المديرية العامة للثقافة والرياضة والشباب بمحافظة شمال الباطن"
+  }
+ },
+ "https://www.omandaily.om/article/1216764": {
+  "rules": 9,
+  "checked": "2026-12-11",
+  "title": "منافسات قوية في ختام البطولة المدرسية للقوى بمسندم",
+  "feed": "omandaily",
+  "sections": [
+   "اﻟﺼﻔﺤﺔ اﻟﺮﺋﻴﺴﻴﺔ",
+   "الرياضية"
+  ],
+  "image": "https://www.omandaily.om/omandaily/uploads/images/2026/12/11/thumbs/400x400/3608237.jpg",
+  "summary": "اختتمت لجنة الرياضة المدرسية بمحافظة مسندم منافسات البطولة المدرسية للألعاب الفردية «ألعاب القوى»، التي أقيمت على مدى يومين بالمجمع الرياضي بولاية خصب، وسط مشاركة واسعة من طلبة وطالبات مدارس...",
+  "published": "2026-12-11",
+  "event": null
+ },
+ "https://www.omandaily.om/article/1216762": {
+  "rules": 9,
+  "checked": "2026-12-11",
+  "title": "مشاركة واسعة في المهرجان السنوي للأشخاص ذوي الإعاقة بظفار",
+  "feed": "omandaily",
+  "sections": [
+   "اﻟﺼﻔﺤﺔ اﻟﺮﺋﻴﺴﻴﺔ",
+   "الرياضية"
+  ],
+  "image": "https://www.omandaily.om/omandaily/uploads/images/2026/12/11/thumbs/400x400/3608233.jpg",
+  "summary": "شهد المهرجان السنوي السابع للأشخاص ذوي الإعاقة، الذي نظمته المديرية العامة للثقافة والرياضة والشباب بمحافظة ظفار، بمجمع السلطان قابوس الشبابي للثقافة والترفيه بصلالة، مشاركة واسعة في مختلف...",
+  "published": "2026-12-11",
+  "event": null
+ },
+ "https://www.omandaily.om/article/1216761": {
+  "rules": 9,
+  "checked": "2026-12-11",
+  "title": "تنافس كبير في ختام بطولة اليوم الوطني لالتقاط الأوتاد",
+  "feed": "omandaily",
+  "sections": [
+   "اﻟﺼﻔﺤﺔ اﻟﺮﺋﻴﺴﻴﺔ",
+   "الرياضية"
+  ],
+  "image": "https://www.omandaily.om/omandaily/uploads/images/2026/12/11/thumbs/400x400/3608221.jpg",
+  "summary": "عمان: اختتم الاتحاد العُماني للفروسية والسباق منافسات بطولة اليوم الوطني لالتقاط الأوتاد للموسم الرياضي 2026-2027، التي أقيمت على مدى يومين بمزرعة الرحبة بولاية بركاء، بمشاركة 56 فارسًا وفارسةً يمثلون...",
+  "published": "2026-12-11",
+  "event": null
+ },
+ "https://www.omannews.gov.om/topics/ar/85/show/478067/": {
+  "rules": 9,
+  "checked": "2026-12-11",
+  "title": "جلالة السلطان يقيم حفل عشاء بمناسبة يوم قوات السلطان المسلحة",
+  "feed": "ona-ar",
+  "sections": [
+   "الرئيسية",
+   "الأخبار",
+   "وكالة الأنباء العمانية (العمانية)",
+   "الأخبار السلطانية"
+  ],
+  "image": "https://omannews.gov.om/templates/ona_exception/assets/images/logo.jpg",
+  "summary": "صحار في ١١ ديسمبر ٢٠٢٦ /العُمانية/ تفضل حضرة صاحب الجلالة السُّلطان هيثم بن طارق المعظم القائد الأعلى /حفظه الله ورعاه/ مساء اليوم فأقام حفل عشاء بمناسبة يوم قوات السُّلطان المسلحة ببيت بهجة الأنظار العامر بولاية ...",
+  "published": "2026-12-11",
+  "event": {
+   "name": "جلالة السلطان يقيم حفل عشاء بمناسبة يوم قوات السلطان المسلحة",
+   "start": "2026-12-11",
+   "end": "2026-12-11",
+   "venue": "Sohar",
+   "organizer": ""
+  }
+ },
+ "https://www.omannews.gov.om/topics/ar/8/show/478066/": {
+  "rules": 9,
+  "checked": "2026-12-11",
+  "title": "ختام البطولة الخليجية للجولف بمسقط",
+  "feed": "ona-ar",
+  "sections": [
+   "الرئيسية",
+   "الأخبار",
+   "وكالة الأنباء العمانية (العمانية)",
+   "رياضة"
+  ],
+  "image": "https://omannews.gov.om/images/topics/pictures/moi234739279.jpg",
+  "summary": "مسقط في 11 ديسمبر 2026 /العُمانية/ اختُتمت اليوم منافسات البطولة الخليجية السابعة والعشرين للجولف للرجال والسابعة عشرة للشباب، التي استضافتها سلطنة عُمان ممثلة بالاتحاد العُماني للجولف على ملاعب نادي غلا للجولف ...",
+  "published": "2026-12-11",
+  "event": {
+   "name": "ختام البطولة الخليجية للجولف بمسقط",
+   "start": "2026-12-11",
+   "end": "2026-12-11",
+   "venue": "",
+   "organizer": ""
+  }
+ },
+ "https://www.omannews.gov.om/topics/ar/8/show/478056/": {
+  "rules": 9,
+  "checked": "2026-12-11",
+  "title": "أستون مارتن يعيّن البريطاني جوناثان ويتلي مديرًا للفريق",
+  "feed": "ona-ar",
+  "sections": [
+   "الرئيسية",
+   "الأخبار",
+   "وكالة الأنباء العمانية (العمانية)",
+   "رياضة"
+  ],
+  "image": "https://omannews.gov.om/images/topics/pictures/moi421718519.jpeg",
+  "summary": "لندن في 11 ديسمبر 2026 /العُمانية/ أعلن فريق أستون مارتن المنافس في بطولة العالم لسباقات الفورمولا واحد تعيين البريطاني جوناثان ويتلي مديرًا للفريق، اعتبارًا من الأول من يناير 2027.ويأتي تعيين ويتلي ليجدد تعاونه مع مواطنه ...",
+  "published": "2026-12-11",
+  "event": {
+   "name": "أستون مارتن يعيّن البريطاني جوناثان ويتلي مديرًا للفريق",
+   "start": "2026-12-11",
+   "end": "2026-12-11",
+   "venue": "",
+   "organizer": ""
+  }
+ },
+ "https://www.omannews.gov.om/topics/ar/3/show/478049/": {
+  "rules": 9,
+  "checked": "2026-12-11",
+  "title": "بدء أعمال مؤتمر ومعرض عُمان الدولي العاشر للأمراض الجلدية والتجميل والليزر بمسقط",
+  "feed": "ona-ar",
+  "sections": [
+   "الرئيسية",
+   "الأخبار",
+   "وكالة الأنباء العمانية (العمانية)",
+   "عُمان اليوم"
+  ],
+  "image": "https://omannews.gov.om/images/topics/pictures/moi705874855.jpeg",
+  "summary": "مسقط في 11 ديسمبر 2026 /العُمانية/ بدأت اليوم بمسقط أعمال مؤتمر ومعرض عُمان الدولي العاشر للأمراض الجلدية والتجميل والليزر، تحت رعاية سعادة الدكتور سعيد بن حارب اللمكي، وكيل وزارة الصحة للشؤون الصحية، وتنظمه الرابطة ...",
+  "published": "2026-12-11",
+  "event": {
+   "name": "مؤتمر ومعرض عُمان الدولي العاشر للأمراض الجلدية",
+   "start": "2026-12-11",
+   "end": "2026-12-12",
+   "venue": "",
+   "organizer": "الرابطة"
+  }
+ },
+ "https://www.omannews.gov.om/topics/ar/121/show/478044/": {
+  "rules": 9,
+  "checked": "2026-12-11",
+  "title": "ثمانية أشواط في السباق الثامن لسباقات الخيل بمضمار الرحبة",
+  "feed": "ona-ar",
+  "sections": [
+   "الرئيسية",
+   "الأخبار",
+   "وكالة الأنباء العمانية (العمانية)",
+   "المحافظات",
+   "محافظة جنوب الباطنة"
+  ],
+  "image": "https://omannews.gov.om/images/topics/pictures/moi390872204.jpg",
+  "summary": "بركاء في 10 ديسمبر 2026 /العُمانية/ نظم الاتحاد العُماني للفروسية والسباق اليوم السباق الثامن للموسم 2026 / 2027 على مضمار الرحبة لسباقات الخيل بولاية بركاء بمحافظة جنوب الباطنة. واشتمل السباق على /8/ أشواط؛ خصصت خمسة منها ...",
+  "published": "2026-12-10",
+  "event": {
+   "name": "ثمانية أشواط في السباق الثامن لسباقات الخيل بمضمار الرحبة",
+   "start": "2026-12-10",
+   "end": "2026-12-10",
+   "venue": "Sohar",
+   "organizer": ""
+  }
  }
 }

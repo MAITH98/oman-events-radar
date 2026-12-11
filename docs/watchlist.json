@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T17:55:47+00:00",
+ "generated_at": "2026-12-11T19:16:17+00:00",
  "entities": [
   {
    "entity": "team-seed-2026",
@@ -18,7 +18,7 @@
   {
    "entity": "allevents-muscat",
    "type": "source",
-   "events": 25,
+   "events": 24,
    "status": "ok",
    "page_changed": ""
   },
@@ -32,14 +32,14 @@
   {
    "entity": "platinumlist-muscat",
    "type": "source",
-   "events": 21,
+   "events": 22,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "experience-oman",
    "type": "source",
-   "events": 39,
+   "events": 36,
    "status": "ok",
    "page_changed": ""
   },
@@ -81,9 +81,9 @@
   {
    "entity": "venue:National Museum",
    "type": "source",
-   "events": 0,
+   "events": 1,
    "status": "ok",
-   "page_changed": "2026-12-10"
+   "page_changed": "2026-12-11"
   },
   {
    "entity": "organiser:CONNECT (Sabco Group)",
@@ -93,7 +93,7 @@
    "page_changed": "2026-12-08",
    "alert": true,
    "failing_since": "2026-10-26",
-   "failures": 60
+   "failures": 61
   },
   {
    "entity": "organiser:CONNECT (Sabco Group)#2",
@@ -103,7 +103,7 @@
    "page_changed": "2026-12-09",
    "alert": true,
    "failing_since": "2026-10-28",
-   "failures": 48
+   "failures": 49
   },
   {
    "entity": "organiser:CONNECT (Sabco Group)#3",
@@ -155,7 +155,7 @@
    "page_changed": "2026-11-12",
    "alert": true,
    "failing_since": "2026-11-15",
-   "failures": 27
+   "failures": 28
   },
   {
    "entity": "organiser:Rihal",
@@ -202,7 +202,7 @@
   {
    "entity": "news:timesofoman",
    "type": "source",
-   "events": 1,
+   "events": 0,
    "status": "ok",
    "page_changed": ""
   },
@@ -237,14 +237,14 @@
   {
    "entity": "news:alroya",
    "type": "source",
-   "events": 19,
+   "events": 5,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:omandaily",
    "type": "source",
-   "events": 15,
+   "events": 11,
    "status": "ok",
    "page_changed": ""
   },
@@ -258,14 +258,14 @@
   {
    "entity": "news:ona-ar",
    "type": "source",
-   "events": 23,
+   "events": 19,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:ona-muscat",
    "type": "source",
-   "events": 28,
+   "events": 24,
    "status": "ok",
    "page_changed": ""
   },
@@ -300,14 +300,14 @@
   {
    "entity": "news:ona-north-batinah",
    "type": "source",
-   "events": 12,
+   "events": 11,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:ona-south-batinah",
    "type": "source",
-   "events": 21,
+   "events": 20,
    "status": "ok",
    "page_changed": ""
   },
@@ -349,21 +349,21 @@
   {
    "entity": "news:omandaily-today",
    "type": "source",
-   "events": 20,
+   "events": 19,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:omandaily-sport",
    "type": "source",
-   "events": 20,
+   "events": 21,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:omandaily-culture",
    "type": "source",
-   "events": 14,
+   "events": 13,
    "status": "ok",
    "page_changed": ""
   },
@@ -484,13 +484,6 @@
    "url": "",
    "status": "due – no dates found",
    "alert": true
-  },
-  {
-   "entity": "مركز إعداد الرياضيين للبولينج يشارك في بطولة بينانغ",
-   "type": "vanished lead",
-   "alert": true,
-   "status": "upcoming (2026-12-05) but not in today's run",
-   "url": "https://www.omandaily.om/article/1216397"
   },
   {
    "entity": "aienterpriseexpo.com",
