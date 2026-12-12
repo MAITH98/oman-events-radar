@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T19:16:17+00:00",
+ "generated_at": "2026-12-12T17:56:40+00:00",
  "leads": [
   {
    "title": "Musandam Winter 2026",
@@ -10,44 +10,12 @@
    "status": "Expected – confirm"
   },
   {
-   "title": "Gulf Golf Championship",
-   "url": "https://www.omanobserver.om/article/1200814/sports/golf/gulf-golf-championship-gets-under-way-in-muscat",
-   "source": "recurrence",
-   "found": "2026-12-08",
-   "start": "2027-12-06",
-   "status": "Expected – confirm"
-  },
-  {
-   "title": "Oman chase leaders as UAE dominate GCC Golf opening round",
-   "url": "https://www.omanobserver.om/article/1200880/sports/golf/oman-chase-leaders-as-uae-dominate-gcc-golf-opening-round",
-   "source": "news:observer-sports",
-   "found": "2026-12-09",
-   "start": "2026-12-07",
-   "status": "Lead – verify"
-  },
-  {
-   "title": "برونزيتان تُزيّنان حصاد الجولف العُماني في ختام البطولة الخليجية",
-   "url": "https://www.omandaily.om/article/1216779",
-   "source": "news:omandaily, news:omandaily-sport",
-   "found": "2026-12-11",
-   "start": "2026-12-07",
-   "status": "Needs review"
-  },
-  {
    "title": "فوز مجيس وصحار والسويق في بطولة شمال الباطنة للطائرة",
    "url": "https://www.omandaily.om/article/1216766",
-   "source": "news:omandaily",
-   "found": "2026-12-11",
-   "start": "2026-12-10",
-   "status": "Lead – verify"
-  },
-  {
-   "title": "11 ديسمبر.. انطلاق بطولة عُمان المفتوحة الأولى لكرة الشبكة \"النتبول\" للسيدات",
-   "url": "https://alroya.om/post/399714/11-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-%D8%A7%D9%86%D8%B7%D9%84%D8%A7%D9%82-%D8%A8%D8%B7%D9%88%D9%84%D8%A9-%D8%B9-%D9%85%D8%A7%D9%86-%D8%A7%D9%84%D9%85%D9%81%D8%AA%D9%88%D8%AD%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89-%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A9-%D8%A7%D9%84%D9%86%D8%AA%D8%A8%D9%88%D9%84-%D9%84%D9%84%D8%B3%D9%8A%D8%AF%D8%A7%D8%AA",
-   "source": "news:alroya",
-   "found": "2026-12-09",
-   "start": "2026-12-11",
-   "status": "Lead – verify"
+   "source": "recurrence",
+   "found": "2026-12-12",
+   "start": "2027-12-09",
+   "status": "Expected – confirm"
   },
   {
    "title": "المؤتمر العُماني للسكتة الدماغية بمسقط",
@@ -58,35 +26,11 @@
    "status": "Lead – verify"
   },
   {
-   "title": "حسين طه وشهاب البطاشي يمثلان سلطنة عُمان في مونديال السباحة القصيرة",
-   "url": "https://www.omandaily.om/article/1216132",
-   "source": "news:omandaily-sport",
-   "found": "2026-12-05",
+   "title": "مؤتمر جراحة المفاصل الحديث يؤكد أهمية التكامل",
+   "url": "https://www.omandaily.om/article/1216828",
+   "source": "news:omandaily",
+   "found": "2026-12-12",
    "start": "2026-12-11",
-   "status": "Lead – verify"
-  },
-  {
-   "title": "غدًا.. افتتاح منافسات بطولة الريشة الطائرة",
-   "url": "https://www.omandaily.om/article/1216715",
-   "source": "news:omandaily-sport",
-   "found": "2026-12-10",
-   "start": "2026-12-11",
-   "status": "Lead – verify"
-  },
-  {
-   "title": "The Silent Book Club - Meetup 3",
-   "url": "https://allevents.in/muscat/the-silent-book-club-meetup-3/200031266577535",
-   "source": "allevents-muscat",
-   "found": "2026-12-11",
-   "start": "2026-12-12",
-   "status": "Needs review"
-  },
-  {
-   "title": "مهرجان حمراء الدروع للإبل والموروث الشعبي في",
-   "url": "https://alroya.om/post/399136/%D8%A7%D9%86%D8%B7%D9%84%D8%A7%D9%82-%D9%85%D9%87%D8%B1%D8%AC%D8%A7%D9%86-%D8%AD%D9%85%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D8%AF%D8%B1%D9%88%D8%B9-%D9%84%D9%84%D8%A5%D8%A8%D9%84-%D9%88%D8%A7%D9%84%D9%85%D9%88%D8%B1%D9%88%D8%AB-%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A-12-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1",
-   "source": "news:alroya",
-   "found": "2026-12-02",
-   "start": "2026-12-12",
    "status": "Lead – verify"
   },
   {
@@ -130,9 +74,17 @@
    "status": "Needs review"
   },
   {
+   "title": "Dr Shihab receives fifth invitation to AVCA Convention in US",
+   "url": "https://www.omanobserver.om/article/1201053/sports/other-sports/dr-shihab-receives-fifth-invitation-to-avca-convention-in-us",
+   "source": "news:observer-sports",
+   "found": "2026-12-12",
+   "start": "2026-12-16",
+   "status": "Lead – verify"
+  },
+  {
    "title": "150 متسابقا ومهتما يمثلون 20 دولة في «رالي عُمان باها الدولي»",
    "url": "https://www.omandaily.om/article/1216548",
-   "source": "news:omandaily-sport",
+   "source": "news:omandaily",
    "found": "2026-12-08",
    "start": "2026-12-17",
    "status": "Lead – verify"
@@ -151,6 +103,14 @@
    "source": "eventbrite-muscat",
    "found": "2026-12-09",
    "start": "2026-12-20",
+   "status": "Needs review"
+  },
+  {
+   "title": "AI Builders Muscat - Dec 21",
+   "url": "https://allevents.in/muscat/ai-builders-muscat-dec-21/100002006499871128",
+   "source": "allevents-muscat",
+   "found": "2026-12-12",
+   "start": "2026-12-21",
    "status": "Needs review"
   },
   {
@@ -224,6 +184,14 @@
    "found": "2026-12-08",
    "start": "2027-01-29",
    "status": "Lead – verify"
+  },
+  {
+   "title": "Kayhan Kalhor: Live in Muscat",
+   "url": "https://allevents.in/muscat/kayhan-kalhor-live-in-muscat/100002006139861329",
+   "source": "allevents-muscat",
+   "found": "2026-12-12",
+   "start": "2027-01-30",
+   "status": "Needs review"
   },
   {
    "title": "OMNEX",
@@ -312,14 +280,6 @@
    "found": "2026-10-25",
    "start": "2027-04-21",
    "status": "Expected – confirm"
-  },
-  {
-   "title": "قمة عُمان للهيدروجين الأخضر",
-   "url": "https://alroya.om/post/396966/%D9%87%D8%A7%D9%8A%D8%AF%D8%B1%D9%88%D9%85-%D8%A7%D9%86%D8%B7%D9%84%D8%A7%D9%82-%D9%82%D9%85%D8%A9-%D8%B9-%D9%85%D8%A7%D9%86-%D9%84%D9%84%D9%87%D9%8A%D8%AF%D8%B1%D9%88%D8%AC%D9%8A%D9%86-%D8%A7%D9%84%D8%A3%D8%AE%D8%B6%D8%B1-26-%D8%A3%D8%A8%D8%B1%D9%8A%D9%84-2027",
-   "source": "news:alroya",
-   "found": "2026-12-06",
-   "start": "2027-04-26",
-   "status": "Lead – verify"
   },
   {
    "title": "Enterprise AI Expo 2027",
@@ -554,11 +514,11 @@
    "status": "Expected – confirm"
   },
   {
-   "title": "ملتقى الابتكار والذكاء الاصطناعي لتعزيز الإنتاجية الذي",
-   "url": "https://www.omannews.gov.om/topics/ar/118/show/477766/",
+   "title": "Gulf Golf Championship",
+   "url": "https://www.omanobserver.om/article/1200814/sports/golf/gulf-golf-championship-gets-under-way-in-muscat",
    "source": "recurrence",
-   "found": "2026-12-07",
-   "start": "2027-12-05",
+   "found": "2026-12-08",
+   "start": "2027-12-06",
    "status": "Expected – confirm"
   },
   {
@@ -570,10 +530,10 @@
    "status": "Expected – confirm"
   },
   {
-   "title": "طموحات تنافسية كبيرة في اليوم الأول للبطولة الخليجية للجولف",
-   "url": "https://www.omandaily.om/article/1216543",
+   "title": "برونزيتان تُزيّنان حصاد الجولف العُماني في ختام البطولة الخليجية",
+   "url": "https://www.omandaily.om/article/1216779",
    "source": "recurrence",
-   "found": "2026-12-09",
+   "found": "2026-12-12",
    "start": "2027-12-06",
    "status": "Expected – confirm"
   },
@@ -582,14 +542,6 @@
    "url": "https://www.omannews.gov.om/topics/ar/118/show/477844/",
    "source": "recurrence",
    "found": "2026-12-08",
-   "start": "2027-12-06",
-   "status": "Expected – confirm"
-  },
-  {
-   "title": "ملتقى مسقط للابتكار والتنمية",
-   "url": "https://www.omannews.gov.om/topics/ar/3/show/477841/",
-   "source": "recurrence",
-   "found": "2026-12-11",
    "start": "2027-12-06",
    "status": "Expected – confirm"
   },
@@ -610,32 +562,8 @@
    "status": "Expected – confirm"
   },
   {
-   "title": "حلقة عمل دولية لتعزيز الجهود الوطنية لحماية أسماك القرش واستدامتها",
-   "url": "https://www.omannews.gov.om/topics/ar/3/show/477920/",
-   "source": "recurrence",
-   "found": "2026-12-09",
-   "start": "2027-12-07",
-   "status": "Expected – confirm"
-  },
-  {
    "title": "مؤتمر أيام مسقط للتحكيم والوساطة 2027 يوصي",
    "url": "https://www.omannews.gov.om/topics/ar/115/show/477983/",
-   "source": "recurrence",
-   "found": "2026-12-10",
-   "start": "2027-12-08",
-   "status": "Expected – confirm"
-  },
-  {
-   "title": "ملتقى الأتمتة الصناعية لتسريع وتيرة التحول نحو",
-   "url": "https://www.omannews.gov.om/topics/ar/7/show/477955/",
-   "source": "recurrence",
-   "found": "2026-12-10",
-   "start": "2027-12-08",
-   "status": "Expected – confirm"
-  },
-  {
-   "title": "ندوة علمية بإبراء تستعرض جهود علماء عُمان",
-   "url": "https://www.omannews.gov.om/topics/ar/126/show/477970/",
    "source": "recurrence",
    "found": "2026-12-10",
    "start": "2027-12-08",
@@ -658,67 +586,67 @@
    "status": "Expected – confirm"
   },
   {
-   "title": "Omani-Zanzibari Cultural Festival",
+   "title": "RUN – Muscat Bay",
    "url": "https://experienceoman.om/events",
    "source": "recurrence",
-   "found": "2026-12-11",
-   "start": "2027-12-09",
+   "found": "2026-12-12",
+   "start": "2027-12-10",
    "status": "Expected – confirm"
   },
   {
-   "title": "المؤتمر حول إنشاء المرصد التربوي للبحوث والتحولات",
-   "url": "https://www.omannews.gov.om/topics/ar/115/show/478021/",
+   "title": "11 ديسمبر.. انطلاق بطولة عُمان المفتوحة الأولى لكرة الشبكة \"النتبول\" للسيدات",
+   "url": "https://alroya.om/post/399714/11-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-%D8%A7%D9%86%D8%B7%D9%84%D8%A7%D9%82-%D8%A8%D8%B7%D9%88%D9%84%D8%A9-%D8%B9-%D9%85%D8%A7%D9%86-%D8%A7%D9%84%D9%85%D9%81%D8%AA%D9%88%D8%AD%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89-%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A9-%D8%A7%D9%84%D9%86%D8%AA%D8%A8%D9%88%D9%84-%D9%84%D9%84%D8%B3%D9%8A%D8%AF%D8%A7%D8%AA",
    "source": "recurrence",
-   "found": "2026-12-11",
-   "start": "2027-12-09",
+   "found": "2026-12-12",
+   "start": "2027-12-10",
    "status": "Expected – confirm"
   },
   {
-   "title": "المهرجان السنوي السابع للأشخاص ذوي الإعاقة بمحافظة",
-   "url": "https://www.omannews.gov.om/topics/ar/119/show/478023/",
+   "title": "DJ Pharaoh at LiquidSky in Muscat",
+   "url": "https://muscat.platinumlist.net/event-tickets/110616/dj-pharaoh-at-liquidsky",
    "source": "recurrence",
-   "found": "2026-12-11",
-   "start": "2027-12-09",
+   "found": "2026-12-12",
+   "start": "2027-12-10",
    "status": "Expected – confirm"
   },
   {
-   "title": "تسعة أشواط في منافسات سباق الهجن بولاية هيما",
-   "url": "https://www.omannews.gov.om/topics/ar/125/show/478024/",
+   "title": "أستون مارتن يعيّن البريطاني جوناثان ويتلي مديرًا للفريق",
+   "url": "https://www.omannews.gov.om/topics/ar/8/show/478056/",
    "source": "recurrence",
-   "found": "2026-12-11",
-   "start": "2027-12-09",
+   "found": "2026-12-12",
+   "start": "2027-12-10",
    "status": "Expected – confirm"
   },
   {
-   "title": "جائزة الإجادة الرقمية في القطاع الحكومي 2027",
-   "url": "https://www.omannews.gov.om/topics/ar/7/show/478016/",
+   "title": "جلالة السلطان يقيم حفل عشاء بمناسبة يوم قوات السلطان المسلحة",
+   "url": "https://www.omannews.gov.om/topics/ar/85/show/478067/",
    "source": "recurrence",
-   "found": "2026-12-11",
-   "start": "2027-12-09",
+   "found": "2026-12-12",
+   "start": "2027-12-10",
    "status": "Expected – confirm"
   },
   {
-   "title": "جامعةُ ظفار تحتفي بتخريج دفعة من طلبة كليات التجارة والهندسة والحقوق",
-   "url": "https://www.omannews.gov.om/topics/ar/116/show/478041/",
+   "title": "ختام البطولة الخليجية للجولف بمسقط",
+   "url": "https://www.omannews.gov.om/topics/ar/8/show/478066/",
    "source": "recurrence",
-   "found": "2026-12-11",
-   "start": "2027-12-09",
+   "found": "2026-12-12",
+   "start": "2027-12-10",
    "status": "Expected – confirm"
   },
   {
-   "title": "مؤتمر وطني بإبراء يستعرض مستجدات الرضاعة الطبيعية",
-   "url": "https://www.omannews.gov.om/topics/ar/126/show/478018/",
+   "title": "غدًا.. افتتاح منافسات بطولة الريشة الطائرة",
+   "url": "https://www.omandaily.om/article/1216715",
    "source": "recurrence",
-   "found": "2026-12-11",
-   "start": "2027-12-09",
+   "found": "2026-12-12",
+   "start": "2027-12-10",
    "status": "Expected – confirm"
   },
   {
-   "title": "ملتقى (من القيم إلى الأثر) تحت رعاية",
-   "url": "https://www.omannews.gov.om/topics/ar/3/show/478038/",
+   "title": "مؤتمر ومعرض عُمان الدولي العاشر للأمراض الجلدية",
+   "url": "https://www.omannews.gov.om/topics/ar/3/show/478049/",
    "source": "recurrence",
-   "found": "2026-12-11",
-   "start": "2027-12-09",
+   "found": "2026-12-12",
+   "start": "2027-12-10",
    "status": "Expected – confirm"
   }
  ]

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T19:16:17+00:00",
+ "generated_at": "2026-12-12T17:56:40+00:00",
  "entities": [
   {
    "entity": "team-seed-2026",
@@ -18,7 +18,7 @@
   {
    "entity": "allevents-muscat",
    "type": "source",
-   "events": 24,
+   "events": 25,
    "status": "ok",
    "page_changed": ""
   },
@@ -27,19 +27,22 @@
    "type": "source",
    "events": 0,
    "status": "HTTPError: HTTP Error 405: Not Allowed",
-   "page_changed": ""
+   "page_changed": "",
+   "alert": true,
+   "failing_since": "2026-12-10",
+   "failures": 3
   },
   {
    "entity": "platinumlist-muscat",
    "type": "source",
-   "events": 22,
+   "events": 21,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "experience-oman",
    "type": "source",
-   "events": 36,
+   "events": 28,
    "status": "ok",
    "page_changed": ""
   },
@@ -83,7 +86,7 @@
    "type": "source",
    "events": 1,
    "status": "ok",
-   "page_changed": "2026-12-11"
+   "page_changed": "2026-12-12"
   },
   {
    "entity": "organiser:CONNECT (Sabco Group)",
@@ -93,7 +96,7 @@
    "page_changed": "2026-12-08",
    "alert": true,
    "failing_since": "2026-10-26",
-   "failures": 61
+   "failures": 62
   },
   {
    "entity": "organiser:CONNECT (Sabco Group)#2",
@@ -103,7 +106,7 @@
    "page_changed": "2026-12-09",
    "alert": true,
    "failing_since": "2026-10-28",
-   "failures": 49
+   "failures": 50
   },
   {
    "entity": "organiser:CONNECT (Sabco Group)#3",
@@ -155,7 +158,7 @@
    "page_changed": "2026-11-12",
    "alert": true,
    "failing_since": "2026-11-15",
-   "failures": 28
+   "failures": 29
   },
   {
    "entity": "organiser:Rihal",
@@ -202,7 +205,7 @@
   {
    "entity": "news:timesofoman",
    "type": "source",
-   "events": 0,
+   "events": 2,
    "status": "ok",
    "page_changed": ""
   },
@@ -216,7 +219,7 @@
   {
    "entity": "news:observer-business",
    "type": "source",
-   "events": 3,
+   "events": 2,
    "status": "ok",
    "page_changed": ""
   },
@@ -230,21 +233,21 @@
   {
    "entity": "news:observer-sports",
    "type": "source",
-   "events": 7,
+   "events": 8,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:alroya",
    "type": "source",
-   "events": 5,
+   "events": 10,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:omandaily",
    "type": "source",
-   "events": 11,
+   "events": 13,
    "status": "ok",
    "page_changed": ""
   },
@@ -258,7 +261,7 @@
   {
    "entity": "news:ona-ar",
    "type": "source",
-   "events": 19,
+   "events": 26,
    "status": "ok",
    "page_changed": ""
   },
@@ -272,7 +275,7 @@
   {
    "entity": "news:ona-dhofar",
    "type": "source",
-   "events": 18,
+   "events": 17,
    "status": "ok",
    "page_changed": ""
   },
@@ -286,14 +289,14 @@
   {
    "entity": "news:ona-buraimi",
    "type": "source",
-   "events": 14,
+   "events": 13,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:ona-dakhiliyah",
    "type": "source",
-   "events": 25,
+   "events": 24,
    "status": "ok",
    "page_changed": ""
   },
@@ -307,14 +310,14 @@
   {
    "entity": "news:ona-south-batinah",
    "type": "source",
-   "events": 20,
+   "events": 21,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:ona-north-sharqiyah",
    "type": "source",
-   "events": 24,
+   "events": 26,
    "status": "ok",
    "page_changed": ""
   },
@@ -328,7 +331,7 @@
   {
    "entity": "news:ona-dhahirah",
    "type": "source",
-   "events": 4,
+   "events": 5,
    "status": "ok",
    "page_changed": ""
   },
@@ -342,28 +345,28 @@
   {
    "entity": "news:ona-sport",
    "type": "source",
-   "events": 16,
+   "events": 17,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:omandaily-today",
    "type": "source",
-   "events": 19,
+   "events": 23,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:omandaily-sport",
    "type": "source",
-   "events": 21,
+   "events": 20,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:omandaily-culture",
    "type": "source",
-   "events": 13,
+   "events": 12,
    "status": "ok",
    "page_changed": ""
   },
@@ -486,6 +489,13 @@
    "alert": true
   },
   {
+   "entity": "قمة عُمان للهيدروجين الأخضر",
+   "type": "vanished lead",
+   "alert": true,
+   "status": "upcoming (2027-04-26) but not in today's run",
+   "url": "https://alroya.om/post/396966/%D9%87%D8%A7%D9%8A%D8%AF%D8%B1%D9%88%D9%85-%D8%A7%D9%86%D8%B7%D9%84%D8%A7%D9%82-%D9%82%D9%85%D8%A9-%D8%B9-%D9%85%D8%A7%D9%86-%D9%84%D9%84%D9%87%D9%8A%D8%AF%D8%B1%D9%88%D8%AC%D9%8A%D9%86-%D8%A7%D9%84%D8%A3%D8%AE%D8%B6%D8%B1-26-%D8%A3%D8%A8%D8%B1%D9%8A%D9%84-2027"
+  },
+  {
    "entity": "aienterpriseexpo.com",
    "type": "discovered site",
    "events": 0,
@@ -531,7 +541,7 @@
    "events": 0,
    "status": "no-feed",
    "discovered_from": "Smart & Sustainable: Building Intelligent Ecosystems for Tomorrow’s Cities",
-   "checked": "2026-12-05"
+   "checked": "2026-12-12"
   },
   {
    "entity": "gha26.com",
