@@ -1,29 +1,514 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-12T17:56:40+00:00",
- "count": 230,
+ "generated_at": "2026-12-13T17:20:08+00:00",
+ "count": 246,
  "articles": [
   {
-   "id": "2c4d7172867e",
-   "title": "Al Shibli clinches U17 crown",
-   "url": "https://timesofoman.com//article/180276-al-shibli-clinches-u17-crown",
+   "id": "4c6a058ac658",
+   "title": "Pain, perseverance and a double-bronze finish",
+   "url": "https://timesofoman.com//article/180308-pain-perseverance-and-a-double-bronze-finish",
    "source": "Times of Oman",
    "lang": "en",
-   "published": "2026-12-12",
-   "summary": "National Junior Clubs Badminton Championship sets participation record with shuttlers from 28 clubs",
+   "published": "2026-12-13",
+   "summary": "Oman’s Ahmed Al Wahaibi overcame a neck and back injury sustained on the opening hole to win individual bronze and spearhead Oman’s Under-21 team podium finish alongside Mahir Sampat at the recently concluded GCC Men’s and U-21 Golf Championship played at the Ghala Golf Club in Muscat",
    "event": null,
-   "image": "https://shabiba.eu-central-1.linodeobjects.com/2026/12/1797093401-1797093401-btzzqejtjvg2-700x400.jpg"
+   "image": "https://shabiba.eu-central-1.linodeobjects.com/2026/12/1797169249-1797169248-mg70yywh8klb-700x400.jpg"
   },
   {
-   "id": "c5a52ef6d132",
-   "title": "Oman to host forum to address challenges facing coastlines, marine reserves",
-   "url": "https://timesofoman.com//article/180272-oman-to-host-forum-to-address-challenges-facing-coastlines-marine-reserves",
+   "id": "dafd377bbf07",
+   "title": "Family forum focuses on Islamic values and modern challenges",
+   "url": "https://timesofoman.com//article/180307-family-forum-focuses-on-islamic-values-and-modern-challenges",
    "source": "Times of Oman",
    "lang": "en",
-   "published": "2026-12-12",
-   "summary": "Discussions will cover sustainable coastal infrastructure, marine habitat conservation",
+   "published": "2026-12-13",
+   "summary": "The event aims raise Omani families’ awareness about their role in upbringing emerging generations",
    "event": null,
-   "image": "https://shabiba.eu-central-1.linodeobjects.com/2026/12/1797081643-1797081643-tzovg8lcpxwg-700x400.jpeg"
+   "image": "https://shabiba.eu-central-1.linodeobjects.com/2026/12/1797169044-1797169044-6mljzo3marxx-700x400.jpg"
+  },
+  {
+   "id": "258352b5f723",
+   "title": "Oman to host conference for autism awareness, empowerment and innovation",
+   "url": "https://timesofoman.com//article/180303-oman-to-host-conference-for-autism-awareness-empowerment-and-innovation",
+   "source": "Times of Oman",
+   "lang": "en",
+   "published": "2026-12-13",
+   "summary": "The conference aims to raise awareness and support persons with autism spectrum disorder",
+   "event": {
+    "name": "Conference, Exhibition for Empowerment, Social Investment in Autism",
+    "start": "2026-12-21",
+    "end": "2026-12-23",
+    "venue": "",
+    "organizer": ""
+   },
+   "image": "https://shabiba.eu-central-1.linodeobjects.com/2026/12/1797165407-1797165407-ebynr4bivsor-700x400.jfif",
+   "also": [
+    {
+     "source": "Oman News Agency",
+     "url": "https://www.omannews.gov.om/topics/en/79/show/132517/",
+     "title": "Oman to Host Conference, Exhibition for Empowerment, Social Investment in Autism"
+    }
+   ]
+  },
+  {
+   "id": "44d5eb6c92c1",
+   "title": "Workshop reviews draft law on trade remedies to protect national industry, enhance competitiveness",
+   "url": "https://timesofoman.com//article/180300-workshop-reviews-draft-law-on-trade-remedies-to-protect-national-industry-enhance-competitiveness",
+   "source": "Times of Oman",
+   "lang": "en",
+   "published": "2026-12-13",
+   "summary": "The Ministry of Commerce, Industry and Investment Promotion, represented by the Competition Protection and Monopoly Prevention Centre, in cooperation with Oman Chamber of Commerce and Industry (OCCI), organised a specialised workshop",
+   "event": null,
+   "image": "https://shabiba.eu-central-1.linodeobjects.com/2026/12/1797163645-1797163645-rq8p0scxslpq.jpg",
+   "also": [
+    {
+     "source": "Oman News Agency",
+     "url": "https://www.omannews.gov.om/topics/en/80/show/132515/",
+     "title": "Workshop Reviews Draft Law on Trade Remedies to Protect National Industry, Enhance Competitiveness"
+    }
+   ]
+  },
+  {
+   "id": "2f5d7c2eb4de",
+   "title": "Forum aims to enhance SMEs contribution to national economy",
+   "url": "https://timesofoman.com//article/180296-forum-aims-to-enhance-smes-contribution-to-national-economy",
+   "source": "Times of Oman",
+   "lang": "en",
+   "published": "2026-12-13",
+   "summary": "The second edition of the \"Entrepreneurship Growth Forum 2026,\" organised by the Authority for Small and Medium Enterprises Development (Riyada) under the theme \"From Idea to Impact,\" commenced on Sunday",
+   "event": null,
+   "image": "https://shabiba.eu-central-1.linodeobjects.com/2026/12/1797161119-1797161119-7m0dvskorvef.jpg"
+  },
+  {
+   "id": "4010f2db5cba",
+   "title": "Workshops begin ahead of Royal Hospital congress opening",
+   "url": "https://www.omanobserver.om/article/1201110/oman/workshops-begin-ahead-of-royal-hospital-congress-opening",
+   "source": "Oman Observer",
+   "lang": "en",
+   "published": "2026-12-13",
+   "summary": "MUSCAT: Pre-Congress workshops of the Royal Hospital International Congress began on Sunday at the Oman Convention and Exhibition Centre, ahead of the...",
+   "event": null,
+   "image": "https://www.omanobserver.om/omanobserver/uploads/images/2026/12/13/thumbs/600x600/3610982.jpg"
+  },
+  {
+   "id": "24ee6d32d48d",
+   "title": "Autism conference seeks to change views on disability",
+   "url": "https://www.omanobserver.om/article/1201101/oman/autism-conference-seeks-to-change-views-on-disability",
+   "source": "Oman Observer",
+   "lang": "en",
+   "published": "2026-12-13",
+   "summary": "MUSCAT: The International Conference on Autism Empowerment and Social Investment (ICAESI) aims to change how society sees persons with disabilities,...",
+   "event": {
+    "name": "Autism conference seeks to change views on disability",
+    "start": "2026-12-21",
+    "end": "2026-12-23",
+    "venue": "Oman Convention & Exhibition Centre",
+    "organizer": ""
+   },
+   "image": "https://www.omanobserver.om/omanobserver/uploads/images/2026/12/13/thumbs/600x600/3610929.jpg"
+  },
+  {
+   "id": "b3e8b50a4958",
+   "title": "Oman’s Numuw Riyadi forum doubles deal pipeline to over RO 100 million",
+   "url": "https://www.omanobserver.om/article/1201085/business/omans-numuw-riyadi-forum-doubles-deal-pipeline-to-over-ro-100-million",
+   "source": "Oman Observer · Business",
+   "lang": "en",
+   "published": "2026-12-13",
+   "summary": "MUSCAT: The second edition of the Entrepreneurial Growth 2026 (Numuw Riyadi) Forum opened on Sunday at the Oman Convention and Exhibition Centre,...",
+   "event": null,
+   "image": "https://www.omanobserver.om/omanobserver/uploads/images/2026/12/13/thumbs/600x600/3610704.jpg"
+  },
+  {
+   "id": "d6be8a8da1cb",
+   "title": "Al Maha crowned Oman women’s ice hockey champions",
+   "url": "https://www.omanobserver.om/article/1201091/sports/other-sports/al-maha-crowned-oman-womens-ice-hockey-champions",
+   "source": "Oman Observer · Sports",
+   "lang": "en",
+   "published": "2026-12-13",
+   "summary": "MUSCAT: Al Maha were crowned champions of the 2026 Oman Women’s Ice Hockey Tournament at the FunZone ice rink in Al Qurum, with Muscat finishing...",
+   "event": null,
+   "image": "https://www.omanobserver.om/omanobserver/uploads/images/2026/12/13/thumbs/600x600/3610765.jpg"
+  },
+  {
+   "id": "d8212a53aaa1",
+   "title": "Al Sharaf Center Shines at National Day Tent Pegging Championship",
+   "url": "https://www.omanobserver.om/article/1201090/sports/other-sports/al-sharaf-center-shines-at-national-day-tent-pegging-championship",
+   "source": "Oman Observer · Sports",
+   "lang": "en",
+   "published": "2026-12-13",
+   "summary": "BARKA: The Oman Equestrian and Racing Federation (OERF) concluded its 2026/2027 National Day Tent Pegging Championship following two days of...",
+   "event": null,
+   "image": "https://www.omanobserver.om/omanobserver/uploads/images/2026/12/13/thumbs/600x600/3610756.jpg"
+  },
+  {
+   "id": "c1eb71109d88",
+   "title": "Magic thump Sixers, Heat down Knicks",
+   "url": "https://www.omanobserver.om/article/1201088/sports/nba/magic-thump-sixers-heat-down-knicks",
+   "source": "Oman Observer · Sports",
+   "lang": "en",
+   "published": "2026-12-13",
+   "summary": "The Orlando Magic dominated the NBA Eastern Conference-leading Philadelphia 76ers to score an emphatic 118-100 wire-to-wire road win on Saturday....",
+   "event": null,
+   "image": "https://www.omanobserver.om/omanobserver/uploads/images/2026/12/13/thumbs/600x600/3610734.jpg"
+  },
+  {
+   "id": "a12b79122ad9",
+   "title": "صندوق الحماية الاجتماعية يشارك بملتقى \"نمو ريادي\"",
+   "url": "https://alroya.om/post/399961/%D8%B5%D9%86%D8%AF%D9%88%D9%82-%D8%A7%D9%84%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A%D8%A9-%D9%8A%D8%B4%D8%A7%D8%B1%D9%83-%D8%A8%D9%85%D9%84%D8%AA%D9%82%D9%89-%D9%86%D9%85%D9%88-%D8%B1%D9%8A%D8%A7%D8%AF%D9%8A",
+   "source": "الرؤية",
+   "lang": "ar",
+   "published": "2026-12-13",
+   "summary": "مسقط- الرؤية يُشارك صندوق الحماية الاجتماعية في ملتقى «نُمو ريادي 2026»، بتنظيم من هيئة تنمية المؤسسات الصغيرة والمتوسطة تحت شعار «من الفكرة إلى الأثر»، خلال الفترة من 13 إلى 15",
+   "event": null,
+   "image": "https://alroya.om/thumb/830x506/uploads/images/2026/12/3Wk4j.jpeg"
+  },
+  {
+   "id": "27572b585ee0",
+   "title": "800 فرصة اقتصادية تفتح آفاق النمو للمؤسسات الصغيرة والمتوسطة في ملتقى \"نمو ريادي\"",
+   "url": "https://alroya.om/post/399959/800-%D9%81%D8%B1%D8%B5%D8%A9-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A%D8%A9-%D8%AA%D9%81%D8%AA%D8%AD-%D8%A2%D9%81%D8%A7%D9%82-%D8%A7%D9%84%D9%86%D9%85%D9%88-%D9%84%D9%84%D9%85%D8%A4%D8%B3%D8%B3%D8%A7%D8%AA-%D8%A7%D9%84%D8%B5%D8%BA%D9%8A%D8%B1%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%AA%D9%88%D8%B3%D8%B7%D8%A9-%D9%81%D9%8A-%D9%85%D9%84%D8%AA%D9%82%D9%89-%D9%86%D9%85%D9%88-%D8%B1%D9%8A%D8%A7%D8%AF%D9%8A",
+   "source": "الرؤية",
+   "lang": "ar",
+   "published": "2026-12-13",
+   "summary": "◄ البوسعيدي لـ\"الرؤية\": توقيع 35 اتفاقية لدعم المؤسسات الصغيرة والمتوسطة ◄ مشاركة 150 مؤسسة صغيرة ومتوسطة وشركة ناشئة و40 شركة طلابية ◄ 100 جهة حكومية تستعرض خدماتها لدعم روّ",
+   "event": null,
+   "image": "https://alroya.om/thumb/830x506/uploads/images/2026/12/CISCJ.jpeg",
+   "also": [
+    {
+     "source": "جريدة عُمان",
+     "url": "https://www.omandaily.om/article/1216880",
+     "title": "800 فرصة اقتصادية بأكثر من 100 مليون ريال في ملتقى \"نمو ريادي 2026\""
+    },
+    {
+     "source": "الرؤية",
+     "url": "https://alroya.om/post/399880/%D8%A7%D9%86%D8%B7%D9%84%D8%A7%D9%82-%D9%85%D9%84%D8%AA%D9%82%D9%89-%D9%86%D9%85%D9%88-%D8%B1%D9%8A%D8%A7%D8%AF%D9%8A-2026",
+     "title": "انطلاق ملتقى \"نمو ريادي\" 2026"
+    }
+   ]
+  },
+  {
+   "id": "332c62ed15ab",
+   "title": "ملتقى الأسرة العُمانية يناقش \"التربية الإيمانية للناشئة في ضوء القيم الإسلامية والتحديات المعاصرة\"",
+   "url": "https://alroya.om/post/399954/%D9%85%D9%84%D8%AA%D9%82%D9%89-%D8%A7%D9%84%D8%A3%D8%B3%D8%B1%D8%A9-%D8%A7%D9%84%D8%B9-%D9%85%D8%A7%D9%86%D9%8A%D8%A9-%D9%8A%D9%86%D8%A7%D9%82%D8%B4-%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D8%A5%D9%8A%D9%85%D8%A7%D9%86%D9%8A%D8%A9-%D9%84%D9%84%D9%86%D8%A7%D8%B4%D8%A6%D8%A9-%D9%81%D9%8A-%D8%B6%D9%88%D8%A1-%D8%A7%D9%84%D9%82%D9%8A%D9%85-%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%AA%D8%AD%D8%AF%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%B5%D8%B1%D8%A9",
+   "source": "الرؤية",
+   "lang": "ar",
+   "published": "2026-12-13",
+   "summary": "مسقط- العُمانية بدأت أمس أعمال ملتقى الأسرة العُمانية تحت عنوان \"التربية الإيمانية للناشئة في ضوء القيم الإسلامية والتحديات المعاصرة\"، الذي تنظمه وزارة الأوقاف والشؤون الدينية، ويستمر يوم",
+   "event": {
+    "name": "ملتقى الأسرة العُمانية حول التربية الإيمانية للناشئة",
+    "start": "2026-12-13",
+    "end": "2026-12-14",
+    "venue": "Sultan Qaboos University",
+    "organizer": "وزارة الأوقاف والشؤون الدينية"
+   },
+   "image": "https://alroya.om/thumb/830x506/uploads/images/2026/12/sYvbR.jpeg",
+   "also": [
+    {
+     "source": "جريدة عُمان",
+     "url": "https://www.omandaily.om/article/1216892",
+     "title": "ملتقى الأسرة العُمانية يناقش تعزيز التربية الإيمانية لمواجهة التحديات المعاصرة"
+    },
+    {
+     "source": "وكالة الأنباء العُمانية",
+     "url": "https://www.omannews.gov.om/topics/ar/3/show/478126/",
+     "title": "بدءُ أعمال ملتقى الأسرة العُمانية حول التربية الإيمانية للناشئة"
+    }
+   ]
+  },
+  {
+   "id": "0afc7e0d44ba",
+   "title": "تتويج مركز القيادة والتحكم التقني في بنك مسقط بجائزة \"التميّز التشغيلي\"",
+   "url": "https://alroya.om/post/399943/%D8%AA%D8%AA%D9%88%D9%8A%D8%AC-%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D9%82%D9%8A%D8%A7%D8%AF%D8%A9-%D9%88%D8%A7%D9%84%D8%AA%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D8%AA%D9%82%D9%86%D9%8A-%D9%81%D9%8A-%D8%A8%D9%86%D9%83-%D9%85%D8%B3%D9%82%D8%B7-%D8%A8%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9-%D8%A7%D9%84%D8%AA%D9%85%D9%8A-%D8%B2-%D8%A7%D9%84%D8%AA%D8%B4%D8%BA%D9%8A%D9%84%D9%8A",
+   "source": "الرؤية",
+   "lang": "ar",
+   "published": "2026-12-13",
+   "summary": "مسقط- الرؤية تُوّج بنك مسقط- المؤسسة المالية الرائدة في سلطنة عُمان- بجائزة التميّز التشغيلي عن مركز القيادة والتحكم التقني وذلك ضمن جوائز مؤسسة Qorus للابتكار على مستوى الشرق",
+   "event": null,
+   "image": "https://alroya.om/thumb/830x506/uploads/images/2026/12/fhtN6.jpeg"
+  },
+  {
+   "id": "93bf7bd684b9",
+   "title": "\"صحار الدولي\" يحصد جائزة \"بنك العام\" من مجلة \"The Banker\"",
+   "url": "https://alroya.om/post/399941/%D8%B5%D8%AD%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A-%D9%8A%D8%AD%D8%B5%D8%AF-%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9-%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D8%B9%D8%A7%D9%85-%D9%85%D9%86-%D9%85%D8%AC%D9%84%D8%A9-The-Banker",
+   "source": "الرؤية",
+   "lang": "ar",
+   "published": "2026-12-13",
+   "summary": "مسقط- الرؤية تُوّج صحار الدولي بجائزة \"بنك العام في عُمان\" ضمن جوائز مجلة The Banker إحدى أرقى الجوائز العالمية في القطاع المصرفي، والصادرة عن مجموعة Financial Times. وتُعد هذه الجوائ",
+   "event": null,
+   "image": "https://alroya.om/thumb/830x506/uploads/images/2026/12/yccjd.png"
+  },
+  {
+   "id": "c81608a635f6",
+   "title": "برعاية السيدة حجيجة آل سعيد.. آلاف الزوار يحتفلون بالنسخة العاشرة من مهرجان الصفاء للشواء بحديقة القرم",
+   "url": "https://alroya.om/post/399938/%D8%A8%D8%B1%D8%B9%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D9%8A%D8%AF%D8%A9-%D8%AD%D8%AC%D9%8A%D8%AC%D8%A9-%D8%A2%D9%84-%D8%B3%D8%B9%D9%8A%D8%AF-%D8%A2%D9%84%D8%A7%D9%81-%D8%A7%D9%84%D8%B2%D9%88%D8%A7%D8%B1-%D9%8A%D8%AD%D8%AA%D9%81%D9%84%D9%88%D9%86-%D8%A8%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D8%B4%D8%B1%D8%A9-%D9%85%D9%86-%D9%85%D9%87%D8%B1%D8%AC%D8%A7%D9%86-%D8%A7%D9%84%D8%B5%D9%81%D8%A7%D8%A1-%D9%84%D9%84%D8%B4%D9%88%D8%A7%D8%A1-%D8%A8%D8%AD%D8%AF%D9%8A%D9%82%D8%A9-%D8%A7%D9%84%D9%82%D8%B1%D9%85",
+   "source": "الرؤية",
+   "lang": "ar",
+   "published": "2026-12-13",
+   "summary": "مسقط – الرؤية نظمت شركة الصفاء للأغذية، يوم الجمعة الماضي 11 ديسمبر 2026، النسخة العاشرة من مهرجان الصفاء للشواء، وذلك في حديقة القرم بمحافظة مسقط، برعاية صاحبة السمو السيدة حجيجة بنت جيف",
+   "event": {
+    "name": "مهرجان الصفاء للشواء بحديقة القرم",
+    "start": "2026-12-11",
+    "end": "2026-12-11",
+    "venue": "",
+    "organizer": ""
+   },
+   "image": "https://alroya.om/thumb/830x506/uploads/images/2026/12/g6LQL.jpeg"
+  },
+  {
+   "id": "05fc1fafe14d",
+   "title": "ملتقى \"نمو ريادي\" يستهدف طرح أكثر من 800 فرصة اقتصادية بقيمة تتجاوز 100 مليون ريال",
+   "url": "https://alroya.om/post/399930/%D9%85%D9%84%D8%AA%D9%82%D9%89-%D9%86%D9%85%D9%88-%D8%B1%D9%8A%D8%A7%D8%AF%D9%8A-%D9%8A%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D8%B7%D8%B1%D8%AD-%D8%A3%D9%83%D8%AB%D8%B1-%D9%85%D9%86-800-%D9%81%D8%B1%D8%B5%D8%A9-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A%D8%A9-%D8%A8%D9%82%D9%8A%D9%85%D8%A9-%D8%AA%D8%AA%D8%AC%D8%A7%D9%88%D8%B2-100-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%B1%D9%8A%D8%A7%D9%84",
+   "source": "الرؤية",
+   "lang": "ar",
+   "published": "2026-12-13",
+   "summary": "الرؤية- سارة العبري رعى معالي سلطان بن سالم الحبسي وزير المالية، الأحد، انطلاق أعمال النسخة الثانية من ملتقى \"نمو ريادي 2026\" الذي تنظمه هيئة تنمية المؤسسات الصغيرة والمتوسطة تحت شعار \"من الفكر",
+   "event": null,
+   "image": "https://alroya.om/thumb/830x506/uploads/images/2026/12/rmvPD.jpeg"
+  },
+  {
+   "id": "4f8bf6b67c23",
+   "title": "جامعة السلطان قابوس تحتفل بتخريج 1418 من طلبة الدفعة الـ37",
+   "url": "https://www.omandaily.om/article/1216903",
+   "source": "جريدة عُمان",
+   "lang": "ar",
+   "published": "2026-12-13",
+   "summary": "تصوير: فيصل البلوشي بتكليف سام احتفلت جامعة السلطان قابوس بتخريج الفوج الأول من الدفعة السابعة والثلاثين الذي يضم 1418 خريجا وخريجة، وذلك في حفل أقيم مساء اليوم على المسرح المفتوح بالجامعة برعاية...",
+   "event": null,
+   "image": "https://www.omandaily.om/omandaily/uploads/images/2026/12/13/thumbs/400x400/3610965.jpg"
+  },
+  {
+   "id": "b00f82a4e36e",
+   "title": "21 ديسمبر.. بدء أعمال المؤتمر والمعرض الدولي للتمكين والاستثمار الاجتماعي في التوحد",
+   "url": "https://www.omandaily.om/article/1216885",
+   "source": "جريدة عُمان",
+   "lang": "ar",
+   "published": "2026-12-13",
+   "summary": "تستضيف سلطنة عُمان خلال الفترة من 21 إلى 23 ديسمبر الجاري المؤتمر والمعرض الدولي للتمكين والاستثمار الاجتماعي في التوحد، بمركز عُمان للمؤتمرات والمعارض، بمشاركة 50 متحدثًا وخبيرًا من 17 دولة، إلى...",
+   "event": {
+    "name": "المؤتمر والمعرض الدولي للتمكين والاستثمار الاجتماعي في",
+    "start": "2026-12-21",
+    "end": "2026-12-21",
+    "venue": "Oman Convention & Exhibition Centre",
+    "organizer": ""
+   },
+   "image": "https://www.omandaily.om/omandaily/uploads/images/2026/12/13/thumbs/400x400/3610138.jpg",
+   "also": [
+    {
+     "source": "وكالة الأنباء العُمانية",
+     "url": "https://www.omannews.gov.om/topics/ar/3/show/478139/",
+     "title": "21 ديسمبر الجاري.. سلطنة عُمان تستضيف المؤتمر والمعرض الدولي للتمكين والاستثمار الاجتماعي في التوحّد"
+    }
+   ]
+  },
+  {
+   "id": "b079eadc9478",
+   "title": "الكونجرس الدولي للمستشفى السلطاني يستعرض أحدث الممارسات والتقنيات الطبية والجراحية",
+   "url": "https://www.omandaily.om/article/1216884",
+   "source": "جريدة عُمان",
+   "lang": "ar",
+   "published": "2026-12-13",
+   "summary": "استهل الكونجرس الدولي للمستشفى السلطاني 2026 في نسخته الثالثة أعماله اليوم بمركز عُمان للمؤتمرات والمعارض، عبر تنظيم حلقات عمل تدريبية تخصصية تناولت أحدث الممارسات والتقنيات الطبية والجراحية،...",
+   "event": null,
+   "image": "https://www.omandaily.om/omandaily/uploads/images/2026/12/13/thumbs/400x400/3610130.jpg"
+  },
+  {
+   "id": "6846fd643598",
+   "title": "حلقة عمل تستعرض مشروع قانون المعالجات التجارية لحماية الصناعة الوطنية وتعزيز تنافسيتها",
+   "url": "https://www.omandaily.om/article/1216881",
+   "source": "جريدة عُمان",
+   "lang": "ar",
+   "published": "2026-12-13",
+   "summary": "\"العُمانية\": نظّمت وزارة التجارة والصناعة وترويج الاستثمار، ممثلةً بمركز حماية المنافسة ومنع الاحتكار، بالتعاون مع غرفة تجارة وصناعة عُمان، بمقر الغرفة اليوم، حلقة عمل متخصصة بعنوان «قانون...",
+   "event": {
+    "name": "حلقة عمل تستعرض مشروع قانون المعالجات التجارية لحماية الصناعة الوطنية وتعزيز تنافسيتها",
+    "start": "2026-12-13",
+    "end": "2026-12-13",
+    "venue": "",
+    "organizer": "هذه الحلقة بالتعاون مع غرفة تجارة وصناعة عُمان يعكس أهمية ال"
+   },
+   "image": "https://www.omandaily.om/omandaily/uploads/images/2026/12/13/thumbs/400x400/3610109.jpg",
+   "also": [
+    {
+     "source": "وكالة الأنباء العُمانية",
+     "url": "https://www.omannews.gov.om/topics/ar/7/show/478137/",
+     "title": "حلقة عمل تستعرض مشروع قانون المعالجات التجارية لحماية الصناعة الوطنية وتعزيز تنافسيتها"
+    }
+   ]
+  },
+  {
+   "id": "66213ab44280",
+   "title": "انطلاق النسخة الـ12 من مهرجان حمراء الدروع بعبري",
+   "url": "https://www.omandaily.om/article/1216874",
+   "source": "جريدة عُمان",
+   "lang": "ar",
+   "published": "2026-12-13",
+   "summary": "انطلقت فعاليات النسخة الثانية عشرة من مهرجان حمراء الدروع للإبل والموروث الشعبي بولاية عبري، بمشاركة واسعة من مُلّاك الإبل ومربّيها من سلطنة عُمان ودول مجلس التعاون لدول الخليج العربية، وذلك...",
+   "event": null,
+   "image": "https://www.omandaily.om/omandaily/uploads/images/2026/12/13/thumbs/400x400/3609998.jpg"
+  },
+  {
+   "id": "97baf8e16491",
+   "title": "افتتاح السباق العام للهجانة السلطانية 2026 بعشرين شوطًا",
+   "url": "https://www.omandaily.om/article/1216873",
+   "source": "جريدة عُمان",
+   "lang": "ar",
+   "published": "2026-12-13",
+   "summary": "انطلقت صباح اليوم الأحد بميدان الفليج لسباقات الهجن بولاية بركاء منافسات السباق العام للهجانة السلطانية لعام 2026، الذي تنظّمه الهجانة السلطانية بشؤون البلاط السلطاني خلال الفترة من 13 إلى 17 ديسمبر...",
+   "event": {
+    "name": "افتتاح السباق العام للهجانة السلطانية 2026 بعشرين شوطًا",
+    "start": "2026-12-13",
+    "end": "2026-12-17",
+    "venue": "",
+    "organizer": ""
+   },
+   "image": "https://www.omandaily.om/omandaily/uploads/images/2026/12/13/thumbs/400x400/3609996.jpg",
+   "also": [
+    {
+     "source": "جريدة عُمان · الرياضية",
+     "url": "https://www.omandaily.om/article/1216705",
+     "title": "الأحد المقبل.. انطلاق منافسات السباق العام للهجن ببركاء"
+    }
+   ]
+  },
+  {
+   "id": "798b4f3f9721",
+   "title": "منافسات مثيرة في سباق طريق وادي المعاول",
+   "url": "https://www.omandaily.om/article/1216869",
+   "source": "جريدة عُمان",
+   "lang": "ar",
+   "published": "2026-12-13",
+   "summary": "أُقيم بولاية وادي المعاول بمحافظة جنوب الباطنة سباق طريق وادي المعاول 2026 في نسخته الثالثة، بمشاركة 650 متسابقًا، وذلك برعاية سعادة المهندس مسعود بن سعيد الهاشمي، محافظ جنوب الباطنة. جاء تنظيم...",
+   "event": null,
+   "image": "https://www.omandaily.om/omandaily/uploads/images/2026/12/13/thumbs/400x400/3609988.jpg",
+   "also": [
+    {
+     "source": "وكالة الأنباء العُمانية",
+     "url": "https://www.omannews.gov.om/topics/ar/121/show/478105/",
+     "title": "ختام منافسات سباق طريق وادي المعاول بمشاركة 650 متسابقًا"
+    }
+   ]
+  },
+  {
+   "id": "fce8e55afcc1",
+   "title": "العين يتوَّج بطلا لكروية نادي إزكي وجرنان وصيفا",
+   "url": "https://www.omandaily.om/article/1216866",
+   "source": "جريدة عُمان",
+   "lang": "ar",
+   "published": "2026-12-13",
+   "summary": "إزكي - يوسف المنذري تُوِّج فريق العين بلقب بطولة نادي إزكي لكرة القدم للدرجة الأولى في نسختها السابعة عشرة، بعد فوزه على فريق جرنان بركلات الترجيح بنتيجة 5-3، عقب انتهاء الوقت الأصلي للمباراة...",
+   "event": null,
+   "image": "https://www.omandaily.om/omandaily/uploads/images/2026/12/13/thumbs/400x400/3609973.jpg"
+  },
+  {
+   "id": "31f20a985732",
+   "title": "تنافس في ختام مهرجان لوى التراثي للهجن",
+   "url": "https://www.omandaily.om/article/1216865",
+   "source": "جريدة عُمان",
+   "lang": "ar",
+   "published": "2026-12-13",
+   "summary": "اختُتمت فعاليات مهرجان لوى التراثي للهجن، الذي نظمته لجنة الهجن بالولاية على مدى يومين، ضمن الفعاليات المصاحبة لمهرجان صحار لهذا العام، وذلك بميدان سباقات الهجن الواقع خلف حديقة لوى العامة،...",
+   "event": null,
+   "image": "https://www.omandaily.om/omandaily/uploads/images/2026/12/13/thumbs/400x400/3609971.jpg"
+  },
+  {
+   "id": "79faa70d7376",
+   "title": "مهرجان الهوايات الرياضية بالظاهرة يعزز المشاركة المجتمعية",
+   "url": "https://www.omandaily.om/article/1216863",
+   "source": "جريدة عُمان",
+   "lang": "ar",
+   "published": "2026-12-13",
+   "summary": "نظمت إدارة الثقافة والرياضة والشباب بمحافظة الظاهرة مهرجان الهوايات الرياضية بساحة المجمع الرياضي بعبري، بمشاركة عدد من أبناء ولايات المحافظة من مختلف الفئات العمرية، وذلك في إطار جهودها...",
+   "event": null,
+   "image": "https://www.omandaily.om/omandaily/uploads/images/2026/12/13/thumbs/400x400/3609967.jpg"
+  },
+  {
+   "id": "9ca4d044e2da",
+   "title": "تنافس مثير في ختام الملتقى الشتوي للهجن بصحم",
+   "url": "https://www.omandaily.om/article/1216862",
+   "source": "جريدة عُمان",
+   "lang": "ar",
+   "published": "2026-12-13",
+   "summary": "عُمان: اختُتمت بولاية صحم بمحافظة شمال الباطنة فعاليات الملتقى الشتوي للهجن، الذي أُقيم على مدى يومين، بتنظيم وإشراف لجنة سباقات الهجن بالولاية، برعاية سعادة الشيخ الدكتور سلطان بن عبدالله...",
+   "event": null,
+   "image": "https://www.omandaily.om/omandaily/uploads/images/2026/12/13/thumbs/400x400/3609965.jpg"
+  },
+  {
+   "id": "e3064c1b155c",
+   "title": "Omani Family Forum Focuses on Promoting Faith-Oriented Upbringing",
+   "url": "https://www.omannews.gov.om/topics/en/79/show/132523/",
+   "source": "Oman News Agency",
+   "lang": "en",
+   "published": "2026-12-13",
+   "summary": "Omani Family Forum Focuses on Promoting Faith-Oriented Upbringing Muscat, 13 Dec 2026 (ONA) --- The Ministry of Endowments and Religious Affairs is organizing the Omani Family Forum under the theme “Faith-oriented education for emerging generations highlights Islamic values and contemporary…",
+   "event": null,
+   "image": "https://omannews.gov.om/images/topics/pictures/moi580303615.jpg"
+  },
+  {
+   "id": "0d73efdcd725",
+   "title": "Second Edition of Entrepreneurship Growth Forum 2026 Commences",
+   "url": "https://www.omannews.gov.om/topics/en/80/show/132509/",
+   "source": "Oman News Agency",
+   "lang": "en",
+   "published": "2026-12-13",
+   "summary": "Second Edition of Entrepreneurship Growth Forum 2026 Commences Muscat, 13 Dec 2026 (ONA) --- The second edition of the",
+   "event": null,
+   "image": "https://omannews.gov.om/images/topics/pictures/moi759546382.jpg"
+  },
+  {
+   "id": "61d8fe896f55",
+   "title": "تعليميّة شمال الباطنة تكرّم الطلبة في الأولمبياد الوطني للابتكارات العلمية",
+   "url": "https://www.omannews.gov.om/topics/ar/120/show/478134/",
+   "source": "وكالة الأنباء العُمانية",
+   "lang": "ar",
+   "published": "2026-12-13",
+   "summary": "صحار في 13 ديسمبر 2026 /العمانية/ احتفلت المديرية العامة للتعليم بمحافظة شمال الباطنة، اليوم، بتكريم المجيدين في الأولمبياد الوطني للابتكارات العلمية والروبوت والذكاء الاصطناعي. وبلغ إجمالي عدد المكرّمين في الحفل 210 ...",
+   "event": {
+    "name": "تعليميّة شمال الباطنة تكرّم الطلبة في الأولمبياد الوطني للابتكارات العلمية",
+    "start": "2026-12-13",
+    "end": "2026-12-13",
+    "venue": "Sohar",
+    "organizer": ""
+   },
+   "image": "https://omannews.gov.om/images/topics/pictures/moi659493344.jpg"
+  },
+  {
+   "id": "5ce44adf0de9",
+   "title": "17 شوطًا لفئة الحجايج في افتتاح منافسات السباق العام للهجن لعام 2026م بميدان الفليج",
+   "url": "https://www.omannews.gov.om/topics/ar/121/show/478128/",
+   "source": "وكالة الأنباء العُمانية",
+   "lang": "ar",
+   "published": "2026-12-13",
+   "summary": "بركاء في 13 ديسمبر 2026 /العُمانية/ بدأت اليوم بمضمار الفليج لسباقات الهجن بولاية بركاء منافسات السباق العام للهجن لعام 2026م، الذي تنظمه الهجانة السُّلطانية بشؤون البلاط السُّلطاني، وتستمر منافساته حتى 17 ديسمبر الجاري، ...",
+   "event": {
+    "name": "17 شوطًا لفئة الحجايج في افتتاح منافسات السباق العام للهجن لعام 2026م بميدان الفليج",
+    "start": "2026-12-13",
+    "end": "2026-12-17",
+    "venue": "",
+    "organizer": "الهجانة"
+   },
+   "image": "https://omannews.gov.om/images/topics/pictures/moi83273009.jpg"
+  },
+  {
+   "id": "2890a2f071a8",
+   "title": "بدء أعمال النسخة الثانية من ملتقى نمو ريادي 2026",
+   "url": "https://www.omannews.gov.om/topics/ar/7/show/478125/",
+   "source": "وكالة الأنباء العُمانية",
+   "lang": "ar",
+   "published": "2026-12-13",
+   "summary": "مسقط في 13 ديسمبر 2026 /العُمانية/ بدأت اليوم أعمال النسخة الثانية من ملتقى",
+   "event": {
+    "name": "ملتقى نمو ريادي 2026",
+    "start": "2026-12-13",
+    "end": "2026-12-15",
+    "venue": "Oman Convention & Exhibition Centre",
+    "organizer": "هيئة تنمية المؤسسات الصغيرة والمتوسطة تحت شعار \"من الفكرة إل"
+   },
+   "image": "https://omannews.gov.om/images/topics/pictures/moi846424036.jpg",
+   "also": [
+    {
+     "source": "وكالة الأنباء العُمانية",
+     "url": "https://www.omannews.gov.om/topics/ar/7/show/478095/",
+     "title": "غدًا.. انطلاق أعمال النسخة الثانية من ملتقى نمو ريادي 2026"
+    }
+   ]
   },
   {
    "id": "6b169771d308",
@@ -66,19 +551,20 @@
     "start": "2026-12-12",
     "end": "2026-12-12",
     "venue": "",
-    "organizer": ""
+    "organizer": "",
+    "matched_event_id": "68529f8ab7d9"
    },
    "image": "https://alroya.om/thumb/830x506/uploads/images/2024/10/qhLSX.webp",
    "also": [
     {
-     "source": "جريدة عُمان",
-     "url": "https://www.omandaily.om/article/1216856",
-     "title": "سلطنة عمان تعرب عن تعازيها للصومال في ضحايا تحطم مروحية عسكرية"
-    },
-    {
      "source": "وكالة الأنباء العُمانية",
      "url": "https://www.omannews.gov.om/topics/ar/5/show/478107/",
      "title": "سلطنة عُمان تُعرب عن تعازيها للصومال في ضحايا تحطم مروحية عسكرية"
+    },
+    {
+     "source": "جريدة عُمان · عُمان اليوم",
+     "url": "https://www.omandaily.om/article/1216856",
+     "title": "سلطنة عمان تعرب عن تعازيها للصومال في ضحايا تحطم مروحية عسكرية"
     }
    ]
   },
@@ -92,35 +578,6 @@
    "summary": "مسقط- الرؤية دعا المشاركون في النسخة الثالثة من المؤتمر الدولي للتحول الآمن نحو الذكاء الاصطناعي لدمج الأنظمة وحوكمة مخاطره، إلى تبني منظومة متكاملة من التشريعات والسياسات",
    "event": null,
    "image": "https://alroya.om/thumb/830x506/uploads/images/2026/12/JIMEE.jpeg"
-  },
-  {
-   "id": "622fcd759697",
-   "title": "انطلاق ملتقى \"نمو ريادي\" 2026",
-   "url": "https://alroya.om/post/399880/%D8%A7%D9%86%D8%B7%D9%84%D8%A7%D9%82-%D9%85%D9%84%D8%AA%D9%82%D9%89-%D9%86%D9%85%D9%88-%D8%B1%D9%8A%D8%A7%D8%AF%D9%8A-2026",
-   "source": "الرؤية",
-   "lang": "ar",
-   "published": "2026-12-12",
-   "summary": "مسقط- العُمانية تبدأ، اليوم الأحد، أعمال النسخة الثانية من ملتقى \"نمو ريادي 2026\" الذي تنظمه هيئة تنمية المؤسسات الصغيرة والمتوسطة تحت شعار \"من الفكرة إلى الأثر\"، بمركز عُمان للمؤتمرات وا",
-   "event": {
-    "name": "ملتقى نمو ريادي 2026",
-    "start": "2026-12-13",
-    "end": "2026-12-13",
-    "venue": "Oman Convention & Exhibition Centre",
-    "organizer": "هيئة تنمية المؤسسات الصغيرة والمتوسطة تحت شعار \"من الفكرة إل"
-   },
-   "image": "https://alroya.om/thumb/830x506/uploads//images/2021/06/NFibS.jpeg",
-   "also": [
-    {
-     "source": "جريدة عُمان",
-     "url": "https://www.omandaily.om/article/1216818",
-     "title": "غدًا.. انطلاق أعمال النسخة الثانية من ملتقى نمو ريادي 2026"
-    },
-    {
-     "source": "وكالة الأنباء العُمانية",
-     "url": "https://www.omannews.gov.om/topics/ar/7/show/478095/",
-     "title": "غدًا.. انطلاق أعمال النسخة الثانية من ملتقى نمو ريادي 2026"
-    }
-   ]
   },
   {
    "id": "cb4684d7a653",
@@ -180,169 +637,6 @@
    ]
   },
   {
-   "id": "0c1d13330f7e",
-   "title": "جبال الحجر تسدل الستار على سباق عُمان للجري الجبلي بمحافظة الداخلية",
-   "url": "https://www.omandaily.om/article/1216832",
-   "source": "جريدة عُمان",
-   "lang": "ar",
-   "published": "2026-12-12",
-   "summary": "\"عُمان\": أسدلت جبال الحجر الستار على ملحمة رياضية عالمية امتزجت فيها روح التحدي والإصرار بجمال الطبيعة العُمانية وثراء موروثها الحضاري، مع ختام منافسات سباق عُمان للجري الجبلي 2026 الذي رسم على مدى...",
-   "event": {
-    "name": "جبال الحجر تسدل الستار على سباق عُمان للجري الجبلي بمحافظة الداخلية",
-    "start": "2026-12-10",
-    "end": "2026-12-12",
-    "venue": "Nizwa",
-    "organizer": "سباق عُمان للجري الجبلي تطلّب إعداد منظومة تشغيلية متكاملة"
-   },
-   "image": "https://www.omandaily.om/omandaily/uploads/images/2026/12/12/thumbs/400x400/3609148.jpg",
-   "also": [
-    {
-     "source": "العُمانية · رياضة",
-     "url": "https://www.omannews.gov.om/topics/ar/8/show/477892/",
-     "title": "2000 عدّاء يمثلون أكثر من 90 دولة في سباق عُمان للجري الجبلي بمحافظة الداخلية"
-    }
-   ]
-  },
-  {
-   "id": "95e06c029e56",
-   "title": "غدًا.. انطلاق الورش التحضيرية للكونجرس الدولي للمستشفى السلطاني 2026 والافتتاح الرسمي بعد غدٍ",
-   "url": "https://www.omandaily.om/article/1216829",
-   "source": "جريدة عُمان",
-   "lang": "ar",
-   "published": "2026-12-12",
-   "summary": "تنطلق غدًا الأحد النسخة الثالثة من الكونجرس الدولي للمستشفى السلطاني 2026 في مركز عُمان للمؤتمرات والمعارض بمسقط، والتي تستمر حتى 17 ديسمبر الجاري، إذ يُعد الحدث منصة وطنية ذات حضور إقليمي ودولي...",
-   "event": {
-    "name": "كونجرس الدولي للمستشفى السلطاني 2026 والافتتاح الرسمي",
-    "start": "2026-12-13",
-    "end": "2026-12-17",
-    "venue": "Oman Convention & Exhibition Centre",
-    "organizer": "28 مؤتمرًا تخصصيًا و51 ورشة تدريبية تغطي طيفًا واسعًا من الت"
-   },
-   "image": "https://www.omandaily.om/omandaily/uploads/images/2026/12/12/thumbs/400x400/3609133.jpg"
-  },
-  {
-   "id": "644b41ee34db",
-   "title": "مؤتمر جراحة المفاصل الحديث يؤكد أهمية التكامل بين التخصصات لتحسين النتائج والحفاظ على سلامة المريض",
-   "url": "https://www.omandaily.om/article/1216828",
-   "source": "جريدة عُمان",
-   "lang": "ar",
-   "published": "2026-12-12",
-   "summary": "\"تصوير: سيف السعيدي\" أكد مؤتمر جراحة المفاصل الحديث أهمية تعزيز التكامل بين التخصصات الطبية وتطوير الممارسات العلاجية لمواجهة التحديات المرتبطة بجراحات تبديل المفاصل في منطقة الشرق الأوسط، كما...",
-   "event": {
-    "name": "مؤتمر جراحة المفاصل الحديث يؤكد أهمية التكامل",
-    "start": "2026-12-11",
-    "end": "2026-12-12",
-    "venue": "Salalah",
-    "organizer": "اللقاءات العلمية المتخصصة وتبادل الخبرات بين المراكز الطبية"
-   },
-   "image": "https://www.omandaily.om/omandaily/uploads/images/2026/12/12/thumbs/400x400/3609130.jpg"
-  },
-  {
-   "id": "dfb4bb6fd8ea",
-   "title": "مؤتمر التمريض بإبراء يستعرض الممارسات السريرية وسلامة المرضى",
-   "url": "https://www.omandaily.om/article/1216816",
-   "source": "جريدة عُمان",
-   "lang": "ar",
-   "published": "2026-12-12",
-   "summary": "العُمانية: نظمت المديرية العامة للخدمات الصحية بمحافظة شمال الشرقية، ممثلة بقسم التمريض في مستشفى إبراء، اليوم، مؤتمر التمريض الأول في التميز السريري، بمشاركة 130 من الكوادر التمريضية والمتخصصين...",
-   "event": {
-    "name": "مؤتمر التمريض بإبراء يستعرض الممارسات السريرية وسلامة",
-    "start": "2026-12-12",
-    "end": "2026-12-12",
-    "venue": "",
-    "organizer": "المؤتمر في إطار الجهود الرامية إلى الارتقاء بجودة الخدمات ال"
-   },
-   "image": "https://www.omandaily.om/omandaily/uploads/images/2026/12/12/thumbs/400x400/3608937.jpg",
-   "also": [
-    {
-     "source": "وكالة الأنباء العُمانية",
-     "url": "https://www.omannews.gov.om/topics/ar/126/show/478087/",
-     "title": "مؤتمر التمريض بإبراء يستعرض الممارسات السريرية وسلامة المرضى"
-    }
-   ]
-  },
-  {
-   "id": "53d31f26f319",
-   "title": "الأسبوع القادم .. سلطنة عُمان تستضيف الملتقى العربي لحماية المحميات البحرية والتنمية المستدامة",
-   "url": "https://www.omandaily.om/article/1216815",
-   "source": "جريدة عُمان",
-   "lang": "ar",
-   "published": "2026-12-12",
-   "summary": "العُمانية: تستضيف سلطنة عُمان الملتقى العربي لحماية المحميات البحرية والتنمية المستدامة، يومي 21 و22 ديسمبر الجاري بمحافظة مسقط، تحت شعار «الهندسة في خدمة البحر: حلول عربية لمستقبل ساحلي مستدام»،...",
-   "event": {
-    "name": "الأسبوع القادم",
-    "start": "2026-12-21",
-    "end": "2026-12-22",
-    "venue": "",
-    "organizer": "جمعية المهندسين العُمانية"
-   },
-   "image": "https://www.omandaily.om/omandaily/uploads/images/2026/12/12/thumbs/400x400/3608935.jpg",
-   "also": [
-    {
-     "source": "وكالة الأنباء العُمانية",
-     "url": "https://www.omannews.gov.om/topics/ar/3/show/478086/",
-     "title": "الأسبوع القادم .. سلطنة عُمان تستضيف الملتقى العربي لحماية المحميات البحرية والتنمية المستدامة"
-    }
-   ]
-  },
-  {
-   "id": "fe5b20ff7f70",
-   "title": "نزوى التطوعي يوقّع اتفاقيات لبناء ثلاث وحدات سكنية للأسر المستحقة",
-   "url": "https://www.omandaily.om/article/1216813",
-   "source": "جريدة عُمان",
-   "lang": "ar",
-   "published": "2026-12-12",
-   "summary": "وقّع فريق نزوى التطوّعي اتفاقيات لبناء ثلاث وحدات سكنية للأسر المستحقة المسجّلة في نظام الاستحقاق بالفريق، وذلك ضمن مبادرة «مسكني» في نسختها السادسة. وأُقيم حفل التوقيع برعاية سعادة الشيخ محمود...",
-   "event": null,
-   "image": "https://www.omandaily.om/omandaily/uploads/images/2026/12/12/thumbs/400x400/3608929.jpg"
-  },
-  {
-   "id": "de5cd7d7f9b0",
-   "title": "بدر الرشيدي يحصد جائزة رواد العمل التطوعي على مستوى دول مجلس التعاون الخليجي لعام 2026",
-   "url": "https://www.omandaily.om/article/1216812",
-   "source": "جريدة عُمان",
-   "lang": "ar",
-   "published": "2026-12-12",
-   "summary": "حصدت لجنة الزكاة بولاية السويق جائزة رواد العمل التطوعي على مستوى دول مجلس التعاون الخليجي لعام 2026، وذلك خلال حفل أقيم بمملكة البحرين تقديرًا لجهود اللجنة وإسهاماتها في مجال العمل المجتمعي، وما...",
-   "event": null,
-   "image": "https://www.omandaily.om/omandaily/uploads/images/2026/12/12/thumbs/400x400/3608926.jpg"
-  },
-  {
-   "id": "2d39f6c42a1a",
-   "title": "مؤتمر عُمان الدولي للأمراض الجلدية يوصي بتطوير استراتيجية وطنية متكاملة لصحة الجلد",
-   "url": "https://www.omandaily.om/article/1216811",
-   "source": "جريدة عُمان",
-   "lang": "ar",
-   "published": "2026-12-12",
-   "summary": "أوصى مؤتمر عُمان الدولي العاشر للأمراض الجلدية، في ختام أعماله اليوم بمسقط، بتطوير استراتيجية وطنية متكاملة لصحة الجلد في سلطنة عُمان، وتعزيز مكانة تخصص الأمراض الجلدية ضمن الأولويات الصحية...",
-   "event": {
-    "name": "مؤتمر عُمان الدولي العاشر للأمراض الجلدية يوصي",
-    "start": "2026-12-12",
-    "end": "2026-12-13",
-    "venue": "",
-    "organizer": "الحدث في إطار الجهود الرامية إلى تطوير الخدمات الصحية التخصص"
-   },
-   "image": "https://www.omandaily.om/omandaily/uploads/images/2026/12/12/thumbs/400x400/3608923.jpg",
-   "also": [
-    {
-     "source": "وكالة الأنباء العُمانية",
-     "url": "https://www.omannews.gov.om/topics/ar/3/show/478088/",
-     "title": "مؤتمر عُمان الدولي العاشر للأمراض الجلدية يوصي بتطوير استراتيجية وطنية لصحة الجلد"
-    }
-   ]
-  },
-  {
-   "id": "9338097bf6e7",
-   "title": "100 ناقة تستعرض جماليات ركض العرضة ببدية",
-   "url": "https://www.omandaily.om/article/1216805",
-   "source": "جريدة عُمان",
-   "lang": "ar",
-   "published": "2026-12-12",
-   "summary": "شهد مركاض «الظاهر» بولاية بدية بمحافظة شمال الشرقية، اليوم السبت، جولة جديدة من منافسات سباقات عرضة الهجن العربية الأصيلة، التي نظمتها لجنة سباقات العرضة بالولاية، ضمن برامج شتاء بدية لعام 2026،...",
-   "event": null,
-   "image": "https://www.omandaily.om/omandaily/uploads/images/2026/12/12/thumbs/400x400/3608885.jpg"
-  },
-  {
    "id": "280bbd5b48e4",
    "title": "انطلاق مهرجان حمراء الدروع للإبل والموروث الشعبي في نسخته الثانية عشرة",
    "url": "https://www.omannews.gov.om/topics/ar/124/show/478112/",
@@ -355,7 +649,8 @@
     "start": "2026-12-12",
     "end": "2026-12-12",
     "venue": "",
-    "organizer": ""
+    "organizer": "",
+    "matched_event_id": "b1f190020335"
    },
    "image": "https://omannews.gov.om/images/topics/pictures/moi756511325.jpeg"
   },
@@ -372,20 +667,10 @@
     "start": "2026-12-12",
     "end": "2026-12-12",
     "venue": "",
-    "organizer": "جمعية زاكورة للفيلم عبر الصحراء"
+    "organizer": "جمعية زاكورة للفيلم عبر الصحراء",
+    "matched_event_id": "377d02de244a"
    },
    "image": "https://omannews.gov.om/images/topics/pictures/moi183822329.jpeg"
-  },
-  {
-   "id": "e74af2036d3b",
-   "title": "ختام منافسات سباق طريق وادي المعاول بمشاركة 650 متسابقًا",
-   "url": "https://www.omannews.gov.om/topics/ar/121/show/478105/",
-   "source": "وكالة الأنباء العُمانية",
-   "lang": "ar",
-   "published": "2026-12-12",
-   "summary": "وادي المعاول في 12 ديسمبر2026 /العُمانية/ اختُتمت مساء اليوم بولاية وادي المعاول بمحافظة جنوب الباطنة منافسات سباق طريق وادي المعاول 2026 في نسخته الثالثة، بمشاركة 650 متسابقًا من مختلف ولايات المحافظة.وأُقيم السباق بتنظيم ...",
-   "event": null,
-   "image": "https://omannews.gov.om/images/topics/pictures/moi195311096.jpeg"
   },
   {
    "id": "68b5142aaa31",
@@ -400,7 +685,8 @@
     "start": "2026-12-12",
     "end": "2026-12-12",
     "venue": "",
-    "organizer": ""
+    "organizer": "",
+    "matched_event_id": "086e31bf2fb9"
    },
    "image": "https://omannews.gov.om/images/topics/pictures/moi291212431.jpg"
   },
@@ -439,9 +725,9 @@
    "image": "https://omannews.gov.om/images/topics/pictures/moi714551089.jpg",
    "also": [
     {
-     "source": "جريدة عُمان · الرياضية",
-     "url": "https://www.omandaily.om/article/1216563",
-     "title": "2000 عدّاء من 90 دولة يتنافسون في سباق عُمان للجري الجبلي.. الخميس"
+     "source": "العُمانية · رياضة",
+     "url": "https://www.omannews.gov.om/topics/ar/8/show/477892/",
+     "title": "2000 عدّاء يمثلون أكثر من 90 دولة في سباق عُمان للجري الجبلي بمحافظة الداخلية"
     }
    ]
   },
@@ -458,9 +744,83 @@
     "start": "2026-12-12",
     "end": "2026-12-12",
     "venue": "",
-    "organizer": ""
+    "organizer": "",
+    "matched_event_id": "23c75fdfb9f8"
    },
    "image": "https://omannews.gov.om/images/topics/pictures/moi739443168.jfif"
+  },
+  {
+   "id": "f4c5258131f6",
+   "title": "مؤتمر عُمان الدولي العاشر للأمراض الجلدية يوصي بتطوير استراتيجية وطنية لصحة الجلد",
+   "url": "https://www.omannews.gov.om/topics/ar/3/show/478088/",
+   "source": "وكالة الأنباء العُمانية",
+   "lang": "ar",
+   "published": "2026-12-12",
+   "summary": "مسقط في 12 ديسمبر 2026 /العُمانية/ أوصى مؤتمر ومعرض عُمان الدولي العاشر للأمراض الجلدية والتجميل والليزر بتعزيز مكانة تخصص الأمراض الجلدية ضمن الأولويات الصحية الوطنية، والعمل على تطوير استراتيجية وطنية متكاملة لصحة ...",
+   "event": {
+    "name": "مؤتمر عُمان الدولي العاشر للأمراض الجلدية يوصي",
+    "start": "2026-12-12",
+    "end": "2026-12-13",
+    "venue": "",
+    "organizer": "الحدث في إطار الجهود الرامية إلى تطوير الخدمات الصحية التخصص"
+   },
+   "image": "https://omannews.gov.om/images/topics/pictures/moi229307090.jpg",
+   "also": [
+    {
+     "source": "جريدة عُمان · عُمان اليوم",
+     "url": "https://www.omandaily.om/article/1216811",
+     "title": "مؤتمر عُمان الدولي للأمراض الجلدية يوصي بتطوير استراتيجية وطنية متكاملة لصحة الجلد"
+    }
+   ]
+  },
+  {
+   "id": "2b9b3ee560ff",
+   "title": "مؤتمر التمريض بإبراء يستعرض الممارسات السريرية وسلامة المرضى",
+   "url": "https://www.omannews.gov.om/topics/ar/126/show/478087/",
+   "source": "وكالة الأنباء العُمانية",
+   "lang": "ar",
+   "published": "2026-12-12",
+   "summary": "إبراء في 12 ديسمبر 2026 /العُمانية/ نظمت المديرية العامة للخدمات الصحية بمحافظة شمال الشرقية، ممثلة بقسم التمريض في مستشفى إبراء، اليوم، مؤتمر التمريض الأول في التميز السريري، بمشاركة 130 من الكوادر التمريضية والمتخصصين ...",
+   "event": {
+    "name": "مؤتمر التمريض بإبراء يستعرض الممارسات السريرية وسلامة",
+    "start": "2026-12-12",
+    "end": "2026-12-12",
+    "venue": "",
+    "organizer": "المؤتمر في إطار الجهود الرامية إلى الارتقاء بجودة الخدمات ال",
+    "matched_event_id": "fc14f217dcc4"
+   },
+   "image": "https://omannews.gov.om/images/topics/pictures/moi648330490.jpg",
+   "also": [
+    {
+     "source": "جريدة عُمان · عُمان اليوم",
+     "url": "https://www.omandaily.om/article/1216816",
+     "title": "مؤتمر التمريض بإبراء يستعرض الممارسات السريرية وسلامة المرضى"
+    }
+   ]
+  },
+  {
+   "id": "9369f47b8c3b",
+   "title": "الأسبوع القادم .. سلطنة عُمان تستضيف الملتقى العربي لحماية المحميات البحرية والتنمية المستدامة",
+   "url": "https://www.omannews.gov.om/topics/ar/3/show/478086/",
+   "source": "وكالة الأنباء العُمانية",
+   "lang": "ar",
+   "published": "2026-12-12",
+   "summary": "مسقط في 12 ديسمبر 2026 /العُمانية/ تستضيف سلطنة عُمان الملتقى العربي لحماية المحميات البحرية والتنمية المستدامة، يومي 21 و22 ديسمبر الجاري بمحافظة مسقط، تحت شعار",
+   "event": {
+    "name": "الأسبوع القادم",
+    "start": "2026-12-12",
+    "end": "2026-12-13",
+    "venue": "",
+    "organizer": "جمعية المهندسين العُمانية"
+   },
+   "image": "https://omannews.gov.om/images/topics/pictures/moi990413286.jpeg",
+   "also": [
+    {
+     "source": "جريدة عُمان · عُمان اليوم",
+     "url": "https://www.omandaily.om/article/1216815",
+     "title": "الأسبوع القادم .. سلطنة عُمان تستضيف الملتقى العربي لحماية المحميات البحرية والتنمية المستدامة"
+    }
+   ]
   },
   {
    "id": "65faf19ba714",
@@ -475,8 +835,7 @@
     "start": "2026-12-11",
     "end": "2026-12-11",
     "venue": "Sohar",
-    "organizer": "",
-    "matched_event_id": "a43732a3c6fc"
+    "organizer": ""
    },
    "image": "https://omannews.gov.om/images/topics/pictures/moi17650885.jpg",
    "also": [
@@ -491,6 +850,90 @@
      "title": "جلالة السلطان يقيم حفل عشاء بمناسبة يوم قوات السلطان المسلحة"
     }
    ]
+  },
+  {
+   "id": "95e06c029e56",
+   "title": "غدًا.. انطلاق الورش التحضيرية للكونجرس الدولي للمستشفى السلطاني 2026 والافتتاح الرسمي بعد غدٍ",
+   "url": "https://www.omandaily.om/article/1216829",
+   "source": "جريدة عُمان · عُمان اليوم",
+   "lang": "ar",
+   "published": "2026-12-12",
+   "summary": "تنطلق غدًا الأحد النسخة الثالثة من الكونجرس الدولي للمستشفى السلطاني 2026 في مركز عُمان للمؤتمرات والمعارض بمسقط، والتي تستمر حتى 17 ديسمبر الجاري، إذ يُعد الحدث منصة وطنية ذات حضور إقليمي ودولي...",
+   "event": {
+    "name": "كونجرس الدولي للمستشفى السلطاني 2026 والافتتاح الرسمي",
+    "start": "2026-12-13",
+    "end": "2026-12-17",
+    "venue": "Oman Convention & Exhibition Centre",
+    "organizer": "28 مؤتمرًا تخصصيًا و51 ورشة تدريبية تغطي طيفًا واسعًا من الت"
+   },
+   "image": "https://www.omandaily.om/omandaily/uploads/images/2026/12/12/thumbs/400x400/3609133.jpg"
+  },
+  {
+   "id": "644b41ee34db",
+   "title": "مؤتمر جراحة المفاصل الحديث يؤكد أهمية التكامل بين التخصصات لتحسين النتائج والحفاظ على سلامة المريض",
+   "url": "https://www.omandaily.om/article/1216828",
+   "source": "جريدة عُمان · عُمان اليوم",
+   "lang": "ar",
+   "published": "2026-12-12",
+   "summary": "\"تصوير: سيف السعيدي\" أكد مؤتمر جراحة المفاصل الحديث أهمية تعزيز التكامل بين التخصصات الطبية وتطوير الممارسات العلاجية لمواجهة التحديات المرتبطة بجراحات تبديل المفاصل في منطقة الشرق الأوسط، كما...",
+   "event": {
+    "name": "مؤتمر جراحة المفاصل الحديث يؤكد أهمية التكامل",
+    "start": "2026-12-11",
+    "end": "2026-12-12",
+    "venue": "Salalah",
+    "organizer": "اللقاءات العلمية المتخصصة وتبادل الخبرات بين المراكز الطبية"
+   },
+   "image": "https://www.omandaily.om/omandaily/uploads/images/2026/12/12/thumbs/400x400/3609130.jpg"
+  },
+  {
+   "id": "fe5b20ff7f70",
+   "title": "نزوى التطوعي يوقّع اتفاقيات لبناء ثلاث وحدات سكنية للأسر المستحقة",
+   "url": "https://www.omandaily.om/article/1216813",
+   "source": "جريدة عُمان · عُمان اليوم",
+   "lang": "ar",
+   "published": "2026-12-12",
+   "summary": "وقّع فريق نزوى التطوّعي اتفاقيات لبناء ثلاث وحدات سكنية للأسر المستحقة المسجّلة في نظام الاستحقاق بالفريق، وذلك ضمن مبادرة «مسكني» في نسختها السادسة. وأُقيم حفل التوقيع برعاية سعادة الشيخ محمود...",
+   "event": null,
+   "image": "https://www.omandaily.om/omandaily/uploads/images/2026/12/12/thumbs/400x400/3608929.jpg"
+  },
+  {
+   "id": "de5cd7d7f9b0",
+   "title": "بدر الرشيدي يحصد جائزة رواد العمل التطوعي على مستوى دول مجلس التعاون الخليجي لعام 2026",
+   "url": "https://www.omandaily.om/article/1216812",
+   "source": "جريدة عُمان · عُمان اليوم",
+   "lang": "ar",
+   "published": "2026-12-12",
+   "summary": "حصدت لجنة الزكاة بولاية السويق جائزة رواد العمل التطوعي على مستوى دول مجلس التعاون الخليجي لعام 2026، وذلك خلال حفل أقيم بمملكة البحرين تقديرًا لجهود اللجنة وإسهاماتها في مجال العمل المجتمعي، وما...",
+   "event": null,
+   "image": "https://www.omandaily.om/omandaily/uploads/images/2026/12/12/thumbs/400x400/3608926.jpg"
+  },
+  {
+   "id": "0c1d13330f7e",
+   "title": "جبال الحجر تسدل الستار على سباق عُمان للجري الجبلي بمحافظة الداخلية",
+   "url": "https://www.omandaily.om/article/1216832",
+   "source": "جريدة عُمان · الرياضية",
+   "lang": "ar",
+   "published": "2026-12-12",
+   "summary": "\"عُمان\": أسدلت جبال الحجر الستار على ملحمة رياضية عالمية امتزجت فيها روح التحدي والإصرار بجمال الطبيعة العُمانية وثراء موروثها الحضاري، مع ختام منافسات سباق عُمان للجري الجبلي 2026 الذي رسم على مدى...",
+   "event": {
+    "name": "جبال الحجر تسدل الستار على سباق عُمان للجري الجبلي بمحافظة الداخلية",
+    "start": "2026-12-10",
+    "end": "2026-12-12",
+    "venue": "Nizwa",
+    "organizer": "سباق عُمان للجري الجبلي تطلّب إعداد منظومة تشغيلية متكاملة"
+   },
+   "image": "https://www.omandaily.om/omandaily/uploads/images/2026/12/12/thumbs/400x400/3609148.jpg"
+  },
+  {
+   "id": "9338097bf6e7",
+   "title": "100 ناقة تستعرض جماليات ركض العرضة ببدية",
+   "url": "https://www.omandaily.om/article/1216805",
+   "source": "جريدة عُمان · الرياضية",
+   "lang": "ar",
+   "published": "2026-12-12",
+   "summary": "شهد مركاض «الظاهر» بولاية بدية بمحافظة شمال الشرقية، اليوم السبت، جولة جديدة من منافسات سباقات عرضة الهجن العربية الأصيلة، التي نظمتها لجنة سباقات العرضة بالولاية، ضمن برامج شتاء بدية لعام 2026،...",
+   "event": null,
+   "image": "https://www.omandaily.om/omandaily/uploads/images/2026/12/12/thumbs/400x400/3608885.jpg"
   },
   {
    "id": "317c1129104e",
@@ -516,8 +959,7 @@
     "start": "2026-12-11",
     "end": "2026-12-11",
     "venue": "",
-    "organizer": "",
-    "matched_event_id": "4474bad14a4c"
+    "organizer": ""
    },
    "image": "https://omannews.gov.om/images/topics/pictures/moi234739279.jpg",
    "also": [
@@ -546,28 +988,9 @@
     "start": "2026-12-11",
     "end": "2026-12-11",
     "venue": "",
-    "organizer": "",
-    "matched_event_id": "611aaa2aeea3"
+    "organizer": ""
    },
    "image": "https://omannews.gov.om/images/topics/pictures/moi421718519.jpeg"
-  },
-  {
-   "id": "8917293616ab",
-   "title": "بدء أعمال مؤتمر ومعرض عُمان الدولي العاشر للأمراض الجلدية والتجميل والليزر بمسقط",
-   "url": "https://www.omannews.gov.om/topics/ar/3/show/478049/",
-   "source": "وكالة الأنباء العُمانية",
-   "lang": "ar",
-   "published": "2026-12-11",
-   "summary": "مسقط في 11 ديسمبر 2026 /العُمانية/ بدأت اليوم بمسقط أعمال مؤتمر ومعرض عُمان الدولي العاشر للأمراض الجلدية والتجميل والليزر، تحت رعاية سعادة الدكتور سعيد بن حارب اللمكي، وكيل وزارة الصحة للشؤون الصحية، وتنظمه الرابطة ...",
-   "event": {
-    "name": "مؤتمر ومعرض عُمان الدولي العاشر للأمراض الجلدية",
-    "start": "2026-12-11",
-    "end": "2026-12-12",
-    "venue": "",
-    "organizer": "الرابطة",
-    "matched_event_id": "a8d471827350"
-   },
-   "image": "https://omannews.gov.om/images/topics/pictures/moi705874855.jpeg"
   },
   {
    "id": "64c641e7eb81",
@@ -634,14 +1057,9 @@
    "image": "https://www.omandaily.om/omandaily/uploads/images/2026/12/11/thumbs/400x400/3608233.jpg",
    "also": [
     {
-     "source": "وكالة الأنباء العُمانية",
+     "source": "العُمانية · محافظة الداخلية",
      "url": "https://www.omannews.gov.om/topics/ar/119/show/478023/",
      "title": "بدء المهرجان السنوي السابع للأشخاص ذوي الإعاقة بمحافظة الداخلية"
-    },
-    {
-     "source": "جريدة عُمان · عُمان اليوم",
-     "url": "https://www.omandaily.om/article/1216701",
-     "title": "فعاليات متنوعة تجسد الاهتمام بالأشخاص ذوي الإعاقة في ظفار"
     }
    ]
   },
@@ -752,85 +1170,10 @@
    "image": "https://omannews.gov.om/images/topics/pictures/moi85271784.jpeg"
   },
   {
-   "id": "4ce049682a8d",
-   "title": "ثمانية أشواط في السباق الثامن لسباقات الخيل بمضمار الرحبة",
-   "url": "https://www.omannews.gov.om/topics/ar/121/show/478044/",
-   "source": "وكالة الأنباء العُمانية",
-   "lang": "ar",
-   "published": "2026-12-10",
-   "summary": "بركاء في 10 ديسمبر 2026 /العُمانية/ نظم الاتحاد العُماني للفروسية والسباق اليوم السباق الثامن للموسم 2026 / 2027 على مضمار الرحبة لسباقات الخيل بولاية بركاء بمحافظة جنوب الباطنة. واشتمل السباق على /8/ أشواط؛ خصصت خمسة منها ...",
-   "event": {
-    "name": "ثمانية أشواط في السباق الثامن لسباقات الخيل بمضمار الرحبة",
-    "start": "2026-12-10",
-    "end": "2026-12-10",
-    "venue": "Sohar",
-    "organizer": ""
-   },
-   "image": "https://omannews.gov.om/images/topics/pictures/moi390872204.jpg"
-  },
-  {
-   "id": "6ea3b9e4692f",
-   "title": "جامعةُ ظفار تحتفي بتخريج دفعة من طلبة كليات التجارة والهندسة والحقوق",
-   "url": "https://www.omannews.gov.om/topics/ar/116/show/478041/",
-   "source": "وكالة الأنباء العُمانية",
-   "lang": "ar",
-   "published": "2026-12-10",
-   "summary": "صلالة في 10 ديسمبر 2026 /العُمانية/ احتفلت جامعة ظفار مساء اليوم بتخريج الدفعة الثانية والعشرين للعام الأكاديمي 2025–2026، وتضم 783 خريجاً وخريجة من كليات التجارة والهندسة والحقوق، من بينهم خريجو برامج الدراسات العليا في ...",
-   "event": {
-    "name": "جامعةُ ظفار تحتفي بتخريج دفعة من طلبة كليات التجارة والهندسة والحقوق",
-    "start": "2026-12-10",
-    "end": "2026-12-10",
-    "venue": "Salalah",
-    "organizer": ""
-   },
-   "image": "https://omannews.gov.om/images/topics/pictures/moi889877370.jpg"
-  },
-  {
-   "id": "c7857123d080",
-   "title": "صندوق تقاعد الأجهزة العسكرية والأمنية ينظم ملتقى /من القيم إلى الأثر/",
-   "url": "https://www.omannews.gov.om/topics/ar/3/show/478038/",
-   "source": "وكالة الأنباء العُمانية",
-   "lang": "ar",
-   "published": "2026-12-10",
-   "summary": "مسقط في 10 ديسمبر 2026 /العُمانية/ نظّم صندوق تقاعد الأجهزة العسكرية والأمنية اليوم ملتقى (من القيم إلى الأثر) تحت رعاية معالي الدكتور محمد بن ناصر الزعابي أمين عام وزارة الدفاع رئيس مجلس إدارة صندوق تقاعد الأجهزة ...",
-   "event": {
-    "name": "ملتقى (من القيم إلى الأثر) تحت رعاية",
-    "start": "2026-12-10",
-    "end": "2026-12-10",
-    "venue": "",
-    "organizer": ""
-   },
-   "image": "https://omannews.gov.om/images/topics/pictures/moi710946044.jpg",
-   "also": [
-    {
-     "source": "جريدة عُمان · عُمان اليوم",
-     "url": "https://www.omandaily.om/article/1216757",
-     "title": "صندوق تقاعد الأجهزة العسكرية والأمنية ينظم ملتقى من القيم إلى الأثر"
-    }
-   ]
-  },
-  {
-   "id": "b1455c62dc1e",
-   "title": "تسعة أشواط في منافسات سباق الهجن بولاية هيما",
-   "url": "https://www.omannews.gov.om/topics/ar/125/show/478024/",
-   "source": "وكالة الأنباء العُمانية",
-   "lang": "ar",
-   "published": "2026-12-10",
-   "summary": "هيما في 10 ديسمبر 2026 /العُمانية/ أُقيمت اليوم على ميدان هيما لسباقات الهجن بمحافظة الوسطى منافسات سباق الهجن الذي نظّمه الاتحاد العُماني لسباقات الهجن لملاك ومضمري الهجن من أبناء محافظة الوسطى بدعم من شركة",
-   "event": {
-    "name": "تسعة أشواط في منافسات سباق الهجن بولاية هيما",
-    "start": "2026-12-10",
-    "end": "2026-12-10",
-    "venue": "",
-    "organizer": ""
-   },
-   "image": "https://omannews.gov.om/images/topics/pictures/moi909788298.jpg"
-  },
-  {
    "id": "83c22cbb218d",
    "title": "تعليمية مسقط تنظم مؤتمرًا للبحث العلمي والابتكار الرقمي",
    "url": "https://www.omannews.gov.om/topics/ar/115/show/478021/",
-   "source": "وكالة الأنباء العُمانية",
+   "source": "العُمانية · محافظة مسقط",
    "lang": "ar",
    "published": "2026-12-10",
    "summary": "​مسقط في 10 ديسمبر 2026 /العُمانية/ نظّمت المديرية العامة للتعليم لمحافظة مسقط، بمسقط، مؤتمرًا للبحث العلمي والابتكار الرقمي، بهدف تعزيز البيئة البحثية، وتمكين الكفاءات، وتوسيع آفاق التكامل المؤسسي، وتحويل مخرجات ...",
@@ -844,10 +1187,61 @@
    "image": "https://omannews.gov.om/images/topics/pictures/moi533133533.jpg"
   },
   {
+   "id": "6ea3b9e4692f",
+   "title": "جامعةُ ظفار تحتفي بتخريج دفعة من طلبة كليات التجارة والهندسة والحقوق",
+   "url": "https://www.omannews.gov.om/topics/ar/116/show/478041/",
+   "source": "العُمانية · محافظة ظفار",
+   "lang": "ar",
+   "published": "2026-12-10",
+   "summary": "صلالة في 10 ديسمبر 2026 /العُمانية/ احتفلت جامعة ظفار مساء اليوم بتخريج الدفعة الثانية والعشرين للعام الأكاديمي 2025–2026، وتضم 783 خريجاً وخريجة من كليات التجارة والهندسة والحقوق، من بينهم خريجو برامج الدراسات العليا في ...",
+   "event": {
+    "name": "جامعةُ ظفار تحتفي بتخريج دفعة من طلبة كليات التجارة والهندسة والحقوق",
+    "start": "2026-12-10",
+    "end": "2026-12-10",
+    "venue": "Salalah",
+    "organizer": ""
+   },
+   "image": "https://omannews.gov.om/images/topics/pictures/moi889877370.jpg"
+  },
+  {
+   "id": "cb7d69a352f4",
+   "title": "فعاليات متنوعة تجسّد الاهتمام بالأشخاص ذوي الإعاقة في ظفار",
+   "url": "https://www.omannews.gov.om/topics/ar/116/show/478011/",
+   "source": "العُمانية · محافظة ظفار",
+   "lang": "ar",
+   "published": "2026-12-10",
+   "summary": "صلالة في 10 ديسمبر 2026 /العُمانية/ أقيم اليوم بمجمع السلطان قابوس الشبابي للثقافة والترفيه بصلالة فعاليات المهرجان السنوي السابع للأشخاص ذوي الإعاقة الذي نظمته المديرية العامة للثقافة والرياضة والشباب بمحافظة ...",
+   "event": {
+    "name": "المهرجان السنوي السابع للأشخاص ذوي الإعاقة الذي",
+    "start": "2026-12-10",
+    "end": "2026-12-10",
+    "venue": "Salalah",
+    "organizer": ""
+   },
+   "image": "https://omannews.gov.om/images/topics/pictures/moi940504159.jpg"
+  },
+  {
+   "id": "4ce049682a8d",
+   "title": "ثمانية أشواط في السباق الثامن لسباقات الخيل بمضمار الرحبة",
+   "url": "https://www.omannews.gov.om/topics/ar/121/show/478044/",
+   "source": "العُمانية · محافظة جنوب الباطنة",
+   "lang": "ar",
+   "published": "2026-12-10",
+   "summary": "بركاء في 10 ديسمبر 2026 /العُمانية/ نظم الاتحاد العُماني للفروسية والسباق اليوم السباق الثامن للموسم 2026 / 2027 على مضمار الرحبة لسباقات الخيل بولاية بركاء بمحافظة جنوب الباطنة. واشتمل السباق على /8/ أشواط؛ خصصت خمسة منها ...",
+   "event": {
+    "name": "ثمانية أشواط في السباق الثامن لسباقات الخيل بمضمار الرحبة",
+    "start": "2026-12-10",
+    "end": "2026-12-10",
+    "venue": "Sohar",
+    "organizer": ""
+   },
+   "image": "https://omannews.gov.om/images/topics/pictures/moi390872204.jpg"
+  },
+  {
    "id": "eb24dc8f024e",
    "title": "مؤتمر وطني بإبراء يستعرض مستجدات الرضاعة الطبيعية",
    "url": "https://www.omannews.gov.om/topics/ar/126/show/478018/",
-   "source": "وكالة الأنباء العُمانية",
+   "source": "العُمانية · محافظة شمال الشرقية",
    "lang": "ar",
    "published": "2026-12-10",
    "summary": "إبراء في 10 ديسمبر 2026 /العُمانية/ ناقش المؤتمر الوطني لمستجدات الرضاعة الطبيعية، الذي نظمه مستشفى إبراء بمحافظة شمال الشرقية بالتعاون مع وزارة الصحة اليوم، أحدث المستجدات العلمية والبحثية والممارسات السريرية في مجال ...",
@@ -868,27 +1262,27 @@
    ]
   },
   {
-   "id": "7fa8a22d737d",
-   "title": "فتح باب التسجيل للنسخة الثالثة من جائزة الإجادة الرقمية في القطاع الحكومي 2026",
-   "url": "https://www.omannews.gov.om/topics/ar/7/show/478016/",
-   "source": "وكالة الأنباء العُمانية",
+   "id": "b1455c62dc1e",
+   "title": "تسعة أشواط في منافسات سباق الهجن بولاية هيما",
+   "url": "https://www.omannews.gov.om/topics/ar/125/show/478024/",
+   "source": "العُمانية · محافظة الوسطى",
    "lang": "ar",
    "published": "2026-12-10",
-   "summary": "مسقط في 10 ديسمبر 2026 /العُمانية/ أعلنتْ وزارة النقل والاتصالات وتقنية المعلومات، مُمثَّلةً في البرنامج الوطني للتحوُّل الرقمي",
+   "summary": "هيما في 10 ديسمبر 2026 /العُمانية/ أُقيمت اليوم على ميدان هيما لسباقات الهجن بمحافظة الوسطى منافسات سباق الهجن الذي نظّمه الاتحاد العُماني لسباقات الهجن لملاك ومضمري الهجن من أبناء محافظة الوسطى بدعم من شركة",
    "event": {
-    "name": "جائزة الإجادة الرقمية في القطاع الحكومي 2026",
+    "name": "تسعة أشواط في منافسات سباق الهجن بولاية هيما",
     "start": "2026-12-10",
     "end": "2026-12-10",
     "venue": "",
     "organizer": ""
    },
-   "image": "https://omannews.gov.om/images/topics/pictures/moi734831085.png"
+   "image": "https://omannews.gov.om/images/topics/pictures/moi909788298.jpg"
   },
   {
    "id": "0aba07df67b6",
    "title": "انطلاق أولى منافسات سباق عُمان للجري الجبلي لمسافة 100 كيلومتر من ولاية الحمراء",
    "url": "https://www.omannews.gov.om/topics/ar/8/show/478015/",
-   "source": "وكالة الأنباء العُمانية",
+   "source": "العُمانية · رياضة",
    "lang": "ar",
    "published": "2026-12-10",
    "summary": "الحمراء في 10 ديسمبر 2026 /العُمانية/ انطلقت اليوم من ولاية الحمراء بمحافظة الداخلية أولى منافسات سباق عُمان للجري الجبلي (Oman by UTMB)، بمشاركة 338 عدّاءً وعدّاءةً في سباق الجبل العريق لمسافة 100 كيلومتر. رعى الانطلاق ...",
@@ -914,21 +1308,15 @@
    ]
   },
   {
-   "id": "cb7d69a352f4",
-   "title": "فعاليات متنوعة تجسّد الاهتمام بالأشخاص ذوي الإعاقة في ظفار",
-   "url": "https://www.omannews.gov.om/topics/ar/116/show/478011/",
-   "source": "العُمانية · محافظة ظفار",
+   "id": "5e6a22397e2d",
+   "title": "صندوق تقاعد الأجهزة العسكرية والأمنية ينظم ملتقى من القيم إلى الأثر",
+   "url": "https://www.omandaily.om/article/1216757",
+   "source": "جريدة عُمان · عُمان اليوم",
    "lang": "ar",
    "published": "2026-12-10",
-   "summary": "صلالة في 10 ديسمبر 2026 /العُمانية/ أقيم اليوم بمجمع السلطان قابوس الشبابي للثقافة والترفيه بصلالة فعاليات المهرجان السنوي السابع للأشخاص ذوي الإعاقة الذي نظمته المديرية العامة للثقافة والرياضة والشباب بمحافظة ...",
-   "event": {
-    "name": "المهرجان السنوي السابع للأشخاص ذوي الإعاقة الذي",
-    "start": "2026-12-10",
-    "end": "2026-12-10",
-    "venue": "Salalah",
-    "organizer": ""
-   },
-   "image": "https://omannews.gov.om/images/topics/pictures/moi940504159.jpg"
+   "summary": "العُمانية: نظّم صندوق تقاعد الأجهزة العسكرية والأمنية اليوم ملتقى (من القيم إلى الأثر) تحت رعاية معالي الدكتور محمد بن ناصر الزعابي أمين عام وزارة الدفاع رئيس مجلس إدارة صندوق تقاعد الأجهزة...",
+   "event": null,
+   "image": "https://www.omandaily.om/omandaily/uploads/images/2026/12/10/thumbs/400x400/3608111.jpg"
   },
   {
    "id": "135d2f82d110",
@@ -992,24 +1380,6 @@
    "image": "https://www.omandaily.om/omandaily/uploads/images/2026/12/10/thumbs/400x400/3607199.jpg"
   },
   {
-   "id": "00b3ca856e4f",
-   "title": "اختتام أعمال مختبرات ملتقى مسقط للابتكار والتنمية 2026",
-   "url": "https://www.omandaily.om/article/1216700",
-   "source": "جريدة عُمان · عُمان اليوم",
-   "lang": "ar",
-   "published": "2026-12-10",
-   "summary": "العُمانية: اختتمت اليوم أعمال مختبرات ملتقى مسقط للابتكار والتنمية 2026، التي نظمتها محافظة مسقط بالتعاون مع جامعة التقنية والعلوم التطبيقية بمسقط والأكاديمية السلطانية للإدارة، واستمرت خمسة...",
-   "event": null,
-   "image": "https://www.omandaily.om/omandaily/uploads/images/2026/12/10/thumbs/400x400/3606860.jpg",
-   "also": [
-    {
-     "source": "العُمانية · محافظة مسقط",
-     "url": "https://www.omannews.gov.om/topics/ar/115/show/477759/",
-     "title": "انطلاقُ مختبرات ملتقى مسقط للابتكار والتّنمية لتطوير المُبادرات والمشروعات التنمويّة"
-    }
-   ]
-  },
-  {
    "id": "0381e846fdb9",
    "title": "غدًا.. افتتاح منافسات بطولة الريشة الطائرة",
    "url": "https://www.omandaily.om/article/1216715",
@@ -1022,8 +1392,7 @@
     "start": "2026-12-11",
     "end": "2026-12-11",
     "venue": "",
-    "organizer": "اللجنة",
-    "matched_event_id": "498598c52bb5"
+    "organizer": "اللجنة"
    },
    "image": "https://www.omandaily.om/omandaily/uploads/images/2026/12/10/thumbs/400x400/3607031.jpg"
   },
@@ -1065,23 +1434,6 @@
    "summary": "كرّم مركز الوفاء لتأهيل الأشخاص ذوي الإعاقة بولاية المضيبي بمحافظة شمال الشرقية طلبته الفائزين في المسابقات الرياضية بالمهرجان السنوي السابع للأشخاص ذوي الإعاقة على مستوى سلطنة عُمان، تقديرًا...",
    "event": null,
    "image": "https://www.omandaily.om/omandaily/uploads/images/2026/12/10/thumbs/400x400/3606929.jpg"
-  },
-  {
-   "id": "b0d9b1ca3e80",
-   "title": "الأحد المقبل.. انطلاق منافسات السباق العام للهجن ببركاء",
-   "url": "https://www.omandaily.om/article/1216705",
-   "source": "جريدة عُمان · الرياضية",
-   "lang": "ar",
-   "published": "2026-12-10",
-   "summary": "تنطلق الأحد المقبل بمضمار الفليج لسباقات الهجن بولاية بركاء منافسات السباق العام للهجن لعام 2026م، الذي تنظمه الهجانة السلطانية بشؤون البلاط السلطاني خلال الفترة من 13 إلى 17 ديسمبر الجاري، ويتضمن...",
-   "event": {
-    "name": "مهرجان كأس جلالة السلطان للهجن",
-    "start": "2026-12-13",
-    "end": "2026-12-17",
-    "venue": "",
-    "organizer": "الهجانة السلطانية بشؤون البلاط السلطاني خلال الفترة من 13 إل"
-   },
-   "image": "https://www.omandaily.om/omandaily/uploads/images/2026/12/10/thumbs/400x400/3606921.jpg"
   },
   {
    "id": "c618083357b2",
@@ -1136,14 +1488,7 @@
    "published": "2026-12-09",
    "summary": "Muscat Arbitration, Mediation Days 2026 Issues Recommendations Muscat, 9 Dec 2026 (ONA) — In its conclusion, the",
    "event": null,
-   "image": "https://omannews.gov.om/images/topics/pictures/moi791554819.jpeg",
-   "also": [
-    {
-     "source": "Oman News Agency",
-     "url": "https://www.omannews.gov.om/topics/en/79/show/132407/",
-     "title": "Second Edition of “Muscat Arbitration and Mediation Days 2026” Kicks Off"
-    }
-   ]
+   "image": "https://omannews.gov.om/images/topics/pictures/moi791554819.jpeg"
   },
   {
    "id": "5f8444272802",
@@ -1215,8 +1560,7 @@
     "start": "2026-12-09",
     "end": "2026-12-11",
     "venue": "",
-    "organizer": "",
-    "matched_event_id": "97fd1c2db394"
+    "organizer": ""
    },
    "image": "https://omannews.gov.om/images/topics/pictures/moi766203217.jpeg"
   },
@@ -1235,14 +1579,7 @@
     "venue": "Nizwa",
     "organizer": "المؤتمر في إطار جهود جامعة التقنية والعلوم التطبيقية لتعزيز"
    },
-   "image": "https://omannews.gov.om/images/topics/pictures/moi735281322.jpeg",
-   "also": [
-    {
-     "source": "جريدة عُمان · عُمان اليوم",
-     "url": "https://www.omandaily.om/article/1216661",
-     "title": "78 ورقة بحثية في المؤتمر الثاني للبحوث بجامعة التقنية بنزوى"
-    }
-   ]
+   "image": "https://omannews.gov.om/images/topics/pictures/moi735281322.jpeg"
   },
   {
    "id": "cec675e33d48",
@@ -1276,14 +1613,7 @@
     "venue": "Sultan Qaboos University",
     "organizer": ""
    },
-   "image": "https://omannews.gov.om/images/topics/pictures/moi527440581.jpg",
-   "also": [
-    {
-     "source": "جريدة عُمان · عُمان اليوم",
-     "url": "https://www.omandaily.om/article/1216645",
-     "title": "ندوة علمية بإبراء تستعرض جهود علماء عُمان في خدمة علوم القرآن"
-    }
-   ]
+   "image": "https://omannews.gov.om/images/topics/pictures/moi527440581.jpg"
   },
   {
    "id": "3f6ba31326b3",
@@ -1320,34 +1650,6 @@
    "image": "https://omannews.gov.om/images/topics/pictures/moi595917693.jpg"
   },
   {
-   "id": "b3882752442b",
-   "title": "حلقة عمل \"تطبيق نهج الصحة والسلام\" تؤكد أهمية توفير الخدمات والتدخلات دون تمييز",
-   "url": "https://www.omandaily.om/article/1216655",
-   "source": "جريدة عُمان · عُمان اليوم",
-   "lang": "ar",
-   "published": "2026-12-09",
-   "summary": "اختتمت وزارة الصحة اليوم حلقة عمل \"تطبيق نهج الصحة والسلام في النظم الصحية\"، والتي شارك فيها نحو 30 مشاركًا من سبع دول من إقليم شرق المتوسط وأوروبا، إلى جانب مشاركين من سلطنة عُمان يمثلون عددًا من...",
-   "event": null,
-   "image": "https://www.omandaily.om/omandaily/uploads/images/2026/12/09/thumbs/400x400/3606377.jpg"
-  },
-  {
-   "id": "7908836b35e7",
-   "title": "حلقة عمل بمسقط تستعرض الضمانات القانونية وآليات دعم منظومة الحماية الوطنية للمرأة",
-   "url": "https://www.omandaily.om/article/1216653",
-   "source": "جريدة عُمان · عُمان اليوم",
-   "lang": "ar",
-   "published": "2026-12-09",
-   "summary": "\"عمان\": ناقشت حلقة عمل نظّمتها وزارة التنمية الاجتماعية اليوم بعنوان \"منظومة الحماية الوطنية للمرأة: الأدوار والتكامل المؤسسي\"، الأطر التشريعية والضمانات القانونية الكفيلة بصون حقوق المرأة في...",
-   "event": {
-    "name": "حلقة عمل بمسقط تستعرض الضمانات القانونية وآليات دعم منظومة الحماية الوطنية للمرأة",
-    "start": "2026-12-10",
-    "end": "2026-12-10",
-    "venue": "",
-    "organizer": "الحلقة ضمن أنشطة النسخة السابعة من الحملة الوطنية \"قرّي عينً"
-   },
-   "image": "https://www.omandaily.om/omandaily/uploads/images/2026/12/09/thumbs/400x400/3606303.jpg"
-  },
-  {
    "id": "bffbc89fa917",
    "title": "مواجهتان في نصف نهائي بطولة عُمان للكريكيت النسائي",
    "url": "https://www.omandaily.om/article/1216638",
@@ -1357,17 +1659,6 @@
    "summary": "تُقام غدًا الخميس مباراتا الدور نصف النهائي من النسخة الأولى لبطولة عُمان للكريكيت النسائية، بمشاركة أربعة فرق تأهلت إلى المربع الذهبي بعد ختام منافسات المرحلة الأولى، في سباق لحسم بطاقتي التأهل...",
    "event": null,
    "image": "https://www.omandaily.om/omandaily/uploads/images/2026/12/09/thumbs/400x400/3605738.jpg"
-  },
-  {
-   "id": "282c68d5111b",
-   "title": "3 لقاءات في الأسبوع الثالث من المرحلة الثانية للدوري الأولمبي",
-   "url": "https://www.omandaily.om/article/1216634",
-   "source": "جريدة عُمان · الرياضية",
-   "lang": "ar",
-   "published": "2026-12-09",
-   "summary": "تُفتتح غدًا الخميس منافسات الأسبوع الثالث من المرحلة الثانية للدوري الأولمبي لكرة القدم تحت 21 عامًا، بإقامة ثلاث مباريات قوية، فيلتقي صحم مع النصر على ملعب نادي صحم في الساعة الـ3:30 مساءً، ضمن...",
-   "event": null,
-   "image": "https://www.omandaily.om/omandaily/uploads/images/2026/12/09/thumbs/400x400/3605602.jpg"
   },
   {
    "id": "25609a5b2e01",
@@ -1521,17 +1812,6 @@
    "image": "https://omannews.gov.om/images/topics/pictures/moi746567502.jpg"
   },
   {
-   "id": "dd6650f63c01",
-   "title": "الاتحاد الدولي لليد يختتم زيارته لمحافظة ظفار تأهبًا لمونديال الشاطئية",
-   "url": "https://www.omandaily.om/article/1216553",
-   "source": "جريدة عُمان · الرياضية",
-   "lang": "ar",
-   "published": "2026-12-08",
-   "summary": "\"عمان\": اختتم وفد الاتحاد الدولي لكرة اليد (IHF) زيارته التفقدية إلى محافظة ظفار والتي جاءت للاطلاع على المواقع والمنشآت الرياضية المقترحة لاستضافة بطولة كأس العالم لكرة اليد الشاطئية 2028م بمحافظة...",
-   "event": null,
-   "image": "https://www.omandaily.om/omandaily/uploads/images/2026/12/08/thumbs/400x400/3604473.jpg"
-  },
-  {
    "id": "a410a310fc22",
    "title": "\"العمارة العمانية\" محور معرض إشراقات بصرية لمعلمي الفنون التشكيلية بالداخلية",
    "url": "https://www.omandaily.om/article/1216583",
@@ -1577,8 +1857,7 @@
     "start": "2026-12-07",
     "end": "2026-12-11",
     "venue": "",
-    "organizer": "",
-    "matched_event_id": "5b998f10950c"
+    "organizer": ""
    },
    "image": "https://www.omanobserver.om/omanobserver/uploads/images/2026/12/07/thumbs/600x600/3603925.jpg"
   },
@@ -1759,21 +2038,15 @@
    "image": "https://www.omanobserver.om/omanobserver/uploads/images/2026/12/06/thumbs/600x600/3602224.jpg"
   },
   {
-   "id": "fe882217ba60",
-   "title": "Zahia desert rally marks milestone for women in Oman’s motorsport",
-   "url": "https://www.omanobserver.om/article/1200747/sports/motor-sports/zahia-desert-rally-marks-milestone-for-women-in-omans-motorsport",
-   "source": "Oman Observer · Sports",
-   "lang": "en",
+   "id": "344196d6b727",
+   "title": "انطلاقُ مختبرات ملتقى مسقط للابتكار والتّنمية لتطوير المُبادرات والمشروعات التنمويّة",
+   "url": "https://www.omannews.gov.om/topics/ar/115/show/477759/",
+   "source": "العُمانية · محافظة مسقط",
+   "lang": "ar",
    "published": "2026-12-06",
-   "summary": "MUSCAT: Oman’s first ladies’ desert rally, Zahia, made its debut on Friday, December 4, 2026, as part of the Bidiyah Carnival Festival, marking a...",
-   "event": {
-    "name": "Bidiyah Carnival Festival",
-    "start": "2026-12-04",
-    "end": "2026-12-04",
-    "venue": "Bidiyah",
-    "organizer": ""
-   },
-   "image": "https://www.omanobserver.om/omanobserver/uploads/images/2026/12/06/thumbs/600x600/3602418.jpg"
+   "summary": "مسقط في 6 ديسمبر 2026 /العُمانية/ انطلقت اليوم أعمال مختبرات ملتقى مسقط للابتكار والتنمية 2026، التي تنظمها محافظة مسقط بالتعاون مع جامعة التقنية والعلوم التطبيقية بمسقط والأكاديمية السلطانية للإدارة، وتستمر حتى يوم ...",
+   "event": null,
+   "image": "https://omannews.gov.om/images/topics/pictures/moi837857529.jpeg"
   },
   {
    "id": "47849ca9739e",
@@ -2580,24 +2853,6 @@
      "title": "بدء أعمال المؤتمر الدولي لمقاومة مضادات الميكروبات بمحافظة الداخلية"
     }
    ]
-  },
-  {
-   "id": "8e2a5b569376",
-   "title": "عُمان للكريكيت يطلق بطولة «D20» النسائية لتعزيز حضور اللعبة محليًا",
-   "url": "https://www.omannews.gov.om/topics/ar/8/show/477135/",
-   "source": "العُمانية · رياضة",
-   "lang": "ar",
-   "published": "2026-11-22",
-   "summary": "العامرات في 22 نوفمبر 2026 /العُمانية/ أعلن عُمان للكريكيت عن إطلاق بطولة «D20» النسائية، في خطوة تهدف إلى تطوير منظومة الكريكيت النسائية في سلطنة عُمان، وتوسيع قاعدة ممارستها، وتعزيز فرص اللاعبات في المنافسة والتطور ...",
-   "event": {
-    "name": "عُمان للكريكيت يطلق بطولة «D20» النسائية لتعزيز حضور اللعبة محليًا",
-    "start": "2026-11-22",
-    "end": "2026-12-16",
-    "venue": "",
-    "organizer": "",
-    "matched_event_id": "f40dfce13e85"
-   },
-   "image": "https://omannews.gov.om/images/topics/pictures/moi558821509.jpeg"
   },
   {
    "id": "8e70916b5120",
@@ -3721,14 +3976,7 @@
     "venue": "",
     "organizer": ""
    },
-   "image": "https://omannews.gov.om/images/topics/pictures/moi144528471.jfif",
-   "also": [
-    {
-     "source": "العُمانية · محافظة شمال الشرقية",
-     "url": "https://www.omannews.gov.om/topics/ar/126/show/475811/",
-     "title": "مؤتمر بشمال الشرقية يناقش أحدث تقنيات أشعة الأسنان وسلامة المرضى"
-    }
-   ]
+   "image": "https://omannews.gov.om/images/topics/pictures/moi144528471.jfif"
   },
   {
    "id": "12368f2c4126",
@@ -3746,85 +3994,6 @@
     "organizer": ""
    },
    "image": "https://omannews.gov.om/images/topics/pictures/moi816887000.jpg"
-  },
-  {
-   "id": "429cae0cabe8",
-   "title": "تدشين تطبيق وليّ الأمر لنظام درب السلامة للحافلات المدرسيّة",
-   "url": "https://www.omannews.gov.om/topics/ar/115/show/475857/",
-   "source": "العُمانية · محافظة مسقط",
-   "lang": "ar",
-   "published": "2026-10-28",
-   "summary": "مسقط في 28 أكتوبر 2026 /العُمانية/ أقامت المديرية العامّة للتعليم بمُحافظة مسقط اليوم حفل تدشين تطبيق وليّ الأمر لنظام درب السلامة للحافلات المدرسيّة، وذلك تحت رعاية سعادة الدكتور أحمد بن ناصر البكري وكيل وزارة الثروة ...",
-   "event": {
-    "name": "تدشين تطبيق وليّ الأمر لنظام درب السلامة للحافلات المدرسيّة",
-    "start": "2026-10-28",
-    "end": "2026-10-28",
-    "venue": "",
-    "organizer": ""
-   },
-   "image": "https://omannews.gov.om/images/topics/pictures/moi99252783.jpeg"
-  },
-  {
-   "id": "9a4d8b2548cd",
-   "title": "ملتقى \"مدن سعيدة ومزدهرة للجميع\" يستعرض مستقبل التخطيط الحضري بالداخلية",
-   "url": "https://www.omannews.gov.om/topics/ar/119/show/475835/",
-   "source": "العُمانية · محافظة الداخلية",
-   "lang": "ar",
-   "published": "2026-10-28",
-   "summary": "​نزوى في 28 أكتوبر 2026 /العُمانية/ استعرض ملتقى",
-   "event": {
-    "name": "ملتقى مدن سعيدة ومزدهرة للجميع",
-    "start": "2026-10-28",
-    "end": "2026-10-28",
-    "venue": "Nizwa",
-    "organizer": "جلسات حوارية بين المختصين لتبادل الخبرات وتكامل الجهود بين ا"
-   },
-   "image": "https://omannews.gov.om/images/topics/pictures/moi843280922.jpg"
-  },
-  {
-   "id": "1a8857731c37",
-   "title": "ندوةُ \"جنوب الباطنة في ذاكرة التاريخ العُماني\" توصي بتعزيز السياحة الثقافية",
-   "url": "https://www.omannews.gov.om/topics/ar/121/show/475838/",
-   "source": "العُمانية · محافظة جنوب الباطنة",
-   "lang": "ar",
-   "published": "2026-10-28",
-   "summary": "الرستاق في 28 أكتوبر 2026 /العُمانية/ أوصت ندوة",
-   "event": {
-    "name": "ندوة محافظة جنوب الباطنة في ذاكرة التاريخ العُماني",
-    "start": "2026-10-28",
-    "end": "2026-10-28",
-    "venue": "",
-    "organizer": ""
-   },
-   "image": "https://omannews.gov.om/images/topics/pictures/moi601964008.jpg"
-  },
-  {
-   "id": "502d145c6e9c",
-   "title": "معرضٌ وثائقيٌّ بالرستاق يستعرض أكثر من ألفي وثيقة ومادة تاريخية ويوثق إرث جنوب الباطنة",
-   "url": "https://www.omannews.gov.om/topics/ar/121/show/475820/",
-   "source": "العُمانية · محافظة جنوب الباطنة",
-   "lang": "ar",
-   "published": "2026-10-28",
-   "summary": "الرستاق في 28 أكتوبر2026 /العُمانية/ يسلّط المعرض الوثائقي المصاحب لندوة /محافظة جنوب الباطنة في ذاكرة التاريخ العُماني/، الضوء على التاريخ العُماني وإرث محافظة جنوب الباطنة الحضاري والثقافي، من خلال عرض أكثر من ألفي ...",
-   "event": null,
-   "image": "https://omannews.gov.om/images/topics/pictures/moi233165033.jpg"
-  },
-  {
-   "id": "5bef6021eb0b",
-   "title": "فوز 3 مشاريع طلابية بجامعة التقنية والعلوم التطبيقية بالمصنعة في هاكاثون التحول الرقمي للقطاعات الصناعية المتعددة 2026",
-   "url": "https://www.omannews.gov.om/topics/ar/121/show/475819/",
-   "source": "العُمانية · محافظة جنوب الباطنة",
-   "lang": "ar",
-   "published": "2026-10-28",
-   "summary": "المصنعة في 28 أكتوبر 2026 /العُمانية/ يبرز فوز 3 مشاريع من جامعة التقنية والعلوم التطبيقية في المصنعة بمحافظة جنوب الباطنة في هاكاثون التحول الرقمي للقطاعات الصناعية المتعددة 2026 الذي نظمته الجامعة بمحافظة الوسطى، دور ...",
-   "event": {
-    "name": "هاكاثون التحول الرقمي للقطاعات الصناعية المتعددة 2026",
-    "start": "2026-10-28",
-    "end": "2026-10-28",
-    "venue": "Duqm",
-    "organizer": ""
-   },
-   "image": "https://omannews.gov.om/images/topics/pictures/moi536189972.jpg"
   }
  ]
 }
