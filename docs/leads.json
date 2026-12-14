@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T17:20:08+00:00",
+ "generated_at": "2026-12-14T18:55:19+00:00",
  "leads": [
   {
    "title": "Musandam Winter 2026",
@@ -20,23 +20,15 @@
   {
    "title": "مهرجان كأس جلالة السلطان للهجن",
    "url": "https://www.omandaily.om/article/1216705",
-   "source": "news:omandaily-sport",
-   "found": "2026-12-10",
-   "start": "2026-12-13",
-   "status": "Lead – verify"
-  },
-  {
-   "title": "Christmas Carols 2026",
-   "url": "https://allevents.in/muscat/christmas-carols-2026/100002005587841222",
-   "source": "allevents-muscat",
-   "found": "2026-12-08",
-   "start": "2026-12-14",
-   "status": "Needs review"
+   "source": "recurrence",
+   "found": "2026-12-14",
+   "start": "2027-12-12",
+   "status": "Expected – confirm"
   },
   {
    "title": "أسبوع بقيادة مدرب المنتخب محمد العويسي",
    "url": "https://www.omandaily.om/article/1216707",
-   "source": "news:omandaily-sport",
+   "source": "news:omandaily",
    "found": "2026-12-10",
    "start": "2026-12-14",
    "status": "Lead – verify"
@@ -46,6 +38,14 @@
    "url": "https://allevents.in/muscat/only-oman-tour-07-days-and-06-nights-december-2026/200031185223451",
    "source": "allevents-muscat",
    "found": "2026-12-02",
+   "start": "2026-12-15",
+   "status": "Needs review"
+  },
+  {
+   "title": "The Silent Book Club - Meetup 4",
+   "url": "https://allevents.in/muscat/the-silent-book-club-meetup-4/200031266577535",
+   "source": "allevents-muscat",
+   "found": "2026-12-14",
    "start": "2026-12-15",
    "status": "Needs review"
   },
@@ -98,9 +98,17 @@
    "status": "Lead – verify"
   },
   {
+   "title": "الأسبوع القادم",
+   "url": "https://www.omandaily.om/article/1216815",
+   "source": "news:omandaily",
+   "found": "2026-12-12",
+   "start": "2026-12-21",
+   "status": "Lead – verify"
+  },
+  {
    "title": "المؤتمر والمعرض الدولي للتمكين والاستثمار الاجتماعي في",
    "url": "https://www.omandaily.om/article/1216885",
-   "source": "news:omandaily",
+   "source": "news:omandaily-today",
    "found": "2026-12-13",
    "start": "2026-12-21",
    "status": "Lead – verify"
@@ -144,6 +152,14 @@
    "found": "2026-12-03",
    "start": "2027-01-08",
    "status": "Lead – verify"
+  },
+  {
+   "title": "Oman Desert Marathon 2027",
+   "url": "https://www.omandesertmarathon.com/",
+   "source": "annual:Oman Desert Marathon",
+   "found": "2026-12-14",
+   "start": "2027-01-09",
+   "status": "Expected – confirm"
   },
   {
    "title": "Kitchen & Bathroom Show",
@@ -282,6 +298,14 @@
    "status": "Expected – confirm"
   },
   {
+   "title": "الأربعاء.. إعلان الفائزين بمسابقة السلطان قابوس للقرآن الكريم في دورتها الـ34",
+   "url": "https://www.omandaily.om/article/1216951",
+   "source": "news:omandaily",
+   "found": "2026-12-14",
+   "start": "2027-04-21",
+   "status": "Lead – verify"
+  },
+  {
    "title": "Enterprise AI Expo 2027",
    "url": "https://aienterpriseexpo.com/",
    "source": "recurrence",
@@ -303,6 +327,14 @@
    "source": "recurrence",
    "found": "2026-10-25",
    "start": "2027-08-18",
+   "status": "Expected – confirm"
+  },
+  {
+   "title": "COMEX",
+   "url": "https://www.instagram.com/comex.global/",
+   "source": "recurrence",
+   "found": "2026-12-14",
+   "start": "2027-09-05",
    "status": "Expected – confirm"
   },
   {
@@ -359,14 +391,6 @@
    "source": "recurrence",
    "found": "2026-12-05",
    "start": "2027-10-18",
-   "status": "Expected – confirm"
-  },
-  {
-   "title": "Muscat art",
-   "url": "https://ocec.om/event/muscat-art/",
-   "source": "recurrence",
-   "found": "2026-12-02",
-   "start": "2027-10-27",
    "status": "Expected – confirm"
   },
   {
@@ -474,14 +498,6 @@
    "status": "Expected – confirm"
   },
   {
-   "title": "Muscat Eat at Sultan Qaboos Sports Complex in Muscat",
-   "url": "https://muscat.platinumlist.net/event-tickets/109695/muscat-eat-at-sultan-qaboos-sports-complex-in-muscat",
-   "source": "recurrence",
-   "found": "2026-12-04",
-   "start": "2027-12-02",
-   "status": "Expected – confirm"
-  },
-  {
    "title": "Muscat International Ophthalmology Conference (MIOC 2027)",
    "url": "https://timesofoman.com/article/179902-muscat-international-joint-ophthalmology-conference-kicks-off",
    "source": "recurrence",
@@ -514,14 +530,6 @@
    "status": "Expected – confirm"
   },
   {
-   "title": "معرض محضة للعسل والتمور",
-   "url": "https://www.omannews.gov.om/topics/ar/118/show/477844/",
-   "source": "recurrence",
-   "found": "2026-12-08",
-   "start": "2027-12-06",
-   "status": "Expected – confirm"
-  },
-  {
    "title": "10th OMAN PLAST 2027",
    "url": "https://www.omanplast.net",
    "source": "recurrence",
@@ -535,22 +543,6 @@
    "source": "recurrence",
    "found": "2026-12-09",
    "start": "2027-12-07",
-   "status": "Expected – confirm"
-  },
-  {
-   "title": "Let’s Read",
-   "url": "https://experienceoman.om/events",
-   "source": "recurrence",
-   "found": "2026-12-13",
-   "start": "2027-12-11",
-   "status": "Expected – confirm"
-  },
-  {
-   "title": "فوز مجيس وصحار والسويق في بطولة شمال الباطنة للطائرة",
-   "url": "https://www.omandaily.om/article/1216766",
-   "source": "recurrence",
-   "found": "2026-12-12",
-   "start": "2027-12-09",
    "status": "Expected – confirm"
   },
   {
@@ -570,14 +562,6 @@
    "status": "Expected – confirm"
   },
   {
-   "title": "مؤتمر ومعرض عُمان الدولي العاشر للأمراض الجلدية",
-   "url": "https://www.omannews.gov.om/topics/ar/3/show/478049/",
-   "source": "recurrence",
-   "found": "2026-12-12",
-   "start": "2027-12-10",
-   "status": "Expected – confirm"
-  },
-  {
    "title": "9th OmanDerm International Conference & Exhibition",
    "url": "https://allevents.in/muscat/9th-omanderm-international-conference-and-exhibition/100001986150966005",
    "source": "recurrence",
@@ -586,67 +570,59 @@
    "status": "Expected – confirm"
   },
   {
-   "title": "Aise Kaise - A Stand-Up Comedy Show ft. Amit Tandon in Muscat",
-   "url": "https://muscat.platinumlist.net/event-tickets/109924/aise-kaise-a-stand-up-comedy-show-ft-amit-tandon-in-muscat",
+   "title": "Namaa Entrepreneurship Forum 2027",
+   "url": "https://experienceoman.om/events",
    "source": "recurrence",
-   "found": "2026-12-13",
+   "found": "2026-12-14",
+   "start": "2027-12-12",
+   "status": "Expected – confirm"
+  },
+  {
+   "title": "مؤتمر عُمان الدولي العاشر للأمراض الجلدية يوصي",
+   "url": "https://www.omannews.gov.om/topics/ar/3/show/478088/",
+   "source": "recurrence",
+   "found": "2026-12-14",
    "start": "2027-12-11",
    "status": "Expected – confirm"
   },
   {
-   "title": "Muscat Eat - Saint Levant Concert Live in Muscat",
-   "url": "https://muscat.platinumlist.net/event-tickets/107113/muscat-eat-saint-levant-live-in-concert",
+   "title": "17 شوطًا لفئة الحجايج في افتتاح منافسات السباق العام للهجن لعام 2026م بميدان الفليج",
+   "url": "https://www.omannews.gov.om/topics/ar/121/show/478128/",
    "source": "recurrence",
-   "found": "2026-12-13",
-   "start": "2027-12-11",
+   "found": "2026-12-14",
+   "start": "2027-12-12",
    "status": "Expected – confirm"
   },
   {
-   "title": "الأسبوع أنظمة صرف رواتب موظفي الحكومات في",
-   "url": "https://www.omannews.gov.om/topics/ar/5/show/478103/",
+   "title": "تعليميّة شمال الباطنة تكرّم الطلبة في الأولمبياد الوطني للابتكارات العلمية",
+   "url": "https://www.omannews.gov.om/topics/ar/120/show/478134/",
    "source": "recurrence",
-   "found": "2026-12-13",
-   "start": "2027-12-11",
+   "found": "2026-12-14",
+   "start": "2027-12-12",
    "status": "Expected – confirm"
   },
   {
-   "title": "بنك مسقط يحتفي بتخريج 210 من الكفاءات العُمانية",
-   "url": "https://www.omannews.gov.om/topics/ar/7/show/478097/",
+   "title": "حلقة عمل تستعرض مشروع قانون المعالجات التجارية لحماية الصناعة الوطنية وتعزيز تنافسيتها",
+   "url": "https://www.omannews.gov.om/topics/ar/7/show/478137/",
    "source": "recurrence",
-   "found": "2026-12-13",
-   "start": "2027-12-11",
+   "found": "2026-12-14",
+   "start": "2027-12-12",
    "status": "Expected – confirm"
   },
   {
-   "title": "جائزة لجنة التحكيم في مهرجان زاكورة الدولي",
-   "url": "https://www.omannews.gov.om/topics/ar/6/show/478108/",
+   "title": "كونجرس الدولي للمستشفى السلطاني 2027 والافتتاح الرسمي",
+   "url": "https://www.omandaily.om/article/1216829",
    "source": "recurrence",
-   "found": "2026-12-13",
-   "start": "2027-12-11",
+   "found": "2026-12-14",
+   "start": "2027-12-12",
    "status": "Expected – confirm"
   },
   {
-   "title": "سلطنة عُمان تُعرب عن تعازيها للصومال في ضحايا تحطم مروحية عسكرية",
-   "url": "https://www.omannews.gov.om/topics/ar/5/show/478107/",
+   "title": "ملتقى الأسرة العُمانية حول التربية الإيمانية للناشئة",
+   "url": "https://www.omannews.gov.om/topics/ar/3/show/478126/",
    "source": "recurrence",
-   "found": "2026-12-13",
-   "start": "2027-12-11",
-   "status": "Expected – confirm"
-  },
-  {
-   "title": "مؤتمر التمريض بإبراء يستعرض الممارسات السريرية وسلامة",
-   "url": "https://www.omannews.gov.om/topics/ar/126/show/478087/",
-   "source": "recurrence",
-   "found": "2026-12-13",
-   "start": "2027-12-11",
-   "status": "Expected – confirm"
-  },
-  {
-   "title": "مهرجان حمراء الدروع للإبل والموروث الشعبي في",
-   "url": "https://www.omannews.gov.om/topics/ar/124/show/478112/",
-   "source": "recurrence",
-   "found": "2026-12-13",
-   "start": "2027-12-11",
+   "found": "2026-12-14",
+   "start": "2027-12-12",
    "status": "Expected – confirm"
   }
  ]
