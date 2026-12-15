@@ -1,7 +1,7 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-14T18:55:19+00:00",
- "count": 274,
+ "generated_at": "2026-12-15T22:53:02+00:00",
+ "count": 290,
  "events": [
   {
    "schema_version": "1.0",
@@ -36,7 +36,7 @@
     "B"
    ],
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -80,7 +80,7 @@
     "B"
    ],
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -123,7 +123,7 @@
     "B"
    ],
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -167,7 +167,7 @@
     "B"
    ],
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -211,7 +211,7 @@
     "B"
    ],
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -254,7 +254,7 @@
     "B"
    ],
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -298,7 +298,7 @@
     "B"
    ],
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -342,7 +342,7 @@
     "B"
    ],
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -384,7 +384,7 @@
     "B"
    ],
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -428,7 +428,7 @@
     "B"
    ],
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -472,7 +472,7 @@
     "B"
    ],
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -515,7 +515,7 @@
     "B"
    ],
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -559,7 +559,7 @@
     "B"
    ],
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -603,7 +603,7 @@
     "B"
    ],
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -647,7 +647,7 @@
     "B"
    ],
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -692,7 +692,7 @@
     "B"
    ],
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -736,7 +736,7 @@
     "B"
    ],
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -780,7 +780,7 @@
     "B"
    ],
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -823,7 +823,7 @@
     "B"
    ],
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -867,7 +867,7 @@
     "B"
    ],
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -877,50 +877,6 @@
     "#DigitalOman",
     "#التحول_الرقمي",
     "#COMEX"
-   ]
-  },
-  {
-   "schema_version": "1.0",
-   "id": "7178387e0fea",
-   "version": 1,
-   "kind": "event",
-   "title": "AI, Automation &Emerging Technologies in Corrosion Prevention Workshop (Level 1)",
-   "start": "2026-09-07",
-   "end": "2026-09-10",
-   "start_time": "",
-   "end_time": "",
-   "previous_start": "",
-   "venue": "",
-   "city": "Muscat",
-   "region": "Oman",
-   "organizer": "AMPP Oman Chapter",
-   "organizer_url": "",
-   "audience": "",
-   "url": "https://amppoman.com/events",
-   "description": "",
-   "ticket_deadline": "",
-   "ticket_price": "",
-   "category": "Tech & AI",
-   "relevance": "High",
-   "score": 9,
-   "confidence": 30,
-   "status": "Past",
-   "sources": [
-    "organiser:AMPP Oman Chapter"
-   ],
-   "tiers": [
-    "D"
-   ],
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-14",
-   "workflow": {},
-   "hashtags": [
-    "#Oman",
-    "#OmanEvents",
-    "#فعاليات_عمان",
-    "#OmanTech",
-    "#DigitalOman",
-    "#التحول_الرقمي"
    ]
   },
   {
@@ -956,7 +912,7 @@
     "D"
    ],
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -997,7 +953,7 @@
     "B"
    ],
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -1041,7 +997,7 @@
     "A"
    ],
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -1085,7 +1041,7 @@
     "B"
    ],
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -1128,7 +1084,7 @@
     "B"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -1169,7 +1125,7 @@
     "B"
    ],
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -1213,7 +1169,7 @@
     "B"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -1256,7 +1212,7 @@
     "B"
    ],
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -1300,7 +1256,7 @@
     "B"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -1341,7 +1297,7 @@
     "B"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -1383,7 +1339,7 @@
     "B"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -1427,7 +1383,7 @@
     "B"
    ],
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -1471,7 +1427,7 @@
     "B"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -1514,7 +1470,7 @@
     "A"
    ],
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -1558,7 +1514,7 @@
     "B"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -1599,7 +1555,7 @@
     "A"
    ],
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -1641,56 +1597,13 @@
     "A"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
     "#OmanEvents",
     "#فعاليات_عمان"
    ]
-  },
-  {
-   "start_time": "18:00",
-   "end_time": "23:00",
-   "schema_version": "1.0",
-   "id": "c6708e15faaf",
-   "version": 2,
-   "kind": "event",
-   "title": "Weekend Special",
-   "start": "2026-11-13",
-   "end": "2026-11-15",
-   "previous_start": "",
-   "venue": "Madinat Qaboos, Muscat, Oman",
-   "city": "Muscat",
-   "region": "Oman",
-   "organizer": "Universal Queen",
-   "organizer_url": "https://allevents.in/org/universal-queen/28404635",
-   "audience": "",
-   "url": "https://allevents.in/muscat/weekend-special/200031033609438",
-   "description": "✨ Escape the Daily Rush & Treat Yourself to Pure Luxury in Madinat Sultan Qaboos! ✨ Looking for a peaceful, premium salon experience designed just for you? At Universal Queen Beauty Salon, we combine world-class products, skilled experts, and a serene, relaxing atmosphere to give you the pampering y",
-   "ticket_deadline": "",
-   "ticket_price": "",
-   "category": "General",
-   "relevance": "Low",
-   "score": 0,
-   "confidence": 50,
-   "status": "Removed",
-   "sources": [
-    "allevents-muscat"
-   ],
-   "tiers": [
-    "C"
-   ],
-   "first_seen": "2026-11-13",
-   "last_seen": "2026-11-13",
-   "workflow": {},
-   "hashtags": [
-    "#Oman",
-    "#OmanEvents",
-    "#فعاليات_عمان",
-    "#WeekendSpecial"
-   ],
-   "removed_on": "2026-11-14"
   },
   {
    "schema_version": "1.0",
@@ -1725,7 +1638,7 @@
     "B"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -1769,7 +1682,7 @@
     "B"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -1814,7 +1727,7 @@
     "D"
    ],
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {
     "brief": "2026-10-29",
     "announce": "2026-11-05",
@@ -1865,7 +1778,7 @@
     "A"
    ],
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -1951,7 +1864,7 @@
     "B"
    ],
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {
     "brief": "2026-11-12",
     "announce": "2026-11-15",
@@ -1999,7 +1912,7 @@
     "A"
    ],
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -2084,7 +1997,7 @@
     "A"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -2211,7 +2124,7 @@
     "B"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -2342,7 +2255,7 @@
     "B"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -2386,7 +2299,7 @@
     "B"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -2431,7 +2344,7 @@
     "A"
    ],
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -2474,7 +2387,7 @@
     "B"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -2518,7 +2431,7 @@
     "D"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -2563,7 +2476,7 @@
     "B"
    ],
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -2607,7 +2520,7 @@
     "B"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -2648,7 +2561,7 @@
     "B"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {
     "brief": "2026-11-22",
     "announce": "2026-11-25",
@@ -2693,7 +2606,7 @@
     "B"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -2735,7 +2648,7 @@
     "A"
    ],
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -2778,7 +2691,7 @@
     "A"
    ],
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -2907,7 +2820,7 @@
     "B"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -2994,7 +2907,7 @@
     "A"
    ],
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -3008,7 +2921,7 @@
   {
    "schema_version": "1.0",
    "id": "b65a00e29286",
-   "version": 7,
+   "version": 8,
    "kind": "event",
    "title": "LOGISTEX",
    "start": "2026-12-08",
@@ -3025,10 +2938,10 @@
    "url": "https://logistex.global/",
    "description": "As Oman strengthens its position as a leading global logistics hub, Logistex 2026 brings together industry leaders, technology innovators, and key stakeholders shaping the future of trade and supply chains.Taking place on 8–9 December 2026, the exhibition showcases the latest advancements in logistics, warehousing, transportation, maritime services, air cargo, and cross-border trade. The event…",
    "ticket_deadline": "",
-   "ticket_price": "Free",
+   "ticket_price": "",
    "category": "Industry & Energy",
-   "relevance": "High",
-   "score": 6,
+   "relevance": "Medium",
+   "score": 5,
    "confidence": 100,
    "status": "Past",
    "sources": [
@@ -3039,7 +2952,7 @@
     "A"
    ],
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -3083,7 +2996,7 @@
     "B"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -3127,7 +3040,7 @@
     "B"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -3348,7 +3261,7 @@
     "C"
    ],
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -3478,7 +3391,7 @@
     "D"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -3522,7 +3435,7 @@
     "D"
    ],
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -3565,7 +3478,7 @@
     "B"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {
     "brief": "2026-11-22",
     "announce": "2026-11-29",
@@ -3642,7 +3555,7 @@
   {
    "schema_version": "1.0",
    "id": "4194a18b9f86",
-   "version": 2,
+   "version": 3,
    "kind": "event",
    "title": "كونجرس الدولي للمستشفى السلطاني 2026 والافتتاح الرسمي",
    "start": "2026-12-13",
@@ -3663,62 +3576,16 @@
    "category": "General",
    "relevance": "Medium",
    "score": 4,
-   "confidence": 60,
-   "status": "Ongoing",
+   "confidence": 35,
+   "status": "Lead – verify",
    "sources": [
-    "news:omandaily",
-    "news:omandaily-today"
+    "news:omandaily"
    ],
    "tiers": [
     "D"
    ],
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-14",
-   "workflow": {
-    "brief": "2026-12-03",
-    "announce": "2026-12-06",
-    "reminder": "2026-12-11"
-   },
-   "hashtags": [
-    "#Oman",
-    "#OmanEvents",
-    "#فعاليات_عمان"
-   ]
-  },
-  {
-   "schema_version": "1.0",
-   "id": "b486b3eaac13",
-   "version": 1,
-   "kind": "event",
-   "title": "ملتقى الأسرة العُمانية حول التربية الإيمانية للناشئة",
-   "start": "2026-12-13",
-   "end": "2026-12-14",
-   "start_time": "",
-   "end_time": "",
-   "previous_start": "",
-   "venue": "Sultan Qaboos University",
-   "city": "Muscat",
-   "region": "Oman",
-   "organizer": "وزارة الأوقاف والشؤون الدينية",
-   "organizer_url": "",
-   "audience": "",
-   "url": "https://www.omannews.gov.om/topics/ar/3/show/478126/",
-   "description": "مسقط في 13 ديسمبر 2026 /العُمانية/ بدأت اليوم أعمال ملتقى الأسرة العُمانية تحت عنوان",
-   "ticket_deadline": "",
-   "ticket_price": "",
-   "category": "General",
-   "relevance": "Low",
-   "score": 0,
-   "confidence": 70,
-   "status": "Ongoing",
-   "sources": [
-    "news:ona-ar"
-   ],
-   "tiers": [
-    "B"
-   ],
-   "first_seen": "2026-12-13",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -3759,7 +3626,7 @@
     "B"
    ],
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -3800,7 +3667,7 @@
     "D"
    ],
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -3809,6 +3676,8 @@
    ]
   },
   {
+   "start_time": "17:30",
+   "end_time": "19:00",
    "schema_version": "1.0",
    "id": "2ec55a900b9e",
    "version": 2,
@@ -3816,8 +3685,6 @@
    "title": "Christmas Carols 2026",
    "start": "2026-12-14",
    "end": "2026-12-14",
-   "start_time": "17:30",
-   "end_time": "19:00",
    "previous_start": "",
    "venue": "British Embassy, Muscat",
    "city": "Muscat",
@@ -3886,7 +3753,7 @@
     "D"
    ],
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {
     "brief": "2026-12-04",
     "announce": "2026-12-07",
@@ -3897,47 +3764,6 @@
     "#OmanEvents",
     "#فعاليات_عمان",
     "#RoyalHospitalInternationalCongress"
-   ]
-  },
-  {
-   "schema_version": "1.0",
-   "id": "d5b74665a766",
-   "version": 1,
-   "kind": "event",
-   "title": "أسبوع البحث العلمي والابتكار وريادة الأعمال بالرستاق",
-   "start": "2026-12-14",
-   "end": "2026-12-14",
-   "start_time": "",
-   "end_time": "",
-   "previous_start": "",
-   "venue": "Sultan Qaboos University",
-   "city": "Rustaq",
-   "region": "Oman",
-   "organizer": "جلسة حوارية بعنوان «التكامل بين البحث العلمي والابتكار ورياد",
-   "organizer_url": "",
-   "audience": "",
-   "url": "https://www.omannews.gov.om/topics/ar/121/show/478199/",
-   "description": "الرستاق في 14 ديسمبر 2026 /العُمانية/ بدأت اليوم بكلية التربية بالرستاق، فعاليات أسبوع البحث العلمي والابتكار وريادة الأعمال، بمشاركة أكاديميين وباحثين وطلبة ومهتمين بمجالات البحث والابتكار وريادة الأعمال.وتضمن حفل ...",
-   "ticket_deadline": "",
-   "ticket_price": "",
-   "category": "General",
-   "relevance": "Low",
-   "score": 0,
-   "confidence": 70,
-   "status": "Ongoing",
-   "sources": [
-    "news:ona-ar"
-   ],
-   "tiers": [
-    "B"
-   ],
-   "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14",
-   "workflow": {},
-   "hashtags": [
-    "#Oman",
-    "#OmanEvents",
-    "#فعاليات_عمان"
    ]
   },
   {
@@ -3973,7 +3799,7 @@
     "D"
    ],
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -4014,7 +3840,7 @@
     "B"
    ],
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {
     "brief": "2026-12-04",
     "announce": "2026-12-07",
@@ -4059,7 +3885,7 @@
     "B"
    ],
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -4069,12 +3895,12 @@
   },
   {
    "schema_version": "1.0",
-   "id": "c2a61f2c9a97",
+   "id": "bef13c077932",
    "version": 1,
    "kind": "event",
-   "title": "قمة قادة مجموعة العشرين تبحث التحديات الجيوسياسية",
+   "title": "قمة العشرين في ميامي تطرح تسويات دولية",
    "start": "2026-12-14",
-   "end": "2026-12-14",
+   "end": "2026-12-15",
    "start_time": "",
    "end_time": "",
    "previous_start": "",
@@ -4084,13 +3910,13 @@
    "organizer": "",
    "organizer_url": "",
    "audience": "",
-   "url": "https://www.omannews.gov.om/topics/ar/5/show/478206/",
-   "description": "ميامي في 14 ديسمبر 2026 /العُمانية/ يبحث قادة مجموعة العشرين التحديات الجيوسياسية وأمن سلاسل الإمداد والحرب الروسية الأوكرانية في وقت لاحق اليوم بمدينة ميامي الأمريكية. وبدأ قادة العالم في الوصول إلى فلوريدا قبيل ...",
+   "url": "https://www.omannews.gov.om/topics/ar/5/show/478231/",
+   "description": "ميامي في 14 ديسمبر 2026 /العُمانية/ انطلقت اليوم بمدينة ميامي في ولاية فلوريدا الأمريكية، أعمال الدورة الحادية والعشرين لقمة قادة دول مجموعة العشرين (G20)، التي تستمر على مدى يومين. وتتركز أعمال القمة على ثلاثة محاور ...",
    "ticket_deadline": "",
    "ticket_price": "",
    "category": "General",
    "relevance": "Low",
-   "score": 0,
+   "score": 2,
    "confidence": 60,
    "status": "Ongoing",
    "sources": [
@@ -4099,8 +3925,8 @@
    "tiers": [
     "B"
    ],
-   "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -4141,172 +3967,7 @@
     "B"
    ],
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14",
-   "workflow": {},
-   "hashtags": [
-    "#Oman",
-    "#OmanEvents",
-    "#فعاليات_عمان"
-   ]
-  },
-  {
-   "schema_version": "1.0",
-   "id": "5ac42eacbd1a",
-   "version": 1,
-   "kind": "event",
-   "title": "ملتقى بجعلان بني بوعلي يستعرض التوجهات الاستراتيجية",
-   "start": "2026-12-14",
-   "end": "2026-12-14",
-   "start_time": "",
-   "end_time": "",
-   "previous_start": "",
-   "venue": "",
-   "city": "",
-   "region": "Oman",
-   "organizer": "المديرية العامة",
-   "organizer_url": "",
-   "audience": "",
-   "url": "https://www.omannews.gov.om/topics/ar/122/show/478209/",
-   "description": "جعلان بني بوعلي في 14 ديسمبر 2026 /العُمانية/ بدأت اليوم بولاية جعلان بني بوعلي أعمال ملتقى التوجهات الاستراتيجية الحديثة لتعزيز الأمن الغذائي، الذي تنظمه المديرية العامة للثروة السمكية وموارد المياه بجنوب الشرقية، تحت ...",
-   "ticket_deadline": "",
-   "ticket_price": "",
-   "category": "General",
-   "relevance": "Low",
-   "score": 0,
-   "confidence": 65,
-   "status": "Ongoing",
-   "sources": [
-    "news:ona-ar"
-   ],
-   "tiers": [
-    "B"
-   ],
-   "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14",
-   "workflow": {},
-   "hashtags": [
-    "#Oman",
-    "#OmanEvents",
-    "#فعاليات_عمان"
-   ]
-  },
-  {
-   "schema_version": "1.0",
-   "id": "5041977859b2",
-   "version": 1,
-   "kind": "event",
-   "title": "منتدى النحل (API Forum Ingushetia) بجمهورية إنغوشيا",
-   "start": "2026-12-14",
-   "end": "2026-12-14",
-   "start_time": "",
-   "end_time": "",
-   "previous_start": "",
-   "venue": "",
-   "city": "",
-   "region": "Oman",
-   "organizer": "",
-   "organizer_url": "",
-   "audience": "",
-   "url": "https://www.omannews.gov.om/topics/ar/3/show/478176/",
-   "description": "إنغوشيا في 14 ديسمبر 2026 /العُمانية/ حقق العسل العُماني إنجازًا دوليًّا جديدًا بحصوله على المراكز الثلاثة الأولى في المسابقة الدولية الثامنة للعسل، التي أُقيمت ضمن فعاليات منتدى النحل (API Forum Ingushetia) بجمهورية إنغوشيا في ...",
-   "ticket_deadline": "",
-   "ticket_price": "",
-   "category": "General",
-   "relevance": "Low",
-   "score": 0,
-   "confidence": 60,
-   "status": "Ongoing",
-   "sources": [
-    "news:ona-ar"
-   ],
-   "tiers": [
-    "B"
-   ],
-   "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14",
-   "workflow": {},
-   "hashtags": [
-    "#Oman",
-    "#OmanEvents",
-    "#فعاليات_عمان",
-    "#APIForumIngushetia"
-   ]
-  },
-  {
-   "schema_version": "1.0",
-   "id": "8b26afd3ba5e",
-   "version": 1,
-   "kind": "event",
-   "title": "مهرجان الظاهرة السياحي اليوم عن تفاصيل النسخة",
-   "start": "2026-12-14",
-   "end": "2026-12-14",
-   "start_time": "",
-   "end_time": "",
-   "previous_start": "",
-   "venue": "",
-   "city": "Ibri",
-   "region": "Oman",
-   "organizer": "",
-   "organizer_url": "",
-   "audience": "",
-   "url": "https://www.omannews.gov.om/topics/ar/124/show/478230/",
-   "description": "عبري في 14 ديسمبر 2026 /العُمانية/ كشفت اللجنة المنظمة لمهرجان الظاهرة السياحي اليوم عن تفاصيل النسخة الرابعة من المهرجان تحت شعار",
-   "ticket_deadline": "",
-   "ticket_price": "",
-   "category": "General",
-   "relevance": "Low",
-   "score": 2,
-   "confidence": 60,
-   "status": "Ongoing",
-   "sources": [
-    "news:ona-ar"
-   ],
-   "tiers": [
-    "B"
-   ],
-   "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14",
-   "workflow": {},
-   "hashtags": [
-    "#Oman",
-    "#OmanEvents",
-    "#فعاليات_عمان"
-   ]
-  },
-  {
-   "schema_version": "1.0",
-   "id": "8ad02f007bcc",
-   "version": 1,
-   "kind": "event",
-   "title": "مهرجان وهران الدولي للفيلم العربي",
-   "start": "2026-12-14",
-   "end": "2026-12-14",
-   "start_time": "",
-   "end_time": "",
-   "previous_start": "",
-   "venue": "",
-   "city": "",
-   "region": "Oman",
-   "organizer": "",
-   "organizer_url": "",
-   "audience": "",
-   "url": "https://www.omannews.gov.om/topics/ar/6/show/478183/",
-   "description": "الجزائر في 14 ديسمبر 2026 /العُمانية/ تحلّ سلطنة عُمان ضيف شرف على الدورة الـ14 لمهرجان وهران الدولي للفيلم العربي، الذي يُقام خلال الفترة من 18 إلى 24 ديسمبر الجاري بمدينة وهران الجزائرية، ببرنامج ثقافي وفني يُسلّط الضوء ...",
-   "ticket_deadline": "",
-   "ticket_price": "",
-   "category": "General",
-   "relevance": "Low",
-   "score": 2,
-   "confidence": 60,
-   "status": "Ongoing",
-   "sources": [
-    "news:ona-ar"
-   ],
-   "tiers": [
-    "B"
-   ],
-   "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -4347,7 +4008,7 @@
     "B"
    ],
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -4357,8 +4018,50 @@
   },
   {
    "schema_version": "1.0",
+   "id": "1edb15ba7293",
+   "version": 1,
+   "kind": "event",
+   "title": "20 شوطًا في اليوم الثالث من السباق العام للهجن بمضمار الفليج ببركاء",
+   "start": "2026-12-15",
+   "end": "2026-12-15",
+   "start_time": "",
+   "end_time": "",
+   "previous_start": "",
+   "venue": "",
+   "city": "Barka",
+   "region": "Oman",
+   "organizer": "الهجانة السُّلطانية",
+   "organizer_url": "",
+   "audience": "",
+   "url": "https://www.omannews.gov.om/topics/ar/8/show/478246/",
+   "description": "بركاء في 15 ديسمبر 2026 /العُمانية/ تواصلت اليوم بمضمار الفليج لسباقات الهجن بولاية بركاء بمحافظة جنوب الباطنة منافسات السباق العام للهجن لعام 2026م، الذي تنظمه الهجانة السُّلطانية بشؤون البلاط السُّلطاني، ضمن برنامج ...",
+   "ticket_deadline": "",
+   "ticket_price": "",
+   "category": "General",
+   "relevance": "Low",
+   "score": 0,
+   "confidence": 65,
+   "status": "Ongoing",
+   "sources": [
+    "news:ona-ar"
+   ],
+   "tiers": [
+    "B"
+   ],
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "workflow": {},
+   "hashtags": [
+    "#Oman",
+    "#OmanEvents",
+    "#فعاليات_عمان",
+    "#20"
+   ]
+  },
+  {
+   "schema_version": "1.0",
    "id": "0cfe8a808b5e",
-   "version": 2,
+   "version": 3,
    "kind": "event",
    "title": "Cut SME Software Costs: Build Your Own App in 20 Minutes (No Coding Needed)",
    "start": "2026-12-15",
@@ -4380,7 +4083,7 @@
    "relevance": "High",
    "score": 14,
    "confidence": 75,
-   "status": "Upcoming",
+   "status": "Ongoing",
    "sources": [
     "allevents-muscat",
     "eventbrite-muscat"
@@ -4389,7 +4092,7 @@
     "C"
    ],
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {
     "brief": "2026-11-24",
     "announce": "2026-12-01",
@@ -4410,7 +4113,7 @@
   {
    "schema_version": "1.0",
    "id": "a40d635400fb",
-   "version": 1,
+   "version": 2,
    "kind": "event",
    "title": "Musandam Carnival",
    "start": "2026-12-15",
@@ -4432,7 +4135,7 @@
    "relevance": "Low",
    "score": 1,
    "confidence": 65,
-   "status": "Upcoming",
+   "status": "Removed",
    "sources": [
     "experience-oman"
    ],
@@ -4447,12 +4150,13 @@
     "#OmanEvents",
     "#فعاليات_عمان",
     "#MusandamCarnival"
-   ]
+   ],
+   "removed_on": "2026-12-15"
   },
   {
    "schema_version": "1.0",
    "id": "009f5337aded",
-   "version": 1,
+   "version": 2,
    "kind": "event",
    "title": "Only Oman Tour – 07 Days and 06 Nights | December 2026",
    "start": "2026-12-15",
@@ -4474,7 +4178,7 @@
    "relevance": "Medium",
    "score": 5,
    "confidence": 50,
-   "status": "Needs review",
+   "status": "Removed",
    "sources": [
     "allevents-muscat"
    ],
@@ -4490,12 +4194,13 @@
     "#فعاليات_عمان",
     "#VisitOman",
     "#Muscat"
-   ]
+   ],
+   "removed_on": "2026-12-15"
   },
   {
    "schema_version": "1.0",
    "id": "fc54eb98f635",
-   "version": 1,
+   "version": 2,
    "kind": "event",
    "title": "The Silent Book Club - Meetup 4",
    "start": "2026-12-15",
@@ -4517,7 +4222,7 @@
    "relevance": "Low",
    "score": 0,
    "confidence": 50,
-   "status": "Needs review",
+   "status": "Removed",
    "sources": [
     "allevents-muscat"
    ],
@@ -4531,12 +4236,300 @@
     "#Oman",
     "#OmanEvents",
     "#فعاليات_عمان"
+   ],
+   "removed_on": "2026-12-15"
+  },
+  {
+   "schema_version": "1.0",
+   "id": "07a486f9d2a4",
+   "version": 1,
+   "kind": "event",
+   "title": "السفارة البحرينية بمسقط تقيم حفل استقبال بمناسبة العيد الوطني البحريني",
+   "start": "2026-12-15",
+   "end": "2026-12-15",
+   "start_time": "",
+   "end_time": "",
+   "previous_start": "",
+   "venue": "",
+   "city": "Muscat",
+   "region": "Oman",
+   "organizer": "",
+   "organizer_url": "",
+   "audience": "",
+   "url": "https://www.omannews.gov.om/topics/ar/3/show/478275/",
+   "description": "مسقط في 15 ديسمبر 2026 /العُمانية/ أقامت سفارة مملكة البحرين مساء اليوم حفل استقبال بمناسبة العيد الوطني للمملكة. حضر الحفل الذي أُقيم في مسقط صاحب السمو السيد تيمور بن أسعد آل سعيد رئيس مجلس محافظي البنك المركزي ...",
+   "ticket_deadline": "",
+   "ticket_price": "",
+   "category": "General",
+   "relevance": "Low",
+   "score": 0,
+   "confidence": 60,
+   "status": "Ongoing",
+   "sources": [
+    "news:ona-ar"
+   ],
+   "tiers": [
+    "B"
+   ],
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "workflow": {},
+   "hashtags": [
+    "#Oman",
+    "#OmanEvents",
+    "#فعاليات_عمان"
+   ]
+  },
+  {
+   "schema_version": "1.0",
+   "id": "3ded9aedcf03",
+   "version": 1,
+   "kind": "event",
+   "title": "المؤتمر الدولي متعدد التخصصات بإبراء يناقش آفاق",
+   "start": "2026-12-15",
+   "end": "2026-12-15",
+   "start_time": "",
+   "end_time": "",
+   "previous_start": "",
+   "venue": "",
+   "city": "Ibra",
+   "region": "Oman",
+   "organizer": "",
+   "organizer_url": "",
+   "audience": "",
+   "url": "https://www.omannews.gov.om/topics/ar/126/show/478256/",
+   "description": "إبراء في 15 ديسمبر 2026 /العُمانية/ افتُتحت اليوم بجامعة الشرقية في ولاية إبراء بمحافظة شمال الشرقية أعمال المؤتمر الدولي متعدد التخصصات «IMDC-IST 2026»، بمشاركة أكاديميين وباحثين وخبراء من 16 دولة،و مشاركين من مؤسسات التعليم ...",
+   "ticket_deadline": "",
+   "ticket_price": "",
+   "category": "General",
+   "relevance": "Low",
+   "score": 2,
+   "confidence": 60,
+   "status": "Ongoing",
+   "sources": [
+    "news:ona-ar"
+   ],
+   "tiers": [
+    "B"
+   ],
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "workflow": {},
+   "hashtags": [
+    "#Oman",
+    "#OmanEvents",
+    "#فعاليات_عمان"
+   ]
+  },
+  {
+   "schema_version": "1.0",
+   "id": "c27f2f21ac23",
+   "version": 1,
+   "kind": "event",
+   "title": "انطلاق النسخة الرابعة من كرنفال مسندم بولاية مدحاء",
+   "start": "2026-12-15",
+   "end": "2026-12-18",
+   "start_time": "",
+   "end_time": "",
+   "previous_start": "",
+   "venue": "",
+   "city": "Musandam",
+   "region": "Oman",
+   "organizer": "الكرنفال في إطار جهود محافظة مسندم لتنشيط الحركة السياحية وا",
+   "organizer_url": "",
+   "audience": "",
+   "url": "https://www.omannews.gov.om/topics/ar/117/show/478282/",
+   "description": "مدحاء في 15 ديسمبر 2026 /العُمانية/ انطلقت مساء اليوم بحديقة مدحاء العامة فعاليات النسخة الرابعة من",
+   "ticket_deadline": "",
+   "ticket_price": "",
+   "category": "General",
+   "relevance": "Low",
+   "score": 1,
+   "confidence": 65,
+   "status": "Ongoing",
+   "sources": [
+    "news:ona-ar"
+   ],
+   "tiers": [
+    "B"
+   ],
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "workflow": {},
+   "hashtags": [
+    "#Oman",
+    "#OmanEvents",
+    "#فعاليات_عمان"
+   ]
+  },
+  {
+   "schema_version": "1.0",
+   "id": "55302b90b7c3",
+   "version": 1,
+   "kind": "event",
+   "title": "بالتعاون مع وزارة الإعلام.. ندوةٌ بالنادي الثقافي تتناول إسهامات وتاريخ مجلة الغدير الأدبية العُمانية",
+   "start": "2026-12-15",
+   "end": "2026-12-15",
+   "start_time": "",
+   "end_time": "",
+   "previous_start": "",
+   "venue": "",
+   "city": "Muscat",
+   "region": "Oman",
+   "organizer": "العمل الثقافي",
+   "organizer_url": "",
+   "audience": "",
+   "url": "https://www.omannews.gov.om/topics/ar/6/show/478278/",
+   "description": "مسقط في 15 ديسمبر 2026 /العُمانية/ أقام النادي الثقافي بالتعاون مع وزارة الإعلام اليوم، فعاليةً لتكريم مجلة الغدير العُمانية، تحت رعاية سعادة حبيب بن محمد الريامي، رئيس مركز السُّلطان قابوس العالي للثقافة والعلوم، ...",
+   "ticket_deadline": "",
+   "ticket_price": "",
+   "category": "General",
+   "relevance": "Low",
+   "score": 0,
+   "confidence": 65,
+   "status": "Ongoing",
+   "sources": [
+    "news:ona-ar"
+   ],
+   "tiers": [
+    "B"
+   ],
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "workflow": {},
+   "hashtags": [
+    "#Oman",
+    "#OmanEvents",
+    "#فعاليات_عمان"
+   ]
+  },
+  {
+   "schema_version": "1.0",
+   "id": "882665d9545f",
+   "version": 1,
+   "kind": "event",
+   "title": "مؤتمر إقليمي حول الرقابة الاستراتيجية في السلع",
+   "start": "2026-12-15",
+   "end": "2026-12-17",
+   "start_time": "",
+   "end_time": "",
+   "previous_start": "",
+   "venue": "",
+   "city": "Muscat",
+   "region": "Oman",
+   "organizer": "المكتب الاتحادي الألماني للشؤون الاقتصادية والرقابة على الصا",
+   "organizer_url": "",
+   "audience": "",
+   "url": "https://www.omannews.gov.om/topics/ar/3/show/478252/",
+   "description": "مسقط في 15 ديسمبر 2026 /العُمانية/ بدأت في مسقط اليوم أعمال المؤتمر الإقليمي حول الرقابة على التجارة الاستراتيجية في السلع ذات الاستخدام المزدوج للدول الأعضاء في مجلس التعاون لدول الخليج العربية، تحت رعاية سعادة المهندس ...",
+   "ticket_deadline": "",
+   "ticket_price": "",
+   "category": "General",
+   "relevance": "Low",
+   "score": 1,
+   "confidence": 65,
+   "status": "Ongoing",
+   "sources": [
+    "news:ona-ar"
+   ],
+   "tiers": [
+    "B"
+   ],
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "workflow": {},
+   "hashtags": [
+    "#Oman",
+    "#OmanEvents",
+    "#فعاليات_عمان"
+   ]
+  },
+  {
+   "schema_version": "1.0",
+   "id": "555339d3280c",
+   "version": 1,
+   "kind": "event",
+   "title": "مؤتمر صحفي عقدته بمسقط",
+   "start": "2026-12-15",
+   "end": "2026-12-15",
+   "start_time": "",
+   "end_time": "",
+   "previous_start": "",
+   "venue": "",
+   "city": "Muscat",
+   "region": "Oman",
+   "organizer": "حسابات الضمان والضوابط المالية المرتبطة بحماية حقوق المشترين",
+   "organizer_url": "",
+   "audience": "",
+   "url": "https://www.omannews.gov.om/topics/ar/7/show/478244/",
+   "description": "مسقط في 15 ديسمبر 2026 /العُمانية/ استعرضت الهيئة العامة للمناطق الاقتصادية الخاصة والمناطق الحرة، اليوم في مؤتمر صحفي عقدته بمسقط، أبرز المزايا والحوافز والتسهيلات الاستثمارية التي تضمنتها اللائحة التنفيذية لقانون ...",
+   "ticket_deadline": "",
+   "ticket_price": "",
+   "category": "General",
+   "relevance": "Low",
+   "score": 0,
+   "confidence": 65,
+   "status": "Ongoing",
+   "sources": [
+    "news:ona-ar"
+   ],
+   "tiers": [
+    "B"
+   ],
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "workflow": {},
+   "hashtags": [
+    "#Oman",
+    "#OmanEvents",
+    "#فعاليات_عمان"
+   ]
+  },
+  {
+   "schema_version": "1.0",
+   "id": "918647505d9e",
+   "version": 1,
+   "kind": "event",
+   "title": "ندوة دور الأجور في تحقيق التنمية الاقتصادية",
+   "start": "2026-12-15",
+   "end": "2026-12-15",
+   "start_time": "",
+   "end_time": "",
+   "previous_start": "",
+   "venue": "",
+   "city": "Muscat",
+   "region": "Oman",
+   "organizer": "",
+   "organizer_url": "",
+   "audience": "",
+   "url": "https://www.omannews.gov.om/topics/ar/7/show/478273/",
+   "description": "مسقط في 15 ديسمبر 2026 /العُمانية/ خرجت ندوة (دور الأجور في تحقيق التنمية الاقتصادية والرفاه الاجتماعي)؛ التي نظمها الاتحاد العام لعمال سلطنة عُمان بمجموعة من النتائج والتوصيات تمثلت في إقرار إطار وطني معلن ...",
+   "ticket_deadline": "",
+   "ticket_price": "",
+   "category": "General",
+   "relevance": "Low",
+   "score": 0,
+   "confidence": 60,
+   "status": "Ongoing",
+   "sources": [
+    "news:ona-ar"
+   ],
+   "tiers": [
+    "B"
+   ],
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "workflow": {},
+   "hashtags": [
+    "#Oman",
+    "#OmanEvents",
+    "#فعاليات_عمان"
    ]
   },
   {
    "schema_version": "1.0",
    "id": "164bd4aa9260",
-   "version": 1,
+   "version": 2,
    "kind": "event",
    "title": "Dr Shihab receives fifth invitation to AVCA Convention in US",
    "start": "2026-12-16",
@@ -4550,7 +4543,7 @@
    "organizer": "",
    "organizer_url": "",
    "audience": "",
-   "url": "https://www.omanobserver.om/article/1201053/sports/other-sports/dr-shihab-receives-fifth-invitation-to-avca-convention-in-us",
+   "url": "https://www.omanobserver.om/article/1201204/sports/other-sports/dr-shihab-receives-fifth-invitation-to-avca-convention-in-us",
    "description": "MUSCAT: Omani volleyball expert Dr Shihab Al Din bin Ahmed al Riyami has received his fifth invitation from the American Volleyball Coaches...",
    "ticket_deadline": "",
    "ticket_price": "",
@@ -4566,7 +4559,7 @@
     "D"
    ],
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -4607,7 +4600,7 @@
     "D"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -4651,7 +4644,7 @@
     "B"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {
     "brief": "2026-12-07",
     "announce": "2026-12-10",
@@ -4699,7 +4692,7 @@
     "B"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {
     "brief": "2026-12-07",
     "announce": "2026-12-10",
@@ -4749,7 +4742,7 @@
     "D"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {
     "brief": "2026-11-26",
     "announce": "2026-12-03",
@@ -4801,7 +4794,7 @@
     "B"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -4844,7 +4837,7 @@
     "B"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {
     "brief": "2026-12-07",
     "announce": "2026-12-10",
@@ -4892,7 +4885,7 @@
     "D"
    ],
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {
     "brief": "2026-11-27",
     "announce": "2026-12-04",
@@ -4942,7 +4935,7 @@
     "B"
    ],
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -4984,7 +4977,7 @@
     "B"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -5025,7 +5018,7 @@
     "B"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {
     "brief": "2026-11-27",
     "announce": "2026-12-04",
@@ -5075,7 +5068,7 @@
     "D"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -5116,7 +5109,7 @@
     "C"
    ],
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -5160,7 +5153,7 @@
     "B"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -5202,7 +5195,7 @@
     "C"
    ],
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -5246,7 +5239,7 @@
     "D"
    ],
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -5287,7 +5280,7 @@
     "B"
    ],
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {
     "brief": "2026-12-11",
     "announce": "2026-12-14",
@@ -5304,7 +5297,7 @@
   {
    "schema_version": "1.0",
    "id": "ae902f6b3d55",
-   "version": 4,
+   "version": 5,
    "kind": "event",
    "title": "Yalda Night 2026 | Persian Celebration in Muscat",
    "start": "2026-12-21",
@@ -5321,12 +5314,12 @@
    "url": "https://muscat.platinumlist.net/event-tickets/yalda-night",
    "description": "",
    "ticket_deadline": "",
-   "ticket_price": "13.21 USD",
+   "ticket_price": "13.55 USD",
    "category": "Lifestyle & Culture",
    "relevance": "Medium",
    "score": 3,
    "confidence": 65,
-   "status": "Removed",
+   "status": "Upcoming",
    "sources": [
     "platinumlist-muscat"
    ],
@@ -5334,16 +5327,19 @@
     "B"
    ],
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-13",
-   "workflow": {},
+   "last_seen": "2026-12-15",
+   "workflow": {
+    "brief": "2026-12-11",
+    "announce": "2026-12-14",
+    "reminder": "2026-12-19"
+   },
    "hashtags": [
     "#Oman",
     "#OmanEvents",
     "#فعاليات_عمان",
     "#VisitOman",
     "#Muscat"
-   ],
-   "removed_on": "2026-12-14"
+   ]
   },
   {
    "schema_version": "1.0",
@@ -5355,7 +5351,7 @@
    "end": "2026-12-22",
    "start_time": "",
    "end_time": "",
-   "previous_start": "2026-12-12",
+   "previous_start": "",
    "venue": "",
    "city": "",
    "region": "Oman",
@@ -5378,7 +5374,7 @@
     "D"
    ],
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -5413,13 +5409,13 @@
    "confidence": 30,
    "status": "Lead – verify",
    "sources": [
-    "news:omandaily-today"
+    "news:omandaily"
    ],
    "tiers": [
     "D"
    ],
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -5460,7 +5456,7 @@
     "B"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {
     "brief": "2026-12-01",
     "announce": "2026-12-08",
@@ -5479,6 +5475,8 @@
    ]
   },
   {
+   "start_time": "22:00",
+   "end_time": "02:00",
    "schema_version": "1.0",
    "id": "8465536444f9",
    "version": 2,
@@ -5486,8 +5484,6 @@
    "title": "Christmas Eve Dinner in Levant Restaurant, Muscat",
    "start": "2026-12-24",
    "end": "2026-12-25",
-   "start_time": "22:00",
-   "end_time": "02:00",
    "previous_start": "",
    "venue": "HCM5+GP Muscat, Oman",
    "city": "Muscat",
@@ -5522,14 +5518,55 @@
   },
   {
    "schema_version": "1.0",
+   "id": "1ff81a5b630c",
+   "version": 1,
+   "kind": "event",
+   "title": "قمة فنجاء والنصر",
+   "start": "2026-12-24",
+   "end": "2026-12-25",
+   "start_time": "",
+   "end_time": "",
+   "previous_start": "",
+   "venue": "Salalah",
+   "city": "Salalah",
+   "region": "Oman",
+   "organizer": "",
+   "organizer_url": "",
+   "audience": "",
+   "url": "https://www.omandaily.om/article/1217030",
+   "description": "تفتح منافسات ذهاب الدور ربع النهائي لمسابقة كأس جلالة السلطان لكرة القدم، مساء الغد، أبوابها على موقعتين تختزلان الكثير من الروايات والحكايات الكروية، وتستحضر كل منهما فصلًا مختلفًا من فصول...",
+   "ticket_deadline": "",
+   "ticket_price": "",
+   "category": "General",
+   "relevance": "Low",
+   "score": 0,
+   "confidence": 30,
+   "status": "Lead – verify",
+   "sources": [
+    "news:omandaily"
+   ],
+   "tiers": [
+    "D"
+   ],
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "workflow": {},
+   "hashtags": [
+    "#Oman",
+    "#OmanEvents",
+    "#فعاليات_عمان"
+   ]
+  },
+  {
+   "start_time": "13:00",
+   "end_time": "16:30",
+   "schema_version": "1.0",
    "id": "501b8ce3fee8",
    "version": 2,
    "kind": "event",
    "title": "Christmas Day Brunch in Al Muzen Restaurant, Muscat",
    "start": "2026-12-25",
    "end": "2026-12-25",
-   "start_time": "13:00",
-   "end_time": "16:30",
    "previous_start": "",
    "venue": "HCM5+FM Muscat, Oman",
    "city": "Muscat",
@@ -5595,7 +5632,7 @@
     "C"
    ],
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -5638,7 +5675,7 @@
     "B"
    ],
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {
     "brief": "2026-12-21",
     "announce": "2026-12-24",
@@ -5651,6 +5688,88 @@
     "#VisitOman",
     "#Muscat",
     "#AlDhahirahTourismFestival"
+   ]
+  },
+  {
+   "schema_version": "1.0",
+   "id": "d9414c436e4b",
+   "version": 1,
+   "kind": "event",
+   "title": "Bollybiza NYE Countdown 2027 in Muscat",
+   "start": "2026-12-31",
+   "end": "2027-01-01",
+   "start_time": "19:00",
+   "end_time": "02:00",
+   "previous_start": "",
+   "venue": "The Grand Sphere, Al Falaj Hotel",
+   "city": "Muscat",
+   "region": "Oman",
+   "organizer": "",
+   "organizer_url": "",
+   "audience": "",
+   "url": "https://muscat.platinumlist.net/event-tickets/110848/bollybiza-nye-countdown-2027-in-muscat",
+   "description": "",
+   "ticket_deadline": "",
+   "ticket_price": "18.70 USD",
+   "category": "General",
+   "relevance": "Low",
+   "score": 1,
+   "confidence": 65,
+   "status": "Upcoming",
+   "sources": [
+    "platinumlist-muscat"
+   ],
+   "tiers": [
+    "B"
+   ],
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "workflow": {},
+   "hashtags": [
+    "#Oman",
+    "#OmanEvents",
+    "#فعاليات_عمان"
+   ]
+  },
+  {
+   "schema_version": "1.0",
+   "id": "022cbb94dad9",
+   "version": 1,
+   "kind": "event",
+   "title": "Bollywood Masquerade Ball NYE 2027 at Sheraton Oman, Sheraton Ballroom",
+   "start": "2026-12-31",
+   "end": "2027-01-01",
+   "start_time": "20:00",
+   "end_time": "03:00",
+   "previous_start": "",
+   "venue": "Sheraton Oman Hotel",
+   "city": "Muscat",
+   "region": "Oman",
+   "organizer": "",
+   "organizer_url": "",
+   "audience": "",
+   "url": "https://muscat.platinumlist.net/event-tickets/110807/bollywood-masquerade-ball-nye-2027-at-sheraton-oman-sheraton-ballroom",
+   "description": "",
+   "ticket_deadline": "",
+   "ticket_price": "",
+   "category": "General",
+   "relevance": "Low",
+   "score": 0,
+   "confidence": 65,
+   "status": "Upcoming",
+   "sources": [
+    "platinumlist-muscat"
+   ],
+   "tiers": [
+    "B"
+   ],
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "workflow": {},
+   "hashtags": [
+    "#Oman",
+    "#OmanEvents",
+    "#فعاليات_عمان"
    ]
   },
   {
@@ -5686,7 +5805,7 @@
     "B"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -5727,7 +5846,7 @@
     "B"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -5768,7 +5887,7 @@
     "B"
    ],
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -5810,7 +5929,7 @@
     "B"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -5853,7 +5972,7 @@
     "B"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -5865,7 +5984,7 @@
   {
    "schema_version": "1.0",
    "id": "8749abdfbcc9",
-   "version": 6,
+   "version": 7,
    "kind": "event",
    "title": "Layalicom NYE 2027 in Muscat",
    "start": "2026-12-31",
@@ -5887,7 +6006,7 @@
    "relevance": "Low",
    "score": 1,
    "confidence": 65,
-   "status": "Upcoming",
+   "status": "Removed",
    "sources": [
     "platinumlist-muscat"
    ],
@@ -5902,7 +6021,8 @@
     "#OmanEvents",
     "#فعاليات_عمان",
     "#LayalicomNYEInMuscat"
-   ]
+   ],
+   "removed_on": "2026-12-15"
   },
   {
    "schema_version": "1.0",
@@ -5937,7 +6057,7 @@
     "B"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -5978,7 +6098,7 @@
     "B"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -6019,7 +6139,7 @@
     "B"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -6060,7 +6180,7 @@
     "B"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -6069,6 +6189,8 @@
    ]
   },
   {
+   "start_time": "19:00",
+   "end_time": "01:00",
    "schema_version": "1.0",
    "id": "c09e922e1caf",
    "version": 3,
@@ -6076,8 +6198,6 @@
    "title": "New Year's Eve Countdown in Muscat",
    "start": "2026-12-31",
    "end": "2027-01-01",
-   "start_time": "19:00",
-   "end_time": "01:00",
    "previous_start": "",
    "venue": "JC3G+Q23, Jamiat Al Duwal Al Arabiah St, Muscat, Oman",
    "city": "Muscat",
@@ -6112,14 +6232,55 @@
   },
   {
    "schema_version": "1.0",
+   "id": "591354c7ecfb",
+   "version": 1,
+   "kind": "event",
+   "title": "New Year's Eve Dinner in Cucina Restaurant, Muscat",
+   "start": "2026-12-31",
+   "end": "2027-01-01",
+   "start_time": "19:00",
+   "end_time": "00:30",
+   "previous_start": "",
+   "venue": "HCM5+59 Muscat, Oman",
+   "city": "Muscat",
+   "region": "Oman",
+   "organizer": "",
+   "organizer_url": "",
+   "audience": "",
+   "url": "https://muscat.platinumlist.net/event-tickets/110734/new-years-eve-dinner-in-cucina-restaurant-muscat",
+   "description": "",
+   "ticket_deadline": "",
+   "ticket_price": "",
+   "category": "General",
+   "relevance": "Low",
+   "score": 0,
+   "confidence": 65,
+   "status": "Upcoming",
+   "sources": [
+    "platinumlist-muscat"
+   ],
+   "tiers": [
+    "B"
+   ],
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "workflow": {},
+   "hashtags": [
+    "#Oman",
+    "#OmanEvents",
+    "#فعاليات_عمان"
+   ]
+  },
+  {
+   "start_time": "22:00",
+   "end_time": "02:00",
+   "schema_version": "1.0",
    "id": "584636f946da",
    "version": 2,
    "kind": "event",
    "title": "New Year's Eve Dinner in Levant Restaurant, Muscat",
    "start": "2026-12-31",
    "end": "2027-01-01",
-   "start_time": "22:00",
-   "end_time": "02:00",
    "previous_start": "",
    "venue": "HCM5+GP Muscat, Oman",
    "city": "Muscat",
@@ -6154,6 +6315,47 @@
   },
   {
    "schema_version": "1.0",
+   "id": "ca1276f53712",
+   "version": 1,
+   "kind": "event",
+   "title": "NYE x JEA | Presented by Brüder Events in Muscat",
+   "start": "2026-12-31",
+   "end": "2027-01-01",
+   "start_time": "21:00",
+   "end_time": "03:00",
+   "previous_start": "",
+   "venue": "Madinat Al Irfan, Airport Heights, 113, Oman",
+   "city": "Muscat",
+   "region": "Oman",
+   "organizer": "",
+   "organizer_url": "",
+   "audience": "",
+   "url": "https://muscat.platinumlist.net/event-tickets/110860/nye-x-jea-presented-by-bruder-events-in-muscat",
+   "description": "",
+   "ticket_deadline": "",
+   "ticket_price": "27.11 USD",
+   "category": "General",
+   "relevance": "Low",
+   "score": 1,
+   "confidence": 65,
+   "status": "Upcoming",
+   "sources": [
+    "platinumlist-muscat"
+   ],
+   "tiers": [
+    "B"
+   ],
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "workflow": {},
+   "hashtags": [
+    "#Oman",
+    "#OmanEvents",
+    "#فعاليات_عمان"
+   ]
+  },
+  {
+   "schema_version": "1.0",
    "id": "a4b183f2f5be",
    "version": 4,
    "kind": "event",
@@ -6185,7 +6387,7 @@
     "B"
    ],
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -6196,12 +6398,12 @@
   {
    "schema_version": "1.0",
    "id": "6dbe7404282c",
-   "version": 3,
+   "version": 4,
    "kind": "event",
    "title": "The Grand Bollywood NYE 2027 at LiquidSky in Muscat",
    "start": "2026-12-31",
    "end": "2027-01-01",
-   "start_time": "21:00",
+   "start_time": "20:00",
    "end_time": "03:00",
    "previous_start": "",
    "venue": "Liquidsky Restaurant And Lounge",
@@ -6226,7 +6428,7 @@
     "B"
    ],
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -6237,7 +6439,7 @@
   {
    "schema_version": "1.0",
    "id": "b38c8df411e1",
-   "version": 4,
+   "version": 5,
    "kind": "event",
    "title": "ULTRA 5K 4th edition",
    "start": "2026-12-31",
@@ -6251,7 +6453,7 @@
    "organizer": "",
    "organizer_url": "",
    "audience": "",
-   "url": "https://experienceoman.om/events?page=2",
+   "url": "https://experienceoman.om/events",
    "description": "ULTRA 5K returns to Muscat for its fourth edition on 31 December 2026, offering an exciting endurance challenge for running enthusiasts. The event features multiple 5K races, with each race starting at the beginning of every hour. Participants can choose from individual challenges covering 25 km,…",
    "ticket_deadline": "",
    "ticket_price": "",
@@ -6267,7 +6469,7 @@
     "B"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -6276,6 +6478,47 @@
     "#OmanSports",
     "#رياضة_عمان",
     "#ULTRA5K4thEdition"
+   ]
+  },
+  {
+   "schema_version": "1.0",
+   "id": "1b75d2a71b60",
+   "version": 1,
+   "kind": "event",
+   "title": "مهرجان الظاهرة السياحي",
+   "start": "2026-12-31",
+   "end": "2027-01-22",
+   "start_time": "",
+   "end_time": "",
+   "previous_start": "",
+   "venue": "",
+   "city": "",
+   "region": "Oman",
+   "organizer": "",
+   "organizer_url": "",
+   "audience": "",
+   "url": "https://alroya.om/post/400144/9-%D9%85%D9%86%D8%A7%D8%B7%D9%82-%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A%D8%A9-%D8%AA%D8%AD%D8%AA%D8%B6%D9%86-%D9%81%D8%B9%D8%A7%D9%84%D9%8A%D8%A7%D8%AA-%D9%85%D9%87%D8%B1%D8%AC%D8%A7%D9%86-%D8%A7%D9%84%D8%B8%D8%A7%D9%87%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AD%D9%8A-%D9%88%D8%A7%D9%84%D8%A7%D9%86%D8%B7%D9%84%D8%A7%D9%82-31-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1",
+   "description": "◄ الجنيبي: المهرجان يسهم في تنشيط الحركة الاقتصادية والسياحية بالمحافظة ◄ فعاليات ترفيهية ورياضية وتراثية تستمر حتى 22 يناير 2027 ◄ 400 ألف زائر للنسخة الماضية من",
+   "ticket_deadline": "",
+   "ticket_price": "",
+   "category": "General",
+   "relevance": "Medium",
+   "score": 3,
+   "confidence": 25,
+   "status": "Lead – verify",
+   "sources": [
+    "news:alroya"
+   ],
+   "tiers": [
+    "D"
+   ],
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "workflow": {},
+   "hashtags": [
+    "#Oman",
+    "#OmanEvents",
+    "#فعاليات_عمان"
    ]
   },
   {
@@ -6354,7 +6597,7 @@
     "D"
    ],
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -6396,7 +6639,7 @@
     "D"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -6485,7 +6728,7 @@
     "B"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -6527,7 +6770,7 @@
     "B"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {
     "brief": "2026-12-24",
     "announce": "2026-12-27",
@@ -6572,7 +6815,7 @@
     "A"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -6614,7 +6857,7 @@
     "C"
    ],
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -6655,7 +6898,7 @@
     "D"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -6699,7 +6942,7 @@
     "D"
    ],
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -6743,7 +6986,7 @@
     "B"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {
     "brief": "2026-12-29",
     "announce": "2027-01-01",
@@ -6790,7 +7033,7 @@
     "D"
    ],
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -6802,6 +7045,8 @@
    ]
   },
   {
+   "start_time": "",
+   "end_time": "",
    "schema_version": "1.0",
    "id": "d48ff51ae719",
    "version": 2,
@@ -6809,8 +7054,6 @@
    "title": "Oman Desert Marathon 2027",
    "start": "2027-01-09",
    "end": "2027-01-13",
-   "start_time": "",
-   "end_time": "",
    "previous_start": "",
    "venue": "",
    "city": "Bidiyah",
@@ -6879,7 +7122,7 @@
     "B"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -6920,7 +7163,7 @@
     "C"
    ],
    "first_seen": "2026-11-14",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -6964,7 +7207,7 @@
     "C"
    ],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -7006,7 +7249,7 @@
     "A"
    ],
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -7047,7 +7290,7 @@
     "A"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -7091,7 +7334,7 @@
     "C"
    ],
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {
     "brief": "2026-12-22",
     "announce": "2026-12-29",
@@ -7142,7 +7385,7 @@
     "D"
    ],
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -7183,7 +7426,7 @@
     "A"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {
     "brief": "2027-01-05",
     "announce": "2027-01-08",
@@ -7231,7 +7474,7 @@
     "B"
    ],
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -7274,7 +7517,7 @@
     "D"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {
     "brief": "2026-12-27",
     "announce": "2027-01-03",
@@ -7325,12 +7568,54 @@
     "B"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
     "#OmanEvents",
     "#فعاليات_عمان"
+   ]
+  },
+  {
+   "schema_version": "1.0",
+   "id": "6ae3d61829b4",
+   "version": 1,
+   "kind": "event",
+   "title": "تتويج الفائزين بـ\"جوائز عُمان العقارية 2026\".. 18 يناير",
+   "start": "2027-01-18",
+   "end": "2027-01-18",
+   "start_time": "",
+   "end_time": "",
+   "previous_start": "",
+   "venue": "",
+   "city": "Muscat",
+   "region": "Oman",
+   "organizer": "",
+   "organizer_url": "",
+   "audience": "",
+   "url": "https://alroya.om/post/400150/%D8%AA%D8%AA%D9%88%D9%8A%D8%AC-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%B2%D9%8A%D9%86-%D8%A8%D9%80-%D8%AC%D9%88%D8%A7%D8%A6%D8%B2-%D8%B9-%D9%85%D8%A7%D9%86-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A%D8%A9-2026-18-%D9%8A%D9%86%D8%A7%D9%8A%D8%B1",
+   "description": "مسقط- الرؤية أعلنت الجمعية العقارية العُمانية عن إقامة حفل جوائز عُمان العقارية 2026، وذلك يوم الاثنين الموافق 18 يناير 2027، بفندق جي دبليو ماريوت مسقط، وسط حضور مرتقب لنخبة من كبار المسؤولين",
+   "ticket_deadline": "",
+   "ticket_price": "",
+   "category": "General",
+   "relevance": "Low",
+   "score": 0,
+   "confidence": 25,
+   "status": "Lead – verify",
+   "sources": [
+    "news:alroya"
+   ],
+   "tiers": [
+    "D"
+   ],
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "workflow": {},
+   "hashtags": [
+    "#Oman",
+    "#OmanEvents",
+    "#فعاليات_عمان",
+    "#18"
    ]
   },
   {
@@ -7368,7 +7653,7 @@
     "B"
    ],
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {
     "brief": "2027-01-10",
     "announce": "2027-01-13",
@@ -7417,7 +7702,7 @@
     "B"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {
     "brief": "2027-01-12",
     "announce": "2027-01-15",
@@ -7433,8 +7718,50 @@
   },
   {
    "schema_version": "1.0",
-   "id": "4a8a27e1c3cd",
+   "id": "ec8e301dae83",
    "version": 1,
+   "kind": "event",
+   "title": "مهرجان الظاهرة السياحي الرابع ينطلق في 31",
+   "start": "2027-01-22",
+   "end": "2027-01-22",
+   "start_time": "",
+   "end_time": "",
+   "previous_start": "",
+   "venue": "",
+   "city": "",
+   "region": "Oman",
+   "organizer": "",
+   "organizer_url": "",
+   "audience": "",
+   "url": "https://www.omandaily.om/article/1217033",
+   "description": "تنطلق فعاليات ومناشط مهرجان الظاهرة السياحي الرابع يوم 31 من الشهر الحالي بميدان الفعاليات ببلدة السليف بولاية عبري، من خلال إقامة برامج ترفيهية وتراثية وفنية وثقافية متنوعة، وسيستمر المهرجان إلى...",
+   "ticket_deadline": "",
+   "ticket_price": "",
+   "category": "General",
+   "relevance": "Low",
+   "score": 2,
+   "confidence": 25,
+   "status": "Lead – verify",
+   "sources": [
+    "news:omandaily"
+   ],
+   "tiers": [
+    "D"
+   ],
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "workflow": {},
+   "hashtags": [
+    "#Oman",
+    "#OmanEvents",
+    "#فعاليات_عمان",
+    "#31"
+   ]
+  },
+  {
+   "schema_version": "1.0",
+   "id": "4a8a27e1c3cd",
+   "version": 2,
    "kind": "event",
    "title": "3rd Leadership & Management Forum - Transformational Leadership & Artificial Intelligence in Muscat",
    "start": "2027-01-24",
@@ -7456,7 +7783,7 @@
    "relevance": "High",
    "score": 7,
    "confidence": 65,
-   "status": "Upcoming",
+   "status": "Removed",
    "sources": [
     "platinumlist-muscat"
    ],
@@ -7465,14 +7792,7 @@
    ],
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-14",
-   "workflow": {
-    "brief": "2027-01-03",
-    "announce": "2027-01-10",
-    "design_lock": "2027-01-17",
-    "reminder": "2027-01-21",
-    "live": "2027-01-24",
-    "recap": "2027-01-25"
-   },
+   "workflow": {},
    "hashtags": [
     "#Oman",
     "#OmanEvents",
@@ -7480,7 +7800,8 @@
     "#OmanTech",
     "#DigitalOman",
     "#التحول_الرقمي"
-   ]
+   ],
+   "removed_on": "2026-12-15"
   },
   {
    "schema_version": "1.0",
@@ -7515,7 +7836,7 @@
     "C"
    ],
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -7599,7 +7920,7 @@
     "A"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -7641,7 +7962,7 @@
     "D"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -7682,7 +8003,7 @@
     "B"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {
     "brief": "2027-01-19",
     "announce": "2027-01-22",
@@ -7730,7 +8051,7 @@
     "C"
    ],
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -7773,7 +8094,7 @@
     "B"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -7804,18 +8125,20 @@
    "ticket_price": "",
    "category": "Tech & AI",
    "relevance": "High",
-   "score": 23,
+   "score": 25,
    "confidence": 100,
    "status": "Upcoming",
    "sources": [
+    "allevents-muscat",
     "organiser:Arabian Research Bureau / OITE",
     "venue:Oman Convention & Exhibition Centre (OCEC)"
    ],
    "tiers": [
-    "A"
+    "A",
+    "C"
    ],
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {
     "brief": "2027-01-11",
     "announce": "2027-01-18",
@@ -7867,7 +8190,7 @@
     "D"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -7909,7 +8232,7 @@
     "A"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -7951,7 +8274,7 @@
     "D"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -7994,7 +8317,7 @@
     "D"
    ],
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -8038,7 +8361,7 @@
     "A"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -8080,7 +8403,7 @@
     "D"
    ],
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -8124,7 +8447,7 @@
     "A"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -8166,7 +8489,7 @@
     "D"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -8208,7 +8531,7 @@
     "A"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -8250,7 +8573,7 @@
     "D"
    ],
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -8335,7 +8658,7 @@
     "A"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -8377,7 +8700,7 @@
     "A"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -8421,7 +8744,7 @@
     "D"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -8462,7 +8785,7 @@
     "A"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {
     "brief": "2027-03-12",
     "announce": "2027-03-15",
@@ -8510,7 +8833,7 @@
     "A"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -8552,7 +8875,7 @@
     "D"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -8596,7 +8919,7 @@
     "B"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -8640,7 +8963,7 @@
     "A"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -8681,7 +9004,7 @@
     "C"
    ],
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -8724,7 +9047,7 @@
     "A"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -8766,7 +9089,7 @@
     "C"
    ],
    "first_seen": "2026-10-30",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -8809,7 +9132,7 @@
     "A"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -8852,7 +9175,7 @@
     "C"
    ],
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {
     "brief": "2027-04-08",
     "announce": "2027-04-11",
@@ -8899,7 +9222,7 @@
     "D"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -8943,7 +9266,7 @@
     "D"
    ],
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -8980,13 +9303,13 @@
    "confidence": 30,
    "status": "Lead – verify",
    "sources": [
-    "news:omandaily"
+    "news:omandaily-today"
    ],
    "tiers": [
     "D"
    ],
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -9028,7 +9351,7 @@
     "A"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -9039,7 +9362,7 @@
   {
    "schema_version": "1.0",
    "id": "1107a2d64384",
-   "version": 4,
+   "version": 5,
    "kind": "event",
    "title": "Oman Petroleum & Energy Show",
    "start": "2027-04-26",
@@ -9047,7 +9370,7 @@
    "start_time": "09:00",
    "end_time": "18:00",
    "previous_start": "",
-   "venue": "",
+   "venue": "Oman Convention & Exhibition Centre",
    "city": "Muscat",
    "region": "Oman",
    "organizer": "",
@@ -9059,17 +9382,19 @@
    "ticket_price": "",
    "category": "Industry & Energy",
    "relevance": "High",
-   "score": 6,
-   "confidence": 70,
+   "score": 8,
+   "confidence": 100,
    "status": "Upcoming",
    "sources": [
+    "allevents-muscat",
     "venue:Oman Convention & Exhibition Centre (OCEC)"
    ],
    "tiers": [
-    "A"
+    "A",
+    "C"
    ],
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {
     "brief": "2027-04-05",
     "announce": "2027-04-12",
@@ -9122,7 +9447,7 @@
     "D"
    ],
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {
     "brief": "2027-04-05",
     "announce": "2027-04-12",
@@ -9173,7 +9498,7 @@
     "A"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {
     "brief": "2027-04-20",
     "announce": "2027-04-23",
@@ -9220,7 +9545,7 @@
     "A"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -9262,7 +9587,7 @@
     "D"
    ],
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -9307,7 +9632,7 @@
     "A"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -9349,7 +9674,7 @@
     "A"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -9391,7 +9716,7 @@
     "A"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -9433,7 +9758,7 @@
     "D"
    ],
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -9476,7 +9801,7 @@
     "A"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -9518,7 +9843,7 @@
     "D"
    ],
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -9527,51 +9852,6 @@
     "#OmanTech",
     "#DigitalOman",
     "#التحول_الرقمي"
-   ]
-  },
-  {
-   "schema_version": "1.0",
-   "id": "edb15fc7fa77",
-   "version": 1,
-   "kind": "expected",
-   "title": "COMEX",
-   "start": "2027-09-05",
-   "end": "2027-09-08",
-   "start_time": "",
-   "end_time": "",
-   "previous_start": "",
-   "venue": "Oman Convention and Exhibition Centre",
-   "city": "",
-   "region": "Oman",
-   "organizer": "",
-   "organizer_url": "",
-   "audience": "",
-   "url": "https://www.instagram.com/comex.global/",
-   "description": "Predicted from the 2026 edition (2026-09-06). Confirm dates.",
-   "ticket_deadline": "",
-   "ticket_price": "",
-   "category": "Tech & AI",
-   "relevance": "High",
-   "score": 8,
-   "confidence": 30,
-   "status": "Expected – confirm",
-   "sources": [
-    "recurrence"
-   ],
-   "tiers": [
-    "D"
-   ],
-   "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14",
-   "workflow": {},
-   "hashtags": [
-    "#Oman",
-    "#OmanEvents",
-    "#فعاليات_عمان",
-    "#OmanTech",
-    "#DigitalOman",
-    "#التحول_الرقمي",
-    "#COMEX"
    ]
   },
   {
@@ -9607,7 +9887,7 @@
     "D"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -9651,7 +9931,7 @@
     "D"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -9695,7 +9975,7 @@
     "C"
    ],
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -9738,7 +10018,7 @@
     "D"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -9779,7 +10059,7 @@
     "D"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -9822,7 +10102,7 @@
     "C"
    ],
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -9866,7 +10146,7 @@
     "D"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -9910,7 +10190,7 @@
     "D"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -9951,7 +10231,7 @@
     "A"
    ],
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -9993,7 +10273,7 @@
     "D"
    ],
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -10035,7 +10315,7 @@
     "A"
    ],
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -10077,7 +10357,7 @@
     "D"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -10161,7 +10441,7 @@
     "D"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -10204,7 +10484,7 @@
     "D"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -10248,7 +10528,7 @@
     "B"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {
     "brief": "2027-10-18",
     "announce": "2027-10-25",
@@ -10299,7 +10579,7 @@
     "D"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -10340,7 +10620,7 @@
     "D"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -10382,7 +10662,7 @@
     "D"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -10423,7 +10703,7 @@
     "D"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -10466,7 +10746,7 @@
     "B"
    ],
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {
     "brief": "2027-11-07",
     "announce": "2027-11-10",
@@ -10512,7 +10792,7 @@
     "D"
    ],
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -10554,7 +10834,7 @@
     "D"
    ],
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -10598,7 +10878,7 @@
     "A"
    ],
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -10640,7 +10920,7 @@
     "D"
    ],
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -10684,7 +10964,7 @@
     "D"
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -10726,7 +11006,7 @@
     "D"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -10769,7 +11049,7 @@
     "D"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -10814,7 +11094,7 @@
     "D"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -10857,7 +11137,7 @@
     "D"
    ],
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -10901,7 +11181,7 @@
     "D"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -10945,7 +11225,7 @@
     "D"
    ],
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -10986,7 +11266,7 @@
     "D"
    ],
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -11027,7 +11307,7 @@
     "D"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -11068,7 +11348,7 @@
     "D"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -11111,7 +11391,7 @@
     "D"
    ],
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -11154,7 +11434,7 @@
     "D"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -11196,7 +11476,7 @@
     "D"
    ],
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -11240,7 +11520,7 @@
     "D"
    ],
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -11284,7 +11564,7 @@
     "D"
    ],
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -11327,7 +11607,7 @@
     "D"
    ],
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -11368,7 +11648,7 @@
     "D"
    ],
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -11411,7 +11691,7 @@
     "D"
    ],
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -11452,7 +11732,7 @@
     "D"
    ],
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -11460,47 +11740,6 @@
     "#فعاليات_عمان",
     "#VisitOman",
     "#Muscat"
-   ]
-  },
-  {
-   "schema_version": "1.0",
-   "id": "ebf2b1e426c5",
-   "version": 1,
-   "kind": "expected",
-   "title": "مؤتمر عُمان الدولي العاشر للأمراض الجلدية يوصي",
-   "start": "2027-12-11",
-   "end": "2027-12-12",
-   "start_time": "",
-   "end_time": "",
-   "previous_start": "",
-   "venue": "",
-   "city": "",
-   "region": "Unknown",
-   "organizer": "",
-   "organizer_url": "",
-   "audience": "",
-   "url": "https://www.omannews.gov.om/topics/ar/3/show/478088/",
-   "description": "Predicted from the 2026 edition (2026-12-12). Confirm dates.",
-   "ticket_deadline": "",
-   "ticket_price": "",
-   "category": "General",
-   "relevance": "Low",
-   "score": 2,
-   "confidence": 25,
-   "status": "Expected – confirm",
-   "sources": [
-    "recurrence"
-   ],
-   "tiers": [
-    "D"
-   ],
-   "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14",
-   "workflow": {},
-   "hashtags": [
-    "#Oman",
-    "#OmanEvents",
-    "#فعاليات_عمان"
    ]
   },
   {
@@ -11536,7 +11775,7 @@
     "D"
    ],
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -11578,7 +11817,7 @@
     "D"
    ],
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -11588,88 +11827,6 @@
     "#Entrepreneurship",
     "#ريادة_الأعمال",
     "#NamaaEntrepreneurshipForum"
-   ]
-  },
-  {
-   "schema_version": "1.0",
-   "id": "b7c632853b1f",
-   "version": 1,
-   "kind": "expected",
-   "title": "تعليميّة شمال الباطنة تكرّم الطلبة في الأولمبياد الوطني للابتكارات العلمية",
-   "start": "2027-12-12",
-   "end": "2027-12-12",
-   "start_time": "",
-   "end_time": "",
-   "previous_start": "",
-   "venue": "Sohar",
-   "city": "Sohar",
-   "region": "Oman",
-   "organizer": "",
-   "organizer_url": "",
-   "audience": "",
-   "url": "https://www.omannews.gov.om/topics/ar/120/show/478134/",
-   "description": "Predicted from the 2026 edition (2026-12-13). Confirm dates.",
-   "ticket_deadline": "",
-   "ticket_price": "",
-   "category": "General",
-   "relevance": "Low",
-   "score": 0,
-   "confidence": 30,
-   "status": "Expected – confirm",
-   "sources": [
-    "recurrence"
-   ],
-   "tiers": [
-    "D"
-   ],
-   "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14",
-   "workflow": {},
-   "hashtags": [
-    "#Oman",
-    "#OmanEvents",
-    "#فعاليات_عمان"
-   ]
-  },
-  {
-   "schema_version": "1.0",
-   "id": "4cc85df8706a",
-   "version": 1,
-   "kind": "expected",
-   "title": "حلقة عمل تستعرض مشروع قانون المعالجات التجارية لحماية الصناعة الوطنية وتعزيز تنافسيتها",
-   "start": "2027-12-12",
-   "end": "2027-12-12",
-   "start_time": "",
-   "end_time": "",
-   "previous_start": "",
-   "venue": "",
-   "city": "",
-   "region": "Unknown",
-   "organizer": "",
-   "organizer_url": "",
-   "audience": "",
-   "url": "https://www.omannews.gov.om/topics/ar/7/show/478137/",
-   "description": "Predicted from the 2026 edition (2026-12-13). Confirm dates.",
-   "ticket_deadline": "",
-   "ticket_price": "",
-   "category": "General",
-   "relevance": "Low",
-   "score": 0,
-   "confidence": 25,
-   "status": "Expected – confirm",
-   "sources": [
-    "recurrence"
-   ],
-   "tiers": [
-    "D"
-   ],
-   "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14",
-   "workflow": {},
-   "hashtags": [
-    "#Oman",
-    "#OmanEvents",
-    "#فعاليات_عمان"
    ]
   },
   {
@@ -11705,7 +11862,7 @@
     "D"
    ],
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -11746,7 +11903,48 @@
     "D"
    ],
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
+   "workflow": {},
+   "hashtags": [
+    "#Oman",
+    "#OmanEvents",
+    "#فعاليات_عمان"
+   ]
+  },
+  {
+   "schema_version": "1.0",
+   "id": "4135c2fbfc38",
+   "version": 1,
+   "kind": "expected",
+   "title": "ملتقى نمو ريادي 2027",
+   "start": "2027-12-12",
+   "end": "2027-12-14",
+   "start_time": "",
+   "end_time": "",
+   "previous_start": "",
+   "venue": "Oman Convention & Exhibition Centre",
+   "city": "",
+   "region": "Oman",
+   "organizer": "",
+   "organizer_url": "",
+   "audience": "",
+   "url": "https://www.omannews.gov.om/topics/ar/7/show/478125/",
+   "description": "Predicted from the 2026 edition (2026-12-13). Confirm dates.",
+   "ticket_deadline": "",
+   "ticket_price": "",
+   "category": "General",
+   "relevance": "Low",
+   "score": 2,
+   "confidence": 30,
+   "status": "Expected – confirm",
+   "sources": [
+    "recurrence"
+   ],
+   "tiers": [
+    "D"
+   ],
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -11787,7 +11985,460 @@
     "D"
    ],
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
+   "workflow": {},
+   "hashtags": [
+    "#Oman",
+    "#OmanEvents",
+    "#فعاليات_عمان"
+   ]
+  },
+  {
+   "schema_version": "1.0",
+   "id": "d6c93585e637",
+   "version": 1,
+   "kind": "expected",
+   "title": "Royal Hospital International Congress 2027",
+   "start": "2027-12-13",
+   "end": "2027-12-16",
+   "start_time": "",
+   "end_time": "",
+   "previous_start": "",
+   "venue": "Oman Convention & Exhibition Centre",
+   "city": "",
+   "region": "Oman",
+   "organizer": "",
+   "organizer_url": "",
+   "audience": "",
+   "url": "https://www.omannews.gov.om/topics/en/79/show/132546/",
+   "description": "Predicted from the 2026 edition (2026-12-14). Confirm dates.",
+   "ticket_deadline": "",
+   "ticket_price": "",
+   "category": "General",
+   "relevance": "Medium",
+   "score": 4,
+   "confidence": 30,
+   "status": "Expected – confirm",
+   "sources": [
+    "recurrence"
+   ],
+   "tiers": [
+    "D"
+   ],
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "workflow": {},
+   "hashtags": [
+    "#Oman",
+    "#OmanEvents",
+    "#فعاليات_عمان",
+    "#RoyalHospitalInternationalCongress"
+   ]
+  },
+  {
+   "schema_version": "1.0",
+   "id": "b5496b39f8c0",
+   "version": 1,
+   "kind": "expected",
+   "title": "أسبوع البحث العلمي والابتكار وريادة الأعمال بالرستاق",
+   "start": "2027-12-13",
+   "end": "2027-12-13",
+   "start_time": "",
+   "end_time": "",
+   "previous_start": "",
+   "venue": "Sultan Qaboos University",
+   "city": "Rustaq",
+   "region": "Oman",
+   "organizer": "",
+   "organizer_url": "",
+   "audience": "",
+   "url": "https://www.omannews.gov.om/topics/ar/121/show/478199/",
+   "description": "Predicted from the 2026 edition (2026-12-14). Confirm dates.",
+   "ticket_deadline": "",
+   "ticket_price": "",
+   "category": "General",
+   "relevance": "Low",
+   "score": 0,
+   "confidence": 30,
+   "status": "Expected – confirm",
+   "sources": [
+    "recurrence"
+   ],
+   "tiers": [
+    "D"
+   ],
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "workflow": {},
+   "hashtags": [
+    "#Oman",
+    "#OmanEvents",
+    "#فعاليات_عمان"
+   ]
+  },
+  {
+   "schema_version": "1.0",
+   "id": "cab156c1e9f9",
+   "version": 1,
+   "kind": "expected",
+   "title": "الكونجرس الدولي للمستشفى السُّلطاني 2027",
+   "start": "2027-12-13",
+   "end": "2027-12-16",
+   "start_time": "",
+   "end_time": "",
+   "previous_start": "",
+   "venue": "Oman Convention & Exhibition Centre",
+   "city": "",
+   "region": "Oman",
+   "organizer": "",
+   "organizer_url": "",
+   "audience": "",
+   "url": "https://www.omannews.gov.om/topics/ar/3/show/478178/",
+   "description": "Predicted from the 2026 edition (2026-12-14). Confirm dates.",
+   "ticket_deadline": "",
+   "ticket_price": "",
+   "category": "General",
+   "relevance": "Medium",
+   "score": 4,
+   "confidence": 30,
+   "status": "Expected – confirm",
+   "sources": [
+    "recurrence"
+   ],
+   "tiers": [
+    "D"
+   ],
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "workflow": {},
+   "hashtags": [
+    "#Oman",
+    "#OmanEvents",
+    "#فعاليات_عمان"
+   ]
+  },
+  {
+   "schema_version": "1.0",
+   "id": "fa32c0eb207a",
+   "version": 1,
+   "kind": "expected",
+   "title": "حلقة عمل إقليمية حول التقييم البيئي المتكامل لدعم إعداد تقرير حالة البيئة في سلطنة عُمان",
+   "start": "2027-12-13",
+   "end": "2027-12-14",
+   "start_time": "",
+   "end_time": "",
+   "previous_start": "",
+   "venue": "",
+   "city": "",
+   "region": "Unknown",
+   "organizer": "",
+   "organizer_url": "",
+   "audience": "",
+   "url": "https://www.omannews.gov.om/topics/ar/3/show/478175/",
+   "description": "Predicted from the 2026 edition (2026-12-14). Confirm dates.",
+   "ticket_deadline": "",
+   "ticket_price": "",
+   "category": "General",
+   "relevance": "Low",
+   "score": 0,
+   "confidence": 25,
+   "status": "Expected – confirm",
+   "sources": [
+    "recurrence"
+   ],
+   "tiers": [
+    "D"
+   ],
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "workflow": {},
+   "hashtags": [
+    "#Oman",
+    "#OmanEvents",
+    "#فعاليات_عمان"
+   ]
+  },
+  {
+   "schema_version": "1.0",
+   "id": "d7fafd72cf7f",
+   "version": 1,
+   "kind": "expected",
+   "title": "قمة قادة مجموعة العشرين تبحث التحديات الجيوسياسية",
+   "start": "2027-12-13",
+   "end": "2027-12-13",
+   "start_time": "",
+   "end_time": "",
+   "previous_start": "",
+   "venue": "",
+   "city": "",
+   "region": "Unknown",
+   "organizer": "",
+   "organizer_url": "",
+   "audience": "",
+   "url": "https://www.omannews.gov.om/topics/ar/5/show/478206/",
+   "description": "Predicted from the 2026 edition (2026-12-14). Confirm dates.",
+   "ticket_deadline": "",
+   "ticket_price": "",
+   "category": "General",
+   "relevance": "Low",
+   "score": 0,
+   "confidence": 25,
+   "status": "Expected – confirm",
+   "sources": [
+    "recurrence"
+   ],
+   "tiers": [
+    "D"
+   ],
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "workflow": {},
+   "hashtags": [
+    "#Oman",
+    "#OmanEvents",
+    "#فعاليات_عمان"
+   ]
+  },
+  {
+   "schema_version": "1.0",
+   "id": "49985e2d99ea",
+   "version": 1,
+   "kind": "expected",
+   "title": "ملتقى الأسرة العُمانية يوصي بإطلاق مشروع",
+   "start": "2027-12-13",
+   "end": "2027-12-14",
+   "start_time": "",
+   "end_time": "",
+   "previous_start": "",
+   "venue": "",
+   "city": "",
+   "region": "Unknown",
+   "organizer": "",
+   "organizer_url": "",
+   "audience": "",
+   "url": "https://www.omannews.gov.om/topics/ar/3/show/478226/",
+   "description": "Predicted from the 2026 edition (2026-12-14). Confirm dates.",
+   "ticket_deadline": "",
+   "ticket_price": "",
+   "category": "General",
+   "relevance": "Low",
+   "score": 0,
+   "confidence": 25,
+   "status": "Expected – confirm",
+   "sources": [
+    "recurrence"
+   ],
+   "tiers": [
+    "D"
+   ],
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "workflow": {},
+   "hashtags": [
+    "#Oman",
+    "#OmanEvents",
+    "#فعاليات_عمان"
+   ]
+  },
+  {
+   "schema_version": "1.0",
+   "id": "66aee8196a51",
+   "version": 1,
+   "kind": "expected",
+   "title": "ملتقى بجعلان بني بوعلي يستعرض التوجهات الاستراتيجية",
+   "start": "2027-12-13",
+   "end": "2027-12-13",
+   "start_time": "",
+   "end_time": "",
+   "previous_start": "",
+   "venue": "",
+   "city": "",
+   "region": "Unknown",
+   "organizer": "",
+   "organizer_url": "",
+   "audience": "",
+   "url": "https://www.omannews.gov.om/topics/ar/122/show/478209/",
+   "description": "Predicted from the 2026 edition (2026-12-14). Confirm dates.",
+   "ticket_deadline": "",
+   "ticket_price": "",
+   "category": "General",
+   "relevance": "Low",
+   "score": 0,
+   "confidence": 25,
+   "status": "Expected – confirm",
+   "sources": [
+    "recurrence"
+   ],
+   "tiers": [
+    "D"
+   ],
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "workflow": {},
+   "hashtags": [
+    "#Oman",
+    "#OmanEvents",
+    "#فعاليات_عمان"
+   ]
+  },
+  {
+   "schema_version": "1.0",
+   "id": "a4d3ba50f30f",
+   "version": 1,
+   "kind": "expected",
+   "title": "منتدى النحل (API Forum Ingushetia) بجمهورية إنغوشيا",
+   "start": "2027-12-13",
+   "end": "2027-12-13",
+   "start_time": "",
+   "end_time": "",
+   "previous_start": "",
+   "venue": "",
+   "city": "",
+   "region": "Unknown",
+   "organizer": "",
+   "organizer_url": "",
+   "audience": "",
+   "url": "https://www.omannews.gov.om/topics/ar/3/show/478176/",
+   "description": "Predicted from the 2026 edition (2026-12-14). Confirm dates.",
+   "ticket_deadline": "",
+   "ticket_price": "",
+   "category": "General",
+   "relevance": "Low",
+   "score": 0,
+   "confidence": 25,
+   "status": "Expected – confirm",
+   "sources": [
+    "recurrence"
+   ],
+   "tiers": [
+    "D"
+   ],
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "workflow": {},
+   "hashtags": [
+    "#Oman",
+    "#OmanEvents",
+    "#فعاليات_عمان",
+    "#APIForumIngushetia"
+   ]
+  },
+  {
+   "schema_version": "1.0",
+   "id": "64d935465168",
+   "version": 1,
+   "kind": "expected",
+   "title": "مهرجان الظاهرة السياحي اليوم عن تفاصيل النسخة",
+   "start": "2027-12-13",
+   "end": "2027-12-13",
+   "start_time": "",
+   "end_time": "",
+   "previous_start": "",
+   "venue": "",
+   "city": "",
+   "region": "Unknown",
+   "organizer": "",
+   "organizer_url": "",
+   "audience": "",
+   "url": "https://www.omannews.gov.om/topics/ar/124/show/478230/",
+   "description": "Predicted from the 2026 edition (2026-12-14). Confirm dates.",
+   "ticket_deadline": "",
+   "ticket_price": "",
+   "category": "General",
+   "relevance": "Low",
+   "score": 2,
+   "confidence": 25,
+   "status": "Expected – confirm",
+   "sources": [
+    "recurrence"
+   ],
+   "tiers": [
+    "D"
+   ],
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "workflow": {},
+   "hashtags": [
+    "#Oman",
+    "#OmanEvents",
+    "#فعاليات_عمان"
+   ]
+  },
+  {
+   "schema_version": "1.0",
+   "id": "77be4bec942e",
+   "version": 1,
+   "kind": "expected",
+   "title": "مهرجان وهران الدولي للفيلم العربي",
+   "start": "2027-12-13",
+   "end": "2027-12-13",
+   "start_time": "",
+   "end_time": "",
+   "previous_start": "",
+   "venue": "",
+   "city": "",
+   "region": "Unknown",
+   "organizer": "",
+   "organizer_url": "",
+   "audience": "",
+   "url": "https://www.omannews.gov.om/topics/ar/6/show/478183/",
+   "description": "Predicted from the 2026 edition (2026-12-14). Confirm dates.",
+   "ticket_deadline": "",
+   "ticket_price": "",
+   "category": "General",
+   "relevance": "Low",
+   "score": 2,
+   "confidence": 25,
+   "status": "Expected – confirm",
+   "sources": [
+    "recurrence"
+   ],
+   "tiers": [
+    "D"
+   ],
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "workflow": {},
+   "hashtags": [
+    "#Oman",
+    "#OmanEvents",
+    "#فعاليات_عمان"
+   ]
+  },
+  {
+   "schema_version": "1.0",
+   "id": "f7910bcef05b",
+   "version": 1,
+   "kind": "expected",
+   "title": "ندوة تستعرض دور الأجور في تحقيق التنمية",
+   "start": "2027-12-13",
+   "end": "2027-12-14",
+   "start_time": "",
+   "end_time": "",
+   "previous_start": "",
+   "venue": "",
+   "city": "",
+   "region": "Unknown",
+   "organizer": "",
+   "organizer_url": "",
+   "audience": "",
+   "url": "https://www.omannews.gov.om/topics/ar/7/show/478190/",
+   "description": "Predicted from the 2026 edition (2026-12-14). Confirm dates.",
+   "ticket_deadline": "",
+   "ticket_price": "",
+   "category": "General",
+   "relevance": "Low",
+   "score": 0,
+   "confidence": 25,
+   "status": "Expected – confirm",
+   "sources": [
+    "recurrence"
+   ],
+   "tiers": [
+    "D"
+   ],
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -11828,7 +12479,7 @@
     "A"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -11870,7 +12521,7 @@
     "A"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
@@ -11912,7 +12563,7 @@
     "A"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "workflow": {},
    "hashtags": [
     "#Oman",
