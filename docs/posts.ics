@@ -8,7 +8,7 @@ X-WR-TIMEZONE:Asia/Muscat
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:e271f1144c04-brief@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261029
 DTEND;VALUE=DATE:20261030
 SUMMARY:📝 Content brief due: Sohar Festival
@@ -22,7 +22,7 @@ LOCATION:Sohar\, Sohar
 END:VEVENT
 BEGIN:VEVENT
 UID:e271f1144c04-announce@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:📣 Announce: Sohar Festival
@@ -36,7 +36,7 @@ LOCATION:Sohar\, Sohar
 END:VEVENT
 BEGIN:VEVENT
 UID:e271f1144c04-design_lock@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
 SUMMARY:🎨 Design & copy lock: Sohar Festival
@@ -50,7 +50,7 @@ LOCATION:Sohar\, Sohar
 END:VEVENT
 BEGIN:VEVENT
 UID:e271f1144c04-reminder@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261116
 DTEND;VALUE=DATE:20261117
 SUMMARY:⏰ Reminder: Sohar Festival
@@ -64,7 +64,7 @@ LOCATION:Sohar\, Sohar
 END:VEVENT
 BEGIN:VEVENT
 UID:e271f1144c04-live@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
 SUMMARY:🔴 Live coverage: Sohar Festival
@@ -78,7 +78,7 @@ LOCATION:Sohar\, Sohar
 END:VEVENT
 BEGIN:VEVENT
 UID:e271f1144c04-recap@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:📸 Recap: Sohar Festival
@@ -92,7 +92,7 @@ LOCATION:Sohar\, Sohar
 END:VEVENT
 BEGIN:VEVENT
 UID:6a5a8a79f64a-brief@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
 SUMMARY:📝 Content brief due: عُمان للكريكيت يطلق بط
@@ -105,7 +105,7 @@ URL:https://www.omannews.gov.om/topics/ar/8/show/477135/
 END:VEVENT
 BEGIN:VEVENT
 UID:6a5a8a79f64a-announce@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20261116
 SUMMARY:📣 Announce: عُمان للكريكيت يطلق بطولة «D
@@ -117,7 +117,7 @@ URL:https://www.omannews.gov.om/topics/ar/8/show/477135/
 END:VEVENT
 BEGIN:VEVENT
 UID:6a5a8a79f64a-reminder@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:⏰ Reminder: عُمان للكريكيت يطلق بطولة «D2
@@ -129,7 +129,7 @@ URL:https://www.omannews.gov.om/topics/ar/8/show/477135/
 END:VEVENT
 BEGIN:VEVENT
 UID:933ff88386a7-brief@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:📝 Content brief due: Wonders of the World (exhibition)
@@ -140,7 +140,7 @@ LOCATION:National Museum\, Muscat\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:933ff88386a7-announce@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:📣 Announce: Wonders of the World (exhibition)
@@ -151,7 +151,7 @@ LOCATION:National Museum\, Muscat\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:933ff88386a7-reminder@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:⏰ Reminder: Wonders of the World (exhibition)
@@ -162,7 +162,7 @@ LOCATION:National Museum\, Muscat\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:c75dc5bdd8cd-brief@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:📝 Content brief due: Hamra Al Duroo Camel and Folk Heritage Fes
@@ -175,7 +175,7 @@ LOCATION:Hamra Al Duroo
 END:VEVENT
 BEGIN:VEVENT
 UID:c75dc5bdd8cd-announce@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:📣 Announce: Hamra Al Duroo Camel and Folk Heritage Festival
@@ -187,7 +187,7 @@ LOCATION:Hamra Al Duroo
 END:VEVENT
 BEGIN:VEVENT
 UID:c75dc5bdd8cd-reminder@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:⏰ Reminder: Hamra Al Duroo Camel and Folk Heritage Festival
@@ -199,7 +199,7 @@ LOCATION:Hamra Al Duroo
 END:VEVENT
 BEGIN:VEVENT
 UID:f3e09d8b9ed5-brief@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:📝 Content brief due: Enterprise AI Workshop
@@ -211,7 +211,7 @@ LOCATION:InterCity Hotel\, Muscat\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:f3e09d8b9ed5-announce@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:📣 Announce: Enterprise AI Workshop
@@ -223,7 +223,7 @@ LOCATION:InterCity Hotel\, Muscat\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:f3e09d8b9ed5-design_lock@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:🎨 Design & copy lock: Enterprise AI Workshop
@@ -235,7 +235,7 @@ LOCATION:InterCity Hotel\, Muscat\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:f3e09d8b9ed5-reminder@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:⏰ Reminder: Enterprise AI Workshop
@@ -247,7 +247,7 @@ LOCATION:InterCity Hotel\, Muscat\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:f3e09d8b9ed5-live@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:🔴 Live coverage: Enterprise AI Workshop
@@ -259,7 +259,7 @@ LOCATION:InterCity Hotel\, Muscat\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:f3e09d8b9ed5-recap@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:📸 Recap: Enterprise AI Workshop
@@ -270,86 +270,8 @@ URL:https://registration.rihal.om/join
 LOCATION:InterCity Hotel\, Muscat\, Muscat
 END:VEVENT
 BEGIN:VEVENT
-UID:06122f7bb4f2-brief@oman-events-radar
-DTSTAMP:20261215T225302Z
-DTSTART;VALUE=DATE:20261122
-DTEND;VALUE=DATE:20261123
-SUMMARY:📝 Content brief due: Namaa Entrepreneurship Forum 2026
-DESCRIPTION:Event: 13 Dec 2026 – 15 Dec 2026\nhttps://experienceoman.om/
- events\n\nHashtags: #Oman #OmanEvents #فعاليات_عمان #OmanStartu
- ps #Entrepreneurship #ريادة_الأعمال #NamaaEntrepreneurshipForu
- m
-URL:https://experienceoman.om/events
-LOCATION:Oman Convention & Exhibition Centre\, Madinat Al Irfan.
-END:VEVENT
-BEGIN:VEVENT
-UID:06122f7bb4f2-announce@oman-events-radar
-DTSTAMP:20261215T225302Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-SUMMARY:📣 Announce: Namaa Entrepreneurship Forum 2026
-DESCRIPTION:Event: 13 Dec 2026 – 15 Dec 2026\nhttps://experienceoman.om/
- events\n\nHashtags: #Oman #OmanEvents #فعاليات_عمان #OmanStartu
- ps #Entrepreneurship #ريادة_الأعمال #NamaaEntrepreneurshipForu
- m
-URL:https://experienceoman.om/events
-LOCATION:Oman Convention & Exhibition Centre\, Madinat Al Irfan.
-END:VEVENT
-BEGIN:VEVENT
-UID:06122f7bb4f2-design_lock@oman-events-radar
-DTSTAMP:20261215T225302Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY:🎨 Design & copy lock: Namaa Entrepreneurship Forum 2026
-DESCRIPTION:Event: 13 Dec 2026 – 15 Dec 2026\nhttps://experienceoman.om/
- events\n\nHashtags: #Oman #OmanEvents #فعاليات_عمان #OmanStartu
- ps #Entrepreneurship #ريادة_الأعمال #NamaaEntrepreneurshipForu
- m
-URL:https://experienceoman.om/events
-LOCATION:Oman Convention & Exhibition Centre\, Madinat Al Irfan.
-END:VEVENT
-BEGIN:VEVENT
-UID:06122f7bb4f2-reminder@oman-events-radar
-DTSTAMP:20261215T225302Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:⏰ Reminder: Namaa Entrepreneurship Forum 2026
-DESCRIPTION:Event: 13 Dec 2026 – 15 Dec 2026\nhttps://experienceoman.om/
- events\n\nHashtags: #Oman #OmanEvents #فعاليات_عمان #OmanStartu
- ps #Entrepreneurship #ريادة_الأعمال #NamaaEntrepreneurshipForu
- m
-URL:https://experienceoman.om/events
-LOCATION:Oman Convention & Exhibition Centre\, Madinat Al Irfan.
-END:VEVENT
-BEGIN:VEVENT
-UID:06122f7bb4f2-live@oman-events-radar
-DTSTAMP:20261215T225302Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:🔴 Live coverage: Namaa Entrepreneurship Forum 2026
-DESCRIPTION:Event: 13 Dec 2026 – 15 Dec 2026\nhttps://experienceoman.om/
- events\n\nHashtags: #Oman #OmanEvents #فعاليات_عمان #OmanStartu
- ps #Entrepreneurship #ريادة_الأعمال #NamaaEntrepreneurshipForu
- m
-URL:https://experienceoman.om/events
-LOCATION:Oman Convention & Exhibition Centre\, Madinat Al Irfan.
-END:VEVENT
-BEGIN:VEVENT
-UID:06122f7bb4f2-recap@oman-events-radar
-DTSTAMP:20261215T225302Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:📸 Recap: Namaa Entrepreneurship Forum 2026
-DESCRIPTION:Event: 13 Dec 2026 – 15 Dec 2026\nhttps://experienceoman.om/
- events\n\nHashtags: #Oman #OmanEvents #فعاليات_عمان #OmanStartu
- ps #Entrepreneurship #ريادة_الأعمال #NamaaEntrepreneurshipForu
- m
-URL:https://experienceoman.om/events
-LOCATION:Oman Convention & Exhibition Centre\, Madinat Al Irfan.
-END:VEVENT
-BEGIN:VEVENT
 UID:cccd19ebb65d-brief@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:📝 Content brief due: Royal Hospital International Congress 2026
@@ -361,7 +283,7 @@ LOCATION:Oman Convention & Exhibition Centre\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:cccd19ebb65d-announce@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:📣 Announce: Royal Hospital International Congress 2026
@@ -373,7 +295,7 @@ LOCATION:Oman Convention & Exhibition Centre\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:cccd19ebb65d-reminder@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:⏰ Reminder: Royal Hospital International Congress 2026
@@ -385,7 +307,7 @@ LOCATION:Oman Convention & Exhibition Centre\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:92b575c08da6-brief@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:📝 Content brief due: الكونجرس الدولي للمستش
@@ -398,7 +320,7 @@ LOCATION:Oman Convention & Exhibition Centre\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:92b575c08da6-announce@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:📣 Announce: الكونجرس الدولي للمستشفى ال
@@ -411,7 +333,7 @@ LOCATION:Oman Convention & Exhibition Centre\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:92b575c08da6-reminder@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:⏰ Reminder: الكونجرس الدولي للمستشفى ال
@@ -423,98 +345,8 @@ URL:https://www.omannews.gov.om/topics/ar/3/show/478178/
 LOCATION:Oman Convention & Exhibition Centre\, Muscat
 END:VEVENT
 BEGIN:VEVENT
-UID:0cfe8a808b5e-brief@oman-events-radar
-DTSTAMP:20261215T225302Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:📝 Content brief due: Cut SME Software Costs: Build Your Own App
-  in 20 Minutes (No Coding Needed)
-DESCRIPTION:Event: 15 Dec 2026 – 15 Dec 2026\nhttps://allevents.in/musca
- t/cut-sme-software-costs-build-your-own-app-in-20-minutes-no-coding-needed
- /100002005386791878\n\nHashtags: #Oman #OmanEvents #فعاليات_عما
- ن #OmanTech #DigitalOman #التحول_الرقمي
-URL:https://allevents.in/muscat/cut-sme-software-costs-build-your-own-app-
- in-20-minutes-no-coding-needed/100002005386791878
-LOCATION:Focus Point\, Muscat
-END:VEVENT
-BEGIN:VEVENT
-UID:0cfe8a808b5e-announce@oman-events-radar
-DTSTAMP:20261215T225302Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:📣 Announce: Cut SME Software Costs: Build Your Own App in 20 Mi
- nutes (No Coding Needed)
-DESCRIPTION:Event: 15 Dec 2026 – 15 Dec 2026\nhttps://allevents.in/musca
- t/cut-sme-software-costs-build-your-own-app-in-20-minutes-no-coding-needed
- /100002005386791878\n\nHashtags: #Oman #OmanEvents #فعاليات_عما
- ن #OmanTech #DigitalOman #التحول_الرقمي
-URL:https://allevents.in/muscat/cut-sme-software-costs-build-your-own-app-
- in-20-minutes-no-coding-needed/100002005386791878
-LOCATION:Focus Point\, Muscat
-END:VEVENT
-BEGIN:VEVENT
-UID:0cfe8a808b5e-design_lock@oman-events-radar
-DTSTAMP:20261215T225302Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:🎨 Design & copy lock: Cut SME Software Costs: Build Your Own Ap
- p in 20 Minutes (No Coding Needed)
-DESCRIPTION:Event: 15 Dec 2026 – 15 Dec 2026\nhttps://allevents.in/musca
- t/cut-sme-software-costs-build-your-own-app-in-20-minutes-no-coding-needed
- /100002005386791878\n\nHashtags: #Oman #OmanEvents #فعاليات_عما
- ن #OmanTech #DigitalOman #التحول_الرقمي
-URL:https://allevents.in/muscat/cut-sme-software-costs-build-your-own-app-
- in-20-minutes-no-coding-needed/100002005386791878
-LOCATION:Focus Point\, Muscat
-END:VEVENT
-BEGIN:VEVENT
-UID:0cfe8a808b5e-reminder@oman-events-radar
-DTSTAMP:20261215T225302Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:⏰ Reminder: Cut SME Software Costs: Build Your Own App in 20 Min
- utes (No Coding Needed)
-DESCRIPTION:Event: 15 Dec 2026 – 15 Dec 2026\nhttps://allevents.in/musca
- t/cut-sme-software-costs-build-your-own-app-in-20-minutes-no-coding-needed
- /100002005386791878\n\nHashtags: #Oman #OmanEvents #فعاليات_عما
- ن #OmanTech #DigitalOman #التحول_الرقمي
-URL:https://allevents.in/muscat/cut-sme-software-costs-build-your-own-app-
- in-20-minutes-no-coding-needed/100002005386791878
-LOCATION:Focus Point\, Muscat
-END:VEVENT
-BEGIN:VEVENT
-UID:0cfe8a808b5e-live@oman-events-radar
-DTSTAMP:20261215T225302Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:🔴 Live coverage: Cut SME Software Costs: Build Your Own App in 
- 20 Minutes (No Coding Needed)
-DESCRIPTION:Event: 15 Dec 2026 – 15 Dec 2026\nhttps://allevents.in/musca
- t/cut-sme-software-costs-build-your-own-app-in-20-minutes-no-coding-needed
- /100002005386791878\n\nHashtags: #Oman #OmanEvents #فعاليات_عما
- ن #OmanTech #DigitalOman #التحول_الرقمي
-URL:https://allevents.in/muscat/cut-sme-software-costs-build-your-own-app-
- in-20-minutes-no-coding-needed/100002005386791878
-LOCATION:Focus Point\, Muscat
-END:VEVENT
-BEGIN:VEVENT
-UID:0cfe8a808b5e-recap@oman-events-radar
-DTSTAMP:20261215T225302Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:📸 Recap: Cut SME Software Costs: Build Your Own App in 20 Minut
- es (No Coding Needed)
-DESCRIPTION:Event: 15 Dec 2026 – 15 Dec 2026\nhttps://allevents.in/musca
- t/cut-sme-software-costs-build-your-own-app-in-20-minutes-no-coding-needed
- /100002005386791878\n\nHashtags: #Oman #OmanEvents #فعاليات_عما
- ن #OmanTech #DigitalOman #التحول_الرقمي
-URL:https://allevents.in/muscat/cut-sme-software-costs-build-your-own-app-
- in-20-minutes-no-coding-needed/100002005386791878
-LOCATION:Focus Point\, Muscat
-END:VEVENT
-BEGIN:VEVENT
 UID:55a53ac30e79-brief@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:📝 Content brief due: Arabiya Nights at Crowne Plaza OCEC Hotel\
@@ -528,7 +360,7 @@ LOCATION:Crowne Plaza OCEC\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:55a53ac30e79-announce@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:📣 Announce: Arabiya Nights at Crowne Plaza OCEC Hotel\, Muscat
@@ -541,7 +373,7 @@ LOCATION:Crowne Plaza OCEC\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:55a53ac30e79-reminder@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:⏰ Reminder: Arabiya Nights at Crowne Plaza OCEC Hotel\, Muscat
@@ -554,7 +386,7 @@ LOCATION:Crowne Plaza OCEC\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:7e02c76ca8db-brief@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:📝 Content brief due: Dhofar Marathon 2026
@@ -568,7 +400,7 @@ LOCATION:Salalah\, Salalah
 END:VEVENT
 BEGIN:VEVENT
 UID:7e02c76ca8db-announce@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:📣 Announce: Dhofar Marathon 2026
@@ -582,7 +414,7 @@ LOCATION:Salalah\, Salalah
 END:VEVENT
 BEGIN:VEVENT
 UID:7e02c76ca8db-reminder@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:⏰ Reminder: Dhofar Marathon 2026
@@ -596,7 +428,7 @@ LOCATION:Salalah\, Salalah
 END:VEVENT
 BEGIN:VEVENT
 UID:58da33e8f804-brief@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SUMMARY:📝 Content brief due: Oman International Baja
@@ -610,7 +442,7 @@ LOCATION:Bidiyah (base: Jawharat Bidiyah Resort)\, Bidiyah
 END:VEVENT
 BEGIN:VEVENT
 UID:58da33e8f804-announce@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:📣 Announce: Oman International Baja
@@ -624,7 +456,7 @@ LOCATION:Bidiyah (base: Jawharat Bidiyah Resort)\, Bidiyah
 END:VEVENT
 BEGIN:VEVENT
 UID:58da33e8f804-design_lock@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:🎨 Design & copy lock: Oman International Baja
@@ -638,7 +470,7 @@ LOCATION:Bidiyah (base: Jawharat Bidiyah Resort)\, Bidiyah
 END:VEVENT
 BEGIN:VEVENT
 UID:58da33e8f804-reminder@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:⏰ Reminder: Oman International Baja
@@ -652,7 +484,7 @@ LOCATION:Bidiyah (base: Jawharat Bidiyah Resort)\, Bidiyah
 END:VEVENT
 BEGIN:VEVENT
 UID:58da33e8f804-live@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:🔴 Live coverage: Oman International Baja
@@ -666,7 +498,7 @@ LOCATION:Bidiyah (base: Jawharat Bidiyah Resort)\, Bidiyah
 END:VEVENT
 BEGIN:VEVENT
 UID:58da33e8f804-recap@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:📸 Recap: Oman International Baja
@@ -680,7 +512,7 @@ LOCATION:Bidiyah (base: Jawharat Bidiyah Resort)\, Bidiyah
 END:VEVENT
 BEGIN:VEVENT
 UID:a8021312f354-brief@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:📝 Content brief due: Sindbad: The Omani Sailor
@@ -692,7 +524,7 @@ LOCATION:Royal Opera House Muscat\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:a8021312f354-announce@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:📣 Announce: Sindbad: The Omani Sailor
@@ -704,7 +536,7 @@ LOCATION:Royal Opera House Muscat\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:a8021312f354-reminder@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:⏰ Reminder: Sindbad: The Omani Sailor
@@ -716,7 +548,7 @@ LOCATION:Royal Opera House Muscat\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:0c97a3f785a1-brief@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:📝 Content brief due: 14th Oran International Arab Film Festival
@@ -728,7 +560,7 @@ URL:https://www.omannews.gov.om/topics/en/83/show/132537/
 END:VEVENT
 BEGIN:VEVENT
 UID:0c97a3f785a1-announce@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:📣 Announce: 14th Oran International Arab Film Festival Algiers
@@ -739,7 +571,7 @@ URL:https://www.omannews.gov.om/topics/en/83/show/132537/
 END:VEVENT
 BEGIN:VEVENT
 UID:0c97a3f785a1-design_lock@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:🎨 Design & copy lock: 14th Oran International Arab Film Festiva
@@ -751,7 +583,7 @@ URL:https://www.omannews.gov.om/topics/en/83/show/132537/
 END:VEVENT
 BEGIN:VEVENT
 UID:0c97a3f785a1-reminder@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:⏰ Reminder: 14th Oran International Arab Film Festival Algiers
@@ -762,7 +594,7 @@ URL:https://www.omannews.gov.om/topics/en/83/show/132537/
 END:VEVENT
 BEGIN:VEVENT
 UID:0c97a3f785a1-live@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:🔴 Live coverage: 14th Oran International Arab Film Festival Alg
@@ -774,7 +606,7 @@ URL:https://www.omannews.gov.om/topics/en/83/show/132537/
 END:VEVENT
 BEGIN:VEVENT
 UID:0c97a3f785a1-recap@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:📸 Recap: 14th Oran International Arab Film Festival Algiers
@@ -785,7 +617,7 @@ URL:https://www.omannews.gov.om/topics/en/83/show/132537/
 END:VEVENT
 BEGIN:VEVENT
 UID:7a5ced55618e-brief@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:📝 Content brief due: Oman Triathlon Championship series 4 -Al A
@@ -798,7 +630,7 @@ LOCATION:Al Azaiba beach
 END:VEVENT
 BEGIN:VEVENT
 UID:7a5ced55618e-announce@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:📣 Announce: Oman Triathlon Championship series 4 -Al Azaiba
@@ -810,7 +642,7 @@ LOCATION:Al Azaiba beach
 END:VEVENT
 BEGIN:VEVENT
 UID:7a5ced55618e-design_lock@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:🎨 Design & copy lock: Oman Triathlon Championship series 4 -Al 
@@ -823,7 +655,7 @@ LOCATION:Al Azaiba beach
 END:VEVENT
 BEGIN:VEVENT
 UID:7a5ced55618e-reminder@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:⏰ Reminder: Oman Triathlon Championship series 4 -Al Azaiba
@@ -835,7 +667,7 @@ LOCATION:Al Azaiba beach
 END:VEVENT
 BEGIN:VEVENT
 UID:7a5ced55618e-live@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:🔴 Live coverage: Oman Triathlon Championship series 4 -Al Azaib
@@ -848,7 +680,7 @@ LOCATION:Al Azaiba beach
 END:VEVENT
 BEGIN:VEVENT
 UID:7a5ced55618e-recap@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:📸 Recap: Oman Triathlon Championship series 4 -Al Azaiba
@@ -860,7 +692,7 @@ LOCATION:Al Azaiba beach
 END:VEVENT
 BEGIN:VEVENT
 UID:82d46441b34f-brief@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:📝 Content brief due: Conference\, Exhibition for Empowerment\, 
@@ -873,7 +705,7 @@ LOCATION:Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:82d46441b34f-announce@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:📣 Announce: Conference\, Exhibition for Empowerment\, Social In
@@ -886,7 +718,7 @@ LOCATION:Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:82d46441b34f-reminder@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:⏰ Reminder: Conference\, Exhibition for Empowerment\, Social Inv
@@ -899,7 +731,7 @@ LOCATION:Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:ae902f6b3d55-brief@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:📝 Content brief due: Yalda Night 2026 | Persian Celebration in 
@@ -912,7 +744,7 @@ LOCATION:GJWP+V3 Muscat\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:ae902f6b3d55-announce@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:📣 Announce: Yalda Night 2026 | Persian Celebration in Muscat
@@ -924,7 +756,7 @@ LOCATION:GJWP+V3 Muscat\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:ae902f6b3d55-reminder@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:⏰ Reminder: Yalda Night 2026 | Persian Celebration in Muscat
@@ -936,7 +768,7 @@ LOCATION:GJWP+V3 Muscat\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:90bbe5b3de19-brief@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:📝 Content brief due: The 4th International Al Khadra Sculpture 
@@ -949,7 +781,7 @@ LOCATION:Khadra Bani Daffa - Almudaibi\, Al Mudhaibi
 END:VEVENT
 BEGIN:VEVENT
 UID:90bbe5b3de19-announce@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:📣 Announce: The 4th International Al Khadra Sculpture Forum
@@ -961,7 +793,7 @@ LOCATION:Khadra Bani Daffa - Almudaibi\, Al Mudhaibi
 END:VEVENT
 BEGIN:VEVENT
 UID:90bbe5b3de19-design_lock@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:🎨 Design & copy lock: The 4th International Al Khadra Sculpture
@@ -974,7 +806,7 @@ LOCATION:Khadra Bani Daffa - Almudaibi\, Al Mudhaibi
 END:VEVENT
 BEGIN:VEVENT
 UID:90bbe5b3de19-reminder@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:⏰ Reminder: The 4th International Al Khadra Sculpture Forum
@@ -986,7 +818,7 @@ LOCATION:Khadra Bani Daffa - Almudaibi\, Al Mudhaibi
 END:VEVENT
 BEGIN:VEVENT
 UID:90bbe5b3de19-live@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:🔴 Live coverage: The 4th International Al Khadra Sculpture Foru
@@ -999,7 +831,7 @@ LOCATION:Khadra Bani Daffa - Almudaibi\, Al Mudhaibi
 END:VEVENT
 BEGIN:VEVENT
 UID:90bbe5b3de19-recap@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:📸 Recap: The 4th International Al Khadra Sculpture Forum
@@ -1011,7 +843,7 @@ LOCATION:Khadra Bani Daffa - Almudaibi\, Al Mudhaibi
 END:VEVENT
 BEGIN:VEVENT
 UID:6913d46a6262-brief@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:📝 Content brief due: Al Dhahirah Tourism Festival 2027
@@ -1023,7 +855,7 @@ LOCATION:Events Square – Ibri\, Al Dhahirah Governorate\, Ibri
 END:VEVENT
 BEGIN:VEVENT
 UID:6913d46a6262-announce@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:📣 Announce: Al Dhahirah Tourism Festival 2027
@@ -1035,7 +867,7 @@ LOCATION:Events Square – Ibri\, Al Dhahirah Governorate\, Ibri
 END:VEVENT
 BEGIN:VEVENT
 UID:6913d46a6262-reminder@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:⏰ Reminder: Al Dhahirah Tourism Festival 2027
@@ -1047,7 +879,7 @@ LOCATION:Events Square – Ibri\, Al Dhahirah Governorate\, Ibri
 END:VEVENT
 BEGIN:VEVENT
 UID:b68f90e7d783-brief@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:📝 Content brief due: المهرجان السنوي للاتحا
@@ -1058,7 +890,7 @@ URL:https://www.omandaily.om/article/1209686
 END:VEVENT
 BEGIN:VEVENT
 UID:b68f90e7d783-announce@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:📣 Announce: المهرجان السنوي للاتحاد
@@ -1068,7 +900,7 @@ URL:https://www.omandaily.om/article/1209686
 END:VEVENT
 BEGIN:VEVENT
 UID:b68f90e7d783-reminder@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:⏰ Reminder: المهرجان السنوي للاتحاد
@@ -1078,7 +910,7 @@ URL:https://www.omandaily.om/article/1209686
 END:VEVENT
 BEGIN:VEVENT
 UID:a9bdb5a67dd6-occasion@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:🇴🇲 Occasion post: Isra' and Mi'raj
@@ -1088,7 +920,7 @@ LOCATION:Oman
 END:VEVENT
 BEGIN:VEVENT
 UID:776649b60f81-brief@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:📝 Content brief due: Baba Sehgal Live in Muscat
@@ -1101,7 +933,7 @@ LOCATION:Sheraton Oman Hotel\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:776649b60f81-announce@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:📣 Announce: Baba Sehgal Live in Muscat
@@ -1114,7 +946,7 @@ LOCATION:Sheraton Oman Hotel\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:776649b60f81-reminder@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:⏰ Reminder: Baba Sehgal Live in Muscat
@@ -1127,7 +959,7 @@ LOCATION:Sheraton Oman Hotel\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:f7421d0c8422-occasion@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:🇴🇲 Occasion post: Accession Day of His Majesty Sultan Haitha
@@ -1138,7 +970,7 @@ LOCATION:Oman
 END:VEVENT
 BEGIN:VEVENT
 UID:8829a7e5efcc-brief@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:📝 Content brief due: Interior Design Furnishing Expo 2027
@@ -1150,7 +982,7 @@ LOCATION:Oman Convention & Exhibition Centre\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:8829a7e5efcc-announce@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:📣 Announce: Interior Design Furnishing Expo 2027
@@ -1162,7 +994,7 @@ LOCATION:Oman Convention & Exhibition Centre\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:8829a7e5efcc-design_lock@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:🎨 Design & copy lock: Interior Design Furnishing Expo 2027
@@ -1174,7 +1006,7 @@ LOCATION:Oman Convention & Exhibition Centre\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:8829a7e5efcc-reminder@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:⏰ Reminder: Interior Design Furnishing Expo 2027
@@ -1186,7 +1018,7 @@ LOCATION:Oman Convention & Exhibition Centre\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:8829a7e5efcc-live@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:🔴 Live coverage: Interior Design Furnishing Expo 2027
@@ -1198,7 +1030,7 @@ LOCATION:Oman Convention & Exhibition Centre\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:8829a7e5efcc-recap@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:📸 Recap: Interior Design Furnishing Expo 2027
@@ -1210,7 +1042,7 @@ LOCATION:Oman Convention & Exhibition Centre\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:f1a46bca3a63-brief@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:📝 Content brief due: Folk Music Festival
@@ -1222,7 +1054,7 @@ LOCATION:Rohma Maidan\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:f1a46bca3a63-announce@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:📣 Announce: Folk Music Festival
@@ -1234,7 +1066,7 @@ LOCATION:Rohma Maidan\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:f1a46bca3a63-reminder@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:⏰ Reminder: Folk Music Festival
@@ -1246,7 +1078,7 @@ LOCATION:Rohma Maidan\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:71d7bc1a588d-brief@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:📝 Content brief due: Muscat Theater Festival
@@ -1258,7 +1090,7 @@ LOCATION:Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:71d7bc1a588d-announce@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:📣 Announce: Muscat Theater Festival
@@ -1270,7 +1102,7 @@ LOCATION:Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:71d7bc1a588d-design_lock@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:🎨 Design & copy lock: Muscat Theater Festival
@@ -1282,7 +1114,7 @@ LOCATION:Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:71d7bc1a588d-reminder@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:⏰ Reminder: Muscat Theater Festival
@@ -1294,7 +1126,7 @@ LOCATION:Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:71d7bc1a588d-live@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:🔴 Live coverage: Muscat Theater Festival
@@ -1306,7 +1138,7 @@ LOCATION:Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:71d7bc1a588d-recap@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:📸 Recap: Muscat Theater Festival
@@ -1318,7 +1150,7 @@ LOCATION:Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:eeb8c0cc9023-brief@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:📝 Content brief due: Oman Perfume Show
@@ -1330,7 +1162,7 @@ LOCATION:OCEC\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:eeb8c0cc9023-announce@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:📣 Announce: Oman Perfume Show
@@ -1342,7 +1174,7 @@ LOCATION:OCEC\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:eeb8c0cc9023-reminder@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:⏰ Reminder: Oman Perfume Show
@@ -1354,7 +1186,7 @@ LOCATION:OCEC\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:96c42f0db844-brief@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:📝 Content brief due: Mohamed Chaker - Live in Muscat
@@ -1367,7 +1199,7 @@ LOCATION:Oman Automobile Association\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:96c42f0db844-announce@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:📣 Announce: Mohamed Chaker - Live in Muscat
@@ -1380,7 +1212,7 @@ LOCATION:Oman Automobile Association\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:96c42f0db844-reminder@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:⏰ Reminder: Mohamed Chaker - Live in Muscat
@@ -1393,7 +1225,7 @@ LOCATION:Oman Automobile Association\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:54803e7cdf01-brief@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:📝 Content brief due: Muscat Marathon
@@ -1405,7 +1237,7 @@ LOCATION:Al Khuwair Square\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:54803e7cdf01-announce@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:📣 Announce: Muscat Marathon
@@ -1417,7 +1249,7 @@ LOCATION:Al Khuwair Square\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:54803e7cdf01-reminder@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:⏰ Reminder: Muscat Marathon
@@ -1429,7 +1261,7 @@ LOCATION:Al Khuwair Square\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:769993e81dcd-brief@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:📝 Content brief due: COMEX – Global Technology Show 2027
@@ -1441,7 +1273,7 @@ LOCATION:Oman Convention & Exhibition Centre (OCEC)\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:769993e81dcd-announce@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:📣 Announce: COMEX – Global Technology Show 2027
@@ -1453,7 +1285,7 @@ LOCATION:Oman Convention & Exhibition Centre (OCEC)\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:769993e81dcd-design_lock@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:🎨 Design & copy lock: COMEX – Global Technology Show 2027
@@ -1465,7 +1297,7 @@ LOCATION:Oman Convention & Exhibition Centre (OCEC)\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:769993e81dcd-reminder@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:⏰ Reminder: COMEX – Global Technology Show 2027
@@ -1477,7 +1309,7 @@ LOCATION:Oman Convention & Exhibition Centre (OCEC)\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:769993e81dcd-live@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:🔴 Live coverage: COMEX – Global Technology Show 2027
@@ -1489,7 +1321,7 @@ LOCATION:Oman Convention & Exhibition Centre (OCEC)\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:769993e81dcd-recap@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:📸 Recap: COMEX – Global Technology Show 2027
@@ -1501,7 +1333,7 @@ LOCATION:Oman Convention & Exhibition Centre (OCEC)\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:f0936b81a466-occasion@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:🇴🇲 Occasion post: Start of Ramadan
@@ -1511,7 +1343,7 @@ LOCATION:Oman
 END:VEVENT
 BEGIN:VEVENT
 UID:dc71f55ba791-occasion@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:🇴🇲 Occasion post: Eid al-Fitr
@@ -1521,7 +1353,7 @@ LOCATION:Oman
 END:VEVENT
 BEGIN:VEVENT
 UID:93ff624b9a0e-brief@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:📝 Content brief due: Pipe Organ Concert
@@ -1533,7 +1365,7 @@ LOCATION:Royal Opera House Muscat\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:93ff624b9a0e-announce@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:📣 Announce: Pipe Organ Concert
@@ -1545,7 +1377,7 @@ LOCATION:Royal Opera House Muscat\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:93ff624b9a0e-reminder@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:⏰ Reminder: Pipe Organ Concert
@@ -1557,7 +1389,7 @@ LOCATION:Royal Opera House Muscat\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:1951d05b5cc4-brief@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:📝 Content brief due: Oman Design and Build Week
@@ -1569,7 +1401,7 @@ LOCATION:Oman Convention & Exhibition Centre\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:1951d05b5cc4-announce@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:📣 Announce: Oman Design and Build Week
@@ -1581,7 +1413,7 @@ LOCATION:Oman Convention & Exhibition Centre\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:1951d05b5cc4-reminder@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:⏰ Reminder: Oman Design and Build Week
@@ -1593,7 +1425,7 @@ LOCATION:Oman Convention & Exhibition Centre\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:1107a2d64384-brief@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20270405
 DTEND;VALUE=DATE:20270406
 SUMMARY:📝 Content brief due: Oman Petroleum & Energy Show
@@ -1605,7 +1437,7 @@ LOCATION:Oman Convention & Exhibition Centre\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:1107a2d64384-announce@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20270412
 DTEND;VALUE=DATE:20270413
 SUMMARY:📣 Announce: Oman Petroleum & Energy Show
@@ -1617,7 +1449,7 @@ LOCATION:Oman Convention & Exhibition Centre\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:1107a2d64384-design_lock@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20270419
 DTEND;VALUE=DATE:20270420
 SUMMARY:🎨 Design & copy lock: Oman Petroleum & Energy Show
@@ -1629,7 +1461,7 @@ LOCATION:Oman Convention & Exhibition Centre\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:1107a2d64384-reminder@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
 SUMMARY:⏰ Reminder: Oman Petroleum & Energy Show
@@ -1641,7 +1473,7 @@ LOCATION:Oman Convention & Exhibition Centre\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:1107a2d64384-live@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20270426
 DTEND;VALUE=DATE:20270427
 SUMMARY:🔴 Live coverage: Oman Petroleum & Energy Show
@@ -1653,7 +1485,7 @@ LOCATION:Oman Convention & Exhibition Centre\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:1107a2d64384-recap@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20270429
 DTEND;VALUE=DATE:20270430
 SUMMARY:📸 Recap: Oman Petroleum & Energy Show
@@ -1665,7 +1497,7 @@ LOCATION:Oman Convention & Exhibition Centre\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:9a927e809981-brief@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20270405
 DTEND;VALUE=DATE:20270406
 SUMMARY:📝 Content brief due: Oman Sustainability Week
@@ -1677,7 +1509,7 @@ LOCATION:Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:9a927e809981-announce@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20270412
 DTEND;VALUE=DATE:20270413
 SUMMARY:📣 Announce: Oman Sustainability Week
@@ -1689,7 +1521,7 @@ LOCATION:Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:9a927e809981-design_lock@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20270419
 DTEND;VALUE=DATE:20270420
 SUMMARY:🎨 Design & copy lock: Oman Sustainability Week
@@ -1701,7 +1533,7 @@ LOCATION:Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:9a927e809981-reminder@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
 SUMMARY:⏰ Reminder: Oman Sustainability Week
@@ -1713,7 +1545,7 @@ LOCATION:Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:9a927e809981-live@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20270426
 DTEND;VALUE=DATE:20270427
 SUMMARY:🔴 Live coverage: Oman Sustainability Week
@@ -1725,7 +1557,7 @@ LOCATION:Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:9a927e809981-recap@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20270429
 DTEND;VALUE=DATE:20270430
 SUMMARY:📸 Recap: Oman Sustainability Week
@@ -1737,7 +1569,7 @@ LOCATION:Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:0bb4684372fa-brief@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20270420
 DTEND;VALUE=DATE:20270421
 SUMMARY:📝 Content brief due: Harry Potter and the Chamber of Secrets™
@@ -1750,7 +1582,7 @@ LOCATION:Royal Opera House Muscat\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:0bb4684372fa-announce@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
 SUMMARY:📣 Announce: Harry Potter and the Chamber of Secrets™ in Conce
@@ -1763,7 +1595,7 @@ LOCATION:Royal Opera House Muscat\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:0bb4684372fa-reminder@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20270428
 DTEND;VALUE=DATE:20270429
 SUMMARY:⏰ Reminder: Harry Potter and the Chamber of Secrets™ in Concer
@@ -1776,7 +1608,7 @@ LOCATION:Royal Opera House Muscat\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:4b5a1a632fb4-occasion@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20270517
 DTEND;VALUE=DATE:20270518
 SUMMARY:🇴🇲 Occasion post: Eid al-Adha
@@ -1786,7 +1618,7 @@ LOCATION:Oman
 END:VEVENT
 BEGIN:VEVENT
 UID:e13ee388b5a9-occasion@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20270606
 DTEND;VALUE=DATE:20270607
 SUMMARY:🇴🇲 Occasion post: Islamic New Year
@@ -1796,7 +1628,7 @@ LOCATION:Oman
 END:VEVENT
 BEGIN:VEVENT
 UID:6c9c4679178b-occasion@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20270815
 DTEND;VALUE=DATE:20270816
 SUMMARY:🇴🇲 Occasion post: Prophet's Birthday (Mawlid)
@@ -1806,7 +1638,7 @@ LOCATION:Oman
 END:VEVENT
 BEGIN:VEVENT
 UID:f9cceb8b5d89-occasion@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20271017
 DTEND;VALUE=DATE:20271018
 SUMMARY:🇴🇲 Occasion post: Omani Women's Day
@@ -1816,7 +1648,7 @@ LOCATION:Oman
 END:VEVENT
 BEGIN:VEVENT
 UID:95b3ebc3a584-occasion@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20271026
 DTEND;VALUE=DATE:20271027
 SUMMARY:🇴🇲 Occasion post: Omani Youth Day
@@ -1826,7 +1658,7 @@ LOCATION:Oman
 END:VEVENT
 BEGIN:VEVENT
 UID:27d2d732394b-brief@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20271018
 DTEND;VALUE=DATE:20271019
 SUMMARY:📝 Content brief due: Project Oman
@@ -1838,7 +1670,7 @@ LOCATION:Oman Convention & Exhibition Center (OCEC)
 END:VEVENT
 BEGIN:VEVENT
 UID:27d2d732394b-announce@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20271025
 DTEND;VALUE=DATE:20271026
 SUMMARY:📣 Announce: Project Oman
@@ -1850,7 +1682,7 @@ LOCATION:Oman Convention & Exhibition Center (OCEC)
 END:VEVENT
 BEGIN:VEVENT
 UID:27d2d732394b-design_lock@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20271101
 DTEND;VALUE=DATE:20271102
 SUMMARY:🎨 Design & copy lock: Project Oman
@@ -1862,7 +1694,7 @@ LOCATION:Oman Convention & Exhibition Center (OCEC)
 END:VEVENT
 BEGIN:VEVENT
 UID:27d2d732394b-reminder@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20271105
 DTEND;VALUE=DATE:20271106
 SUMMARY:⏰ Reminder: Project Oman
@@ -1874,7 +1706,7 @@ LOCATION:Oman Convention & Exhibition Center (OCEC)
 END:VEVENT
 BEGIN:VEVENT
 UID:27d2d732394b-live@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20271108
 DTEND;VALUE=DATE:20271109
 SUMMARY:🔴 Live coverage: Project Oman
@@ -1886,7 +1718,7 @@ LOCATION:Oman Convention & Exhibition Center (OCEC)
 END:VEVENT
 BEGIN:VEVENT
 UID:27d2d732394b-recap@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20271111
 DTEND;VALUE=DATE:20271112
 SUMMARY:📸 Recap: Project Oman
@@ -1897,44 +1729,8 @@ URL:https://project-oman.com/
 LOCATION:Oman Convention & Exhibition Center (OCEC)
 END:VEVENT
 BEGIN:VEVENT
-UID:ff0d059481e5-brief@oman-events-radar
-DTSTAMP:20261215T225302Z
-DTSTART;VALUE=DATE:20271107
-DTEND;VALUE=DATE:20271108
-SUMMARY:📝 Content brief due: Oman by UTMB 2027
-DESCRIPTION:Event: 17 Nov 2027 – 22 Nov 2027\nhttps://oman.utmb.world/ru
- nners/event-schedule\n\nHashtags: #Oman #OmanEvents #فعاليات_عما
- ن #OmanByUTMB
-URL:https://oman.utmb.world/runners/event-schedule
-LOCATION:Birkat Al Mouz
-END:VEVENT
-BEGIN:VEVENT
-UID:ff0d059481e5-announce@oman-events-radar
-DTSTAMP:20261215T225302Z
-DTSTART;VALUE=DATE:20271110
-DTEND;VALUE=DATE:20271111
-SUMMARY:📣 Announce: Oman by UTMB 2027
-DESCRIPTION:Event: 17 Nov 2027 – 22 Nov 2027\nhttps://oman.utmb.world/ru
- nners/event-schedule\n\nHashtags: #Oman #OmanEvents #فعاليات_عما
- ن #OmanByUTMB
-URL:https://oman.utmb.world/runners/event-schedule
-LOCATION:Birkat Al Mouz
-END:VEVENT
-BEGIN:VEVENT
-UID:ff0d059481e5-reminder@oman-events-radar
-DTSTAMP:20261215T225302Z
-DTSTART;VALUE=DATE:20271115
-DTEND;VALUE=DATE:20271116
-SUMMARY:⏰ Reminder: Oman by UTMB 2027
-DESCRIPTION:Event: 17 Nov 2027 – 22 Nov 2027\nhttps://oman.utmb.world/ru
- nners/event-schedule\n\nHashtags: #Oman #OmanEvents #فعاليات_عما
- ن #OmanByUTMB
-URL:https://oman.utmb.world/runners/event-schedule
-LOCATION:Birkat Al Mouz
-END:VEVENT
-BEGIN:VEVENT
 UID:cb27a78d838b-occasion@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20271120
 DTEND;VALUE=DATE:20271121
 SUMMARY:🇴🇲 Occasion post: Oman National Day
@@ -1943,8 +1739,80 @@ DESCRIPTION:Event: 20 Nov 2027 – 20 Nov 2027\n\n\nHashtags: #Oman #OmanE
 LOCATION:Oman
 END:VEVENT
 BEGIN:VEVENT
+UID:ff0d059481e5-brief@oman-events-radar
+DTSTAMP:20261216T140835Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271116
+SUMMARY:📝 Content brief due: Oman by UTMB 2027
+DESCRIPTION:Event: 25 Nov 2027 – 27 Nov 2027\nhttps://oman.utmb.world/ru
+ nners/event-schedule\n\nHashtags: #Oman #OmanEvents #فعاليات_عما
+ ن #OmanByUTMB
+URL:https://oman.utmb.world/runners/event-schedule
+LOCATION:Birkat Al Mouz
+END:VEVENT
+BEGIN:VEVENT
+UID:ff0d059481e5-announce@oman-events-radar
+DTSTAMP:20261216T140835Z
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271119
+SUMMARY:📣 Announce: Oman by UTMB 2027
+DESCRIPTION:Event: 25 Nov 2027 – 27 Nov 2027\nhttps://oman.utmb.world/ru
+ nners/event-schedule\n\nHashtags: #Oman #OmanEvents #فعاليات_عما
+ ن #OmanByUTMB
+URL:https://oman.utmb.world/runners/event-schedule
+LOCATION:Birkat Al Mouz
+END:VEVENT
+BEGIN:VEVENT
+UID:ff0d059481e5-reminder@oman-events-radar
+DTSTAMP:20261216T140835Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271124
+SUMMARY:⏰ Reminder: Oman by UTMB 2027
+DESCRIPTION:Event: 25 Nov 2027 – 27 Nov 2027\nhttps://oman.utmb.world/ru
+ nners/event-schedule\n\nHashtags: #Oman #OmanEvents #فعاليات_عما
+ ن #OmanByUTMB
+URL:https://oman.utmb.world/runners/event-schedule
+LOCATION:Birkat Al Mouz
+END:VEVENT
+BEGIN:VEVENT
+UID:7fa9fc245911-brief@oman-events-radar
+DTSTAMP:20261216T140835Z
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271127
+SUMMARY:📝 Content brief due: Oman AgroFood
+DESCRIPTION:Event: 6 Dec 2027 – 8 Dec 2027\nhttps://omanagrofood.com/\n\
+ nHashtags: #Oman #OmanEvents #فعاليات_عمان #OmanEnergy #OmanSus
+ tainability #OmanAgrofood
+URL:https://omanagrofood.com/
+LOCATION:Oman Convention and Exhibition Centre
+END:VEVENT
+BEGIN:VEVENT
+UID:7fa9fc245911-announce@oman-events-radar
+DTSTAMP:20261216T140835Z
+DTSTART;VALUE=DATE:20271129
+DTEND;VALUE=DATE:20271130
+SUMMARY:📣 Announce: Oman AgroFood
+DESCRIPTION:Event: 6 Dec 2027 – 8 Dec 2027\nhttps://omanagrofood.com/\n\
+ nHashtags: #Oman #OmanEvents #فعاليات_عمان #OmanEnergy #OmanSus
+ tainability #OmanAgrofood
+URL:https://omanagrofood.com/
+LOCATION:Oman Convention and Exhibition Centre
+END:VEVENT
+BEGIN:VEVENT
+UID:7fa9fc245911-reminder@oman-events-radar
+DTSTAMP:20261216T140835Z
+DTSTART;VALUE=DATE:20271204
+DTEND;VALUE=DATE:20271205
+SUMMARY:⏰ Reminder: Oman AgroFood
+DESCRIPTION:Event: 6 Dec 2027 – 8 Dec 2027\nhttps://omanagrofood.com/\n\
+ nHashtags: #Oman #OmanEvents #فعاليات_عمان #OmanEnergy #OmanSus
+ tainability #OmanAgrofood
+URL:https://omanagrofood.com/
+LOCATION:Oman Convention and Exhibition Centre
+END:VEVENT
+BEGIN:VEVENT
 UID:a36fb7e12e65-occasion@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20280128
 DTEND;VALUE=DATE:20280129
 SUMMARY:🇴🇲 Occasion post: Start of Ramadan
@@ -1954,7 +1822,7 @@ LOCATION:Oman
 END:VEVENT
 BEGIN:VEVENT
 UID:176f37f58717-occasion@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20280227
 DTEND;VALUE=DATE:20280228
 SUMMARY:🇴🇲 Occasion post: Eid al-Fitr
@@ -1964,7 +1832,7 @@ LOCATION:Oman
 END:VEVENT
 BEGIN:VEVENT
 UID:e6fb70b480ee-occasion@oman-events-radar
-DTSTAMP:20261215T225302Z
+DTSTAMP:20261216T140835Z
 DTSTART;VALUE=DATE:20280505
 DTEND;VALUE=DATE:20280506
 SUMMARY:🇴🇲 Occasion post: Eid al-Adha

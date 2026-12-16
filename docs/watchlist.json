@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T22:53:02+00:00",
+ "generated_at": "2026-12-16T14:08:35+00:00",
  "entities": [
   {
    "entity": "team-seed-2026",
@@ -30,7 +30,7 @@
    "page_changed": "",
    "alert": true,
    "failing_since": "2026-12-10",
-   "failures": 6
+   "failures": 7
   },
   {
    "entity": "platinumlist-muscat",
@@ -42,7 +42,7 @@
   {
    "entity": "experience-oman",
    "type": "source",
-   "events": 31,
+   "events": 34,
    "status": "ok",
    "page_changed": ""
   },
@@ -86,7 +86,7 @@
    "type": "source",
    "events": 1,
    "status": "ok",
-   "page_changed": "2026-12-15"
+   "page_changed": "2026-12-16"
   },
   {
    "entity": "organiser:CONNECT (Sabco Group)",
@@ -96,7 +96,7 @@
    "page_changed": "2026-12-08",
    "alert": true,
    "failing_since": "2026-10-26",
-   "failures": 65
+   "failures": 66
   },
   {
    "entity": "organiser:CONNECT (Sabco Group)#2",
@@ -106,7 +106,7 @@
    "page_changed": "2026-12-15",
    "alert": true,
    "failing_since": "2026-10-28",
-   "failures": 53
+   "failures": 54
   },
   {
    "entity": "organiser:CONNECT (Sabco Group)#3",
@@ -158,7 +158,7 @@
    "page_changed": "2026-11-12",
    "alert": true,
    "failing_since": "2026-11-15",
-   "failures": 32
+   "failures": 33
   },
   {
    "entity": "organiser:Rihal",
@@ -205,7 +205,7 @@
   {
    "entity": "news:timesofoman",
    "type": "source",
-   "events": 2,
+   "events": 3,
    "status": "ok",
    "page_changed": ""
   },
@@ -219,7 +219,7 @@
   {
    "entity": "news:observer-business",
    "type": "source",
-   "events": 2,
+   "events": 1,
    "status": "ok",
    "page_changed": ""
   },
@@ -240,42 +240,42 @@
   {
    "entity": "news:alroya",
    "type": "source",
-   "events": 19,
+   "events": 20,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:omandaily",
    "type": "source",
-   "events": 14,
+   "events": 8,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:ona-en",
    "type": "source",
-   "events": 19,
+   "events": 13,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:ona-ar",
    "type": "source",
-   "events": 16,
+   "events": 15,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:ona-muscat",
    "type": "source",
-   "events": 22,
+   "events": 23,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:ona-dhofar",
    "type": "source",
-   "events": 17,
+   "events": 18,
    "status": "ok",
    "page_changed": ""
   },
@@ -289,14 +289,14 @@
   {
    "entity": "news:ona-buraimi",
    "type": "source",
-   "events": 13,
+   "events": 14,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:ona-dakhiliyah",
    "type": "source",
-   "events": 22,
+   "events": 23,
    "status": "ok",
    "page_changed": ""
   },
@@ -352,14 +352,14 @@
   {
    "entity": "news:omandaily-today",
    "type": "source",
-   "events": 14,
+   "events": 12,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:omandaily-sport",
    "type": "source",
-   "events": 17,
+   "events": 18,
    "status": "ok",
    "page_changed": ""
   },
@@ -422,7 +422,7 @@
    "expected": "2027-12-10 – 2027-12-12",
    "url": "https://oman.utmb.world/runners/event-schedule",
    "status": "found on its website",
-   "dates": "2027-11-17 – 2027-11-22"
+   "dates": "2027-11-25 – 2027-11-27"
   },
   {
    "entity": "Oman International Baja",
@@ -590,7 +590,7 @@
    "events": 0,
    "status": "no-feed",
    "discovered_from": "New Year's Eve at Jumeirah Muscat Bay",
-   "checked": "2026-12-09"
+   "checked": "2026-12-16"
   },
   {
    "entity": "kempinski.com",
@@ -598,7 +598,7 @@
    "events": 0,
    "status": "no-feed",
    "discovered_from": "New Year's Eve at Kempinski Hotel Muscat",
-   "checked": "2026-12-09"
+   "checked": "2026-12-16"
   },
   {
    "entity": "mandarinoriental.com",
@@ -606,7 +606,7 @@
    "events": 0,
    "status": "no-feed",
    "discovered_from": "New Year's Eve at Mandarin Oriental, Muscat",
-   "checked": "2026-12-09"
+   "checked": "2026-12-16"
   },
   {
    "entity": "mctbookfair.gov.om",
@@ -630,7 +630,7 @@
    "events": 1,
    "status": "ok",
    "discovered_from": "Oman by UTMB",
-   "checked": "2026-12-09"
+   "checked": "2026-12-16"
   },
   {
    "entity": "omanagrofood.com",
@@ -670,7 +670,7 @@
    "events": 0,
    "status": "no-feed",
    "discovered_from": "Food Exhibition Oman AgroFood",
-   "checked": "2026-12-09"
+   "checked": "2026-12-16"
   },
   {
    "entity": "omanplast.net",
@@ -694,7 +694,7 @@
    "events": 0,
    "status": "no-feed",
    "discovered_from": "Wonders of the World (exhibition)",
-   "checked": "2026-12-09"
+   "checked": "2026-12-16"
   },
   {
    "entity": "project-oman.com",
@@ -710,7 +710,7 @@
    "events": 0,
    "status": "no-feed",
    "discovered_from": "New Year's Eve at Al Bustan Palace, a Ritz-Carlton Hotel",
-   "checked": "2026-12-09"
+   "checked": "2026-12-16"
   },
   {
    "entity": "thefuture-event.com",
@@ -726,7 +726,7 @@
    "events": 0,
    "status": "no-feed",
    "discovered_from": "Jusoor 2 (art exhibition)",
-   "checked": "2026-12-09"
+   "checked": "2026-12-16"
   }
  ]
 }
