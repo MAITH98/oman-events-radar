@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T14:08:35+00:00",
+ "generated_at": "2026-12-17T09:32:04+00:00",
  "leads": [
   {
    "title": "Musandam Winter 2026",
@@ -8,14 +8,6 @@
    "found": "2026-12-02",
    "start": "2026-12-01",
    "status": "Expected – confirm"
-  },
-  {
-   "title": "13و 16 ديسمبر .. جامعة السلطان قابوس تحتفل بتخريج الدفعة الـ 37",
-   "url": "https://www.omandaily.om/article/1216571",
-   "source": "news:omandaily",
-   "found": "2026-12-08",
-   "start": "2026-12-13",
-   "status": "Lead – verify"
   },
   {
    "title": "كونجرس الدولي للمستشفى السلطاني 2027 والافتتاح الرسمي",
@@ -50,17 +42,9 @@
    "status": "Lead – verify"
   },
   {
-   "title": "غدا.. روح الإثارة والحماس تنطلق في «رالي عُمان باها الدولي»",
-   "url": "https://www.omandaily.om/article/1217090",
-   "source": "news:omandaily",
-   "found": "2026-12-16",
-   "start": "2026-12-17",
-   "status": "Lead – verify"
-  },
-  {
    "title": "مهرجان كأس جلالة السلطان المعظم للهجن",
    "url": "https://www.omandaily.om/article/1217095",
-   "source": "news:omandaily",
+   "source": "news:omandaily-sport",
    "found": "2026-12-16",
    "start": "2026-12-17",
    "status": "Lead – verify"
@@ -72,6 +56,14 @@
    "found": "2026-12-08",
    "start": "2026-12-18",
    "status": "Lead – verify"
+  },
+  {
+   "title": "The Silent Book Club - Meetup 5",
+   "url": "https://allevents.in/muscat/the-silent-book-club-meetup-5/200031266577535",
+   "source": "allevents-muscat",
+   "found": "2026-12-17",
+   "start": "2026-12-19",
+   "status": "Needs review"
   },
   {
    "title": "British Council Talks – The Creative Industries in Oman",
@@ -122,6 +114,14 @@
    "status": "Lead – verify"
   },
   {
+   "title": "Oman International Baja to start in Bidiyah on Thursday",
+   "url": "https://timesofoman.com//article/180490-oman-international-baja-to-start-in-bidiyah-on-thursday-1",
+   "source": "news:timesofoman",
+   "found": "2026-12-17",
+   "start": "2026-12-24",
+   "status": "Lead – verify"
+  },
+  {
    "title": "قمة فنجاء والنصر",
    "url": "https://www.omandaily.om/article/1217030",
    "source": "news:omandaily-sport",
@@ -136,6 +136,14 @@
    "found": "2026-10-25",
    "start": "2026-12-25",
    "status": "Needs review"
+  },
+  {
+   "title": "Oman eyes minimum wage overhaul",
+   "url": "https://www.omanobserver.om/article/1201241/business/oman-eyes-minimum-wage-overhaul",
+   "source": "news:observer-business",
+   "found": "2026-12-17",
+   "start": "2026-12-30",
+   "status": "Lead – verify"
   },
   {
    "title": "مهرجان الظاهرة السياحي",
@@ -314,14 +322,6 @@
    "status": "Needs review"
   },
   {
-   "title": "Global Higher Education Exhibition Oman",
-   "url": "https://allevents.in/muscat/global-higher-education-exhibition-oman/3700030933498648",
-   "source": "allevents-muscat",
-   "found": "2026-10-30",
-   "start": "2027-04-11",
-   "status": "Needs review"
-  },
-  {
    "title": "(OSHRM) – “The Multiplier”",
    "url": "https://files.constantcontact.com/e8a38148601/9f6c6a6b-f02a-46ba-ae29-75179bcc5935.pdf?rdr=true",
    "source": "recurrence",
@@ -367,6 +367,14 @@
    "source": "recurrence",
    "found": "2026-10-25",
    "start": "2027-08-18",
+   "status": "Expected – confirm"
+  },
+  {
+   "title": "COMEX",
+   "url": "https://www.instagram.com/comex.global/",
+   "source": "recurrence",
+   "found": "2026-12-17",
+   "start": "2027-09-05",
    "status": "Expected – confirm"
   },
   {
@@ -626,46 +634,6 @@
    "status": "Expected – confirm"
   },
   {
-   "title": "حلقة عمل إقليمية حول التقييم البيئي المتكامل لدعم إعداد تقرير حالة البيئة في سلطنة عُمان",
-   "url": "https://www.omannews.gov.om/topics/ar/3/show/478175/",
-   "source": "recurrence",
-   "found": "2026-12-15",
-   "start": "2027-12-13",
-   "status": "Expected – confirm"
-  },
-  {
-   "title": "قمة العشرين في ميامي تطرح تسويات دولية",
-   "url": "https://www.omannews.gov.om/topics/ar/5/show/478231/",
-   "source": "recurrence",
-   "found": "2026-12-16",
-   "start": "2027-12-13",
-   "status": "Expected – confirm"
-  },
-  {
-   "title": "ملتقى الأسرة العُمانية يوصي بإطلاق مشروع",
-   "url": "https://www.omannews.gov.om/topics/ar/3/show/478226/",
-   "source": "recurrence",
-   "found": "2026-12-15",
-   "start": "2027-12-13",
-   "status": "Expected – confirm"
-  },
-  {
-   "title": "ندوة تستعرض دور الأجور في تحقيق التنمية",
-   "url": "https://www.omannews.gov.om/topics/ar/7/show/478190/",
-   "source": "recurrence",
-   "found": "2026-12-15",
-   "start": "2027-12-13",
-   "status": "Expected – confirm"
-  },
-  {
-   "title": "20 شوطًا في اليوم الثالث من السباق العام للهجن بمضمار الفليج ببركاء",
-   "url": "https://www.omannews.gov.om/topics/ar/8/show/478246/",
-   "source": "recurrence",
-   "found": "2026-12-16",
-   "start": "2027-12-14",
-   "status": "Expected – confirm"
-  },
-  {
    "title": "Cut SME Software Costs: Build Your Own App in 20 Minutes (No Coding Needed)",
    "url": "https://allevents.in/muscat/cut-sme-software-costs-build-your-own-app-in-20-minutes-no-coding-needed/100002005386791878",
    "source": "recurrence",
@@ -682,32 +650,8 @@
    "status": "Expected – confirm"
   },
   {
-   "title": "السفارة البحرينية بمسقط تقيم حفل استقبال بمناسبة العيد الوطني البحريني",
-   "url": "https://www.omannews.gov.om/topics/ar/3/show/478275/",
-   "source": "recurrence",
-   "found": "2026-12-16",
-   "start": "2027-12-14",
-   "status": "Expected – confirm"
-  },
-  {
-   "title": "المؤتمر الدولي متعدد التخصصات بإبراء يناقش آفاق",
-   "url": "https://www.omannews.gov.om/topics/ar/126/show/478256/",
-   "source": "recurrence",
-   "found": "2026-12-16",
-   "start": "2027-12-14",
-   "status": "Expected – confirm"
-  },
-  {
    "title": "انطلاق النسخة الرابعة من كرنفال مسندم بولاية مدحاء",
    "url": "https://www.omannews.gov.om/topics/ar/117/show/478282/",
-   "source": "recurrence",
-   "found": "2026-12-16",
-   "start": "2027-12-14",
-   "status": "Expected – confirm"
-  },
-  {
-   "title": "بالتعاون مع وزارة الإعلام.. ندوةٌ بالنادي الثقافي تتناول إسهامات وتاريخ مجلة الغدير الأدبية العُمانية",
-   "url": "https://www.omannews.gov.om/topics/ar/6/show/478278/",
    "source": "recurrence",
    "found": "2026-12-16",
    "start": "2027-12-14",
@@ -722,19 +666,59 @@
    "status": "Expected – confirm"
   },
   {
-   "title": "مؤتمر صحفي عقدته بمسقط",
-   "url": "https://www.omannews.gov.om/topics/ar/7/show/478244/",
+   "title": "المنتدى الصناعي والاستثماري العُماني الطاجيكي يستشرف آفاقًا",
+   "url": "https://www.omannews.gov.om/topics/ar/7/show/478334/",
    "source": "recurrence",
-   "found": "2026-12-16",
-   "start": "2027-12-14",
+   "found": "2026-12-17",
+   "start": "2027-12-15",
    "status": "Expected – confirm"
   },
   {
-   "title": "ندوة دور الأجور في تحقيق التنمية الاقتصادية",
-   "url": "https://www.omannews.gov.om/topics/ar/7/show/478273/",
+   "title": "تعليمية البريمي تحتفي بالمجيدين في مشروع \"من أجل الوطن.. تفاعل إيجابي وشعور بالمسؤولية\"",
+   "url": "https://www.omannews.gov.om/topics/ar/118/show/478320/",
    "source": "recurrence",
-   "found": "2026-12-16",
-   "start": "2027-12-14",
+   "found": "2026-12-17",
+   "start": "2027-12-15",
+   "status": "Expected – confirm"
+  },
+  {
+   "title": "جامعة التقنية والعلوم التطبيقية بصلالة تحتفل بتخريج 681 خريجًا وخريجة",
+   "url": "https://www.omannews.gov.om/topics/ar/116/show/478302/",
+   "source": "recurrence",
+   "found": "2026-12-17",
+   "start": "2027-12-15",
+   "status": "Expected – confirm"
+  },
+  {
+   "title": "حلقةُ عمل حول نتائج التقييم النّهائي لخطة التنمية الخمسيّة العاشرة",
+   "url": "https://www.omannews.gov.om/topics/ar/7/show/478307/",
+   "source": "recurrence",
+   "found": "2026-12-17",
+   "start": "2027-12-15",
+   "status": "Expected – confirm"
+  },
+  {
+   "title": "مؤتمر القانون والطب",
+   "url": "https://www.omannews.gov.om/topics/ar/3/show/478315/",
+   "source": "recurrence",
+   "found": "2026-12-17",
+   "start": "2027-12-15",
+   "status": "Expected – confirm"
+  },
+  {
+   "title": "ملتقى نمو ريادي 2027",
+   "url": "https://www.omannews.gov.om/topics/ar/115/show/478308/",
+   "source": "recurrence",
+   "found": "2026-12-17",
+   "start": "2027-12-15",
+   "status": "Expected – confirm"
+  },
+  {
+   "title": "ندوة بنزوى حول حماية الطفل من الإساءة",
+   "url": "https://www.omannews.gov.om/topics/ar/119/show/478311/",
+   "source": "recurrence",
+   "found": "2026-12-17",
+   "start": "2027-12-15",
    "status": "Expected – confirm"
   }
  ]

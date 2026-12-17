@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T14:08:35+00:00",
+ "generated_at": "2026-12-17T09:32:04+00:00",
  "entities": [
   {
    "entity": "team-seed-2026",
@@ -18,7 +18,7 @@
   {
    "entity": "allevents-muscat",
    "type": "source",
-   "events": 21,
+   "events": 18,
    "status": "ok",
    "page_changed": ""
   },
@@ -30,7 +30,7 @@
    "page_changed": "",
    "alert": true,
    "failing_since": "2026-12-10",
-   "failures": 7
+   "failures": 8
   },
   {
    "entity": "platinumlist-muscat",
@@ -42,7 +42,7 @@
   {
    "entity": "experience-oman",
    "type": "source",
-   "events": 34,
+   "events": 31,
    "status": "ok",
    "page_changed": ""
   },
@@ -86,7 +86,7 @@
    "type": "source",
    "events": 1,
    "status": "ok",
-   "page_changed": "2026-12-16"
+   "page_changed": "2026-12-17"
   },
   {
    "entity": "organiser:CONNECT (Sabco Group)",
@@ -96,17 +96,17 @@
    "page_changed": "2026-12-08",
    "alert": true,
    "failing_since": "2026-10-26",
-   "failures": 66
+   "failures": 67
   },
   {
    "entity": "organiser:CONNECT (Sabco Group)#2",
    "type": "source",
    "events": 0,
    "status": "returned 0 events (usually ≥3) – kept previous results",
-   "page_changed": "2026-12-15",
+   "page_changed": "2026-12-17",
    "alert": true,
    "failing_since": "2026-10-28",
-   "failures": 54
+   "failures": 55
   },
   {
    "entity": "organiser:CONNECT (Sabco Group)#3",
@@ -158,7 +158,7 @@
    "page_changed": "2026-11-12",
    "alert": true,
    "failing_since": "2026-11-15",
-   "failures": 33
+   "failures": 34
   },
   {
    "entity": "organiser:Rihal",
@@ -205,63 +205,63 @@
   {
    "entity": "news:timesofoman",
    "type": "source",
-   "events": 3,
+   "events": 4,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:observer-local",
    "type": "source",
-   "events": 8,
+   "events": 9,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:observer-business",
    "type": "source",
-   "events": 1,
+   "events": 2,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:observer-lifestyle",
    "type": "source",
-   "events": 3,
+   "events": 4,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:observer-sports",
    "type": "source",
-   "events": 7,
+   "events": 8,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:alroya",
    "type": "source",
-   "events": 20,
+   "events": 31,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:omandaily",
    "type": "source",
-   "events": 8,
+   "events": 9,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:ona-en",
    "type": "source",
-   "events": 13,
+   "events": 15,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:ona-ar",
    "type": "source",
-   "events": 15,
+   "events": 18,
    "status": "ok",
    "page_changed": ""
   },
@@ -296,14 +296,14 @@
   {
    "entity": "news:ona-dakhiliyah",
    "type": "source",
-   "events": 23,
+   "events": 22,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:ona-north-batinah",
    "type": "source",
-   "events": 11,
+   "events": 12,
    "status": "ok",
    "page_changed": ""
   },
@@ -331,7 +331,7 @@
   {
    "entity": "news:ona-dhahirah",
    "type": "source",
-   "events": 6,
+   "events": 7,
    "status": "ok",
    "page_changed": ""
   },
@@ -352,14 +352,14 @@
   {
    "entity": "news:omandaily-today",
    "type": "source",
-   "events": 12,
+   "events": 14,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:omandaily-sport",
    "type": "source",
-   "events": 18,
+   "events": 17,
    "status": "ok",
    "page_changed": ""
   },
@@ -405,8 +405,8 @@
    "type": "annual event",
    "expected": "2026-11-19 – 2026-12-19",
    "url": "https://experienceoman.om/events/rimal-bidiyah-carnival-2026",
-   "status": "found on its website",
-   "dates": "2026-11-19 – 2026-12-20"
+   "status": "confirmed",
+   "by": "Bidiyah Sands Carnival 2026"
   },
   {
    "entity": "Experience Oman IRONMAN Oman",
