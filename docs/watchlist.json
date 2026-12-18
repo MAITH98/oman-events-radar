@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T09:32:04+00:00",
+ "generated_at": "2026-12-18T09:21:53+00:00",
  "entities": [
   {
    "entity": "team-seed-2026",
@@ -18,7 +18,7 @@
   {
    "entity": "allevents-muscat",
    "type": "source",
-   "events": 18,
+   "events": 20,
    "status": "ok",
    "page_changed": ""
   },
@@ -30,13 +30,13 @@
    "page_changed": "",
    "alert": true,
    "failing_since": "2026-12-10",
-   "failures": 8
+   "failures": 9
   },
   {
    "entity": "platinumlist-muscat",
    "type": "source",
-   "events": 22,
-   "status": "ok",
+   "events": 0,
+   "status": "returned 0 events (usually ≥3) – kept previous results",
    "page_changed": ""
   },
   {
@@ -70,7 +70,7 @@
   {
    "entity": "venue:Oman Convention & Exhibition Centre (OCEC)",
    "type": "source",
-   "events": 18,
+   "events": 17,
    "status": "ok",
    "page_changed": ""
   },
@@ -86,7 +86,7 @@
    "type": "source",
    "events": 1,
    "status": "ok",
-   "page_changed": "2026-12-17"
+   "page_changed": "2026-12-18"
   },
   {
    "entity": "organiser:CONNECT (Sabco Group)",
@@ -96,7 +96,7 @@
    "page_changed": "2026-12-08",
    "alert": true,
    "failing_since": "2026-10-26",
-   "failures": 67
+   "failures": 68
   },
   {
    "entity": "organiser:CONNECT (Sabco Group)#2",
@@ -106,7 +106,7 @@
    "page_changed": "2026-12-17",
    "alert": true,
    "failing_since": "2026-10-28",
-   "failures": 55
+   "failures": 56
   },
   {
    "entity": "organiser:CONNECT (Sabco Group)#3",
@@ -148,7 +148,7 @@
    "type": "source",
    "events": 0,
    "status": "ok",
-   "page_changed": ""
+   "page_changed": "2026-12-18"
   },
   {
    "entity": "organiser:Ministry of Transport, Communications and IT",
@@ -158,7 +158,7 @@
    "page_changed": "2026-11-12",
    "alert": true,
    "failing_since": "2026-11-15",
-   "failures": 34
+   "failures": 35
   },
   {
    "entity": "organiser:Rihal",
@@ -205,7 +205,7 @@
   {
    "entity": "news:timesofoman",
    "type": "source",
-   "events": 4,
+   "events": 3,
    "status": "ok",
    "page_changed": ""
   },
@@ -226,28 +226,28 @@
   {
    "entity": "news:observer-lifestyle",
    "type": "source",
-   "events": 4,
+   "events": 5,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:observer-sports",
    "type": "source",
-   "events": 8,
+   "events": 9,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:alroya",
    "type": "source",
-   "events": 31,
+   "events": 22,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:omandaily",
    "type": "source",
-   "events": 9,
+   "events": 8,
    "status": "ok",
    "page_changed": ""
   },
@@ -282,14 +282,14 @@
   {
    "entity": "news:ona-musandam",
    "type": "source",
-   "events": 2,
+   "events": 1,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:ona-buraimi",
    "type": "source",
-   "events": 14,
+   "events": 15,
    "status": "ok",
    "page_changed": ""
   },
@@ -317,7 +317,7 @@
   {
    "entity": "news:ona-north-sharqiyah",
    "type": "source",
-   "events": 24,
+   "events": 25,
    "status": "ok",
    "page_changed": ""
   },
@@ -359,14 +359,14 @@
   {
    "entity": "news:omandaily-sport",
    "type": "source",
-   "events": 17,
+   "events": 16,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:omandaily-culture",
    "type": "source",
-   "events": 13,
+   "events": 14,
    "status": "ok",
    "page_changed": ""
   },
@@ -405,8 +405,8 @@
    "type": "annual event",
    "expected": "2026-11-19 – 2026-12-19",
    "url": "https://experienceoman.om/events/rimal-bidiyah-carnival-2026",
-   "status": "confirmed",
-   "by": "Bidiyah Sands Carnival 2026"
+   "status": "found on its website",
+   "dates": "2026-11-19 – 2026-12-20"
   },
   {
    "entity": "Experience Oman IRONMAN Oman",
