@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T09:21:53+00:00",
+ "generated_at": "2026-12-19T09:00:13+00:00",
  "entities": [
   {
    "entity": "team-seed-2026",
@@ -18,7 +18,7 @@
   {
    "entity": "allevents-muscat",
    "type": "source",
-   "events": 20,
+   "events": 21,
    "status": "ok",
    "page_changed": ""
   },
@@ -30,19 +30,19 @@
    "page_changed": "",
    "alert": true,
    "failing_since": "2026-12-10",
-   "failures": 9
+   "failures": 10
   },
   {
    "entity": "platinumlist-muscat",
    "type": "source",
-   "events": 0,
-   "status": "returned 0 events (usually ≥3) – kept previous results",
+   "events": 22,
+   "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "experience-oman",
    "type": "source",
-   "events": 31,
+   "events": 22,
    "status": "ok",
    "page_changed": ""
   },
@@ -86,7 +86,7 @@
    "type": "source",
    "events": 1,
    "status": "ok",
-   "page_changed": "2026-12-18"
+   "page_changed": "2026-12-19"
   },
   {
    "entity": "organiser:CONNECT (Sabco Group)",
@@ -96,7 +96,7 @@
    "page_changed": "2026-12-08",
    "alert": true,
    "failing_since": "2026-10-26",
-   "failures": 68
+   "failures": 69
   },
   {
    "entity": "organiser:CONNECT (Sabco Group)#2",
@@ -106,7 +106,7 @@
    "page_changed": "2026-12-17",
    "alert": true,
    "failing_since": "2026-10-28",
-   "failures": 56
+   "failures": 57
   },
   {
    "entity": "organiser:CONNECT (Sabco Group)#3",
@@ -158,7 +158,7 @@
    "page_changed": "2026-11-12",
    "alert": true,
    "failing_since": "2026-11-15",
-   "failures": 35
+   "failures": 36
   },
   {
    "entity": "organiser:Rihal",
@@ -205,14 +205,14 @@
   {
    "entity": "news:timesofoman",
    "type": "source",
-   "events": 3,
+   "events": 2,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:observer-local",
    "type": "source",
-   "events": 9,
+   "events": 8,
    "status": "ok",
    "page_changed": ""
   },
@@ -233,35 +233,35 @@
   {
    "entity": "news:observer-sports",
    "type": "source",
-   "events": 9,
+   "events": 11,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:alroya",
    "type": "source",
-   "events": 22,
+   "events": 5,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:omandaily",
    "type": "source",
-   "events": 8,
+   "events": 10,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:ona-en",
    "type": "source",
-   "events": 15,
+   "events": 16,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:ona-ar",
    "type": "source",
-   "events": 18,
+   "events": 16,
    "status": "ok",
    "page_changed": ""
   },
@@ -289,14 +289,14 @@
   {
    "entity": "news:ona-buraimi",
    "type": "source",
-   "events": 15,
+   "events": 14,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:ona-dakhiliyah",
    "type": "source",
-   "events": 22,
+   "events": 23,
    "status": "ok",
    "page_changed": ""
   },
@@ -317,7 +317,7 @@
   {
    "entity": "news:ona-north-sharqiyah",
    "type": "source",
-   "events": 25,
+   "events": 29,
    "status": "ok",
    "page_changed": ""
   },
@@ -352,14 +352,14 @@
   {
    "entity": "news:omandaily-today",
    "type": "source",
-   "events": 14,
+   "events": 13,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:omandaily-sport",
    "type": "source",
-   "events": 16,
+   "events": 15,
    "status": "ok",
    "page_changed": ""
   },
@@ -405,8 +405,8 @@
    "type": "annual event",
    "expected": "2026-11-19 – 2026-12-19",
    "url": "https://experienceoman.om/events/rimal-bidiyah-carnival-2026",
-   "status": "found on its website",
-   "dates": "2026-11-19 – 2026-12-20"
+   "status": "confirmed",
+   "by": "Bidiyah Sands Carnival 2026"
   },
   {
    "entity": "Experience Oman IRONMAN Oman",
@@ -534,7 +534,7 @@
    "events": 0,
    "status": "no-feed",
    "discovered_from": "Smart & Sustainable: Building Intelligent Ecosystems for Tomorrow’s Cities",
-   "checked": "2026-12-12"
+   "checked": "2026-12-19"
   },
   {
    "entity": "gha26.com",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T09:21:53+00:00",
+ "generated_at": "2026-12-19T09:00:13+00:00",
  "leads": [
   {
    "title": "Musandam Winter 2026",
@@ -28,18 +28,10 @@
   {
    "title": "مهرجان وهران للفيلم العربي يحتفي بالسينما العُمانية",
    "url": "https://www.omandaily.om/article/1216514",
-   "source": "news:omandaily",
-   "found": "2026-12-08",
-   "start": "2026-12-18",
-   "status": "Lead – verify"
-  },
-  {
-   "title": "Akeel, McInnes make strong",
-   "url": "https://www.omanobserver.om/article/1201319/sports/motor-sports/akeel-mcinnes-make-strong-starts-at-oman-international-baja",
-   "source": "news:observer-sports",
-   "found": "2026-12-18",
-   "start": "2026-12-19",
-   "status": "Lead – verify"
+   "source": "recurrence",
+   "found": "2026-12-19",
+   "start": "2027-12-17",
+   "status": "Expected – confirm"
   },
   {
    "title": "The Silent Book Club - Meetup 5",
@@ -362,14 +354,6 @@
    "status": "Expected – confirm"
   },
   {
-   "title": "COMEX",
-   "url": "https://www.instagram.com/comex.global/",
-   "source": "recurrence",
-   "found": "2026-12-17",
-   "start": "2027-09-05",
-   "status": "Expected – confirm"
-  },
-  {
    "title": "HORECA Oman 2027",
    "url": "https://www.horecaoman.com/",
    "source": "recurrence",
@@ -586,51 +570,11 @@
    "status": "Expected – confirm"
   },
   {
-   "title": "Musandam Carnival",
+   "title": "The Local Al-Rabatiya Championship for Arabian Horse Beauty",
    "url": "https://experienceoman.om/events",
    "source": "recurrence",
-   "found": "2026-12-16",
-   "start": "2027-12-14",
-   "status": "Expected – confirm"
-  },
-  {
-   "title": "17 شوطًا لفئة الحجايج في افتتاح منافسات السباق العام للهجن لعام 2026م بميدان الفليج",
-   "url": "https://www.omannews.gov.om/topics/ar/121/show/478128/",
-   "source": "recurrence",
-   "found": "2026-12-14",
-   "start": "2027-12-12",
-   "status": "Expected – confirm"
-  },
-  {
-   "title": "كونجرس الدولي للمستشفى السلطاني 2027 والافتتاح الرسمي",
-   "url": "https://www.omandaily.om/article/1216829",
-   "source": "recurrence",
-   "found": "2026-12-14",
-   "start": "2027-12-12",
-   "status": "Expected – confirm"
-  },
-  {
-   "title": "مهرجان كأس جلالة السلطان للهجن",
-   "url": "https://www.omandaily.om/article/1216705",
-   "source": "recurrence",
-   "found": "2026-12-14",
-   "start": "2027-12-12",
-   "status": "Expected – confirm"
-  },
-  {
-   "title": "Royal Hospital International Congress 2027",
-   "url": "https://www.omannews.gov.om/topics/en/79/show/132546/",
-   "source": "recurrence",
-   "found": "2026-12-15",
-   "start": "2027-12-13",
-   "status": "Expected – confirm"
-  },
-  {
-   "title": "الكونجرس الدولي للمستشفى السُّلطاني 2027",
-   "url": "https://www.omannews.gov.om/topics/ar/3/show/478178/",
-   "source": "recurrence",
-   "found": "2026-12-15",
-   "start": "2027-12-13",
+   "found": "2026-12-19",
+   "start": "2027-12-17",
    "status": "Expected – confirm"
   },
   {
@@ -658,11 +602,11 @@
    "status": "Expected – confirm"
   },
   {
-   "title": "مؤتمر إقليمي حول الرقابة الاستراتيجية في السلع",
-   "url": "https://www.omannews.gov.om/topics/ar/3/show/478252/",
+   "title": "الكونجرس الدولي للمستشفى السُّلطاني يواصل ترسيخ حضوره",
+   "url": "https://www.omannews.gov.om/topics/ar/3/show/478345/",
    "source": "recurrence",
-   "found": "2026-12-16",
-   "start": "2027-12-14",
+   "found": "2026-12-19",
+   "start": "2027-12-15",
    "status": "Expected – confirm"
   },
   {
@@ -690,6 +634,14 @@
    "status": "Expected – confirm"
   },
   {
+   "title": "Oman International Baja",
+   "url": "https://timesofoman.com/article/177492-oaa-announces-rescheduled-programme-for-oman-international-baja",
+   "source": "recurrence",
+   "found": "2026-12-19",
+   "start": "2027-12-16",
+   "status": "Expected – confirm"
+  },
+  {
    "title": "Saad Ramadan - Live with Band | Presented by BRÜDER EVENTS in Muscat",
    "url": "https://muscat.platinumlist.net/event-tickets/110436/saad-ramadan-live-with-band-presented-by-bruder-events",
    "source": "recurrence",
@@ -706,19 +658,35 @@
    "status": "Expected – confirm"
   },
   {
-   "title": "جائزة بلعرب بن هيثم للتصميم المعماري تُطلق",
-   "url": "https://www.omannews.gov.om/topics/ar/3/show/478367/",
+   "title": "بدء بطولة البريمي الدولية الثانية للكاراتيه",
+   "url": "https://www.omannews.gov.om/topics/ar/118/show/478396/",
    "source": "recurrence",
-   "found": "2026-12-18",
+   "found": "2026-12-19",
    "start": "2027-12-16",
    "status": "Expected – confirm"
   },
   {
-   "title": "غدًا.. انطلاق \"رالي باها عُمان\" الدولي بمشاركة 46 متنافسًا",
-   "url": "https://alroya.om/post/400238/%D8%BA%D8%AF-%D8%A7-%D8%A7%D9%86%D8%B7%D9%84%D8%A7%D9%82-%D8%B1%D8%A7%D9%84%D9%8A-%D8%A8%D8%A7%D9%87%D8%A7-%D8%B9-%D9%85%D8%A7%D9%86-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A-%D8%A8%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9-46-%D9%85%D8%AA%D9%86%D8%A7%D9%81%D8%B3-%D8%A7",
+   "title": "14th Oran International Arab Film Festival Algiers",
+   "url": "https://www.omannews.gov.om/topics/en/83/show/132537/",
    "source": "recurrence",
-   "found": "2026-12-18",
-   "start": "2027-12-16",
+   "found": "2026-12-19",
+   "start": "2027-12-17",
+   "status": "Expected – confirm"
+  },
+  {
+   "title": "ISKA Fight Night 2027, Oman in Muscat",
+   "url": "https://muscat.platinumlist.net/event-tickets/110744/iska-fight-night-2026-oman",
+   "source": "recurrence",
+   "found": "2026-12-19",
+   "start": "2027-12-17",
+   "status": "Expected – confirm"
+  },
+  {
+   "title": "Mentalist Anandhu's The Secret Letter Show at Grand Sphere Al Falaj Hotel, Ruwi",
+   "url": "https://muscat.platinumlist.net/event-tickets/109756/the-secret-letter-at-the-grand-sphere",
+   "source": "recurrence",
+   "found": "2026-12-19",
+   "start": "2027-12-17",
    "status": "Expected – confirm"
   }
  ]
