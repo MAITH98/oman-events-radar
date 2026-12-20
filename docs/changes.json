@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "latest_sequence": 1161,
+ "latest_sequence": 1177,
  "changes": [
   {
    "schema_version": "1.0",
@@ -61753,6 +61753,849 @@
      "#فعاليات_عمان"
     ],
     "removed_on": "2026-12-19"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 1162,
+   "type": "event.updated",
+   "occurred_at": "2026-12-20T09:11:50+00:00",
+   "event_id": "bd1fe6a21611",
+   "event_version": 6,
+   "idempotency_key": "bd1fe6a21611:6:event.updated",
+   "event": {
+    "schema_version": "1.0",
+    "id": "bd1fe6a21611",
+    "version": 6,
+    "kind": "event",
+    "title": "Bidiyah Sands Carnival 2026",
+    "start": "2026-11-19",
+    "end": "2026-12-19",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "Bidiyah, North Al Sharqiyah",
+    "city": "Bidiyah",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://timesofoman.com/article/176528-bidiyah-sands-carnival-2026-brings-together-motorsport-tourism-and-entertainment-in-the-heart-of-north-al-sharqiyah",
+    "description": "Team – manual entry, 1 Dec 2026 (source: Times of Oman)",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "General",
+    "relevance": "Low",
+    "score": 1,
+    "confidence": 65,
+    "status": "Past",
+    "sources": [
+     "team-seed-2026"
+    ],
+    "tiers": [
+     "B"
+    ],
+    "first_seen": "2026-12-02",
+    "last_seen": "2026-12-20",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان",
+     "#BidiyahSandsCarnival"
+    ],
+    "_fp": "2b26611549026ed03bc2a6841034186f4a653d94"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 1163,
+   "type": "event.updated",
+   "occurred_at": "2026-12-20T09:11:50+00:00",
+   "event_id": "7e02c76ca8db",
+   "event_version": 4,
+   "idempotency_key": "7e02c76ca8db:4:event.updated",
+   "event": {
+    "schema_version": "1.0",
+    "id": "7e02c76ca8db",
+    "version": 4,
+    "kind": "event",
+    "title": "Dhofar Marathon 2026",
+    "start": "2026-12-17",
+    "end": "2026-12-19",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "Salalah",
+    "city": "Salalah",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://www.omanobserver.om/article/1196923/sports/other-sports/dhofars-first-full-marathon-to-take-runners-across-salalah",
+    "description": "Team – manual entry, 1 Dec 2026 (source: Oman Observer). Full marathon 19 Dec, 6 am",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "Sports",
+    "relevance": "Medium",
+    "score": 4,
+    "confidence": 65,
+    "status": "Past",
+    "sources": [
+     "team-seed-2026"
+    ],
+    "tiers": [
+     "B"
+    ],
+    "first_seen": "2026-12-02",
+    "last_seen": "2026-12-20",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان",
+     "#OmanSports",
+     "#رياضة_عمان",
+     "#DhofarMarathon"
+    ],
+    "_fp": "26cd815e1ba7d408577fbc0de3e885137ca82c40"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 1164,
+   "type": "event.updated",
+   "occurred_at": "2026-12-20T09:11:50+00:00",
+   "event_id": "58da33e8f804",
+   "event_version": 3,
+   "idempotency_key": "58da33e8f804:3:event.updated",
+   "event": {
+    "schema_version": "1.0",
+    "id": "58da33e8f804",
+    "version": 3,
+    "kind": "event",
+    "title": "Oman International Baja",
+    "start": "2026-12-17",
+    "end": "2026-12-19",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "Bidiyah (base: Jawharat Bidiyah Resort)",
+    "city": "Bidiyah",
+    "region": "Oman",
+    "organizer": "Oman Automobile Association",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://timesofoman.com/article/177492-oaa-announces-rescheduled-programme-for-oman-international-baja",
+    "description": "Team – manual entry, 1 Dec 2026 (source: Times of Oman). First edition",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "Sports",
+    "relevance": "Medium",
+    "score": 5,
+    "confidence": 70,
+    "status": "Past",
+    "sources": [
+     "team-seed-2026"
+    ],
+    "tiers": [
+     "B"
+    ],
+    "first_seen": "2026-12-02",
+    "last_seen": "2026-12-20",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان",
+     "#OmanSports",
+     "#رياضة_عمان",
+     "#OmanInternationalBaja"
+    ],
+    "_fp": "71b136f8010c79ad40675d0679f6be2db6d0065c"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 1165,
+   "type": "event.updated",
+   "occurred_at": "2026-12-20T09:11:50+00:00",
+   "event_id": "a8021312f354",
+   "event_version": 5,
+   "idempotency_key": "a8021312f354:5:event.updated",
+   "event": {
+    "schema_version": "1.0",
+    "id": "a8021312f354",
+    "version": 5,
+    "kind": "event",
+    "title": "Sindbad: The Omani Sailor",
+    "start": "2026-12-17",
+    "end": "2026-12-19",
+    "start_time": "19:00",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "Royal Opera House Muscat",
+    "city": "Muscat",
+    "region": "Oman",
+    "organizer": "Royal Opera House Muscat",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://www.rohmuscat.org.om/en/performance/performance-detail?i=637",
+    "description": "Opera · Music by Hisham Gabr",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "General",
+    "relevance": "Low",
+    "score": 2,
+    "confidence": 80,
+    "status": "Past",
+    "sources": [
+     "venue:Royal Opera House Muscat"
+    ],
+    "tiers": [
+     "A"
+    ],
+    "first_seen": "2026-12-02",
+    "last_seen": "2026-12-20",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان",
+     "#SindbadTheOmaniSailor"
+    ],
+    "_fp": "0453d023c4d59c3f0301564891b8846bdd1f4089"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 1166,
+   "type": "event.created",
+   "occurred_at": "2026-12-20T09:11:50+00:00",
+   "event_id": "80bf7c0c9dc7",
+   "event_version": 1,
+   "idempotency_key": "80bf7c0c9dc7:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "80bf7c0c9dc7",
+    "version": 1,
+    "kind": "event",
+    "title": "تتويجُ الفائزين في منافسات ماراثون ظفار 2026 بمشاركة أكثر من 2000 متسابق",
+    "start": "2026-12-19",
+    "end": "2026-12-21",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "Salalah",
+    "city": "Salalah",
+    "region": "Oman",
+    "organizer": "الماراثون يأتي في إطار اهتمام البلدية بتعزيز الأنشطة الرياضي",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://www.omannews.gov.om/topics/ar/116/show/478454/",
+    "description": "صلالة في 19 ديسمبر 2026 /العُمانية/ تُوّج العداء السوداني نادر إسماعيل بالمركز الأول في فئة الرجال المفتوحة، والعداءة الإيرانية سنان أفراني بالمركز الأول في فئة النساء، ضمن منافسات الماراثون الكامل لمسافة 42.2 ...",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "Sports",
+    "relevance": "Medium",
+    "score": 3,
+    "confidence": 70,
+    "status": "Ongoing",
+    "sources": [
+     "news:ona-ar"
+    ],
+    "tiers": [
+     "B"
+    ],
+    "first_seen": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "workflow": {
+     "brief": "2026-12-09",
+     "announce": "2026-12-12",
+     "reminder": "2026-12-17"
+    },
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان",
+     "#OmanSports",
+     "#رياضة_عمان"
+    ],
+    "_fp": "64f58a987258ca43ed859c66a31d850cf1bf4e29"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 1167,
+   "type": "event.created",
+   "occurred_at": "2026-12-20T09:11:50+00:00",
+   "event_id": "1497a9b3ff8e",
+   "event_version": 1,
+   "idempotency_key": "1497a9b3ff8e:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "1497a9b3ff8e",
+    "version": 1,
+    "kind": "event",
+    "title": "ملتقى الاقتصاد الأزرق",
+    "start": "2026-12-19",
+    "end": "2026-12-20",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "",
+    "city": "Sur",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://www.omannews.gov.om/topics/ar/8/show/478465/",
+    "description": "صور في 19 ديسمبر 2026 /العمانية/ اختُتمت اليوم بولاية صور منافسات بطولة الرباطية المحلية لجمال الخيل العربية، التي أُقيمت ضمن فعاليات ملتقى الاقتصاد الأزرق بمحافظة جنوب الشرقية، وذلك بحضور سعادة الدكتور يحي بن بدر ...",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "General",
+    "relevance": "Low",
+    "score": 0,
+    "confidence": 60,
+    "status": "Ongoing",
+    "sources": [
+     "news:ona-ar"
+    ],
+    "tiers": [
+     "B"
+    ],
+    "first_seen": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان"
+    ],
+    "_fp": "d437a3b5774da8ddae8167466b13f4f8afd90b06"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 1168,
+   "type": "event.created",
+   "occurred_at": "2026-12-20T09:11:50+00:00",
+   "event_id": "f360a3b642a9",
+   "event_version": 1,
+   "idempotency_key": "f360a3b642a9:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "f360a3b642a9",
+    "version": 1,
+    "kind": "event",
+    "title": "مهرجان وهران الدولي للفيلم العربي",
+    "start": "2026-12-19",
+    "end": "2026-12-24",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "",
+    "city": "",
+    "region": "Oman",
+    "organizer": "جلسة حوارية حول تطور السينما العُمانية خلال الـ 35 عامًا الم",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://www.omannews.gov.om/topics/ar/6/show/478460/",
+    "description": "وهران في 19 ديسمبر 2026 /العُمانية/ يسجل واقع السينما العُماني حضوره النوعي في مهرجان وهران الدولي للفيلم العربي في دورته الرابعة عشر للفيلم العربي الذي تستمر أعماله حتى الـ24 من ديسمبر الجاري بمدينة وهران الجزائرية تحت ...",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "General",
+    "relevance": "Medium",
+    "score": 3,
+    "confidence": 65,
+    "status": "Ongoing",
+    "sources": [
+     "news:ona-ar"
+    ],
+    "tiers": [
+     "B"
+    ],
+    "first_seen": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "workflow": {
+     "brief": "2026-12-09",
+     "announce": "2026-12-12",
+     "reminder": "2026-12-17"
+    },
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان"
+    ],
+    "_fp": "968dc900783211787f95003e0405f8fb79085598"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 1169,
+   "type": "event.updated",
+   "occurred_at": "2026-12-20T09:11:50+00:00",
+   "event_id": "afb559ad8b89",
+   "event_version": 6,
+   "idempotency_key": "afb559ad8b89:6:event.updated",
+   "event": {
+    "schema_version": "1.0",
+    "id": "afb559ad8b89",
+    "version": 6,
+    "kind": "event",
+    "title": "Winterland Muscat",
+    "start": "2026-12-20",
+    "end": "2027-01-31",
+    "start_time": "16:00",
+    "end_time": "16:00",
+    "previous_start": "",
+    "venue": "Al Amerat Public Park",
+    "city": "Muscat",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://experienceoman.om/events",
+    "description": "Get ready for an exceptional winter experience at Winterland Muscat, featuring a wide range of entertainment and attractions, including a Chocolate House, Heritage Village, amusement and electronic games, theatre performances, international circus shows, cinema and a haunted house, offering fun…",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "General",
+    "relevance": "Low",
+    "score": 1,
+    "confidence": 65,
+    "status": "Ongoing",
+    "sources": [
+     "experience-oman"
+    ],
+    "tiers": [
+     "B"
+    ],
+    "first_seen": "2026-12-02",
+    "last_seen": "2026-12-20",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان",
+     "#WinterlandMuscat"
+    ],
+    "_fp": "9cea2270611a9dc66e24c51a46b49610917ce75e"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 1170,
+   "type": "event.created",
+   "occurred_at": "2026-12-20T09:11:50+00:00",
+   "event_id": "21dd183cf361",
+   "event_version": 1,
+   "idempotency_key": "21dd183cf361:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "21dd183cf361",
+    "version": 1,
+    "kind": "event",
+    "title": "مؤتمر صحفي",
+    "start": "2026-12-20",
+    "end": "2026-12-20",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "",
+    "city": "",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://www.omannews.gov.om/topics/ar/88/show/478473/",
+    "description": "كيتو في 20 ديسمبر 2026 /العُمانية/ لقي 12 شخصًا على الأقل حتفهم جراء فيضانات شديدة اجتاحت مناطق في الإكوادور، عقب أيام من إعلان حالة الطوارئ. وقالت مفوضة الحماية المدنية الوطنية كارولينا لوزانو، خلال مؤتمر صحفي، إن 9 ...",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "General",
+    "relevance": "Low",
+    "score": 0,
+    "confidence": 60,
+    "status": "Ongoing",
+    "sources": [
+     "news:ona-ar"
+    ],
+    "tiers": [
+     "B"
+    ],
+    "first_seen": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان"
+    ],
+    "_fp": "6e158824bfe6515125c2cdca5695fceaeae7e81e"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 1171,
+   "type": "event.created",
+   "occurred_at": "2026-12-20T09:11:50+00:00",
+   "event_id": "f540abd43dd6",
+   "event_version": 1,
+   "idempotency_key": "f540abd43dd6:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "f540abd43dd6",
+    "version": 1,
+    "kind": "event",
+    "title": "مهرجان جرّب جنوب الباطنة 2027",
+    "start": "2026-12-20",
+    "end": "2026-12-20",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "",
+    "city": "Rustaq",
+    "region": "Oman",
+    "organizer": "فعاليات مهرجان",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://www.omannews.gov.om/topics/ar/121/show/478487/",
+    "description": "الرستاق في 20 ديسمبر 2026 /العُمانية/ تستعد محافظة جنوب الباطنة لتنظيم فعاليات مهرجان",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "General",
+    "relevance": "Low",
+    "score": 2,
+    "confidence": 65,
+    "status": "Ongoing",
+    "sources": [
+     "news:ona-ar"
+    ],
+    "tiers": [
+     "B"
+    ],
+    "first_seen": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان"
+    ],
+    "_fp": "e64b8b30432975418c9c2a471175a7f6a66b8a9a"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 1172,
+   "type": "event.created",
+   "occurred_at": "2026-12-20T09:11:50+00:00",
+   "event_id": "36dabfaa850a",
+   "event_version": 1,
+   "idempotency_key": "36dabfaa850a:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "36dabfaa850a",
+    "version": 1,
+    "kind": "event",
+    "title": "مهرجان جرّب جنوب الباطنة 2027",
+    "start": "2027-01-06",
+    "end": "2027-01-06",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "",
+    "city": "",
+    "region": "Oman",
+    "organizer": "فعاليات مهرجان \"جرّب جنوب الباطنة 2027\"",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://www.omandaily.om/article/1217326",
+    "description": "العُمانية/ تستعد محافظة جنوب الباطنة لتنظيم فعاليات مهرجان \"جرّب جنوب الباطنة 2027\"، خلال الفترة من 6 إلى 31 يناير المقبل، في عدد من ولايات ومواقع المحافظة، ضمن برنامج متنوع وفعاليات سياحية وتراثية...",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "General",
+    "relevance": "Low",
+    "score": 2,
+    "confidence": 30,
+    "status": "Lead – verify",
+    "sources": [
+     "news:omandaily"
+    ],
+    "tiers": [
+     "D"
+    ],
+    "first_seen": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان"
+    ],
+    "_fp": "2d4c79dc0d49de48a11d7f76b5c66f6c70a44779"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 1173,
+   "type": "event.created",
+   "occurred_at": "2026-12-20T09:11:50+00:00",
+   "event_id": "82c661d36765",
+   "event_version": 1,
+   "idempotency_key": "82c661d36765:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "82c661d36765",
+    "version": 1,
+    "kind": "event",
+    "title": "El Shamy, McInnes triumph in inaugural Oman Baja",
+    "start": "2027-11-04",
+    "end": "2027-11-06",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "",
+    "city": "Muscat",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://www.omanobserver.om/article/1201389/sports/motor-sports/el-shamy-mcinnes-triumph-in-inaugural-oman-baja",
+    "description": "MUSCAT: Egypt’s Ahmed El Shamy and South African navigator Leonard Cremer etched their names into Oman’s motorsport history after securing victory...",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "Sports",
+    "relevance": "Medium",
+    "score": 3,
+    "confidence": 25,
+    "status": "Lead – verify",
+    "sources": [
+     "news:observer-sports"
+    ],
+    "tiers": [
+     "D"
+    ],
+    "first_seen": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان",
+     "#OmanSports",
+     "#رياضة_عمان"
+    ],
+    "_fp": "a8aa17c6c6867580f9d4cbb4a130fb62d5e42788"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 1174,
+   "type": "event.created",
+   "occurred_at": "2026-12-20T09:11:50+00:00",
+   "event_id": "d3ae96c65ba8",
+   "event_version": 1,
+   "idempotency_key": "d3ae96c65ba8:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "d3ae96c65ba8",
+    "version": 1,
+    "kind": "expected",
+    "title": "أكثر من 550 مشاركًا في بطولة الرماية بولاية بدية",
+    "start": "2027-12-17",
+    "end": "2027-12-18",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "Bidiyah",
+    "city": "Bidiyah",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://www.omannews.gov.om/topics/ar/126/show/478420/",
+    "description": "Predicted from the 2026 edition (2026-12-18). Confirm dates.",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "Sports",
+    "relevance": "Medium",
+    "score": 4,
+    "confidence": 30,
+    "status": "Expected – confirm",
+    "sources": [
+     "recurrence"
+    ],
+    "tiers": [
+     "D"
+    ],
+    "first_seen": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان",
+     "#OmanSports",
+     "#رياضة_عمان",
+     "#550"
+    ],
+    "_fp": "52e95e1ab55621127a68c9430737aaeba1626949"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 1175,
+   "type": "event.created",
+   "occurred_at": "2026-12-20T09:11:50+00:00",
+   "event_id": "b8449460345c",
+   "event_version": 1,
+   "idempotency_key": "b8449460345c:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "b8449460345c",
+    "version": 1,
+    "kind": "expected",
+    "title": "بدء كرنفال قرية السعادة للأشخاص ذوي الإعاقة بمسقط",
+    "start": "2027-12-17",
+    "end": "2027-12-18",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "",
+    "city": "Muscat",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://www.omannews.gov.om/topics/ar/115/show/478423/",
+    "description": "Predicted from the 2026 edition (2026-12-18). Confirm dates.",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "General",
+    "relevance": "Low",
+    "score": 0,
+    "confidence": 25,
+    "status": "Expected – confirm",
+    "sources": [
+     "recurrence"
+    ],
+    "tiers": [
+     "D"
+    ],
+    "first_seen": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان"
+    ],
+    "_fp": "a9378b2136837b09bc43aede8fdf07e2ff6a563d"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 1176,
+   "type": "event.created",
+   "occurred_at": "2026-12-20T09:11:50+00:00",
+   "event_id": "b6c6e2dee96e",
+   "event_version": 1,
+   "idempotency_key": "b6c6e2dee96e:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "b6c6e2dee96e",
+    "version": 1,
+    "kind": "expected",
+    "title": "Akeel, McInnes make strong",
+    "start": "2027-12-18",
+    "end": "2027-12-20",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "Bidiyah",
+    "city": "Bidiyah",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://www.omanobserver.om/article/1201319/sports/motor-sports/akeel-mcinnes-make-strong-starts-at-oman-international-baja",
+    "description": "Predicted from the 2026 edition (2026-12-19). Confirm dates.",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "General",
+    "relevance": "Low",
+    "score": 1,
+    "confidence": 30,
+    "status": "Expected – confirm",
+    "sources": [
+     "recurrence"
+    ],
+    "tiers": [
+     "D"
+    ],
+    "first_seen": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان",
+     "#AkeelMcinnesMakeStrong"
+    ],
+    "_fp": "09641d59d431be7ec6a9a575367eaa507ad7617b"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 1177,
+   "type": "event.created",
+   "occurred_at": "2026-12-20T09:11:50+00:00",
+   "event_id": "3ac247dae91f",
+   "event_version": 1,
+   "idempotency_key": "3ac247dae91f:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "3ac247dae91f",
+    "version": 1,
+    "kind": "expected",
+    "title": "Oman’s Endurance Team to Compete in 2027 FEI Endurance World Championship",
+    "start": "2027-12-18",
+    "end": "2027-12-18",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "",
+    "city": "",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://www.omannews.gov.om/topics/en/82/show/132628/",
+    "description": "Predicted from the 2026 edition (2026-12-19). Confirm dates.",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "Sports",
+    "relevance": "Medium",
+    "score": 4,
+    "confidence": 25,
+    "status": "Expected – confirm",
+    "sources": [
+     "recurrence"
+    ],
+    "tiers": [
+     "D"
+    ],
+    "first_seen": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان",
+     "#OmanSports",
+     "#رياضة_عمان"
+    ],
+    "_fp": "505ac9d61d37b0d3881bb60bb974328f1d82e080"
    }
   }
  ]
