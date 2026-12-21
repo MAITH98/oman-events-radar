@@ -17,7 +17,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:e271f1144c04@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20270201
 SUMMARY:Sohar Festival
@@ -31,7 +31,7 @@ LOCATION:Sohar\, Sohar
 END:VEVENT
 BEGIN:VEVENT
 UID:933ff88386a7@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20270303
 SUMMARY:Wonders of the World (exhibition)
@@ -43,7 +43,7 @@ LOCATION:National Museum\, Muscat\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:0c97a3f785a1@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261225
 SUMMARY:14th Oran International Arab Film Festival Algiers
@@ -56,22 +56,8 @@ DESCRIPTION:Oman Takes Center Stage as Guest of Honor at 14th Oran Interna
 URL:https://www.omannews.gov.om/topics/en/83/show/132537/
 END:VEVENT
 BEGIN:VEVENT
-UID:0aeb18277ea3@oman-events-radar
-DTSTAMP:20261220T091150Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261222
-SUMMARY:Akeel\, McInnes make strong
-DESCRIPTION:Muscat: Saudi Arabia’s Dania Akeel and British rider Alex Mc
- Innes made impressive starts at the inaugural Oman International Baja\, to
- pping the car...\n\nRelevance: Low · General · confidence 90\nSources: n
- ews:observer-sports\, news:ona-ar
-URL:https://www.omanobserver.om/article/1201319/sports/motor-sports/akeel-
- mcinnes-make-strong-starts-at-oman-international-baja
-LOCATION:Bidiyah\, Bidiyah
-END:VEVENT
-BEGIN:VEVENT
 UID:80bf7c0c9dc7@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261222
 SUMMARY:تتويجُ الفائزين في منافسات ماراثون 
@@ -87,24 +73,8 @@ URL:https://www.omannews.gov.om/topics/ar/116/show/478454/
 LOCATION:Salalah\, Salalah
 END:VEVENT
 BEGIN:VEVENT
-UID:1497a9b3ff8e@oman-events-radar
-DTSTAMP:20261220T091150Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261221
-SUMMARY:ملتقى الاقتصاد الأزرق
-DESCRIPTION:صور في 19 ديسمبر 2026 /العمانية/ اختُت
- مت اليوم بولاية صور منافسات بطولة الرباط
- ية المحلية لجمال الخيل العربية، التي أُق
- يمت ضمن فعاليات ملتقى الاقتصاد الأزرق بم
- حافظة جنوب الشرقية، وذلك بحضور سعادة الد
- كتور يحي بن بدر ...\n\nRelevance: Low · General · confidence
-  60\nSources: news:ona-ar
-URL:https://www.omannews.gov.om/topics/ar/8/show/478465/
-LOCATION:Sur
-END:VEVENT
-BEGIN:VEVENT
 UID:f360a3b642a9@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261225
 SUMMARY:مهرجان وهران الدولي للفيلم العربي
@@ -119,7 +89,7 @@ URL:https://www.omannews.gov.om/topics/ar/6/show/478460/
 END:VEVENT
 BEGIN:VEVENT
 UID:afb559ad8b89@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;TZID=Asia/Muscat:20261220T160000
 DTEND;TZID=Asia/Muscat:20270131T160000
 SUMMARY:Winterland Muscat
@@ -133,36 +103,8 @@ URL:https://experienceoman.om/events
 LOCATION:Al Amerat Public Park\, Muscat
 END:VEVENT
 BEGIN:VEVENT
-UID:21dd183cf361@oman-events-radar
-DTSTAMP:20261220T091150Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY:مؤتمر صحفي
-DESCRIPTION:كيتو في 20 ديسمبر 2026 /العُمانية/ لقي
-  12 شخصًا على الأقل حتفهم جراء فيضانات شدي
- دة اجتاحت مناطق في الإكوادور، عقب أيام م
- ن إعلان حالة الطوارئ. وقالت مفوضة الحماي
- ة المدنية الوطنية كارولينا لوزانو، خلال 
- مؤتمر صحفي، إن 9 ...\n\nRelevance: Low · General · confidenc
- e 60\nSources: news:ona-ar
-URL:https://www.omannews.gov.om/topics/ar/88/show/478473/
-END:VEVENT
-BEGIN:VEVENT
-UID:f540abd43dd6@oman-events-radar
-DTSTAMP:20261220T091150Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY:مهرجان جرّب جنوب الباطنة 2027
-DESCRIPTION:الرستاق في 20 ديسمبر 2026 /العُمانية/ 
- تستعد محافظة جنوب الباطنة لتنظيم فعاليا
- ت مهرجان\n\nRelevance: Low · General · confidence 65\nSources: ne
- ws:ona-ar
-URL:https://www.omannews.gov.om/topics/ar/121/show/478487/
-LOCATION:Rustaq
-END:VEVENT
-BEGIN:VEVENT
 UID:c7fd0fbaedde@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;TZID=Asia/Muscat:20261221T120000
 DTEND;TZID=Asia/Muscat:20270225T170000
 SUMMARY:Al Wusta Winter Season 2027
@@ -177,7 +119,7 @@ LOCATION:Al Wusta Governorate\, Duqm
 END:VEVENT
 BEGIN:VEVENT
 UID:82d46441b34f@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261224
 SUMMARY:Conference\, Exhibition for Empowerment\, Social Investment in Aut
@@ -191,8 +133,23 @@ URL:https://www.omannews.gov.om/topics/en/79/show/132517/
 LOCATION:Muscat
 END:VEVENT
 BEGIN:VEVENT
+UID:1df49cbe4478@oman-events-radar
+DTSTAMP:20261221T102039Z
+DTSTART;TZID=Asia/Muscat:20261221T150000
+DTEND;TZID=Asia/Muscat:20261221T180000
+SUMMARY:His Majesty the Sultan’s Hockey Cup The 56th Edition\, 2026
+DESCRIPTION:The His Majesty the Sultan’s Hockey Cup is one of the most p
+ restigious and highly valued hockey tournaments in the Sultanate of Oman
+ —and indeed\, on the global stage. First held in 1971 and organized annu
+ ally by the Oman Hockey Association\, the competition serves as the premie
+ r sporting platform…\n\nRelevance: Low · General · confidence 65\nSour
+ ces: experience-oman
+URL:https://experienceoman.om/events
+LOCATION:Oman Hockey Complex
+END:VEVENT
+BEGIN:VEVENT
 UID:ae902f6b3d55@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;TZID=Asia/Muscat:20261221T190000
 DTEND;TZID=Asia/Muscat:20261222T010000
 SUMMARY:Yalda Night 2026 | Persian Celebration in Muscat
@@ -203,7 +160,7 @@ LOCATION:GJWP+V3 Muscat\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:d0128e202268@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;TZID=Asia/Muscat:20261221T120000
 DTEND;TZID=Asia/Muscat:20261221T130000
 SUMMARY:Youth Forum
@@ -217,8 +174,107 @@ URL:https://experienceoman.om/events
 LOCATION:Crowne plaza Duqm\, Duqm
 END:VEVENT
 BEGIN:VEVENT
+UID:7191fe368b56@oman-events-radar
+DTSTAMP:20261221T102039Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:المؤتمر الدولي للتمكين والاستثمار ا
+ لاجتماعي في التوحّد
+DESCRIPTION:مسقط في 21 ديسمبر 2026 /العُمانية/ انط
+ لقت اليوم أعمال المؤتمر الدولي للتمكين و
+ الاستثمار الاجتماعي في التوحّد تحت شعار\
+ n\nRelevance: Medium · General · confidence 95\nSources: news:omandaily\
+ , news:ona-ar
+URL:https://www.omannews.gov.om/topics/ar/3/show/478550/
+LOCATION:Royal Opera House Muscat\, Muscat
+END:VEVENT
+BEGIN:VEVENT
+UID:1c97ee3cbccd@oman-events-radar
+DTSTAMP:20261221T102039Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:الملتقى السنوي الـ 13 للباحثين
+DESCRIPTION:مسقط في 21 ديسمبر 2026 /العُمانية/ أعل
+ نت هيئة البحث العلمي والابتكار اليوم عن 
+ فوز /14/ ورقة علمية منشورة في منافسات الدو
+ رة الثالثة عشرة من الجائزة الوطنية للبحث
+  العلمي، وذلك ضمن فعاليات الملتقى السنوي
+  الـ 13 للباحثين الذي ...\n\nRelevance: Low · General · c
+ onfidence 65\nSources: news:ona-ar
+URL:https://www.omannews.gov.om/topics/ar/3/show/478544/
+LOCATION:Sultan Qaboos University\, Muscat
+END:VEVENT
+BEGIN:VEVENT
+UID:39d5994f10f9@oman-events-radar
+DTSTAMP:20261221T102039Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:المنتدى العُماني الياباني للطاقة لب
+ حث أمن الإمدادات
+DESCRIPTION:مسقط في 20 ديسمبر 2026 /العُمانية/ تست
+ ضيف سلطنة عُمان غدًا /الاثنين/ أعمال المن
+ تدى العُماني الياباني للطاقة، الذي تنظم
+ ه أكاديمية الدراسات الاستراتيجية والدفا
+ عية بالشراكة مع وزارة الاقتصاد وشركة تنم
+ ية نفط عُمان، في ...\n\nRelevance: Low · General · confiden
+ ce 95\nSources: news:omandaily\, news:ona-ar
+URL:https://www.omannews.gov.om/topics/ar/7/show/478496/
+LOCATION:Oman Convention & Exhibition Centre\, Muscat
+END:VEVENT
+BEGIN:VEVENT
+UID:f1f3e06bc6f5@oman-events-radar
+DTSTAMP:20261221T102039Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261223
+SUMMARY:المنتدى العُماني الياباني للطاقة ين
+ اقش آفاق التعاون
+DESCRIPTION:مسقط في 21 ديسمبر 2026 /العُمانية/ بدأ
+ ت اليوم بمركز عُمان للمؤتمرات والمعارض، 
+ أعمال المنتدى العُماني الياباني للطاقة،
+  الذي تنظمه أكاديمية الدراسات الاستراتي
+ جية والدفاعية بوزارة الدفاع بالشراكة مع 
+ وزارة الاقتصاد ...\n\nRelevance: Low · General · confidence
+  70\nSources: news:ona-ar
+URL:https://www.omannews.gov.om/topics/ar/7/show/478542/
+LOCATION:Oman Convention & Exhibition Centre\, Muscat
+END:VEVENT
+BEGIN:VEVENT
+UID:cb889ba8405f@oman-events-radar
+DTSTAMP:20261221T102039Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:جائزة بيت الغشّام دار عرب الدولية لل
+ ترجمة
+DESCRIPTION:مسقط في 21 ديسمبر 2026 /العُمانية/ أعل
+ نت جائزة بيت الغشّام دار عرب الدولية للت
+ رجمة اليوم عن القوائم القصيرة لدورتها لع
+ ام 2027، في فروعها الثلاثة: المؤلفين، والم
+ ترجمين، والإصدارات العُمانية. وبلغ إجما
+ لي الأعمال ...\n\nRelevance: Low · General · confidence 60\nSou
+ rces: news:ona-ar
+URL:https://www.omannews.gov.om/topics/ar/6/show/478536/
+LOCATION:Muscat
+END:VEVENT
+BEGIN:VEVENT
+UID:63fbc4c02528@oman-events-radar
+DTSTAMP:20261221T102039Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:ندوة بنزوى تستعرض نتائج مشروع تحديد 
+ الاحتياجات
+DESCRIPTION:نزوى في 21 ديسمبر 2026 /العُمانية/ نظّ
+ مت وزارة الصحة، ممثلةً بالمديرية العامة 
+ للخدمات الصحية بمحافظة الداخلية، اليوم،
+  ندوة لاستعراض نتائج مشروع تحديد الاحتيا
+ جات الصحية للسكان ومقومات المجتمع بولاي
+ ة منح.رعى الفعالية ...\n\nRelevance: Low · General · conf
+ idence 70\nSources: news:ona-ar
+URL:https://www.omannews.gov.om/topics/ar/119/show/478543/
+LOCATION:Nizwa\, Nizwa
+END:VEVENT
+BEGIN:VEVENT
 UID:90bbe5b3de19@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;TZID=Asia/Muscat:20261222T070000
 DTEND;TZID=Asia/Muscat:20270106T070000
 SUMMARY:The 4th International Al Khadra Sculpture Forum
@@ -233,7 +289,7 @@ LOCATION:Khadra Bani Daffa - Almudaibi\, Al Mudhaibi
 END:VEVENT
 BEGIN:VEVENT
 UID:c8be66302d8f@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;TZID=Asia/Muscat:20261224T210000
 DTEND;TZID=Asia/Muscat:20261225T065500
 SUMMARY:Island Event | Christmas\, at Muscat
@@ -245,7 +301,7 @@ LOCATION:Bandar AlKhiran\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:6913d46a6262@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;TZID=Asia/Muscat:20261231T170000
 DTEND;TZID=Asia/Muscat:20270121T170000
 SUMMARY:Al Dhahirah Tourism Festival 2027
@@ -258,7 +314,7 @@ LOCATION:Events Square – Ibri\, Al Dhahirah Governorate\, Ibri
 END:VEVENT
 BEGIN:VEVENT
 UID:d9414c436e4b@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;TZID=Asia/Muscat:20261231T190000
 DTEND;TZID=Asia/Muscat:20270101T020000
 SUMMARY:Bollybiza NYE Countdown 2027 in Muscat
@@ -270,7 +326,7 @@ LOCATION:The Grand Sphere\, Al Falaj Hotel\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:022cbb94dad9@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;TZID=Asia/Muscat:20261231T200000
 DTEND;TZID=Asia/Muscat:20270101T030000
 SUMMARY:Bollywood Masquerade Ball NYE 2027 at Sheraton Oman\, Sheraton Bal
@@ -283,7 +339,7 @@ LOCATION:Sheraton Oman Hotel\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:653a2a5ffc6d@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;TZID=Asia/Muscat:20261231T180000
 DTEND;TZID=Asia/Muscat:20270101T030000
 SUMMARY:Coachella New Year Event Beach Party at Dunes Beach Club\, Muscat
@@ -295,7 +351,7 @@ LOCATION:DUNES BEACH CLUB\, JEBEL SIFAH RESORT\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:728a9eda9ea3@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;TZID=Asia/Muscat:20261231T190000
 DTEND;TZID=Asia/Muscat:20270101T030000
 SUMMARY:Countdown 2027 in Ras Al Hamra Recreation Centre\, Muscat
@@ -306,7 +362,7 @@ LOCATION:Ras Al Hamra Recreation Centre (RAH Club)\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:8e2fe839df5c@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;TZID=Asia/Muscat:20261231T190000
 DTEND;TZID=Asia/Muscat:20270101T030000
 SUMMARY:Daecolm in Muscat
@@ -317,7 +373,7 @@ LOCATION:Way no. 3032 As Saruj St\, Muscat 133\, Oman\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:b0f341a70bcb@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;TZID=Asia/Muscat:20261231T200000
 DTEND;TZID=Asia/Muscat:20270101T030000
 SUMMARY:Dhol E Disco New Year's Eve in Muscat
@@ -330,7 +386,7 @@ LOCATION:Radisson Hotel Muscat Panorama\, Al Ghubrah St\, Muscat\, Oman\,
 END:VEVENT
 BEGIN:VEVENT
 UID:1799ea79aa9f@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;TZID=Asia/Muscat:20261231T183000
 DTEND;TZID=Asia/Muscat:20261231T220000
 SUMMARY:Ksenija Sidorova
@@ -341,7 +397,7 @@ LOCATION:Royal Opera House of Musical Arts\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:8749abdfbcc9@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;TZID=Asia/Muscat:20261231T210000
 DTEND;TZID=Asia/Muscat:20270101T030000
 SUMMARY:Layalicom NYE 2027 in Muscat
@@ -353,7 +409,7 @@ LOCATION:H9P4+6X Muscat\, Oman\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:618b435fa12c@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;TZID=Asia/Muscat:20261231T200000
 DTEND;TZID=Asia/Muscat:20270101T030000
 SUMMARY:Masquerade NYE 2027 at Muscat Bay
@@ -365,7 +421,7 @@ LOCATION:GJXM+6M\, Bandar Jissah\, Oman\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:013504b9f40c@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:New Year's Eve at Al Bustan Palace\, a Ritz-Carlton Hotel
@@ -377,7 +433,7 @@ LOCATION:Al Bustan Palace\, a Ritz-Carlton Hotel\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:1a282cfeac7b@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:New Year's Eve at Jumeirah Muscat Bay
@@ -389,7 +445,7 @@ LOCATION:Jumeirah Muscat Bay\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:ae090d5cfedd@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:New Year's Eve at Kempinski Hotel Muscat
@@ -401,7 +457,7 @@ LOCATION:Zale\, Kempinski Hotel Muscat\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:37ecd54f9a7d@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:New Year's Eve at Mandarin Oriental\, Muscat
@@ -412,7 +468,7 @@ LOCATION:Mandarin Oriental\, Muscat\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:c09e922e1caf@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;TZID=Asia/Muscat:20261231T190000
 DTEND;TZID=Asia/Muscat:20270101T010000
 SUMMARY:New Year's Eve Countdown in Muscat
@@ -424,7 +480,7 @@ LOCATION:JC3G+Q23\, Jamiat Al Duwal Al Arabiah St\, Muscat\, Oman\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:ca1276f53712@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;TZID=Asia/Muscat:20261231T210000
 DTEND;TZID=Asia/Muscat:20270101T030000
 SUMMARY:NYE x JEA | Presented by Brüder Events in Muscat
@@ -436,7 +492,7 @@ LOCATION:Madinat Al Irfan\, Airport Heights\, 113\, Oman\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:a4b183f2f5be@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;TZID=Asia/Muscat:20261231T200000
 DTEND;TZID=Asia/Muscat:20270101T030000
 SUMMARY:Playa Tropicana - NYE 2027 in Muscat
@@ -448,7 +504,7 @@ LOCATION:The Bank Beach Club at Jebal Sifa Resort\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:6dbe7404282c@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;TZID=Asia/Muscat:20261231T200000
 DTEND;TZID=Asia/Muscat:20270101T030000
 SUMMARY:The Grand Bollywood NYE 2027 at LiquidSky in Muscat
@@ -460,7 +516,7 @@ LOCATION:Liquidsky Restaurant And Lounge\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:b38c8df411e1@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;TZID=Asia/Muscat:20261231T160000
 DTEND;TZID=Asia/Muscat:20261231T210000
 SUMMARY:ULTRA 5K 4th edition
@@ -475,7 +531,7 @@ LOCATION:Qurum Beach Walkway\, Madinat Al Sultan Qaboos\, Qurum
 END:VEVENT
 BEGIN:VEVENT
 UID:051cfe05f277@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270314
 SUMMARY:Hala Muscat 2027 to kick off on 1 January with extended winter pro
@@ -489,19 +545,8 @@ URL:https://timesofoman.com//article/180047-hala-muscat-2027-to-kick-off-o
 LOCATION:Muscat
 END:VEVENT
 BEGIN:VEVENT
-UID:66195c182c73@oman-events-radar
-DTSTAMP:20261220T091150Z
-DTSTART;TZID=Asia/Muscat:20270101T140000
-DTEND;TZID=Asia/Muscat:20270102T020000
-SUMMARY:Paradiso\, Muscat
-DESCRIPTION:\n\nRelevance: Low · General · confidence 65\nSources: plati
- numlist-muscat
-URL:https://muscat.platinumlist.net/event-tickets/110939/paradiso-muscat
-LOCATION:DUNES BEACH CLUB\, JEBEL SIFAH RESORT\, Muscat
-END:VEVENT
-BEGIN:VEVENT
 UID:353939daa0bd@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;TZID=Asia/Muscat:20270101T190000
 DTEND;TZID=Asia/Muscat:20270102T160000
 SUMMARY:The Nutcracker on Ice
@@ -512,7 +557,7 @@ LOCATION:Royal Opera House Muscat\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:3b842532af90@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270106
 SUMMARY:13th Omani Song Festival Unveiled Muscat
@@ -527,7 +572,7 @@ LOCATION:Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:b68f90e7d783@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270108
 SUMMARY:المهرجان السنوي للاتحاد
@@ -544,7 +589,7 @@ URL:https://www.omandaily.om/article/1209686
 END:VEVENT
 BEGIN:VEVENT
 UID:a9bdb5a67dd6@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Isra' and Mi'raj
@@ -554,8 +599,38 @@ DESCRIPTION:Hijri date (27 Rajab 1448) by astronomical calculation\; confi
 LOCATION:Oman
 END:VEVENT
 BEGIN:VEVENT
+UID:d17d2f1213ce@oman-events-radar
+DTSTAMP:20261221T102039Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270201
+SUMMARY:Experience South Al Batinah Festival 2027
+DESCRIPTION:\n\nRelevance: Medium · Lifestyle & Culture · confidence 60\
+ nSources: news:ona-en
+URL:https://www.omannews.gov.om/topics/en/140/show/132677/
+END:VEVENT
+BEGIN:VEVENT
+UID:36dabfaa850a@oman-events-radar
+DTSTAMP:20261221T102039Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:مهرجان جرّب جنوب الباطنة 2027
+DESCRIPTION:الرستاق- خالد بن سالم السيابي تستع
+ د محافظة جنوب الباطنة لتنظيم فعاليات مهر
+ جان «جرّب جنوب الباطنة 2027»، خلال الفترة 
+ من 6 إلى 31 يناير المقبل، في عدد من ولايات 
+ ومواقع المحا\n\nRelevance: Medium · General · confidence 65\n
+ Sources: news:alroya\, news:omandaily-today
+URL:https://alroya.om/post/400427/%D8%AC%D8%B1-%D8%A8-%D8%AC%D9%86%D9%88%D
+ 8%A8-%D8%A7%D9%84%D8%A8%D8%A7%D8%B7%D9%86%D8%A9-2027-%D9%8A%D8%AC%D9%85%D8
+ %B9-%D8%A3%D8%B5%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%AB-%D
+ 9%85%D8%B9-%D9%85%D8%AA%D8%B9%D8%A9-%D8%A7%D9%84%D8%AA%D8%B1%D9%81%D9%8A%D
+ 9%87-%D9%88%D8%A7%D9%84%D8%AA%D8%B3%D9%88%D9%82-6-%D9%8A%D9%86%D8%A7%D9%8A
+ %D8%B1
+LOCATION:Rustaq
+END:VEVENT
+BEGIN:VEVENT
 UID:45e208dbc8fd@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;TZID=Asia/Muscat:20270107T041000
 DTEND;TZID=Asia/Muscat:20270122T041000
 SUMMARY:Al Tahayem Winter Season – 4th Edition
@@ -570,7 +645,7 @@ LOCATION:Al Tahayem Winter Season Site\, Jaalan Bani Bu Hassan
 END:VEVENT
 BEGIN:VEVENT
 UID:776649b60f81@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;TZID=Asia/Muscat:20270108T190000
 DTEND;TZID=Asia/Muscat:20270108T230000
 SUMMARY:Baba Sehgal Live in Muscat
@@ -582,7 +657,7 @@ LOCATION:Sheraton Oman Hotel\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:e2025679ba68@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270114
 SUMMARY:مسابقة العرضة بولاية بركاء (الفليج)
@@ -602,7 +677,7 @@ LOCATION:Barka
 END:VEVENT
 BEGIN:VEVENT
 UID:f7421d0c8422@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Accession Day of His Majesty Sultan Haitham
@@ -612,7 +687,7 @@ LOCATION:Oman
 END:VEVENT
 BEGIN:VEVENT
 UID:a97cfd227a70@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;TZID=Asia/Muscat:20270112T190000
 DTEND;TZID=Asia/Muscat:20270112T200000
 SUMMARY:A Grand Opera Gala
@@ -623,7 +698,7 @@ LOCATION:Royal Opera House Muscat\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:8829a7e5efcc@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;TZID=Asia/Muscat:20270112T110000
 DTEND;TZID=Asia/Muscat:20270114T200000
 SUMMARY:Interior Design Furnishing Expo 2027
@@ -640,7 +715,7 @@ LOCATION:Oman Convention & Exhibition Centre\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:f1a46bca3a63@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;TZID=Asia/Muscat:20270115T190000
 DTEND;TZID=Asia/Muscat:20270115T200000
 SUMMARY:Folk Music Festival
@@ -651,7 +726,7 @@ LOCATION:Rohma Maidan\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:5efbf2d43816@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;TZID=Asia/Muscat:20270115T170000
 DTEND;TZID=Asia/Muscat:20270115T230000
 SUMMARY:Shankar Mahadevan Live at Muscat
@@ -663,7 +738,7 @@ LOCATION:City Amphitheatre\, Qurum\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:71d7bc1a588d@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270125
 SUMMARY:Muscat Theater Festival
@@ -678,7 +753,7 @@ LOCATION:Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:4c558621f933@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270122
 SUMMARY:مسابقة المزاينة بولاية بركاء (الفلي
@@ -699,7 +774,7 @@ LOCATION:Barka
 END:VEVENT
 BEGIN:VEVENT
 UID:eeb8c0cc9023@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;TZID=Asia/Muscat:20270120T110000
 DTEND;TZID=Asia/Muscat:20270126T220000
 SUMMARY:Oman Perfume Show
@@ -715,7 +790,7 @@ LOCATION:OCEC\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:79d94f1a7041@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;TZID=Asia/Muscat:20270121T193000
 DTEND;TZID=Asia/Muscat:20270121T220000
 SUMMARY:Standing Up - A Stand Up Comedy Show ft. Kunal Kamra Live in Musca
@@ -728,7 +803,7 @@ LOCATION:Way no. 3032 As Saruj St\, Muscat 133\, Oman\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:96c42f0db844@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;TZID=Asia/Muscat:20270122T180000
 DTEND;TZID=Asia/Muscat:20270122T190000
 SUMMARY:Mohamed Chaker - Live in Muscat
@@ -744,7 +819,7 @@ LOCATION:Oman Automobile Association\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:b74f8681a7f6@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;TZID=Asia/Muscat:20270128T190000
 DTEND;TZID=Asia/Muscat:20270128T200000
 SUMMARY:The Opera!
@@ -755,7 +830,7 @@ LOCATION:Royal Opera House Muscat\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:54803e7cdf01@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;TZID=Asia/Muscat:20270129T050000
 DTEND;TZID=Asia/Muscat:20270130T050000
 SUMMARY:Muscat Marathon
@@ -770,7 +845,7 @@ LOCATION:Al Khuwair Square\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:3bde204da0b0@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270205
 SUMMARY:مسابقة المزاينة بولاية المصنعة (طوي 
@@ -791,7 +866,7 @@ LOCATION:Al Musanaah
 END:VEVENT
 BEGIN:VEVENT
 UID:769993e81dcd@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;TZID=Asia/Muscat:20270201T100000
 DTEND;TZID=Asia/Muscat:20270204T190000
 SUMMARY:COMEX – Global Technology Show 2027
@@ -808,7 +883,7 @@ LOCATION:Oman Convention & Exhibition Centre (OCEC)\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:44a11c65115e@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;TZID=Asia/Muscat:20270204T190000
 DTEND;TZID=Asia/Muscat:20270204T200000
 SUMMARY:Milagro Acustico Ensemble
@@ -819,7 +894,7 @@ LOCATION:Royal Opera House of Musical Arts\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:f0936b81a466@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:Start of Ramadan
@@ -830,7 +905,7 @@ LOCATION:Oman
 END:VEVENT
 BEGIN:VEVENT
 UID:2f54df56a623@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;TZID=Asia/Muscat:20270218T213000
 DTEND;TZID=Asia/Muscat:20270218T223000
 SUMMARY:Syrian Inshaad Evening
@@ -841,7 +916,7 @@ LOCATION:Royal Opera House of Musical Arts\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:14eee8fe23eb@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;TZID=Asia/Muscat:20270225T213000
 DTEND;TZID=Asia/Muscat:20270225T223000
 SUMMARY:Omani Inshaad Evening
@@ -852,7 +927,7 @@ LOCATION:Royal Opera House of Musical Arts\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:dc71f55ba791@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:Eid al-Fitr
@@ -863,7 +938,7 @@ LOCATION:Oman
 END:VEVENT
 BEGIN:VEVENT
 UID:9770865d75df@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;TZID=Asia/Muscat:20270318T193000
 DTEND;TZID=Asia/Muscat:20270318T203000
 SUMMARY:A Breeze From Lisbon
@@ -874,7 +949,7 @@ LOCATION:Royal Opera House of Musical Arts\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:47aaae44f0d5@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 SUMMARY:منتدى إيكّا الجامعي
@@ -890,7 +965,7 @@ LOCATION:Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:93ff624b9a0e@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;TZID=Asia/Muscat:20270322T193000
 DTEND;TZID=Asia/Muscat:20270322T203000
 SUMMARY:Pipe Organ Concert
@@ -901,7 +976,7 @@ LOCATION:Royal Opera House Muscat\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:f105017a53be@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;TZID=Asia/Muscat:20270325T193000
 DTEND;TZID=Asia/Muscat:20270325T203000
 SUMMARY:Cameron Carpenter
@@ -912,7 +987,7 @@ LOCATION:Royal Opera House Muscat\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:84bc07be7c8e@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;TZID=Asia/Muscat:20270327T120000
 DTEND;TZID=Asia/Muscat:20270327T180000
 SUMMARY:Jebel Sifah Race
@@ -926,7 +1001,7 @@ LOCATION:Jebel Sifah\, Jebel Sifah
 END:VEVENT
 BEGIN:VEVENT
 UID:468477b8152b@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;TZID=Asia/Muscat:20270403T160000
 DTEND;TZID=Asia/Muscat:20270403T170000
 SUMMARY:The Magic Flute: Defeating the Monsters
@@ -937,7 +1012,7 @@ LOCATION:Royal Opera House of Musical Arts\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:107a93438b7f@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;TZID=Asia/Muscat:20270408T193000
 DTEND;TZID=Asia/Muscat:20270408T203000
 SUMMARY:Don Quixote
@@ -948,7 +1023,7 @@ LOCATION:Royal Opera House Muscat\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:83f3154e2a6d@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;TZID=Asia/Muscat:20270417T193000
 DTEND;TZID=Asia/Muscat:20270417T203000
 SUMMARY:A Tribute to the Nightingale with Medhat Saleh
@@ -959,7 +1034,7 @@ LOCATION:Royal Opera House of Musical Arts\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:1951d05b5cc4@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;TZID=Asia/Muscat:20270418T110000
 DTEND;TZID=Asia/Muscat:20270421T210000
 SUMMARY:Oman Design and Build Week
@@ -976,7 +1051,7 @@ LOCATION:Oman Convention & Exhibition Centre\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:068dd84eba27@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;TZID=Asia/Muscat:20270422T193000
 DTEND;TZID=Asia/Muscat:20270422T203000
 SUMMARY:A Tribute to the Nightingale with Mohammed Assaf
@@ -987,7 +1062,7 @@ LOCATION:Royal Opera House of Musical Arts\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:1107a2d64384@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;TZID=Asia/Muscat:20270426T090000
 DTEND;TZID=Asia/Muscat:20270428T180000
 SUMMARY:Oman Petroleum & Energy Show
@@ -1004,7 +1079,7 @@ LOCATION:Oman Convention & Exhibition Centre\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:9a927e809981@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;TZID=Asia/Muscat:20270426T090000
 DTEND;TZID=Asia/Muscat:20270428T180000
 SUMMARY:Oman Sustainability Week
@@ -1021,7 +1096,7 @@ LOCATION:Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:0bb4684372fa@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;TZID=Asia/Muscat:20270430T193000
 DTEND;TZID=Asia/Muscat:20270430T203000
 SUMMARY:Harry Potter and the Chamber of Secrets™ in Concert
@@ -1032,7 +1107,7 @@ LOCATION:Royal Opera House Muscat\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:70bf11d57843@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;TZID=Asia/Muscat:20270503T193000
 DTEND;TZID=Asia/Muscat:20270503T203000
 SUMMARY:Homage to the Qanun
@@ -1043,7 +1118,7 @@ LOCATION:Royal Opera House of Musical Arts\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:4b5a1a632fb4@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;VALUE=DATE:20270517
 DTEND;VALUE=DATE:20270518
 SUMMARY:Eid al-Adha
@@ -1054,7 +1129,7 @@ LOCATION:Oman
 END:VEVENT
 BEGIN:VEVENT
 UID:b9c8f2662cc2@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;TZID=Asia/Muscat:20270527T193000
 DTEND;TZID=Asia/Muscat:20270527T203000
 SUMMARY:Aseel Abu Bakr
@@ -1065,7 +1140,7 @@ LOCATION:Royal Opera House of Musical Arts\, Muscat
 END:VEVENT
 BEGIN:VEVENT
 UID:e13ee388b5a9@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;VALUE=DATE:20270606
 DTEND;VALUE=DATE:20270607
 SUMMARY:Islamic New Year
@@ -1076,7 +1151,7 @@ LOCATION:Oman
 END:VEVENT
 BEGIN:VEVENT
 UID:6c9c4679178b@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;VALUE=DATE:20270815
 DTEND;VALUE=DATE:20270816
 SUMMARY:Prophet's Birthday (Mawlid)
@@ -1087,7 +1162,7 @@ LOCATION:Oman
 END:VEVENT
 BEGIN:VEVENT
 UID:f9cceb8b5d89@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;VALUE=DATE:20271017
 DTEND;VALUE=DATE:20271018
 SUMMARY:Omani Women's Day
@@ -1097,7 +1172,7 @@ LOCATION:Oman
 END:VEVENT
 BEGIN:VEVENT
 UID:95b3ebc3a584@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;VALUE=DATE:20271026
 DTEND;VALUE=DATE:20271027
 SUMMARY:Omani Youth Day
@@ -1107,7 +1182,7 @@ LOCATION:Oman
 END:VEVENT
 BEGIN:VEVENT
 UID:27d2d732394b@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;TZID=Asia/Muscat:20271108T110000
 DTEND;TZID=Asia/Muscat:20271110T190000
 SUMMARY:Project Oman
@@ -1118,7 +1193,7 @@ LOCATION:Oman Convention & Exhibition Center (OCEC)
 END:VEVENT
 BEGIN:VEVENT
 UID:cb27a78d838b@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;VALUE=DATE:20271120
 DTEND;VALUE=DATE:20271121
 SUMMARY:Oman National Day
@@ -1129,7 +1204,7 @@ LOCATION:Oman
 END:VEVENT
 BEGIN:VEVENT
 UID:ff0d059481e5@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;VALUE=DATE:20271125
 DTEND;VALUE=DATE:20271128
 SUMMARY:Oman by UTMB 2027
@@ -1141,7 +1216,7 @@ LOCATION:Birkat Al Mouz
 END:VEVENT
 BEGIN:VEVENT
 UID:7fa9fc245911@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;TZID=Asia/Muscat:20271206T110000
 DTEND;TZID=Asia/Muscat:20271208T190000
 SUMMARY:Oman AgroFood
@@ -1152,7 +1227,7 @@ LOCATION:Oman Convention and Exhibition Centre
 END:VEVENT
 BEGIN:VEVENT
 UID:a36fb7e12e65@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;VALUE=DATE:20280128
 DTEND;VALUE=DATE:20280129
 SUMMARY:Start of Ramadan
@@ -1163,7 +1238,7 @@ LOCATION:Oman
 END:VEVENT
 BEGIN:VEVENT
 UID:176f37f58717@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;VALUE=DATE:20280227
 DTEND;VALUE=DATE:20280228
 SUMMARY:Eid al-Fitr
@@ -1174,7 +1249,7 @@ LOCATION:Oman
 END:VEVENT
 BEGIN:VEVENT
 UID:e6fb70b480ee@oman-events-radar
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261221T102039Z
 DTSTART;VALUE=DATE:20280505
 DTEND;VALUE=DATE:20280506
 SUMMARY:Eid al-Adha

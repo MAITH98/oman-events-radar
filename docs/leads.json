@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T09:11:50+00:00",
+ "generated_at": "2026-12-21T10:20:39+00:00",
  "leads": [
   {
    "title": "Musandam Winter 2026",
@@ -10,14 +10,6 @@
    "status": "Expected – confirm"
   },
   {
-   "title": "Dr Shihab receives fifth invitation to AVCA Convention in US",
-   "url": "https://www.omanobserver.om/article/1201204/sports/other-sports/dr-shihab-receives-fifth-invitation-to-avca-convention-in-us",
-   "source": "news:observer-sports",
-   "found": "2026-12-12",
-   "start": "2026-12-16",
-   "status": "Lead – verify"
-  },
-  {
    "title": "مهرجان وهران للفيلم العربي يحتفي بالسينما العُمانية",
    "url": "https://www.omandaily.om/article/1216514",
    "source": "recurrence",
@@ -26,12 +18,12 @@
    "status": "Expected – confirm"
   },
   {
-   "title": "British Council Talks – The Creative Industries in Oman",
-   "url": "https://www.eventbrite.com/e/british-council-talks-the-creative-industries-in-oman-tickets-2005844216046",
-   "source": "eventbrite-muscat",
-   "found": "2026-12-09",
-   "start": "2026-12-20",
-   "status": "Needs review"
+   "title": "Akeel, McInnes make strong",
+   "url": "https://www.omanobserver.om/article/1201319/sports/motor-sports/akeel-mcinnes-make-strong-starts-at-oman-international-baja",
+   "source": "recurrence",
+   "found": "2026-12-20",
+   "start": "2027-12-18",
+   "status": "Expected – confirm"
   },
   {
    "title": "AI Builders Muscat - Dec 21",
@@ -50,12 +42,12 @@
    "status": "Lead – verify"
   },
   {
-   "title": "Data Centres in Oman – An Overview",
-   "url": "https://allevents.in/muscat/data-centres-in-oman-an-overview/100002006367785055",
-   "source": "allevents-muscat",
-   "found": "2026-12-16",
+   "title": "الأسبوع الحادي عشر لدوري جندال",
+   "url": "https://www.omandaily.om/article/1217331",
+   "source": "news:omandaily-sport",
+   "found": "2026-12-21",
    "start": "2026-12-21",
-   "status": "Needs review"
+   "status": "Lead – verify"
   },
   {
    "title": "الأسبوع القادم",
@@ -66,12 +58,12 @@
    "status": "Lead – verify"
   },
   {
-   "title": "المؤتمر والمعرض الدولي للتمكين والاستثمار الاجتماعي في",
-   "url": "https://www.omandaily.om/article/1216885",
-   "source": "news:omandaily",
-   "found": "2026-12-13",
-   "start": "2026-12-21",
-   "status": "Lead – verify"
+   "title": "The Silent Book Club Meetup 6",
+   "url": "https://allevents.in/muscat/the-silent-book-club-meetup-6/200031341256446",
+   "source": "allevents-muscat",
+   "found": "2026-12-21",
+   "start": "2026-12-23",
+   "status": "Needs review"
   },
   {
    "title": "Oman International Baja to start in Bidiyah on Thursday",
@@ -84,7 +76,7 @@
   {
    "title": "قمة فنجاء والنصر",
    "url": "https://www.omandaily.om/article/1217030",
-   "source": "news:omandaily-sport",
+   "source": "news:omandaily",
    "found": "2026-12-15",
    "start": "2026-12-24",
    "status": "Lead – verify"
@@ -128,14 +120,6 @@
    "found": "2026-12-13",
    "start": "2027-01-06",
    "status": "Needs review"
-  },
-  {
-   "title": "مهرجان جرّب جنوب الباطنة 2027",
-   "url": "https://www.omandaily.om/article/1217326",
-   "source": "news:omandaily",
-   "found": "2026-12-20",
-   "start": "2027-01-06",
-   "status": "Lead – verify"
   },
   {
    "title": "Royal Cavalry Horse Race 2027",
@@ -570,14 +554,6 @@
    "status": "Expected – confirm"
   },
   {
-   "title": "The Local Al-Rabatiya Championship for Arabian Horse Beauty",
-   "url": "https://experienceoman.om/events",
-   "source": "recurrence",
-   "found": "2026-12-19",
-   "start": "2027-12-17",
-   "status": "Expected – confirm"
-  },
-  {
    "title": "Cut SME Software Costs: Build Your Own App in 20 Minutes (No Coding Needed)",
    "url": "https://allevents.in/muscat/cut-sme-software-costs-build-your-own-app-in-20-minutes-no-coding-needed/100002005386791878",
    "source": "recurrence",
@@ -586,19 +562,19 @@
    "status": "Expected – confirm"
   },
   {
+   "title": "Winterland Muscat",
+   "url": "https://experienceoman.om/events",
+   "source": "recurrence",
+   "found": "2026-12-21",
+   "start": "2027-12-19",
+   "status": "Expected – confirm"
+  },
+  {
    "title": "Only Oman Tour – 07 Days and 06 Nights | December 2027",
    "url": "https://allevents.in/muscat/only-oman-tour-07-days-and-06-nights-december-2026/200031185223451",
    "source": "recurrence",
    "found": "2026-12-16",
    "start": "2027-12-14",
-   "status": "Expected – confirm"
-  },
-  {
-   "title": "150 متسابقا ومهتما يمثلون 20 دولة في «رالي عُمان باها الدولي»",
-   "url": "https://www.omandaily.om/article/1216548",
-   "source": "recurrence",
-   "found": "2026-12-18",
-   "start": "2027-12-16",
    "status": "Expected – confirm"
   },
   {
@@ -626,14 +602,6 @@
    "status": "Expected – confirm"
   },
   {
-   "title": "بدء بطولة البريمي الدولية الثانية للكاراتيه",
-   "url": "https://www.omannews.gov.om/topics/ar/118/show/478396/",
-   "source": "recurrence",
-   "found": "2026-12-19",
-   "start": "2027-12-16",
-   "status": "Expected – confirm"
-  },
-  {
    "title": "14th Oran International Arab Film Festival Algiers",
    "url": "https://www.omannews.gov.om/topics/en/83/show/132537/",
    "source": "recurrence",
@@ -642,35 +610,43 @@
    "status": "Expected – confirm"
   },
   {
-   "title": "أكثر من 550 مشاركًا في بطولة الرماية بولاية بدية",
-   "url": "https://www.omannews.gov.om/topics/ar/126/show/478420/",
+   "title": "تتويجُ الفائزين في منافسات ماراثون ظفار 2027 بمشاركة أكثر من 2001 متسابق",
+   "url": "https://www.omannews.gov.om/topics/ar/116/show/478454/",
    "source": "recurrence",
-   "found": "2026-12-20",
-   "start": "2027-12-17",
-   "status": "Expected – confirm"
-  },
-  {
-   "title": "بدء كرنفال قرية السعادة للأشخاص ذوي الإعاقة بمسقط",
-   "url": "https://www.omannews.gov.om/topics/ar/115/show/478423/",
-   "source": "recurrence",
-   "found": "2026-12-20",
-   "start": "2027-12-17",
-   "status": "Expected – confirm"
-  },
-  {
-   "title": "Akeel, McInnes make strong",
-   "url": "https://www.omanobserver.om/article/1201319/sports/motor-sports/akeel-mcinnes-make-strong-starts-at-oman-international-baja",
-   "source": "recurrence",
-   "found": "2026-12-20",
+   "found": "2026-12-21",
    "start": "2027-12-18",
    "status": "Expected – confirm"
   },
   {
-   "title": "Oman’s Endurance Team to Compete in 2027 FEI Endurance World Championship",
-   "url": "https://www.omannews.gov.om/topics/en/82/show/132628/",
+   "title": "ملتقى الاقتصاد الأزرق",
+   "url": "https://www.omannews.gov.om/topics/ar/8/show/478465/",
    "source": "recurrence",
-   "found": "2026-12-20",
+   "found": "2026-12-21",
    "start": "2027-12-18",
+   "status": "Expected – confirm"
+  },
+  {
+   "title": "مهرجان وهران الدولي للفيلم العربي",
+   "url": "https://www.omannews.gov.om/topics/ar/6/show/478460/",
+   "source": "recurrence",
+   "found": "2026-12-21",
+   "start": "2027-12-18",
+   "status": "Expected – confirm"
+  },
+  {
+   "title": "British Council Talks – The Creative Industries in Oman",
+   "url": "https://www.eventbrite.com/e/british-council-talks-the-creative-industries-in-oman-tickets-2005844216046",
+   "source": "recurrence",
+   "found": "2026-12-21",
+   "start": "2027-12-19",
+   "status": "Expected – confirm"
+  },
+  {
+   "title": "مؤتمر صحفي",
+   "url": "https://www.omannews.gov.om/topics/ar/88/show/478473/",
+   "source": "recurrence",
+   "found": "2026-12-21",
+   "start": "2027-12-19",
    "status": "Expected – confirm"
   }
  ]
