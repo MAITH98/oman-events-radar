@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T10:20:39+00:00",
+ "generated_at": "2026-12-22T09:59:00+00:00",
  "entities": [
   {
    "entity": "team-seed-2026",
@@ -18,7 +18,7 @@
   {
    "entity": "allevents-muscat",
    "type": "source",
-   "events": 20,
+   "events": 21,
    "status": "ok",
    "page_changed": ""
   },
@@ -30,27 +30,27 @@
    "page_changed": "",
    "alert": true,
    "failing_since": "2026-12-10",
-   "failures": 12
+   "failures": 13
   },
   {
    "entity": "platinumlist-muscat",
    "type": "source",
-   "events": 23,
+   "events": 24,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "experience-oman",
    "type": "source",
-   "events": 22,
+   "events": 28,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "camel-racing-season-2026-27",
    "type": "source",
-   "events": 13,
-   "status": "ok",
+   "events": 0,
+   "status": "URLError: <urlopen error [Errno 111] Connection refused>",
    "page_changed": ""
   },
   {
@@ -70,7 +70,7 @@
   {
    "entity": "venue:Oman Convention & Exhibition Centre (OCEC)",
    "type": "source",
-   "events": 17,
+   "events": 16,
    "status": "ok",
    "page_changed": ""
   },
@@ -86,7 +86,7 @@
    "type": "source",
    "events": 1,
    "status": "ok",
-   "page_changed": "2026-12-21"
+   "page_changed": "2026-12-22"
   },
   {
    "entity": "organiser:CONNECT (Sabco Group)",
@@ -96,24 +96,24 @@
    "page_changed": "2026-12-08",
    "alert": true,
    "failing_since": "2026-10-26",
-   "failures": 71
+   "failures": 72
   },
   {
    "entity": "organiser:CONNECT (Sabco Group)#2",
    "type": "source",
    "events": 0,
    "status": "returned 0 events (usually ≥3) – kept previous results",
-   "page_changed": "2026-12-17",
+   "page_changed": "2026-12-22",
    "alert": true,
    "failing_since": "2026-10-28",
-   "failures": 59
+   "failures": 60
   },
   {
    "entity": "organiser:CONNECT (Sabco Group)#3",
    "type": "source",
    "events": 1,
    "status": "ok",
-   "page_changed": "2026-12-15"
+   "page_changed": "2026-12-22"
   },
   {
    "entity": "organiser:Arabian Research Bureau / OITE",
@@ -158,7 +158,7 @@
    "page_changed": "2026-11-12",
    "alert": true,
    "failing_since": "2026-11-15",
-   "failures": 38
+   "failures": 39
   },
   {
    "entity": "organiser:Rihal",
@@ -226,28 +226,28 @@
   {
    "entity": "news:observer-lifestyle",
    "type": "source",
-   "events": 5,
+   "events": 4,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:observer-sports",
    "type": "source",
-   "events": 9,
+   "events": 10,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:alroya",
    "type": "source",
-   "events": 18,
+   "events": 27,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:omandaily",
    "type": "source",
-   "events": 7,
+   "events": 10,
    "status": "ok",
    "page_changed": ""
   },
@@ -261,14 +261,14 @@
   {
    "entity": "news:ona-ar",
    "type": "source",
-   "events": 17,
+   "events": 20,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:ona-muscat",
    "type": "source",
-   "events": 22,
+   "events": 25,
    "status": "ok",
    "page_changed": ""
   },
@@ -296,14 +296,14 @@
   {
    "entity": "news:ona-dakhiliyah",
    "type": "source",
-   "events": 23,
+   "events": 22,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:ona-north-batinah",
    "type": "source",
-   "events": 12,
+   "events": 13,
    "status": "ok",
    "page_changed": ""
   },
@@ -317,14 +317,14 @@
   {
    "entity": "news:ona-north-sharqiyah",
    "type": "source",
-   "events": 30,
+   "events": 31,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:ona-south-sharqiyah",
    "type": "source",
-   "events": 2,
+   "events": 3,
    "status": "ok",
    "page_changed": ""
   },
@@ -352,21 +352,21 @@
   {
    "entity": "news:omandaily-today",
    "type": "source",
-   "events": 8,
+   "events": 11,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:omandaily-sport",
    "type": "source",
-   "events": 15,
+   "events": 13,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:omandaily-culture",
    "type": "source",
-   "events": 12,
+   "events": 11,
    "status": "ok",
    "page_changed": ""
   },

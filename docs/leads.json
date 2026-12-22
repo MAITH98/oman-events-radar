@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T10:20:39+00:00",
+ "generated_at": "2026-12-22T09:59:00+00:00",
  "leads": [
   {
    "title": "Musandam Winter 2026",
@@ -18,34 +18,10 @@
    "status": "Expected – confirm"
   },
   {
-   "title": "Akeel, McInnes make strong",
-   "url": "https://www.omanobserver.om/article/1201319/sports/motor-sports/akeel-mcinnes-make-strong-starts-at-oman-international-baja",
-   "source": "recurrence",
-   "found": "2026-12-20",
-   "start": "2027-12-18",
-   "status": "Expected – confirm"
-  },
-  {
-   "title": "AI Builders Muscat - Dec 21",
-   "url": "https://allevents.in/muscat/ai-builders-muscat-dec-21/100002006499871128",
-   "source": "allevents-muscat",
-   "found": "2026-12-12",
-   "start": "2026-12-21",
-   "status": "Needs review"
-  },
-  {
    "title": "Autism conference seeks to change views on disability",
    "url": "https://www.omanobserver.om/article/1201101/oman/autism-conference-seeks-to-change-views-on-disability",
    "source": "news:observer-local",
    "found": "2026-12-13",
-   "start": "2026-12-21",
-   "status": "Lead – verify"
-  },
-  {
-   "title": "الأسبوع الحادي عشر لدوري جندال",
-   "url": "https://www.omandaily.om/article/1217331",
-   "source": "news:omandaily-sport",
-   "found": "2026-12-21",
    "start": "2026-12-21",
    "status": "Lead – verify"
   },
@@ -88,6 +64,14 @@
    "found": "2026-10-25",
    "start": "2026-12-25",
    "status": "Needs review"
+  },
+  {
+   "title": "مهرجان صحار في نسخته الخامسة",
+   "url": "https://alroya.om/post/400485/%D8%AA%D8%A7%D9%85%D8%B1-%D8%B9%D8%A7%D8%B4%D9%88%D8%B1-%D9%8A-%D8%AD%D9%8A%D9%8A-%D8%AD%D9%81%D9%84-%D8%A7-%D8%BA%D9%86%D8%A7%D8%A6%D9%8A-%D8%A7-%D8%B6%D9%85%D9%86-%D9%81%D8%B9%D8%A7%D9%84%D9%8A%D8%A7%D8%AA-%D9%85%D9%87%D8%B1%D8%AC%D8%A7%D9%86-%D8%B5%D8%AD%D8%A7%D8%B1-%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9",
+   "source": "news:alroya",
+   "found": "2026-12-22",
+   "start": "2026-12-25",
+   "status": "Lead – verify"
   },
   {
    "title": "Oman eyes minimum wage overhaul",
@@ -216,6 +200,14 @@
    "found": "2026-12-02",
    "start": "2027-02-01",
    "status": "Expected – confirm"
+  },
+  {
+   "title": "Tour of Oman 2027 set for February 1-5, with summit finish at Jabal Akhdar",
+   "url": "https://timesofoman.com//article/180667-tour-of-oman-2027-set-for-february-1-5-with-summit-finish-at-jabal-akhdar-1",
+   "source": "news:timesofoman",
+   "found": "2026-12-22",
+   "start": "2027-02-01",
+   "status": "Lead – verify"
   },
   {
    "title": "Oman International Drift Championship (Rounds)",
@@ -562,11 +554,11 @@
    "status": "Expected – confirm"
   },
   {
-   "title": "Winterland Muscat",
+   "title": "Youth Forum",
    "url": "https://experienceoman.om/events",
    "source": "recurrence",
-   "found": "2026-12-21",
-   "start": "2027-12-19",
+   "found": "2026-12-22",
+   "start": "2027-12-20",
    "status": "Expected – confirm"
   },
   {
@@ -618,14 +610,6 @@
    "status": "Expected – confirm"
   },
   {
-   "title": "ملتقى الاقتصاد الأزرق",
-   "url": "https://www.omannews.gov.om/topics/ar/8/show/478465/",
-   "source": "recurrence",
-   "found": "2026-12-21",
-   "start": "2027-12-18",
-   "status": "Expected – confirm"
-  },
-  {
    "title": "مهرجان وهران الدولي للفيلم العربي",
    "url": "https://www.omannews.gov.om/topics/ar/6/show/478460/",
    "source": "recurrence",
@@ -642,11 +626,83 @@
    "status": "Expected – confirm"
   },
   {
-   "title": "مؤتمر صحفي",
-   "url": "https://www.omannews.gov.om/topics/ar/88/show/478473/",
+   "title": "AI Builders Muscat - Dec 21",
+   "url": "https://allevents.in/muscat/ai-builders-muscat-dec-21/100002006499871128",
    "source": "recurrence",
-   "found": "2026-12-21",
-   "start": "2027-12-19",
+   "found": "2026-12-22",
+   "start": "2027-12-20",
+   "status": "Expected – confirm"
+  },
+  {
+   "title": "Conference, Exhibition for Empowerment, Social Investment in Autism",
+   "url": "https://www.omannews.gov.om/topics/en/79/show/132517/",
+   "source": "recurrence",
+   "found": "2026-12-22",
+   "start": "2027-12-20",
+   "status": "Expected – confirm"
+  },
+  {
+   "title": "Data Centres in Oman – An Overview",
+   "url": "https://allevents.in/muscat/data-centres-in-oman-an-overview/100002006367785055",
+   "source": "recurrence",
+   "found": "2026-12-22",
+   "start": "2027-12-20",
+   "status": "Expected – confirm"
+  },
+  {
+   "title": "Yalda Night 2027 | Persian Celebration in Muscat",
+   "url": "https://muscat.platinumlist.net/event-tickets/yalda-night",
+   "source": "recurrence",
+   "found": "2026-12-22",
+   "start": "2027-12-20",
+   "status": "Expected – confirm"
+  },
+  {
+   "title": "المؤتمر الدولي للتمكين والاستثمار الاجتماعي في التوحّد",
+   "url": "https://www.omannews.gov.om/topics/ar/3/show/478550/",
+   "source": "recurrence",
+   "found": "2026-12-22",
+   "start": "2027-12-20",
+   "status": "Expected – confirm"
+  },
+  {
+   "title": "الملتقى السنوي الـ 13 للباحثين",
+   "url": "https://www.omannews.gov.om/topics/ar/3/show/478544/",
+   "source": "recurrence",
+   "found": "2026-12-22",
+   "start": "2027-12-20",
+   "status": "Expected – confirm"
+  },
+  {
+   "title": "المنتدى العُماني الياباني للطاقة لبحث أمن الإمدادات",
+   "url": "https://www.omannews.gov.om/topics/ar/7/show/478496/",
+   "source": "recurrence",
+   "found": "2026-12-22",
+   "start": "2027-12-20",
+   "status": "Expected – confirm"
+  },
+  {
+   "title": "المنتدى العُماني الياباني للطاقة يناقش آفاق التعاون",
+   "url": "https://www.omannews.gov.om/topics/ar/7/show/478542/",
+   "source": "recurrence",
+   "found": "2026-12-22",
+   "start": "2027-12-20",
+   "status": "Expected – confirm"
+  },
+  {
+   "title": "جائزة بيت الغشّام دار عرب الدولية للترجمة",
+   "url": "https://www.omannews.gov.om/topics/ar/6/show/478536/",
+   "source": "recurrence",
+   "found": "2026-12-22",
+   "start": "2027-12-20",
+   "status": "Expected – confirm"
+  },
+  {
+   "title": "ندوة بنزوى تستعرض نتائج مشروع تحديد الاحتياجات",
+   "url": "https://www.omannews.gov.om/topics/ar/119/show/478543/",
+   "source": "recurrence",
+   "found": "2026-12-22",
+   "start": "2027-12-20",
    "status": "Expected – confirm"
   }
  ]
