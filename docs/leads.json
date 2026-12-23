@@ -1,14 +1,6 @@
 {
- "generated_at": "2026-12-22T09:59:00+00:00",
+ "generated_at": "2026-12-23T09:45:49+00:00",
  "leads": [
-  {
-   "title": "Musandam Winter 2026",
-   "url": "https://www.omannews.gov.om/topics/en/129/page/1",
-   "source": "annual:Musandam Winter",
-   "found": "2026-12-02",
-   "start": "2026-12-01",
-   "status": "Expected – confirm"
-  },
   {
    "title": "مهرجان وهران للفيلم العربي يحتفي بالسينما العُمانية",
    "url": "https://www.omandaily.om/article/1216514",
@@ -22,14 +14,6 @@
    "url": "https://www.omanobserver.om/article/1201101/oman/autism-conference-seeks-to-change-views-on-disability",
    "source": "news:observer-local",
    "found": "2026-12-13",
-   "start": "2026-12-21",
-   "status": "Lead – verify"
-  },
-  {
-   "title": "الأسبوع القادم",
-   "url": "https://www.omandaily.om/article/1216815",
-   "source": "news:omandaily",
-   "found": "2026-12-12",
    "start": "2026-12-21",
    "status": "Lead – verify"
   },
@@ -54,6 +38,14 @@
    "url": "https://www.omandaily.om/article/1217030",
    "source": "news:omandaily",
    "found": "2026-12-15",
+   "start": "2026-12-24",
+   "status": "Lead – verify"
+  },
+  {
+   "title": "منتخب التنس يشارك بخمسة لاعبين في بطولة الخليج للبراعم",
+   "url": "https://www.omandaily.om/article/1217566",
+   "source": "news:omandaily",
+   "found": "2026-12-23",
    "start": "2026-12-24",
    "status": "Lead – verify"
   },
@@ -120,14 +112,6 @@
    "found": "2026-12-03",
    "start": "2027-01-08",
    "status": "Lead – verify"
-  },
-  {
-   "title": "Oman Desert Marathon 2027",
-   "url": "https://www.omandesertmarathon.com/",
-   "source": "annual:Oman Desert Marathon",
-   "found": "2026-12-14",
-   "start": "2027-01-09",
-   "status": "Expected – confirm"
   },
   {
    "title": "Kitchen & Bathroom Show",
@@ -378,10 +362,10 @@
    "status": "Expected – confirm"
   },
   {
-   "title": "El Shamy, McInnes triumph in inaugural Oman Baja",
-   "url": "https://www.omanobserver.om/article/1201389/sports/motor-sports/el-shamy-mcinnes-triumph-in-inaugural-oman-baja",
+   "title": "Indian duo claim double honours at inaugural Rimal GPS Rally",
+   "url": "https://www.omanobserver.om/article/1201506/sports/motor-sports/indian-duo-claim-double-honours-at-inaugural-rimal-gps-rally",
    "source": "news:observer-sports",
-   "found": "2026-12-20",
+   "found": "2026-12-23",
    "start": "2027-11-04",
    "status": "Lead – verify"
   },
@@ -506,14 +490,6 @@
    "status": "Expected – confirm"
   },
   {
-   "title": "10th OMAN PLAST 2027",
-   "url": "https://www.omanplast.net",
-   "source": "recurrence",
-   "found": "2026-12-09",
-   "start": "2027-12-07",
-   "status": "Expected – confirm"
-  },
-  {
    "title": "LOGISTEX",
    "url": "https://logistex.global/",
    "source": "recurrence",
@@ -554,11 +530,11 @@
    "status": "Expected – confirm"
   },
   {
-   "title": "Youth Forum",
+   "title": "The 4th International Al Khadra Sculpture Forum",
    "url": "https://experienceoman.om/events",
    "source": "recurrence",
-   "found": "2026-12-22",
-   "start": "2027-12-20",
+   "found": "2026-12-23",
+   "start": "2027-12-21",
    "status": "Expected – confirm"
   },
   {
@@ -602,14 +578,6 @@
    "status": "Expected – confirm"
   },
   {
-   "title": "تتويجُ الفائزين في منافسات ماراثون ظفار 2027 بمشاركة أكثر من 2001 متسابق",
-   "url": "https://www.omannews.gov.om/topics/ar/116/show/478454/",
-   "source": "recurrence",
-   "found": "2026-12-21",
-   "start": "2027-12-18",
-   "status": "Expected – confirm"
-  },
-  {
    "title": "مهرجان وهران الدولي للفيلم العربي",
    "url": "https://www.omannews.gov.om/topics/ar/6/show/478460/",
    "source": "recurrence",
@@ -623,14 +591,6 @@
    "source": "recurrence",
    "found": "2026-12-21",
    "start": "2027-12-19",
-   "status": "Expected – confirm"
-  },
-  {
-   "title": "AI Builders Muscat - Dec 21",
-   "url": "https://allevents.in/muscat/ai-builders-muscat-dec-21/100002006499871128",
-   "source": "recurrence",
-   "found": "2026-12-22",
-   "start": "2027-12-20",
    "status": "Expected – confirm"
   },
   {
@@ -658,26 +618,10 @@
    "status": "Expected – confirm"
   },
   {
-   "title": "المؤتمر الدولي للتمكين والاستثمار الاجتماعي في التوحّد",
-   "url": "https://www.omannews.gov.om/topics/ar/3/show/478550/",
+   "title": "الملتقى العربي لحماية المحميات البحرية والتنمية المستدامة",
+   "url": "https://www.omannews.gov.om/topics/ar/3/show/478585/",
    "source": "recurrence",
-   "found": "2026-12-22",
-   "start": "2027-12-20",
-   "status": "Expected – confirm"
-  },
-  {
-   "title": "الملتقى السنوي الـ 13 للباحثين",
-   "url": "https://www.omannews.gov.om/topics/ar/3/show/478544/",
-   "source": "recurrence",
-   "found": "2026-12-22",
-   "start": "2027-12-20",
-   "status": "Expected – confirm"
-  },
-  {
-   "title": "المنتدى العُماني الياباني للطاقة لبحث أمن الإمدادات",
-   "url": "https://www.omannews.gov.om/topics/ar/7/show/478496/",
-   "source": "recurrence",
-   "found": "2026-12-22",
+   "found": "2026-12-23",
    "start": "2027-12-20",
    "status": "Expected – confirm"
   },
@@ -690,19 +634,43 @@
    "status": "Expected – confirm"
   },
   {
-   "title": "جائزة بيت الغشّام دار عرب الدولية للترجمة",
-   "url": "https://www.omannews.gov.om/topics/ar/6/show/478536/",
+   "title": "إطلاق منصة \"تميز\" التعليمية لرفع كفاءة الاستجابة ضمن لقاء التجاوب والتكامل الثالث",
+   "url": "https://www.omannews.gov.om/topics/ar/3/show/478617/",
    "source": "recurrence",
-   "found": "2026-12-22",
-   "start": "2027-12-20",
+   "found": "2026-12-23",
+   "start": "2027-12-21",
    "status": "Expected – confirm"
   },
   {
-   "title": "ندوة بنزوى تستعرض نتائج مشروع تحديد الاحتياجات",
-   "url": "https://www.omannews.gov.om/topics/ar/119/show/478543/",
+   "title": "الملتقى الأول للشبكة العربية للتصميم التعليمي ودمج",
+   "url": "https://www.omannews.gov.om/topics/ar/3/show/478607/",
    "source": "recurrence",
-   "found": "2026-12-22",
-   "start": "2027-12-20",
+   "found": "2026-12-23",
+   "start": "2027-12-21",
+   "status": "Expected – confirm"
+  },
+  {
+   "title": "جائزة Innovative Problem Discovery Award ضمن مسار",
+   "url": "https://www.omannews.gov.om/topics/ar/88/show/478609/",
+   "source": "recurrence",
+   "found": "2026-12-23",
+   "start": "2027-12-21",
+   "status": "Expected – confirm"
+  },
+  {
+   "title": "ملتقى الخضراء الدولي للنحت بولاية المضيبي",
+   "url": "https://www.omannews.gov.om/topics/ar/126/show/478601/",
+   "source": "recurrence",
+   "found": "2026-12-23",
+   "start": "2027-12-21",
+   "status": "Expected – confirm"
+  },
+  {
+   "title": "مُنتخبنا الوطني للبلياردو يحقق برونزية \"10 كرات\" ويختتم مشاركته العربية بطنجة بميداليتين",
+   "url": "https://www.omannews.gov.om/topics/ar/8/show/478613/",
+   "source": "recurrence",
+   "found": "2026-12-23",
+   "start": "2027-12-21",
    "status": "Expected – confirm"
   }
  ]

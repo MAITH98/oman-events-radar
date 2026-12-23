@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T09:59:00+00:00",
+ "generated_at": "2026-12-23T09:45:49+00:00",
  "entities": [
   {
    "entity": "team-seed-2026",
@@ -30,12 +30,12 @@
    "page_changed": "",
    "alert": true,
    "failing_since": "2026-12-10",
-   "failures": 13
+   "failures": 14
   },
   {
    "entity": "platinumlist-muscat",
    "type": "source",
-   "events": 24,
+   "events": 26,
    "status": "ok",
    "page_changed": ""
   },
@@ -49,8 +49,8 @@
   {
    "entity": "camel-racing-season-2026-27",
    "type": "source",
-   "events": 0,
-   "status": "URLError: <urlopen error [Errno 111] Connection refused>",
+   "events": 13,
+   "status": "ok",
    "page_changed": ""
   },
   {
@@ -70,7 +70,7 @@
   {
    "entity": "venue:Oman Convention & Exhibition Centre (OCEC)",
    "type": "source",
-   "events": 16,
+   "events": 17,
    "status": "ok",
    "page_changed": ""
   },
@@ -86,7 +86,7 @@
    "type": "source",
    "events": 1,
    "status": "ok",
-   "page_changed": "2026-12-22"
+   "page_changed": "2026-12-23"
   },
   {
    "entity": "organiser:CONNECT (Sabco Group)",
@@ -96,7 +96,7 @@
    "page_changed": "2026-12-08",
    "alert": true,
    "failing_since": "2026-10-26",
-   "failures": 72
+   "failures": 73
   },
   {
    "entity": "organiser:CONNECT (Sabco Group)#2",
@@ -106,7 +106,7 @@
    "page_changed": "2026-12-22",
    "alert": true,
    "failing_since": "2026-10-28",
-   "failures": 60
+   "failures": 61
   },
   {
    "entity": "organiser:CONNECT (Sabco Group)#3",
@@ -158,7 +158,7 @@
    "page_changed": "2026-11-12",
    "alert": true,
    "failing_since": "2026-11-15",
-   "failures": 39
+   "failures": 40
   },
   {
    "entity": "organiser:Rihal",
@@ -212,14 +212,14 @@
   {
    "entity": "news:observer-local",
    "type": "source",
-   "events": 6,
+   "events": 4,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:observer-business",
    "type": "source",
-   "events": 3,
+   "events": 4,
    "status": "ok",
    "page_changed": ""
   },
@@ -233,21 +233,21 @@
   {
    "entity": "news:observer-sports",
    "type": "source",
-   "events": 10,
+   "events": 11,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:alroya",
    "type": "source",
-   "events": 27,
+   "events": 23,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:omandaily",
    "type": "source",
-   "events": 10,
+   "events": 7,
    "status": "ok",
    "page_changed": ""
   },
@@ -261,7 +261,7 @@
   {
    "entity": "news:ona-ar",
    "type": "source",
-   "events": 20,
+   "events": 15,
    "status": "ok",
    "page_changed": ""
   },
@@ -303,21 +303,21 @@
   {
    "entity": "news:ona-north-batinah",
    "type": "source",
-   "events": 13,
+   "events": 14,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:ona-south-batinah",
    "type": "source",
-   "events": 19,
+   "events": 18,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:ona-north-sharqiyah",
    "type": "source",
-   "events": 31,
+   "events": 32,
    "status": "ok",
    "page_changed": ""
   },
@@ -345,7 +345,7 @@
   {
    "entity": "news:ona-sport",
    "type": "source",
-   "events": 19,
+   "events": 20,
    "status": "ok",
    "page_changed": ""
   },
@@ -359,14 +359,14 @@
   {
    "entity": "news:omandaily-sport",
    "type": "source",
-   "events": 13,
+   "events": 11,
    "status": "ok",
    "page_changed": ""
   },
   {
    "entity": "news:omandaily-culture",
    "type": "source",
-   "events": 11,
+   "events": 10,
    "status": "ok",
    "page_changed": ""
   },
@@ -445,8 +445,8 @@
    "type": "annual event",
    "expected": "2027-01-09 – 2027-01-13",
    "url": "https://www.omandesertmarathon.com/",
-   "status": "due – no dates found",
-   "alert": true
+   "status": "confirmed",
+   "by": "Oman Desert Marathon 2027"
   },
   {
    "entity": "Muscat Marathon",
@@ -477,8 +477,8 @@
    "type": "annual event",
    "expected": "2026-12-01 – 2026-12-31",
    "url": "https://www.omannews.gov.om/topics/en/129/page/1",
-   "status": "due – no dates found",
-   "alert": true
+   "status": "confirmed",
+   "by": "Musandam Winter Entertainment Festival 4"
   },
   {
    "entity": "Royal Cavalry Horse Race",
@@ -590,7 +590,7 @@
    "events": 0,
    "status": "no-feed",
    "discovered_from": "New Year's Eve at Jumeirah Muscat Bay",
-   "checked": "2026-12-16"
+   "checked": "2026-12-23"
   },
   {
    "entity": "kempinski.com",
@@ -598,7 +598,7 @@
    "events": 0,
    "status": "no-feed",
    "discovered_from": "New Year's Eve at Kempinski Hotel Muscat",
-   "checked": "2026-12-16"
+   "checked": "2026-12-23"
   },
   {
    "entity": "mandarinoriental.com",
@@ -606,7 +606,7 @@
    "events": 0,
    "status": "no-feed",
    "discovered_from": "New Year's Eve at Mandarin Oriental, Muscat",
-   "checked": "2026-12-16"
+   "checked": "2026-12-23"
   },
   {
    "entity": "mctbookfair.gov.om",
@@ -630,7 +630,7 @@
    "events": 1,
    "status": "ok",
    "discovered_from": "Oman by UTMB",
-   "checked": "2026-12-16"
+   "checked": "2026-12-23"
   },
   {
    "entity": "omanagrofood.com",
@@ -670,7 +670,7 @@
    "events": 0,
    "status": "no-feed",
    "discovered_from": "Food Exhibition Oman AgroFood",
-   "checked": "2026-12-16"
+   "checked": "2026-12-23"
   },
   {
    "entity": "omanplast.net",
@@ -694,7 +694,7 @@
    "events": 0,
    "status": "no-feed",
    "discovered_from": "Wonders of the World (exhibition)",
-   "checked": "2026-12-16"
+   "checked": "2026-12-23"
   },
   {
    "entity": "project-oman.com",
@@ -710,7 +710,7 @@
    "events": 0,
    "status": "no-feed",
    "discovered_from": "New Year's Eve at Al Bustan Palace, a Ritz-Carlton Hotel",
-   "checked": "2026-12-16"
+   "checked": "2026-12-23"
   },
   {
    "entity": "thefuture-event.com",
@@ -726,7 +726,7 @@
    "events": 0,
    "status": "no-feed",
    "discovered_from": "Jusoor 2 (art exhibition)",
-   "checked": "2026-12-16"
+   "checked": "2026-12-23"
   }
  ]
 }

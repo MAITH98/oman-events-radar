@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "latest_sequence": 1251,
+ "latest_sequence": 1281,
  "changes": [
   {
    "schema_version": "1.0",
@@ -66487,6 +66487,1600 @@
      "#فعاليات_عمان"
     ],
     "_fp": "dee354688604b707afb32f7c87e36d651871a403"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 1252,
+   "type": "event.updated",
+   "occurred_at": "2026-12-23T09:45:49+00:00",
+   "event_id": "0c97a3f785a1",
+   "event_version": 4,
+   "idempotency_key": "0c97a3f785a1:4:event.updated",
+   "event": {
+    "schema_version": "1.0",
+    "id": "0c97a3f785a1",
+    "version": 4,
+    "kind": "event",
+    "title": "14th Oran International Arab Film Festival Algiers",
+    "start": "2026-12-18",
+    "end": "2026-12-24",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "",
+    "city": "",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://www.omannews.gov.om/topics/en/83/show/132537/",
+    "description": "Oman Takes Center Stage as Guest of Honor at 14th Oran International Arab Film Festival Algiers, 14 Dec 2026 (ONA) --- The Sultanate of Oman is the Guest of Honor at the 14th edition of the Oran International Arab Film Festival, which takes place from December 18 to 24 in the Algerian city of…",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "Lifestyle & Culture",
+    "relevance": "Medium",
+    "score": 5,
+    "confidence": 60,
+    "status": "Ongoing",
+    "sources": [
+     "news:ona-en"
+    ],
+    "tiers": [
+     "B"
+    ],
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-23",
+    "workflow": {
+     "brief": "2026-12-08",
+     "announce": "2026-12-11",
+     "reminder": "2026-12-16"
+    },
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان",
+     "#VisitOman",
+     "#Muscat"
+    ],
+    "_fp": "81d0d25ff5b6567e2da3bbb6473081b7c58ccfd2"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 1253,
+   "type": "event.created",
+   "occurred_at": "2026-12-23T09:45:49+00:00",
+   "event_id": "457ad4520201",
+   "event_version": 1,
+   "idempotency_key": "457ad4520201:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "457ad4520201",
+    "version": 1,
+    "kind": "event",
+    "title": "المؤتمر الدولي الخامس حول تمثيلات الفلج في",
+    "start": "2026-12-22",
+    "end": "2026-12-23",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "",
+    "city": "Ibra",
+    "region": "Oman",
+    "organizer": "الجمعية العُمانية للكتّاب والأدباء",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://www.omannews.gov.om/topics/ar/126/show/478626/",
+    "description": "إبراء في 22 ديسمبر 2026 /العُمانية/ بدأت اليوم في ولاية إبراء بمحافظة شمال الشرقية أعمال المؤتمر الدولي الخامس، الذي تنظمه الجمعية العُمانية للكتّاب والأدباء، تحت عنوان",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "General",
+    "relevance": "Low",
+    "score": 2,
+    "confidence": 65,
+    "status": "Ongoing",
+    "sources": [
+     "news:ona-ar"
+    ],
+    "tiers": [
+     "B"
+    ],
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان"
+    ],
+    "_fp": "3cc13742006c3072aab282bd89a672c8f69db39f"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 1254,
+   "type": "event.created",
+   "occurred_at": "2026-12-23T09:45:49+00:00",
+   "event_id": "9a582ddbc6b7",
+   "event_version": 1,
+   "idempotency_key": "9a582ddbc6b7:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "9a582ddbc6b7",
+    "version": 1,
+    "kind": "event",
+    "title": "منتدى شمال الشرقية للاستثمار 2026 لتعزيز التنافسية",
+    "start": "2026-12-23",
+    "end": "2026-12-23",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "Bidiyah",
+    "city": "Bidiyah",
+    "region": "Oman",
+    "organizer": "محافظة شمال الشرقية",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://www.omannews.gov.om/topics/ar/126/show/478676/",
+    "description": "بدية في 23 ديسمبر 2026 /العُمانية/ بدأت اليوم بولاية بدية بمحافظة شمال الشرقية أعمال منتدى شمال الشرقية للاستثمار 2026، الذي تنظمه محافظة شمال الشرقية، بهدف إبراز المقومات الاقتصادية والاستثمارية التي تزخر بها المحافظة، ...",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "General",
+    "relevance": "Low",
+    "score": 0,
+    "confidence": 70,
+    "status": "Ongoing",
+    "sources": [
+     "news:ona-ar"
+    ],
+    "tiers": [
+     "B"
+    ],
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان"
+    ],
+    "_fp": "ca53fb3c4daf0ec38d8067caa5979debb96d5ee8"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 1255,
+   "type": "event.created",
+   "occurred_at": "2026-12-23T09:45:49+00:00",
+   "event_id": "6dc53f2fc1f1",
+   "event_version": 1,
+   "idempotency_key": "6dc53f2fc1f1:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "6dc53f2fc1f1",
+    "version": 1,
+    "kind": "event",
+    "title": "منتخب التنس يشارك بخمسة لاعبين في بطولة الخليج للبراعم",
+    "start": "2026-12-24",
+    "end": "2026-12-29",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "",
+    "city": "",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://www.omandaily.om/article/1217566",
+    "description": "\"عمان\": يشارك منتخبنا الوطني للتنس بخمسة لاعبين في بطولة الخليج للبراعم لفئتي تحت 10 و12 عامًا، التي تستضيفها مملكة البحرين خلال الفترة من 24 إلى 29 ديسمبر الجاري، بمشاركة جميع دول مجلس التعاون لدول...",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "Sports",
+    "relevance": "Medium",
+    "score": 5,
+    "confidence": 25,
+    "status": "Lead – verify",
+    "sources": [
+     "news:omandaily"
+    ],
+    "tiers": [
+     "D"
+    ],
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان",
+     "#OmanSports",
+     "#رياضة_عمان"
+    ],
+    "_fp": "b7837f86ccf6025a9435cefa0b098404527da824"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 1256,
+   "type": "event.created",
+   "occurred_at": "2026-12-23T09:45:49+00:00",
+   "event_id": "f783e1641e80",
+   "event_version": 1,
+   "idempotency_key": "f783e1641e80:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "f783e1641e80",
+    "version": 1,
+    "kind": "event",
+    "title": "Musandam Winter Entertainment Festival 4",
+    "start": "2026-12-31",
+    "end": "2027-01-10",
+    "start_time": "15:00",
+    "end_time": "15:00",
+    "previous_start": "",
+    "venue": "Dibba Public Park",
+    "city": "Dibba",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://experienceoman.om/events",
+    "description": "The event offers a complete entertainment and cultural experience, featuring spectacular international performances and a variety of activities. It also supports local productive families by showcasing their products, introduces the “City of Professions” for the first time, and presents…",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "Lifestyle & Culture",
+    "relevance": "Medium",
+    "score": 5,
+    "confidence": 65,
+    "status": "Upcoming",
+    "sources": [
+     "experience-oman"
+    ],
+    "tiers": [
+     "B"
+    ],
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "workflow": {
+     "brief": "2026-12-21",
+     "announce": "2026-12-24",
+     "reminder": "2026-12-29"
+    },
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان",
+     "#VisitOman",
+     "#Muscat"
+    ],
+    "_fp": "68097140fb64062e0f5f9c12a7c73e42b1916626"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 1257,
+   "type": "event.updated",
+   "occurred_at": "2026-12-23T09:45:49+00:00",
+   "event_id": "c7fd0fbaedde",
+   "event_version": 4,
+   "idempotency_key": "c7fd0fbaedde:4:event.updated",
+   "event": {
+    "schema_version": "1.0",
+    "id": "c7fd0fbaedde",
+    "version": 4,
+    "kind": "event",
+    "title": "Al Wusta Winter Season 2027",
+    "start": "2027-01-01",
+    "end": "2027-02-25",
+    "start_time": "12:00",
+    "end_time": "17:00",
+    "previous_start": "",
+    "venue": "Al Wusta Governorate",
+    "city": "Duqm",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://experienceoman.om/events",
+    "description": "Al Wusta Winter Season 2027 is an integrated winter experience held across the wilayats of Al Wusta Governorate, including Duqm, Haima, Mahout, and Al Jazer. The season aims to boost tourism, sustain cultural and environmental heritage, empower the local community and entrepreneurs, and celebrate…",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "General",
+    "relevance": "Low",
+    "score": 1,
+    "confidence": 65,
+    "status": "Upcoming",
+    "sources": [
+     "experience-oman"
+    ],
+    "tiers": [
+     "B"
+    ],
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-23",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان",
+     "#AlWustaWinterSeason"
+    ],
+    "_fp": "bf2f0670102d026e7013fade25fdcce5ea67186c"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 1258,
+   "type": "event.created",
+   "occurred_at": "2026-12-23T09:45:49+00:00",
+   "event_id": "5a681243a482",
+   "event_version": 1,
+   "idempotency_key": "5a681243a482:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "5a681243a482",
+    "version": 1,
+    "kind": "event",
+    "title": "Hala Muscat",
+    "start": "2027-01-01",
+    "end": "2027-03-13",
+    "start_time": "15:00",
+    "end_time": "15:00",
+    "previous_start": "",
+    "venue": "• Al Amerat Public Park • Al Naseem Public Park – Chinese Village • Sur Al Hadid Beach • Al Khoudh Valley • Muttrah…",
+    "city": "Sur",
+    "region": "Oman",
+    "organizer": "Muscat Municipality",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://experienceoman.om/events",
+    "description": "Hala Muscat this year features an extended programme and a diverse range of activities, offering entertainment, cultural, and sporting experiences that cater to different age groups and segments of society. Events will take place across several key locations, including Al Amerat Public Park, Al…",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "General",
+    "relevance": "Medium",
+    "score": 4,
+    "confidence": 95,
+    "status": "Upcoming",
+    "sources": [
+     "experience-oman",
+     "news:observer-local",
+     "news:timesofoman"
+    ],
+    "tiers": [
+     "B",
+     "D"
+    ],
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "workflow": {
+     "brief": "2026-12-22",
+     "announce": "2026-12-25",
+     "reminder": "2026-12-30"
+    },
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان",
+     "#HalaMuscat"
+    ],
+    "_fp": "046f634dd101992eae07da9b638d505a9e15a3a0"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 1259,
+   "type": "event.created",
+   "occurred_at": "2026-12-23T09:45:49+00:00",
+   "event_id": "c5078d962d2a",
+   "event_version": 1,
+   "idempotency_key": "c5078d962d2a:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "c5078d962d2a",
+    "version": 1,
+    "kind": "event",
+    "title": "Lazy Breakfast in Radisson Panorama, Muscat",
+    "start": "2027-01-01",
+    "end": "2027-01-01",
+    "start_time": "07:00",
+    "end_time": "14:00",
+    "previous_start": "",
+    "venue": "Radisson Hotel Muscat Panorama, Al Ghubrah St, Muscat, Oman",
+    "city": "Muscat",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://muscat.platinumlist.net/event-tickets/111057/lazy-breakfast-in-radisson-panorama-muscat",
+    "description": "",
+    "ticket_deadline": "",
+    "ticket_price": "27.11 USD",
+    "category": "General",
+    "relevance": "Low",
+    "score": 1,
+    "confidence": 65,
+    "status": "Upcoming",
+    "sources": [
+     "platinumlist-muscat"
+    ],
+    "tiers": [
+     "B"
+    ],
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان"
+    ],
+    "_fp": "69b91fb4cde1959223993dbe1dce0c36f707b43c"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 1260,
+   "type": "event.created",
+   "occurred_at": "2026-12-23T09:45:49+00:00",
+   "event_id": "ce9279398c8f",
+   "event_version": 1,
+   "idempotency_key": "ce9279398c8f:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "ce9279398c8f",
+    "version": 1,
+    "kind": "event",
+    "title": "Sports Communities Championship",
+    "start": "2027-01-06",
+    "end": "2027-01-08",
+    "start_time": "16:00",
+    "end_time": "16:00",
+    "previous_start": "",
+    "venue": "Khasab Sports Complex",
+    "city": "Khasab",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://experienceoman.om/events",
+    "description": "A variety of sports competitions and tournaments bringing together members of expatriate communities residing in the governorate under one platform. This community event celebrates the spirit of friendship and cultural diversity, while promoting physical activity, discovering sporting talents, and…",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "Sports",
+    "relevance": "Medium",
+    "score": 5,
+    "confidence": 65,
+    "status": "Upcoming",
+    "sources": [
+     "experience-oman"
+    ],
+    "tiers": [
+     "B"
+    ],
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "workflow": {
+     "brief": "2026-12-27",
+     "announce": "2026-12-30",
+     "reminder": "2027-01-04"
+    },
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان",
+     "#OmanSports",
+     "#رياضة_عمان",
+     "#SportsCommunitiesChampionship"
+    ],
+    "_fp": "f5ad692134dcd8bb54e0d122ec2bca062aecd33d"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 1261,
+   "type": "event.updated",
+   "occurred_at": "2026-12-23T09:45:49+00:00",
+   "event_id": "a631ccf0278c",
+   "event_version": 2,
+   "idempotency_key": "a631ccf0278c:2:event.updated",
+   "event": {
+    "schema_version": "1.0",
+    "id": "a631ccf0278c",
+    "version": 2,
+    "kind": "event",
+    "title": "The Best Within Us Chindy (Mohammed Al Kindy)",
+    "start": "2027-01-06",
+    "end": "2027-01-06",
+    "start_time": "18:00",
+    "end_time": "22:00",
+    "previous_start": "",
+    "venue": "Royal Opera House Muscat, The Garden",
+    "city": "Muscat",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://experienceoman.om/events?page=2",
+    "description": "Meet creative director and filmmaker CHNDY (Mohammed Al Kindy) in conversation with Omani presenter Qusai Mansoor. Part of a talk series celebrating exceptional creative voices, the session explores the experiences, ideas and discipline behind a meaningful creative career. Designed to offer…",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "General",
+    "relevance": "Low",
+    "score": 1,
+    "confidence": 65,
+    "status": "Upcoming",
+    "sources": [
+     "experience-oman"
+    ],
+    "tiers": [
+     "B"
+    ],
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان"
+    ],
+    "_fp": "c9fbadad6c4c28b4cfaed0dae590315128c93203"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 1262,
+   "type": "event.updated",
+   "occurred_at": "2026-12-23T09:45:49+00:00",
+   "event_id": "36dabfaa850a",
+   "event_version": 3,
+   "idempotency_key": "36dabfaa850a:3:event.updated",
+   "event": {
+    "schema_version": "1.0",
+    "id": "36dabfaa850a",
+    "version": 3,
+    "kind": "event",
+    "title": "مهرجان جرّب جنوب الباطنة 2027",
+    "start": "2027-01-06",
+    "end": "2027-01-06",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "",
+    "city": "",
+    "region": "Oman",
+    "organizer": "فعاليات مهرجان \"جرّب جنوب الباطنة 2027\"",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://www.omandaily.om/article/1217326",
+    "description": "العُمانية/ تستعد محافظة جنوب الباطنة لتنظيم فعاليات مهرجان \"جرّب جنوب الباطنة 2027\"، خلال الفترة من 6 إلى 31 يناير المقبل، في عدد من ولايات ومواقع المحافظة، ضمن برنامج متنوع وفعاليات سياحية وتراثية...",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "General",
+    "relevance": "Medium",
+    "score": 3,
+    "confidence": 65,
+    "status": "Upcoming",
+    "sources": [
+     "news:alroya",
+     "news:omandaily"
+    ],
+    "tiers": [
+     "D"
+    ],
+    "first_seen": "2026-12-20",
+    "last_seen": "2026-12-23",
+    "workflow": {
+     "brief": "2026-12-27",
+     "announce": "2026-12-30",
+     "reminder": "2027-01-04"
+    },
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان"
+    ],
+    "_fp": "b7b0158b374e84c5b3df9038235f44c7a18179f4"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 1263,
+   "type": "event.updated",
+   "occurred_at": "2026-12-23T09:45:49+00:00",
+   "event_id": "45e208dbc8fd",
+   "event_version": 4,
+   "idempotency_key": "45e208dbc8fd:4:event.updated",
+   "event": {
+    "schema_version": "1.0",
+    "id": "45e208dbc8fd",
+    "version": 4,
+    "kind": "event",
+    "title": "Al Tahayem Winter Season – 4th Edition",
+    "start": "2027-01-07",
+    "end": "2027-01-22",
+    "start_time": "16:00",
+    "end_time": "16:10",
+    "previous_start": "",
+    "venue": "Jaalan Bani Bu Hassan",
+    "city": "",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://experienceoman.om/events?page=2",
+    "description": "Al Tahayem Winter Season returns for its 4th edition in Jaalan Bani Bu Hassan, bringing together heritage and modern entertainment. Enjoy a live sand theatre with 3D projection and laser shows, a heritage village with crafts, folk foods and Omani folk arts, a productive families market, a fun zone…",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "General",
+    "relevance": "Low",
+    "score": 1,
+    "confidence": 65,
+    "status": "Upcoming",
+    "sources": [
+     "experience-oman"
+    ],
+    "tiers": [
+     "B"
+    ],
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-23",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان"
+    ],
+    "_fp": "2ec8fe4791d97085cec6750dc6a5a223e8473433"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 1264,
+   "type": "event.updated",
+   "occurred_at": "2026-12-23T09:45:49+00:00",
+   "event_id": "d48ff51ae719",
+   "event_version": 3,
+   "idempotency_key": "d48ff51ae719:3:event.updated",
+   "event": {
+    "schema_version": "1.0",
+    "id": "d48ff51ae719",
+    "version": 3,
+    "kind": "event",
+    "title": "Oman Desert Marathon 2027",
+    "start": "2027-01-09",
+    "end": "2027-01-09",
+    "start_time": "06:00",
+    "end_time": "13:00",
+    "previous_start": "",
+    "venue": "Al Wasil Fort, Bidiyah",
+    "city": "Bidiyah",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://experienceoman.om/events?page=2",
+    "description": "Step into the region's biggest desert running experience. The Oman Desert Marathon brings five races to Bidiyah in a single day. From a full 42 KM marathon to an achievable 2.5 KM family run, with a distance for every level in between. Lace up, find your challenge, and write your own desert story…",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "Sports",
+    "relevance": "Medium",
+    "score": 3,
+    "confidence": 65,
+    "status": "Upcoming",
+    "sources": [
+     "experience-oman"
+    ],
+    "tiers": [
+     "B"
+    ],
+    "first_seen": "2026-12-02",
+    "last_seen": "2026-12-23",
+    "workflow": {
+     "brief": "2026-12-30",
+     "announce": "2027-01-02",
+     "reminder": "2027-01-07"
+    },
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان",
+     "#OmanSports",
+     "#رياضة_عمان",
+     "#OmanDesertMarathon"
+    ],
+    "_fp": "c34e5223999280e62f0c53b50b592deabbec4fc4"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 1265,
+   "type": "event.created",
+   "occurred_at": "2026-12-23T09:45:49+00:00",
+   "event_id": "97444c3e331c",
+   "event_version": 1,
+   "idempotency_key": "97444c3e331c:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "97444c3e331c",
+    "version": 1,
+    "kind": "event",
+    "title": "Traditional Boat Race",
+    "start": "2027-01-12",
+    "end": "2027-01-12",
+    "start_time": "16:00",
+    "end_time": "18:00",
+    "previous_start": "",
+    "venue": "Khor Qadi",
+    "city": "",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://experienceoman.om/events?page=2",
+    "description": "An annual event celebrating the governorate’s rich maritime heritage, bringing together participants of different ages in exciting traditional boat races. The event also features traditional chants and folk performances, reflecting the region’s cultural identity and the deep-rooted connection…",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "Sports",
+    "relevance": "Low",
+    "score": 2,
+    "confidence": 65,
+    "status": "Upcoming",
+    "sources": [
+     "experience-oman"
+    ],
+    "tiers": [
+     "B"
+    ],
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان",
+     "#OmanSports",
+     "#رياضة_عمان",
+     "#TraditionalBoatRace"
+    ],
+    "_fp": "ff237d4d77eac8fb22ba506fc8dced0881f90d96"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 1266,
+   "type": "event.created",
+   "occurred_at": "2026-12-23T09:45:49+00:00",
+   "event_id": "6599deaa4596",
+   "event_version": 1,
+   "idempotency_key": "6599deaa4596:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "6599deaa4596",
+    "version": 1,
+    "kind": "event",
+    "title": "Barka winter",
+    "start": "2027-01-14",
+    "end": "2026-12-31",
+    "start_time": "16:00",
+    "end_time": "16:00",
+    "previous_start": "",
+    "venue": "Barka Waterfront",
+    "city": "Barka",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://experienceoman.om/events?page=2",
+    "description": "A tourism and entertainment event that showcases the local heritage of Wilayat Barka, blending traditional culture with a variety of marine activities. Through engaging performances and interactive experiences, the event highlights the wilayat’s rich cultural and maritime identity, attracting…",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "General",
+    "relevance": "Low",
+    "score": 0,
+    "confidence": 65,
+    "status": "Upcoming",
+    "sources": [
+     "experience-oman"
+    ],
+    "tiers": [
+     "B"
+    ],
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان",
+     "#BarkaWinter"
+    ],
+    "_fp": "14910316a8e73e7734fbdf3a64f2cdd39fc51da7"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 1267,
+   "type": "event.created",
+   "occurred_at": "2026-12-23T09:45:49+00:00",
+   "event_id": "81f3f2747e39",
+   "event_version": 1,
+   "idempotency_key": "81f3f2747e39:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "81f3f2747e39",
+    "version": 1,
+    "kind": "event",
+    "title": "Rustaq winter",
+    "start": "2027-01-19",
+    "end": "2027-01-30",
+    "start_time": "16:00",
+    "end_time": "16:00",
+    "previous_start": "",
+    "venue": "Al Rustaq National Celebration Square",
+    "city": "Rustaq",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://experienceoman.om/events?page=2",
+    "description": "A community entertainment event targeting families and children, featuring a variety of interactive activities, games, and diverse live shows in an enjoyable winter atmosphere. The event aims to strengthen family bonds, encourage community engagement, and provide fun-filled experiences for all…",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "General",
+    "relevance": "Low",
+    "score": 1,
+    "confidence": 65,
+    "status": "Upcoming",
+    "sources": [
+     "experience-oman"
+    ],
+    "tiers": [
+     "B"
+    ],
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان",
+     "#RustaqWinter"
+    ],
+    "_fp": "03cc326dfc236ee76ae2dadf02f363f2a67f42f2"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 1268,
+   "type": "event.created",
+   "occurred_at": "2026-12-23T09:45:49+00:00",
+   "event_id": "61a8deca06b0",
+   "event_version": 1,
+   "idempotency_key": "61a8deca06b0:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "61a8deca06b0",
+    "version": 1,
+    "kind": "event",
+    "title": "Strait of Hormuz Festival",
+    "start": "2027-02-03",
+    "end": "2027-02-20",
+    "start_time": "15:30",
+    "end_time": "15:30",
+    "previous_start": "",
+    "venue": "Khasab Wilayat",
+    "city": "Khasab",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://experienceoman.om/events?page=3",
+    "description": "A comprehensive tourism festival combining entertainment, culture, and shopping, aimed at boosting tourism and economic activity in Musandam Governorate. The festival features a variety of artistic and traditional performances, cultural evenings, and shopping areas supporting small and…",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "Lifestyle & Culture",
+    "relevance": "Medium",
+    "score": 5,
+    "confidence": 65,
+    "status": "Upcoming",
+    "sources": [
+     "experience-oman"
+    ],
+    "tiers": [
+     "B"
+    ],
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "workflow": {
+     "brief": "2027-01-24",
+     "announce": "2027-01-27",
+     "reminder": "2027-02-01"
+    },
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان",
+     "#VisitOman",
+     "#Muscat",
+     "#StraitOfHormuzFestival"
+    ],
+    "_fp": "af45dc64c93a0df6eea321947db0e781f8afee76"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 1269,
+   "type": "event.updated",
+   "occurred_at": "2026-12-23T09:45:49+00:00",
+   "event_id": "84bc07be7c8e",
+   "event_version": 6,
+   "idempotency_key": "84bc07be7c8e:6:event.updated",
+   "event": {
+    "schema_version": "1.0",
+    "id": "84bc07be7c8e",
+    "version": 6,
+    "kind": "event",
+    "title": "Jebel Sifah Race",
+    "start": "2027-03-27",
+    "end": "2027-03-27",
+    "start_time": "12:00",
+    "end_time": "18:00",
+    "previous_start": "",
+    "venue": "Jebel Sifah",
+    "city": "Jebel Sifah",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://experienceoman.om/events?page=3",
+    "description": "Experience the beauty of Jebel Sifah in a running event set against stunning coastal and mountain views. Combining the thrill of racing with the joy of being outdoors, Jebel Sifah Race invites runners to challenge themselves, take in the scenery, and share an active day by the sea.",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "Sports",
+    "relevance": "Low",
+    "score": 2,
+    "confidence": 65,
+    "status": "Upcoming",
+    "sources": [
+     "experience-oman"
+    ],
+    "tiers": [
+     "B"
+    ],
+    "first_seen": "2026-12-02",
+    "last_seen": "2026-12-23",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان",
+     "#OmanSports",
+     "#رياضة_عمان",
+     "#JebelSifahRace"
+    ],
+    "_fp": "70ba8738f28b3294ac714e660f10be48fc424990"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 1270,
+   "type": "event.created",
+   "occurred_at": "2026-12-23T09:45:49+00:00",
+   "event_id": "8420a51b67d2",
+   "event_version": 1,
+   "idempotency_key": "8420a51b67d2:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "8420a51b67d2",
+    "version": 1,
+    "kind": "event",
+    "title": "Oman Water Week",
+    "start": "2027-05-03",
+    "end": "2027-05-06",
+    "start_time": "08:00",
+    "end_time": "17:00",
+    "previous_start": "",
+    "venue": "",
+    "city": "Muscat",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "",
+    "description": "Oman Water Week 2027 is a transformative event that brings together professionals, policymakers, researchers, and experts from the water sector. With a strong focus on shaping a sustainable future, the conference serves as a platform for knowledge exchange, innovation, and collaboration. With a strong focus on shaping Oman’s sustainable future, the event will focus on how Oman can transform its…",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "General",
+    "relevance": "Low",
+    "score": 1,
+    "confidence": 70,
+    "status": "Upcoming",
+    "sources": [
+     "venue:Oman Convention & Exhibition Centre (OCEC)"
+    ],
+    "tiers": [
+     "A"
+    ],
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان",
+     "#OmanWaterWeek"
+    ],
+    "_fp": "32013fc58e3c87c0a9c75ab5798116151b0d4147"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 1271,
+   "type": "event.created",
+   "occurred_at": "2026-12-23T09:45:49+00:00",
+   "event_id": "2c819f06f99f",
+   "event_version": 1,
+   "idempotency_key": "2c819f06f99f:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "2c819f06f99f",
+    "version": 1,
+    "kind": "event",
+    "title": "Indian duo claim double honours at inaugural Rimal GPS Rally",
+    "start": "2027-11-04",
+    "end": "2027-11-06",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "Bidiyah",
+    "city": "Bidiyah",
+    "region": "Oman",
+    "organizer": "Off-Road Adventure Club",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://www.omanobserver.om/article/1201506/sports/motor-sports/indian-duo-claim-double-honours-at-inaugural-rimal-gps-rally",
+    "description": "BIDIYAH: Oman-based Indian expatriates Aslam Pasha Ameer Jan and Binu Kunjumoithu clinched both the overall and 4x4 titles at the inaugural Rimal GPS...",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "Lifestyle & Culture",
+    "relevance": "Medium",
+    "score": 5,
+    "confidence": 35,
+    "status": "Lead – verify",
+    "sources": [
+     "news:observer-sports"
+    ],
+    "tiers": [
+     "D"
+    ],
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان",
+     "#VisitOman",
+     "#Muscat"
+    ],
+    "_fp": "41fefda5818319826cc6c50e0d8caf02434e289e"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 1272,
+   "type": "event.updated",
+   "occurred_at": "2026-12-23T09:45:49+00:00",
+   "event_id": "441c42196c53",
+   "event_version": 2,
+   "idempotency_key": "441c42196c53:2:event.updated",
+   "event": {
+    "schema_version": "1.0",
+    "id": "441c42196c53",
+    "version": 2,
+    "kind": "expected",
+    "title": "Conference, Exhibition for Empowerment, Social Investment in Autism",
+    "start": "2027-12-20",
+    "end": "2027-12-22",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "Oman Convention & Exhibition Centre",
+    "city": "",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://www.omannews.gov.om/topics/en/79/show/132517/",
+    "description": "Predicted from the 2026 edition (2026-12-21). Confirm dates.",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "Fintech & Finance",
+    "relevance": "High",
+    "score": 6,
+    "confidence": 30,
+    "status": "Expected – confirm",
+    "sources": [
+     "recurrence"
+    ],
+    "tiers": [
+     "D"
+    ],
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان",
+     "#OmanFintech",
+     "#InvestOman"
+    ],
+    "_fp": "5a6143ed354b78d2e6c3567cce2d26bec0a65656"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 1273,
+   "type": "event.created",
+   "occurred_at": "2026-12-23T09:45:49+00:00",
+   "event_id": "8bda6b247984",
+   "event_version": 1,
+   "idempotency_key": "8bda6b247984:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "8bda6b247984",
+    "version": 1,
+    "kind": "expected",
+    "title": "الملتقى العربي لحماية المحميات البحرية والتنمية المستدامة",
+    "start": "2027-12-20",
+    "end": "2027-12-21",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "",
+    "city": "",
+    "region": "Unknown",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://www.omannews.gov.om/topics/ar/3/show/478585/",
+    "description": "Predicted from the 2026 edition (2026-12-21). Confirm dates.",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "General",
+    "relevance": "Low",
+    "score": 0,
+    "confidence": 25,
+    "status": "Expected – confirm",
+    "sources": [
+     "recurrence"
+    ],
+    "tiers": [
+     "D"
+    ],
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان"
+    ],
+    "_fp": "9136671a03e0efcbbba7e88915743402536c2a2d"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 1274,
+   "type": "event.created",
+   "occurred_at": "2026-12-23T09:45:49+00:00",
+   "event_id": "878d0a63c51a",
+   "event_version": 1,
+   "idempotency_key": "878d0a63c51a:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "878d0a63c51a",
+    "version": 1,
+    "kind": "expected",
+    "title": "The 4th International Al Khadra Sculpture Forum",
+    "start": "2027-12-21",
+    "end": "2028-01-05",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "Khadra Bani Daffa - Almudaibi",
+    "city": "Al Mudhaibi",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://experienceoman.om/events",
+    "description": "Predicted from the 2026 edition (2026-12-22). Confirm dates.",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "General",
+    "relevance": "Medium",
+    "score": 3,
+    "confidence": 30,
+    "status": "Expected – confirm",
+    "sources": [
+     "recurrence"
+    ],
+    "tiers": [
+     "D"
+    ],
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان"
+    ],
+    "_fp": "8b5fd4f03d4de9472ba5f9f07a9a9ae901d028b2"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 1275,
+   "type": "event.created",
+   "occurred_at": "2026-12-23T09:45:49+00:00",
+   "event_id": "eec9209f05c7",
+   "event_version": 1,
+   "idempotency_key": "eec9209f05c7:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "eec9209f05c7",
+    "version": 1,
+    "kind": "expected",
+    "title": "إطلاق منصة \"تميز\" التعليمية لرفع كفاءة الاستجابة ضمن لقاء التجاوب والتكامل الثالث",
+    "start": "2027-12-21",
+    "end": "2027-12-21",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "Oman Convention & Exhibition Centre",
+    "city": "",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://www.omannews.gov.om/topics/ar/3/show/478617/",
+    "description": "Predicted from the 2026 edition (2026-12-22). Confirm dates.",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "General",
+    "relevance": "Low",
+    "score": 1,
+    "confidence": 30,
+    "status": "Expected – confirm",
+    "sources": [
+     "recurrence"
+    ],
+    "tiers": [
+     "D"
+    ],
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان"
+    ],
+    "_fp": "dfc81c652a408923db96a4b5efe1bbb8335d56c8"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 1276,
+   "type": "event.created",
+   "occurred_at": "2026-12-23T09:45:49+00:00",
+   "event_id": "8e906df3f44d",
+   "event_version": 1,
+   "idempotency_key": "8e906df3f44d:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "8e906df3f44d",
+    "version": 1,
+    "kind": "expected",
+    "title": "الملتقى الأول للشبكة العربية للتصميم التعليمي ودمج",
+    "start": "2027-12-21",
+    "end": "2027-12-22",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "Sultan Qaboos University",
+    "city": "",
+    "region": "Other",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://www.omannews.gov.om/topics/ar/3/show/478607/",
+    "description": "Predicted from the 2026 edition (2026-12-22). Confirm dates.",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "General",
+    "relevance": "Low",
+    "score": 0,
+    "confidence": 30,
+    "status": "Expected – confirm",
+    "sources": [
+     "recurrence"
+    ],
+    "tiers": [
+     "D"
+    ],
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان"
+    ],
+    "_fp": "65af319b382aca9bb63456d1610656e73b1c145d"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 1277,
+   "type": "event.created",
+   "occurred_at": "2026-12-23T09:45:49+00:00",
+   "event_id": "87b0050a5489",
+   "event_version": 1,
+   "idempotency_key": "87b0050a5489:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "87b0050a5489",
+    "version": 1,
+    "kind": "expected",
+    "title": "جائزة Innovative Problem Discovery Award ضمن مسار",
+    "start": "2027-12-21",
+    "end": "2027-12-21",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "",
+    "city": "",
+    "region": "Unknown",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://www.omannews.gov.om/topics/ar/88/show/478609/",
+    "description": "Predicted from the 2026 edition (2026-12-22). Confirm dates.",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "General",
+    "relevance": "Low",
+    "score": 0,
+    "confidence": 25,
+    "status": "Expected – confirm",
+    "sources": [
+     "recurrence"
+    ],
+    "tiers": [
+     "D"
+    ],
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان",
+     "#InnovativeProblemDiscoveryAward"
+    ],
+    "_fp": "048dc5c7d9e453c71138a956b527404825591e77"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 1278,
+   "type": "event.created",
+   "occurred_at": "2026-12-23T09:45:49+00:00",
+   "event_id": "a0feeaac3ee4",
+   "event_version": 1,
+   "idempotency_key": "a0feeaac3ee4:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "a0feeaac3ee4",
+    "version": 1,
+    "kind": "expected",
+    "title": "ملتقى الخضراء الدولي للنحت بولاية المضيبي",
+    "start": "2027-12-21",
+    "end": "2027-12-21",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "",
+    "city": "Al Mudhaibi",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://www.omannews.gov.om/topics/ar/126/show/478601/",
+    "description": "Predicted from the 2026 edition (2026-12-22). Confirm dates.",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "General",
+    "relevance": "Low",
+    "score": 2,
+    "confidence": 25,
+    "status": "Expected – confirm",
+    "sources": [
+     "recurrence"
+    ],
+    "tiers": [
+     "D"
+    ],
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان"
+    ],
+    "_fp": "9ca702669ae7be235c8f3f09cd337f33a135b38b"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 1279,
+   "type": "event.created",
+   "occurred_at": "2026-12-23T09:45:49+00:00",
+   "event_id": "0ceadc0a7063",
+   "event_version": 1,
+   "idempotency_key": "0ceadc0a7063:1:event.created",
+   "event": {
+    "schema_version": "1.0",
+    "id": "0ceadc0a7063",
+    "version": 1,
+    "kind": "expected",
+    "title": "مُنتخبنا الوطني للبلياردو يحقق برونزية \"10 كرات\" ويختتم مشاركته العربية بطنجة بميداليتين",
+    "start": "2027-12-21",
+    "end": "2027-12-21",
+    "start_time": "",
+    "end_time": "",
+    "previous_start": "",
+    "venue": "",
+    "city": "",
+    "region": "Unknown",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://www.omannews.gov.om/topics/ar/8/show/478613/",
+    "description": "Predicted from the 2026 edition (2026-12-22). Confirm dates.",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "General",
+    "relevance": "Low",
+    "score": 0,
+    "confidence": 25,
+    "status": "Expected – confirm",
+    "sources": [
+     "recurrence"
+    ],
+    "tiers": [
+     "D"
+    ],
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان",
+     "#10"
+    ],
+    "_fp": "2692593ac9e7f379b0de1e5db2624431ce63807c"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 1280,
+   "type": "event.removed",
+   "occurred_at": "2026-12-23T09:45:49+00:00",
+   "event_id": "501b8ce3fee8",
+   "event_version": 4,
+   "idempotency_key": "501b8ce3fee8:4:event.removed",
+   "event": {
+    "schema_version": "1.0",
+    "id": "501b8ce3fee8",
+    "version": 4,
+    "kind": "event",
+    "title": "Christmas Day Brunch in Al Muzen Restaurant, Muscat",
+    "start": "2026-12-25",
+    "end": "2026-12-25",
+    "start_time": "13:00",
+    "end_time": "16:30",
+    "previous_start": "",
+    "venue": "Radisson Hotel Muscat Panorama, Al Ghubrah St, Muscat, Oman",
+    "city": "Muscat",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://muscat.platinumlist.net/event-tickets/110742/christmas-day-brunch-in-al-muzen-restaurant-muscat",
+    "description": "",
+    "ticket_deadline": "",
+    "ticket_price": "43.10 USD",
+    "category": "General",
+    "relevance": "Low",
+    "score": 1,
+    "confidence": 65,
+    "status": "Removed",
+    "sources": [
+     "platinumlist-muscat"
+    ],
+    "tiers": [
+     "B"
+    ],
+    "first_seen": "2026-12-13",
+    "last_seen": "2026-12-22",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان"
+    ],
+    "removed_on": "2026-12-23"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "sequence": 1281,
+   "type": "event.removed",
+   "occurred_at": "2026-12-23T09:45:49+00:00",
+   "event_id": "1b1a65b14747",
+   "event_version": 2,
+   "idempotency_key": "1b1a65b14747:2:event.removed",
+   "event": {
+    "schema_version": "1.0",
+    "id": "1b1a65b14747",
+    "version": 2,
+    "kind": "event",
+    "title": "Lazy Breakfast in Al Muzen Restaurant, Muscat",
+    "start": "2027-01-01",
+    "end": "2027-01-02",
+    "start_time": "19:00",
+    "end_time": "02:00",
+    "previous_start": "",
+    "venue": "Radisson Hotel Muscat Panorama, Al Ghubrah St, Muscat, Oman",
+    "city": "Muscat",
+    "region": "Oman",
+    "organizer": "",
+    "organizer_url": "",
+    "audience": "",
+    "url": "https://muscat.platinumlist.net/event-tickets/111057/lazy-breakfast-in-al-muzen-restaurant-muscat",
+    "description": "",
+    "ticket_deadline": "",
+    "ticket_price": "",
+    "category": "General",
+    "relevance": "Low",
+    "score": 0,
+    "confidence": 65,
+    "status": "Removed",
+    "sources": [
+     "platinumlist-muscat"
+    ],
+    "tiers": [
+     "B"
+    ],
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "workflow": {},
+    "hashtags": [
+     "#Oman",
+     "#OmanEvents",
+     "#فعاليات_عمان"
+    ],
+    "removed_on": "2026-12-23"
    }
   }
  ]
