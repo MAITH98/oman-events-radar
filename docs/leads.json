@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T09:45:49+00:00",
+ "generated_at": "2026-12-24T10:01:40+00:00",
  "leads": [
   {
    "title": "مهرجان وهران للفيلم العربي يحتفي بالسينما العُمانية",
@@ -10,20 +10,12 @@
    "status": "Expected – confirm"
   },
   {
-   "title": "Autism conference seeks to change views on disability",
-   "url": "https://www.omanobserver.om/article/1201101/oman/autism-conference-seeks-to-change-views-on-disability",
-   "source": "news:observer-local",
-   "found": "2026-12-13",
-   "start": "2026-12-21",
+   "title": "Art 2040 brings generations together through contemporary expression",
+   "url": "https://www.omanobserver.om/article/1201560/features/arts/art-2040-brings-generations-together-through-contemporary-expression",
+   "source": "news:observer-lifestyle",
+   "found": "2026-12-24",
+   "start": "2026-12-22",
    "status": "Lead – verify"
-  },
-  {
-   "title": "The Silent Book Club Meetup 6",
-   "url": "https://allevents.in/muscat/the-silent-book-club-meetup-6/200031341256446",
-   "source": "allevents-muscat",
-   "found": "2026-12-21",
-   "start": "2026-12-23",
-   "status": "Needs review"
   },
   {
    "title": "Oman International Baja to start in Bidiyah on Thursday",
@@ -44,7 +36,7 @@
   {
    "title": "منتخب التنس يشارك بخمسة لاعبين في بطولة الخليج للبراعم",
    "url": "https://www.omandaily.om/article/1217566",
-   "source": "news:omandaily",
+   "source": "news:omandaily-sport",
    "found": "2026-12-23",
    "start": "2026-12-24",
    "status": "Lead – verify"
@@ -610,34 +602,10 @@
    "status": "Expected – confirm"
   },
   {
-   "title": "Yalda Night 2027 | Persian Celebration in Muscat",
-   "url": "https://muscat.platinumlist.net/event-tickets/yalda-night",
+   "title": "المؤتمر الدولي الخامس حول تمثيلات الفلج في",
+   "url": "https://www.omannews.gov.om/topics/ar/126/show/478626/",
    "source": "recurrence",
-   "found": "2026-12-22",
-   "start": "2027-12-20",
-   "status": "Expected – confirm"
-  },
-  {
-   "title": "الملتقى العربي لحماية المحميات البحرية والتنمية المستدامة",
-   "url": "https://www.omannews.gov.om/topics/ar/3/show/478585/",
-   "source": "recurrence",
-   "found": "2026-12-23",
-   "start": "2027-12-20",
-   "status": "Expected – confirm"
-  },
-  {
-   "title": "المنتدى العُماني الياباني للطاقة يناقش آفاق التعاون",
-   "url": "https://www.omannews.gov.om/topics/ar/7/show/478542/",
-   "source": "recurrence",
-   "found": "2026-12-22",
-   "start": "2027-12-20",
-   "status": "Expected – confirm"
-  },
-  {
-   "title": "إطلاق منصة \"تميز\" التعليمية لرفع كفاءة الاستجابة ضمن لقاء التجاوب والتكامل الثالث",
-   "url": "https://www.omannews.gov.om/topics/ar/3/show/478617/",
-   "source": "recurrence",
-   "found": "2026-12-23",
+   "found": "2026-12-24",
    "start": "2027-12-21",
    "status": "Expected – confirm"
   },
@@ -650,27 +618,11 @@
    "status": "Expected – confirm"
   },
   {
-   "title": "جائزة Innovative Problem Discovery Award ضمن مسار",
-   "url": "https://www.omannews.gov.om/topics/ar/88/show/478609/",
+   "title": "منتدى شمال الشرقية للاستثمار 2027 لتعزيز التنافسية",
+   "url": "https://www.omannews.gov.om/topics/ar/126/show/478676/",
    "source": "recurrence",
-   "found": "2026-12-23",
-   "start": "2027-12-21",
-   "status": "Expected – confirm"
-  },
-  {
-   "title": "ملتقى الخضراء الدولي للنحت بولاية المضيبي",
-   "url": "https://www.omannews.gov.om/topics/ar/126/show/478601/",
-   "source": "recurrence",
-   "found": "2026-12-23",
-   "start": "2027-12-21",
-   "status": "Expected – confirm"
-  },
-  {
-   "title": "مُنتخبنا الوطني للبلياردو يحقق برونزية \"10 كرات\" ويختتم مشاركته العربية بطنجة بميداليتين",
-   "url": "https://www.omannews.gov.om/topics/ar/8/show/478613/",
-   "source": "recurrence",
-   "found": "2026-12-23",
-   "start": "2027-12-21",
+   "found": "2026-12-24",
+   "start": "2027-12-22",
    "status": "Expected – confirm"
   }
  ]
