@@ -1,29 +1,13 @@
 {
- "generated_at": "2026-12-24T10:01:40+00:00",
+ "generated_at": "2026-12-25T10:08:14+00:00",
  "leads": [
   {
-   "title": "مهرجان وهران للفيلم العربي يحتفي بالسينما العُمانية",
-   "url": "https://www.omandaily.om/article/1216514",
-   "source": "recurrence",
-   "found": "2026-12-19",
-   "start": "2027-12-17",
-   "status": "Expected – confirm"
-  },
-  {
-   "title": "Art 2040 brings generations together through contemporary expression",
+   "title": "Art 2041 brings generations together through contemporary expression",
    "url": "https://www.omanobserver.om/article/1201560/features/arts/art-2040-brings-generations-together-through-contemporary-expression",
-   "source": "news:observer-lifestyle",
-   "found": "2026-12-24",
-   "start": "2026-12-22",
-   "status": "Lead – verify"
-  },
-  {
-   "title": "Oman International Baja to start in Bidiyah on Thursday",
-   "url": "https://timesofoman.com//article/180490-oman-international-baja-to-start-in-bidiyah-on-thursday-1",
-   "source": "news:timesofoman",
-   "found": "2026-12-17",
-   "start": "2026-12-24",
-   "status": "Lead – verify"
+   "source": "recurrence",
+   "found": "2026-12-25",
+   "start": "2027-12-21",
+   "status": "Expected – confirm"
   },
   {
    "title": "قمة فنجاء والنصر",
@@ -36,18 +20,10 @@
   {
    "title": "منتخب التنس يشارك بخمسة لاعبين في بطولة الخليج للبراعم",
    "url": "https://www.omandaily.om/article/1217566",
-   "source": "news:omandaily-sport",
-   "found": "2026-12-23",
-   "start": "2026-12-24",
-   "status": "Lead – verify"
-  },
-  {
-   "title": "WMC Christmas and New Year celebration",
-   "url": "https://allevents.in/muscat/wmc-christmas-and-new-year-celebration/200030352383939",
-   "source": "allevents-muscat",
-   "found": "2026-10-25",
-   "start": "2026-12-25",
-   "status": "Needs review"
+   "source": "recurrence",
+   "found": "2026-12-25",
+   "start": "2027-12-23",
+   "status": "Expected – confirm"
   },
   {
    "title": "مهرجان صحار في نسخته الخامسة",
@@ -522,11 +498,11 @@
    "status": "Expected – confirm"
   },
   {
-   "title": "The 4th International Al Khadra Sculpture Forum",
+   "title": "Al-Rabatiah Arabian Horse Beauty Championship",
    "url": "https://experienceoman.om/events",
    "source": "recurrence",
-   "found": "2026-12-23",
-   "start": "2027-12-21",
+   "found": "2026-12-25",
+   "start": "2027-12-23",
    "status": "Expected – confirm"
   },
   {
@@ -570,6 +546,14 @@
    "status": "Expected – confirm"
   },
   {
+   "title": "مهرجان وهران للفيلم العربي يحتفي بالسينما العُمانية",
+   "url": "https://www.omandaily.om/article/1216514",
+   "source": "recurrence",
+   "found": "2026-12-19",
+   "start": "2027-12-17",
+   "status": "Expected – confirm"
+  },
+  {
    "title": "مهرجان وهران الدولي للفيلم العربي",
    "url": "https://www.omannews.gov.om/topics/ar/6/show/478460/",
    "source": "recurrence",
@@ -586,14 +570,6 @@
    "status": "Expected – confirm"
   },
   {
-   "title": "Conference, Exhibition for Empowerment, Social Investment in Autism",
-   "url": "https://www.omannews.gov.om/topics/en/79/show/132517/",
-   "source": "recurrence",
-   "found": "2026-12-22",
-   "start": "2027-12-20",
-   "status": "Expected – confirm"
-  },
-  {
    "title": "Data Centres in Oman – An Overview",
    "url": "https://allevents.in/muscat/data-centres-in-oman-an-overview/100002006367785055",
    "source": "recurrence",
@@ -602,27 +578,59 @@
    "status": "Expected – confirm"
   },
   {
-   "title": "المؤتمر الدولي الخامس حول تمثيلات الفلج في",
-   "url": "https://www.omannews.gov.om/topics/ar/126/show/478626/",
+   "title": "الملتقى الصحي البلدي بجنوب الباطنة",
+   "url": "https://www.omannews.gov.om/topics/ar/121/show/478703/",
    "source": "recurrence",
-   "found": "2026-12-24",
-   "start": "2027-12-21",
-   "status": "Expected – confirm"
-  },
-  {
-   "title": "الملتقى الأول للشبكة العربية للتصميم التعليمي ودمج",
-   "url": "https://www.omannews.gov.om/topics/ar/3/show/478607/",
-   "source": "recurrence",
-   "found": "2026-12-23",
-   "start": "2027-12-21",
-   "status": "Expected – confirm"
-  },
-  {
-   "title": "منتدى شمال الشرقية للاستثمار 2027 لتعزيز التنافسية",
-   "url": "https://www.omannews.gov.om/topics/ar/126/show/478676/",
-   "source": "recurrence",
-   "found": "2026-12-24",
+   "found": "2026-12-25",
    "start": "2027-12-22",
+   "status": "Expected – confirm"
+  },
+  {
+   "title": "ختامُ منافسات بطولة الاتحاد لقفز الحواجز الدّوليّة بمزرعة الرّحبة",
+   "url": "https://www.omannews.gov.om/topics/ar/8/show/478709/",
+   "source": "recurrence",
+   "found": "2026-12-25",
+   "start": "2027-12-22",
+   "status": "Expected – confirm"
+  },
+  {
+   "title": "مؤتمر تمثيلات الفلج في الأدب العُماني بإبراء",
+   "url": "https://www.omannews.gov.om/topics/ar/126/show/478688/",
+   "source": "recurrence",
+   "found": "2026-12-25",
+   "start": "2027-12-22",
+   "status": "Expected – confirm"
+  },
+  {
+   "title": "14 شوطًا في منافسات سباق الهجن بولاية أدم",
+   "url": "https://www.omannews.gov.om/topics/ar/119/show/478723/",
+   "source": "recurrence",
+   "found": "2026-12-25",
+   "start": "2027-12-23",
+   "status": "Expected – confirm"
+  },
+  {
+   "title": "Christmas Eve Dinner in Levant Restaurant, Muscat",
+   "url": "https://muscat.platinumlist.net/event-tickets/110738/christmas-eve-dinner-in-levant-restaurant-muscat",
+   "source": "recurrence",
+   "found": "2026-12-25",
+   "start": "2027-12-23",
+   "status": "Expected – confirm"
+  },
+  {
+   "title": "Island Event | Christmas, at Muscat",
+   "url": "https://muscat.platinumlist.net/event-tickets/island-event-christmas-at-muscat",
+   "source": "recurrence",
+   "found": "2026-12-25",
+   "start": "2027-12-23",
+   "status": "Expected – confirm"
+  },
+  {
+   "title": "Oman International Baja to start in Bidiyah on Thursday",
+   "url": "https://timesofoman.com//article/180490-oman-international-baja-to-start-in-bidiyah-on-thursday-1",
+   "source": "recurrence",
+   "found": "2026-12-25",
+   "start": "2027-12-23",
    "status": "Expected – confirm"
   }
  ]
