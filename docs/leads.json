@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T10:08:14+00:00",
+ "generated_at": "2026-12-26T09:39:41+00:00",
  "leads": [
   {
    "title": "Art 2041 brings generations together through contemporary expression",
@@ -10,28 +10,12 @@
    "status": "Expected – confirm"
   },
   {
-   "title": "قمة فنجاء والنصر",
-   "url": "https://www.omandaily.om/article/1217030",
-   "source": "news:omandaily",
-   "found": "2026-12-15",
-   "start": "2026-12-24",
-   "status": "Lead – verify"
-  },
-  {
    "title": "منتخب التنس يشارك بخمسة لاعبين في بطولة الخليج للبراعم",
    "url": "https://www.omandaily.om/article/1217566",
    "source": "recurrence",
    "found": "2026-12-25",
    "start": "2027-12-23",
    "status": "Expected – confirm"
-  },
-  {
-   "title": "مهرجان صحار في نسخته الخامسة",
-   "url": "https://alroya.om/post/400485/%D8%AA%D8%A7%D9%85%D8%B1-%D8%B9%D8%A7%D8%B4%D9%88%D8%B1-%D9%8A-%D8%AD%D9%8A%D9%8A-%D8%AD%D9%81%D9%84-%D8%A7-%D8%BA%D9%86%D8%A7%D8%A6%D9%8A-%D8%A7-%D8%B6%D9%85%D9%86-%D9%81%D8%B9%D8%A7%D9%84%D9%8A%D8%A7%D8%AA-%D9%85%D9%87%D8%B1%D8%AC%D8%A7%D9%86-%D8%B5%D8%AD%D8%A7%D8%B1-%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9",
-   "source": "news:alroya",
-   "found": "2026-12-22",
-   "start": "2026-12-25",
-   "status": "Lead – verify"
   },
   {
    "title": "Oman eyes minimum wage overhaul",
@@ -111,6 +95,14 @@
    "source": "news:alroya",
    "found": "2026-12-15",
    "start": "2027-01-18",
+   "status": "Lead – verify"
+  },
+  {
+   "title": "مهرجان جندال للبراعم",
+   "url": "https://www.omandaily.om/article/1217755",
+   "source": "news:omandaily",
+   "found": "2026-12-26",
+   "start": "2027-01-19",
    "status": "Lead – verify"
   },
   {
@@ -250,6 +242,14 @@
    "status": "Lead – verify"
   },
   {
+   "title": "Beauty Elements Exhibition (BEE)",
+   "url": "",
+   "source": "recurrence",
+   "found": "2026-12-26",
+   "start": "2027-04-22",
+   "status": "Expected – confirm"
+  },
+  {
    "title": "Enterprise AI Expo 2027",
    "url": "https://aienterpriseexpo.com/",
    "source": "recurrence",
@@ -336,14 +336,6 @@
    "found": "2026-12-23",
    "start": "2027-11-04",
    "status": "Lead – verify"
-  },
-  {
-   "title": "Beauty Elements Exhibition (BEE)",
-   "url": "https://www.bee-om.com",
-   "source": "recurrence",
-   "found": "2026-12-02",
-   "start": "2027-11-08",
-   "status": "Expected – confirm"
   },
   {
    "title": "18th Gulf Heart Association Conference",
@@ -538,30 +530,6 @@
    "status": "Expected – confirm"
   },
   {
-   "title": "14th Oran International Arab Film Festival Algiers",
-   "url": "https://www.omannews.gov.om/topics/en/83/show/132537/",
-   "source": "recurrence",
-   "found": "2026-12-19",
-   "start": "2027-12-17",
-   "status": "Expected – confirm"
-  },
-  {
-   "title": "مهرجان وهران للفيلم العربي يحتفي بالسينما العُمانية",
-   "url": "https://www.omandaily.om/article/1216514",
-   "source": "recurrence",
-   "found": "2026-12-19",
-   "start": "2027-12-17",
-   "status": "Expected – confirm"
-  },
-  {
-   "title": "مهرجان وهران الدولي للفيلم العربي",
-   "url": "https://www.omannews.gov.om/topics/ar/6/show/478460/",
-   "source": "recurrence",
-   "found": "2026-12-21",
-   "start": "2027-12-18",
-   "status": "Expected – confirm"
-  },
-  {
    "title": "British Council Talks – The Creative Industries in Oman",
    "url": "https://www.eventbrite.com/e/british-council-talks-the-creative-industries-in-oman-tickets-2005844216046",
    "source": "recurrence",
@@ -586,27 +554,11 @@
    "status": "Expected – confirm"
   },
   {
-   "title": "ختامُ منافسات بطولة الاتحاد لقفز الحواجز الدّوليّة بمزرعة الرّحبة",
-   "url": "https://www.omannews.gov.om/topics/ar/8/show/478709/",
-   "source": "recurrence",
-   "found": "2026-12-25",
-   "start": "2027-12-22",
-   "status": "Expected – confirm"
-  },
-  {
    "title": "مؤتمر تمثيلات الفلج في الأدب العُماني بإبراء",
    "url": "https://www.omannews.gov.om/topics/ar/126/show/478688/",
    "source": "recurrence",
    "found": "2026-12-25",
    "start": "2027-12-22",
-   "status": "Expected – confirm"
-  },
-  {
-   "title": "14 شوطًا في منافسات سباق الهجن بولاية أدم",
-   "url": "https://www.omannews.gov.om/topics/ar/119/show/478723/",
-   "source": "recurrence",
-   "found": "2026-12-25",
-   "start": "2027-12-23",
    "status": "Expected – confirm"
   },
   {
@@ -626,11 +578,35 @@
    "status": "Expected – confirm"
   },
   {
-   "title": "Oman International Baja to start in Bidiyah on Thursday",
-   "url": "https://timesofoman.com//article/180490-oman-international-baja-to-start-in-bidiyah-on-thursday-1",
+   "title": "انطلاق فعاليات «ونترلاند مسقط» بمتنزه العامرات",
+   "url": "https://www.omannews.gov.om/topics/ar/115/show/478741/",
    "source": "recurrence",
-   "found": "2026-12-25",
+   "found": "2026-12-26",
    "start": "2027-12-23",
+   "status": "Expected – confirm"
+  },
+  {
+   "title": "معرض وادي المعاول الزراعي والريفي يعزز تسويق",
+   "url": "https://www.omannews.gov.om/topics/ar/121/show/478742/",
+   "source": "recurrence",
+   "found": "2026-12-26",
+   "start": "2027-12-23",
+   "status": "Expected – confirm"
+  },
+  {
+   "title": "منتدى شمال الشرقية للاستثمار",
+   "url": "https://www.omannews.gov.om/topics/ar/126/show/478729/",
+   "source": "recurrence",
+   "found": "2026-12-26",
+   "start": "2027-12-23",
+   "status": "Expected – confirm"
+  },
+  {
+   "title": "Christmas Day Brunch in Al Muzen Restaurant, Muscat",
+   "url": "https://muscat.platinumlist.net/event-tickets/110742/christmas-day-brunch-in-al-muzen-restaurant-muscat",
+   "source": "recurrence",
+   "found": "2026-12-26",
+   "start": "2027-12-24",
    "status": "Expected – confirm"
   }
  ]
